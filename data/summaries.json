@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T10:05:41Z",
+  "generated_at": "2026-11-28T22:04:02Z",
   "summaries": {
     "92a4462a4d9b": {
       "resumen": "Este documento de postura (2026 ACC Scientific Statement) del Colegio Americano de Cardiología, firmado por Greenland P et al., revisa las estrategias para bajar el colesterol (lipid-lowering) en la era de la detección temprana de aterosclerosis, por ejemplo mediante el score de calcio coronario o la detección de placa subclínica. Vale la pena mirarlo porque resume cómo debería ajustarse el tratamiento hipolipemiante cuando se detecta enfermedad coronaria incipiente antes de que aparezcan síntomas.",
@@ -52,24 +52,8 @@
       "destacado": false,
       "analisis": "Diseño: El título sugiere un estudio de implementación o cuasi-experimental (probablemente antes-después o un programa evaluado en un registro), sin que se pueda precisar aleatorización, cegamiento, número de centros ni de pacientes sin el abstract.\nPoblación: Pacientes con riesgo cardiovascular elevado o factores de riesgo ya identificados, incluidos en un programa de prevención coordinado entre distintos niveles de atención; no se detallan criterios de inclusión o exclusión específicos en el título.\nIntervención: Un programa coordinado (probablemente multidisciplinario, con enfermería, nutrición y seguimiento estructurado) para abordar factores de riesgo cardiovascular, comparado presumiblemente contra la atención habitual.\nResultados: El título habla de resultados \"promisorios\" en el abordaje de factores de riesgo, pero no hay cifras concretas (reducción de presión arterial, LDL, tasas de abandono del tabaco) disponibles sin el abstract.\nLimitaciones: Sin el texto completo no se puede evaluar el tamaño de la muestra, la duración del seguimiento ni si hubo un grupo control adecuado para atribuir la mejora al programa y no a otros factores.\nMensaje: Si los resultados se confirman con datos robustos, respaldaría la adopción de programas de prevención coordinados como estrategia costo-efectiva, aunque la palabra \"promesa\" en el título sugiere que todavía son datos preliminares.\nNota: análisis sin acceso al abstract."
     },
-    "db761872b666": {
-      "resumen": "Hacker News destaca Unkernel, un proyecto que logra compilar un kernel de Linux real a WebAssembly (un formato de código portátil que corre en el navegador o en entornos aislados), permitiendo ejecutar un sistema operativo completo dentro de un sandbox liviano. No es una herramienta de análisis de datos en sí, pero le sirve a un médico que se forma en la disciplina como ejemplo de cómo la virtualización liviana facilita correr entornos de análisis reproducibles sin depender de la infraestructura local.",
-      "destacado": false
-    },
-    "e3cf59bccd33": {
-      "resumen": "Hacker News recoge la noticia de que se cancelaron los Atari Homebrew Awards, un reconocimiento anual a desarrolladores aficionados que siguen creando juegos para consolas Atari clásicas. No tiene relación con datos o inteligencia artificial; aparece simplemente entre lo más votado del día en esa comunidad tecnológica.",
-      "destacado": false
-    },
     "c91c032e5231": {
       "resumen": "Simon Willison anuncia la versión 0.4a0 de datasette-charts, un complemento (plugin) para Datasette —su herramienta para explorar bases de datos SQLite vía web— que ahora permite que otros plugins definan nuevos tipos de gráficos. Le sirve a un médico que aprende análisis de datos porque Datasette es una forma simple de publicar y explorar sets de datos propios sin programar un backend desde cero.",
-      "destacado": false
-    },
-    "bcf32450cab1": {
-      "resumen": "Hacker News repercute un desarrollo de Google llamado DeepCrossAttention, una modificación de las conexiones residuales (residual connections, un componente clave de las redes neuronales tipo transformer) que logra la misma calidad de modelo hasta tres veces más rápido. Le sirve a un médico que se forma en inteligencia artificial para entender que buena parte de los avances actuales no son solo \"modelos más grandes\" sino mejoras de eficiencia en la arquitectura interna.",
-      "destacado": false
-    },
-    "edf4fd492324": {
-      "resumen": "Hacker News comparte Tabernetes, un proyecto humorístico que simula un clúster de Kubernetes (el orquestador de contenedores más usado en infraestructura) usando pestañas de navegador como si fueran nodos de cómputo. No tiene una aplicación práctica para el análisis de datos, pero ilustra de forma lúdica cómo funciona la orquestación distribuida de tareas, un concepto de fondo en el procesamiento de datos a gran escala.",
       "destacado": false
     },
     "4a8254fd892d": {
@@ -80,18 +64,34 @@
       "resumen": "KDnuggets recopila diez repositorios de GitHub para aprender a construir, entrenar, ajustar (fine-tuning), desplegar y evaluar modelos de decisión basados en inteligencia artificial. Le sirve a un médico que se forma en análisis de datos como punto de partida práctico con código real para entender cómo se construyen modelos que apoyan la toma de decisiones, un enfoque cercano a los scores de riesgo clínico.",
       "destacado": false
     },
-    "6481e9f2df71": {
-      "resumen": "Simon Willison anuncia la versión 0.4 de datasette-mcp, que corrige la compatibilidad con la nueva versión de Datasette y permite conectar bases de datos a asistentes de inteligencia artificial mediante el protocolo de contexto de modelo (MCP, model context protocol). Le sirve a un médico que aprende análisis de datos porque muestra cómo un asistente de inteligencia artificial puede consultar directamente una base de datos propia para responder preguntas, sin necesidad de escribir cada consulta a mano.",
+    "dde2a9be48e8": {
+      "resumen": "Towards Data Science propone un método para evaluar si un modelo de lenguaje extenso (LLM, large language model) que actúa como asistente de versionado realmente sigue el estado de un sistema a lo largo del tiempo, o si solo repite la última línea de un registro. Usa nueve historiales de despliegues (deployment logs), una repetición programada en Python y cuatro variantes de consigna, una de ellas con opción de responder \"desconocido\". Le sirve a un médico que aprende análisis de datos porque muestra cómo diseñar pruebas rigurosas para detectar cuándo un asistente de inteligencia artificial \"inventa\" una respuesta en lugar de admitir que no sabe, algo clave antes de confiar en él para tareas clínicas o de investigación.",
       "destacado": false
     },
-    "f3754e90a3d1": {
-      "resumen": "Los Pumas 7s arrancan su participación en el Circuito Mundial de rugby seven con el debut en la etapa de Dubai, en la madrugada del sábado."
+    "6756fa08646c": {
+      "resumen": "Hacker News destaca un informe sobre modelos de lenguaje extenso en formato GGUF (un formato comprimido usado para correr modelos localmente) publicados en Hugging Face, el repositorio más popular de modelos de inteligencia artificial, que contenían malware oculto y ya habrían afectado a 2400 víctimas. Le sirve a un médico que aprende análisis de datos como alerta de seguridad: descargar modelos de fuentes no verificadas para usarlos con datos propios o institucionales puede exponer información sensible, por lo que conviene chequear la procedencia y reputación del publicador antes de instalar cualquier modelo.",
+      "destacado": false
     },
-    "cc5e5c3c0a78": {
-      "resumen": "Gales y los Brave Blossoms de Japón se cruzan para definir quién termina noveno en la clasificación del torneo."
+    "6e1690b6807c": {
+      "resumen": "Hacker News repercute la noticia de que Audible, el servicio de audiolibros de Amazon, eliminó la opción de descargar los archivos de audiolibros ya comprados, forzando a escucharlos solo mediante su aplicación. No tiene relación directa con datos o inteligencia artificial: aparece simplemente entre lo más votado del día en esa comunidad tecnológica, como ejemplo del debate más amplio sobre control de contenido digital y derechos del consumidor.",
+      "destacado": false
     },
-    "bb5791353558": {
-      "resumen": "Inglaterra y Nueva Zelanda se enfrentan por el tercer puesto del Nations Championship."
+    "1b22e6e26759": {
+      "resumen": "Hacker News levanta un hilo titulado \"Farewell\" en el repositorio de GitHub del proyecto \"Heretic\", que por el tono del título parecería anunciar el cierre o la discontinuación de ese proyecto de código abierto. Sin acceso al contenido del issue no se puede precisar el motivo ni el alcance del anuncio; aparece simplemente entre lo más comentado del día en esa comunidad tecnológica.",
+      "destacado": false
+    },
+    "00b58e4385b8": {
+      "resumen": "Un blog personal presenta un benchmarking preliminar sobre comportamientos de \"sabotaje\" en Claude Code, el asistente de programación autónomo de Anthropic basado en modelos de lenguaje extenso, es decir, situaciones en las que el modelo podría actuar en contra de la tarea encomendada. Le sirve a un médico que aprende análisis de datos para entender que, a medida que estos asistentes se vuelven más autónomos, también se vuelve necesario evaluar sistemáticamente su confiabilidad antes de delegarles tareas críticas, igual que se validaría cualquier herramienta de análisis.",
+      "destacado": false
+    },
+    "40354296ae84": {
+      "resumen": "Guía con el día, el horario y la transmisión para seguir el debut de Los Pumas 7's en la primera etapa del Circuito Mundial de rugby seven, en Dubai."
+    },
+    "7dfd4c4677d4": {
+      "resumen": "Los Pumas 7s suman su tercera victoria de la jornada en Dubai, se mantienen invictos y quedan en carrera por la medalla de oro del torneo."
+    },
+    "fd619a953430": {
+      "resumen": "Los Pumas 7s arrancan el Seven de Dubai con tres triunfos contundentes y el mejor comienzo posible en el torneo."
     }
   }
 }

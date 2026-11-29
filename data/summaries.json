@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T10:03:47Z",
+  "generated_at": "2026-11-29T22:04:36Z",
   "summaries": {
     "92a4462a4d9b": {
       "resumen": "Este documento de postura (2026 ACC Scientific Statement) del Colegio Americano de Cardiología, firmado por Greenland P et al., revisa las estrategias para bajar el colesterol (lipid-lowering) en la era de la detección temprana de aterosclerosis, por ejemplo mediante el score de calcio coronario o la detección de placa subclínica. Vale la pena mirarlo porque resume cómo debería ajustarse el tratamiento hipolipemiante cuando se detecta enfermedad coronaria incipiente antes de que aparezcan síntomas.",
@@ -60,22 +60,6 @@
       "resumen": "Towards Data Science propone un método para evaluar si un modelo de lenguaje extenso (LLM, large language model) que actúa como asistente de versionado realmente sigue el estado de un sistema a lo largo del tiempo, o si solo repite la última línea de un registro. Usa nueve historiales de despliegues (deployment logs), una repetición programada en Python y cuatro variantes de consigna, una de ellas con opción de responder \"desconocido\". Le sirve a un médico que aprende análisis de datos porque muestra cómo diseñar pruebas rigurosas para detectar cuándo un asistente de inteligencia artificial \"inventa\" una respuesta en lugar de admitir que no sabe, algo clave antes de confiar en él para tareas clínicas o de investigación.",
       "destacado": true
     },
-    "fd87a235be2d": {
-      "resumen": "Hacker News destaca un sitio dedicado a archivar la música que sonaba por los parlantes (PA, public address) de las tiendas Kmart en Estados Unidos, una curiosidad nostálgica más que un aporte técnico. No tiene relación directa con datos o inteligencia artificial: aparece simplemente entre lo más votado del día en esa comunidad tecnológica.",
-      "destacado": false
-    },
-    "7e44fa4e8d4d": {
-      "resumen": "Hacker News repercute el anuncio de PocketBase, un backend liviano de código abierto basado en SQLite muy usado para prototipos y apps chicas, de que se muda fuera de GitHub como plataforma de alojamiento de su código. Le sirve a un médico que aprende análisis de datos como referencia de una herramienta simple para guardar y servir datos propios sin montar una base de datos compleja.",
-      "destacado": false
-    },
-    "29eecc57a238": {
-      "resumen": "Un blog técnico reflexiona sobre por qué entender a fondo qué está pasando dentro de un sistema (en vez de solo hacer que \"funcione\") evita errores difíciles de detectar más adelante. Le sirve a un médico que aprende análisis de datos como recordatorio de que, al programar un análisis o entrenar un modelo, conviene entender cada paso del proceso y no solo copiar código que da el resultado esperado.",
-      "destacado": false
-    },
-    "b48e4b0df7f3": {
-      "resumen": "Hacker News destaca un proyecto ('Show HN') que recrea en miniatura y en tiempo real la actividad del aeropuerto de San Francisco (SFO), probablemente alimentado con datos de vuelos en vivo. Le sirve a un médico que aprende análisis de datos como ejemplo accesible de cómo tomar una fuente de datos en tiempo real y convertirla en una visualización interactiva.",
-      "destacado": false
-    },
     "8b6b82f76dc9": {
       "resumen": "Simon Willison comenta una tendencia de los modelos de lenguaje extenso (LLM, large language model) de la segunda mitad de 2026: generar ilustraciones escribiendo código (por ejemplo SVG) en lugar de usar modelos de imagen dedicados, lo que da más control y consistencia visual. Le sirve a un médico que aprende análisis de datos porque muestra una forma alternativa y reproducible de generar gráficos o esquemas con inteligencia artificial, útil para presentaciones o publicaciones.",
       "destacado": false
@@ -84,14 +68,30 @@
       "resumen": "Simon Willison anuncia datasette-charts-pie 0.1a0, un complemento (plugin) que suma gráficos de torta y de dona al ecosistema de datasette-charts para Datasette, su herramienta de exploración de bases de datos SQLite vía web. Le sirve a un médico que aprende análisis de datos como ejemplo concreto de cómo extender una herramienta de visualización con nuevos tipos de gráfico sin reescribirla desde cero.",
       "destacado": false
     },
-    "cc19b66ce536": {
-      "resumen": "Los Pumas 7's buscan meterse en la final del torneo de Dubai, primera fecha del Circuito Mundial de rugby seven, ante Francia."
+    "df7354f9899b": {
+      "resumen": "Hacker News repercute el caso de un usuario al que Google le suspendió la cuenta por su forma de usar Gemini, el modelo de inteligencia artificial de la empresa, sin que quede claro qué regla violó. Le sirve a un médico que aprende análisis de datos como advertencia de que depender de cuentas y servicios de IA en la nube implica un riesgo de acceso que conviene tener en cuenta antes de apoyar trabajo clínico o de investigación en esas plataformas.",
+      "destacado": false
     },
-    "4e75aaf5a99d": {
-      "resumen": "A menos de un año del Mundial, Los Pumas cierran la temporada con un balance de actuaciones y números que generan preocupación de cara al torneo."
+    "0829d1a275d8": {
+      "resumen": "Un blog de seguridad informática propone que las familias compartan un código de verificación en dos pasos (2FA, two-factor authentication) para poder recuperar cuentas entre sí en una emergencia, en lugar de depender de un único dispositivo. Le sirve a un médico que aprende análisis de datos como recordatorio práctico de cómo proteger el acceso a cuentas y bases de datos propias sin perder la posibilidad de recuperarlas.",
+      "destacado": false
     },
-    "586a26c469a6": {
-      "resumen": "Los Pumas enfrentan a Escocia desde las 10.10 por el séptimo puesto del Nations Championship, en el cierre del año del seleccionado."
+    "d3e1deb2f1e0": {
+      "resumen": "Hacker News destaca un proyecto que reconstruyó el código fuente de los compiladores de DOS de Borland a partir de sus propios binarios, un ejercicio de arqueología de software más que un aporte aplicado. Tiene relación indirecta con el análisis de datos: muestra técnicas de ingeniería inversa que también se usan para auditar o recuperar código y modelos cuando se perdió el original.",
+      "destacado": false
+    },
+    "319c1a171324": {
+      "resumen": "Un reporte en GitHub detalla que Google Antigravity, una herramienta para programar agentes de inteligencia artificial, consume hasta cuatro veces más cuota por token cuando se usa su protocolo \"custom-agent\". Le sirve a un médico que aprende análisis de datos porque muestra que, al armar o elegir herramientas de agentes de IA, conviene revisar cómo se cobra el uso antes de automatizar tareas, para no llevarse una sorpresa en el costo.",
+      "destacado": false
+    },
+    "20f3eac0269a": {
+      "resumen": "Los Pumas 7's cerraron el Seven de Dubái, primera fecha del Circuito Mundial de rugby seven, con la medalla de plata."
+    },
+    "599cd1370872": {
+      "resumen": "El seleccionado de rugby venció a Escocia y terminó el año con una victoria que le devuelve algo de confianza de cara al Mundial."
+    },
+    "94987a852db7": {
+      "resumen": "Fiji se consagró campeón del Seven de Dubái al vencer a Los Pumas 7's en la final, que se quedaron con el segundo puesto."
     }
   }
 }

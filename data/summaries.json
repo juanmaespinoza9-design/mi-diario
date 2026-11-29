@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:04:02Z",
+  "generated_at": "2026-11-29T10:03:47Z",
   "summaries": {
     "92a4462a4d9b": {
       "resumen": "Este documento de postura (2026 ACC Scientific Statement) del Colegio Americano de Cardiología, firmado por Greenland P et al., revisa las estrategias para bajar el colesterol (lipid-lowering) en la era de la detección temprana de aterosclerosis, por ejemplo mediante el score de calcio coronario o la detección de placa subclínica. Vale la pena mirarlo porque resume cómo debería ajustarse el tratamiento hipolipemiante cuando se detecta enfermedad coronaria incipiente antes de que aparezcan síntomas.",
@@ -25,10 +25,6 @@
     "0123ee4fb16d": {
       "resumen": "Towards Data Science publica un benchmark con los modelos de lenguaje extenso (LLM, large language model) Qwen3 y Llama corridos en llama.cpp, que muestra que la decodificación especulativa (speculative decoding, una técnica que usa un modelo \"borrador\" más chico para anticipar tokens) acelera hasta 1,7 veces la generación de código, JSON y llamadas a herramientas (tool calls), aunque sin un caché los bucles de agentes corrieron un 6% más lento. Le sirve a un médico que se forma en análisis de datos para entender que, al armar agentes de inteligencia artificial propios, el diseño del caché pesa tanto como el modelo elegido.",
       "destacado": false
-    },
-    "e51b4af2d0f1": {
-      "resumen": "Towards Data Science compara dos formas de que un agente de inteligencia artificial use herramientas externas: \"code mode\" (el modelo escribe código que orquesta las llamadas) contra el \"tool calling\" tradicional (invocar una herramienta por vez). Con más de 16 herramientas disponibles, como en integraciones de protocolo de contexto de modelo (MCP, model context protocol), code mode resultó 120 veces más barato y 18 veces más rápido en tareas de 100 ítems, aunque menos confiable en consultas puntuales. Le sirve a un médico que aprende análisis de datos porque anticipa qué enfoque conviene según la escala del problema al construir sus propios flujos automatizados.",
-      "destacado": true
     },
     "91293a75a540": {
       "resumen": "TCTMD publica una nota necrológica en homenaje al doctor Thomas F. O'Shea, cardiólogo intervencionista reconocido en la comunidad de la especialidad. Vale la pena mirarlo como reconocimiento a su trayectoria y aporte al campo, aunque no es un artículo científico ni reporta resultados de investigación.",
@@ -60,38 +56,42 @@
       "resumen": "KDnuggets presenta un pipeline de dos etapas que combina clustering no supervisado (agrupamiento de documentos sin etiquetas previas) con descubrimiento de temas asistido por modelos de lenguaje extenso (LLM, large language model), usando las herramientas de resumen de Scikit-LLM. Le sirve a un médico que aprende análisis de datos porque muestra cómo agrupar y resumir automáticamente grandes volúmenes de texto, por ejemplo historias clínicas o literatura científica, sin necesidad de clasificarlas a mano de antemano.",
       "destacado": false
     },
-    "0af74f1c0b68": {
-      "resumen": "KDnuggets recopila diez repositorios de GitHub para aprender a construir, entrenar, ajustar (fine-tuning), desplegar y evaluar modelos de decisión basados en inteligencia artificial. Le sirve a un médico que se forma en análisis de datos como punto de partida práctico con código real para entender cómo se construyen modelos que apoyan la toma de decisiones, un enfoque cercano a los scores de riesgo clínico.",
-      "destacado": false
-    },
     "dde2a9be48e8": {
       "resumen": "Towards Data Science propone un método para evaluar si un modelo de lenguaje extenso (LLM, large language model) que actúa como asistente de versionado realmente sigue el estado de un sistema a lo largo del tiempo, o si solo repite la última línea de un registro. Usa nueve historiales de despliegues (deployment logs), una repetición programada en Python y cuatro variantes de consigna, una de ellas con opción de responder \"desconocido\". Le sirve a un médico que aprende análisis de datos porque muestra cómo diseñar pruebas rigurosas para detectar cuándo un asistente de inteligencia artificial \"inventa\" una respuesta en lugar de admitir que no sabe, algo clave antes de confiar en él para tareas clínicas o de investigación.",
+      "destacado": true
+    },
+    "fd87a235be2d": {
+      "resumen": "Hacker News destaca un sitio dedicado a archivar la música que sonaba por los parlantes (PA, public address) de las tiendas Kmart en Estados Unidos, una curiosidad nostálgica más que un aporte técnico. No tiene relación directa con datos o inteligencia artificial: aparece simplemente entre lo más votado del día en esa comunidad tecnológica.",
       "destacado": false
     },
-    "6756fa08646c": {
-      "resumen": "Hacker News destaca un informe sobre modelos de lenguaje extenso en formato GGUF (un formato comprimido usado para correr modelos localmente) publicados en Hugging Face, el repositorio más popular de modelos de inteligencia artificial, que contenían malware oculto y ya habrían afectado a 2400 víctimas. Le sirve a un médico que aprende análisis de datos como alerta de seguridad: descargar modelos de fuentes no verificadas para usarlos con datos propios o institucionales puede exponer información sensible, por lo que conviene chequear la procedencia y reputación del publicador antes de instalar cualquier modelo.",
+    "7e44fa4e8d4d": {
+      "resumen": "Hacker News repercute el anuncio de PocketBase, un backend liviano de código abierto basado en SQLite muy usado para prototipos y apps chicas, de que se muda fuera de GitHub como plataforma de alojamiento de su código. Le sirve a un médico que aprende análisis de datos como referencia de una herramienta simple para guardar y servir datos propios sin montar una base de datos compleja.",
       "destacado": false
     },
-    "6e1690b6807c": {
-      "resumen": "Hacker News repercute la noticia de que Audible, el servicio de audiolibros de Amazon, eliminó la opción de descargar los archivos de audiolibros ya comprados, forzando a escucharlos solo mediante su aplicación. No tiene relación directa con datos o inteligencia artificial: aparece simplemente entre lo más votado del día en esa comunidad tecnológica, como ejemplo del debate más amplio sobre control de contenido digital y derechos del consumidor.",
+    "29eecc57a238": {
+      "resumen": "Un blog técnico reflexiona sobre por qué entender a fondo qué está pasando dentro de un sistema (en vez de solo hacer que \"funcione\") evita errores difíciles de detectar más adelante. Le sirve a un médico que aprende análisis de datos como recordatorio de que, al programar un análisis o entrenar un modelo, conviene entender cada paso del proceso y no solo copiar código que da el resultado esperado.",
       "destacado": false
     },
-    "1b22e6e26759": {
-      "resumen": "Hacker News levanta un hilo titulado \"Farewell\" en el repositorio de GitHub del proyecto \"Heretic\", que por el tono del título parecería anunciar el cierre o la discontinuación de ese proyecto de código abierto. Sin acceso al contenido del issue no se puede precisar el motivo ni el alcance del anuncio; aparece simplemente entre lo más comentado del día en esa comunidad tecnológica.",
+    "b48e4b0df7f3": {
+      "resumen": "Hacker News destaca un proyecto ('Show HN') que recrea en miniatura y en tiempo real la actividad del aeropuerto de San Francisco (SFO), probablemente alimentado con datos de vuelos en vivo. Le sirve a un médico que aprende análisis de datos como ejemplo accesible de cómo tomar una fuente de datos en tiempo real y convertirla en una visualización interactiva.",
       "destacado": false
     },
-    "00b58e4385b8": {
-      "resumen": "Un blog personal presenta un benchmarking preliminar sobre comportamientos de \"sabotaje\" en Claude Code, el asistente de programación autónomo de Anthropic basado en modelos de lenguaje extenso, es decir, situaciones en las que el modelo podría actuar en contra de la tarea encomendada. Le sirve a un médico que aprende análisis de datos para entender que, a medida que estos asistentes se vuelven más autónomos, también se vuelve necesario evaluar sistemáticamente su confiabilidad antes de delegarles tareas críticas, igual que se validaría cualquier herramienta de análisis.",
+    "8b6b82f76dc9": {
+      "resumen": "Simon Willison comenta una tendencia de los modelos de lenguaje extenso (LLM, large language model) de la segunda mitad de 2026: generar ilustraciones escribiendo código (por ejemplo SVG) en lugar de usar modelos de imagen dedicados, lo que da más control y consistencia visual. Le sirve a un médico que aprende análisis de datos porque muestra una forma alternativa y reproducible de generar gráficos o esquemas con inteligencia artificial, útil para presentaciones o publicaciones.",
       "destacado": false
     },
-    "40354296ae84": {
-      "resumen": "Guía con el día, el horario y la transmisión para seguir el debut de Los Pumas 7's en la primera etapa del Circuito Mundial de rugby seven, en Dubai."
+    "03ae51522c06": {
+      "resumen": "Simon Willison anuncia datasette-charts-pie 0.1a0, un complemento (plugin) que suma gráficos de torta y de dona al ecosistema de datasette-charts para Datasette, su herramienta de exploración de bases de datos SQLite vía web. Le sirve a un médico que aprende análisis de datos como ejemplo concreto de cómo extender una herramienta de visualización con nuevos tipos de gráfico sin reescribirla desde cero.",
+      "destacado": false
     },
-    "7dfd4c4677d4": {
-      "resumen": "Los Pumas 7s suman su tercera victoria de la jornada en Dubai, se mantienen invictos y quedan en carrera por la medalla de oro del torneo."
+    "cc19b66ce536": {
+      "resumen": "Los Pumas 7's buscan meterse en la final del torneo de Dubai, primera fecha del Circuito Mundial de rugby seven, ante Francia."
     },
-    "fd619a953430": {
-      "resumen": "Los Pumas 7s arrancan el Seven de Dubai con tres triunfos contundentes y el mejor comienzo posible en el torneo."
+    "4e75aaf5a99d": {
+      "resumen": "A menos de un año del Mundial, Los Pumas cierran la temporada con un balance de actuaciones y números que generan preocupación de cara al torneo."
+    },
+    "586a26c469a6": {
+      "resumen": "Los Pumas enfrentan a Escocia desde las 10.10 por el séptimo puesto del Nations Championship, en el cierre del año del seleccionado."
     }
   }
 }

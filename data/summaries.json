@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:04:36Z",
+  "generated_at": "2026-11-30T10:03:42Z",
   "summaries": {
     "92a4462a4d9b": {
       "resumen": "Este documento de postura (2026 ACC Scientific Statement) del Colegio Americano de Cardiología, firmado por Greenland P et al., revisa las estrategias para bajar el colesterol (lipid-lowering) en la era de la detección temprana de aterosclerosis, por ejemplo mediante el score de calcio coronario o la detección de placa subclínica. Vale la pena mirarlo porque resume cómo debería ajustarse el tratamiento hipolipemiante cuando se detecta enfermedad coronaria incipiente antes de que aparezcan síntomas.",
@@ -48,10 +48,6 @@
       "destacado": false,
       "analisis": "Diseño: El título sugiere un estudio de implementación o cuasi-experimental (probablemente antes-después o un programa evaluado en un registro), sin que se pueda precisar aleatorización, cegamiento, número de centros ni de pacientes sin el abstract.\nPoblación: Pacientes con riesgo cardiovascular elevado o factores de riesgo ya identificados, incluidos en un programa de prevención coordinado entre distintos niveles de atención; no se detallan criterios de inclusión o exclusión específicos en el título.\nIntervención: Un programa coordinado (probablemente multidisciplinario, con enfermería, nutrición y seguimiento estructurado) para abordar factores de riesgo cardiovascular, comparado presumiblemente contra la atención habitual.\nResultados: El título habla de resultados \"promisorios\" en el abordaje de factores de riesgo, pero no hay cifras concretas (reducción de presión arterial, LDL, tasas de abandono del tabaco) disponibles sin el abstract.\nLimitaciones: Sin el texto completo no se puede evaluar el tamaño de la muestra, la duración del seguimiento ni si hubo un grupo control adecuado para atribuir la mejora al programa y no a otros factores.\nMensaje: Si los resultados se confirman con datos robustos, respaldaría la adopción de programas de prevención coordinados como estrategia costo-efectiva, aunque la palabra \"promesa\" en el título sugiere que todavía son datos preliminares.\nNota: análisis sin acceso al abstract."
     },
-    "c91c032e5231": {
-      "resumen": "Simon Willison anuncia la versión 0.4a0 de datasette-charts, un complemento (plugin) para Datasette —su herramienta para explorar bases de datos SQLite vía web— que ahora permite que otros plugins definan nuevos tipos de gráficos. Le sirve a un médico que aprende análisis de datos porque Datasette es una forma simple de publicar y explorar sets de datos propios sin programar un backend desde cero.",
-      "destacado": false
-    },
     "4a8254fd892d": {
       "resumen": "KDnuggets presenta un pipeline de dos etapas que combina clustering no supervisado (agrupamiento de documentos sin etiquetas previas) con descubrimiento de temas asistido por modelos de lenguaje extenso (LLM, large language model), usando las herramientas de resumen de Scikit-LLM. Le sirve a un médico que aprende análisis de datos porque muestra cómo agrupar y resumir automáticamente grandes volúmenes de texto, por ejemplo historias clínicas o literatura científica, sin necesidad de clasificarlas a mano de antemano.",
       "destacado": false
@@ -64,34 +60,38 @@
       "resumen": "Simon Willison comenta una tendencia de los modelos de lenguaje extenso (LLM, large language model) de la segunda mitad de 2026: generar ilustraciones escribiendo código (por ejemplo SVG) en lugar de usar modelos de imagen dedicados, lo que da más control y consistencia visual. Le sirve a un médico que aprende análisis de datos porque muestra una forma alternativa y reproducible de generar gráficos o esquemas con inteligencia artificial, útil para presentaciones o publicaciones.",
       "destacado": false
     },
-    "03ae51522c06": {
-      "resumen": "Simon Willison anuncia datasette-charts-pie 0.1a0, un complemento (plugin) que suma gráficos de torta y de dona al ecosistema de datasette-charts para Datasette, su herramienta de exploración de bases de datos SQLite vía web. Le sirve a un médico que aprende análisis de datos como ejemplo concreto de cómo extender una herramienta de visualización con nuevos tipos de gráfico sin reescribirla desde cero.",
+    "c14e84e29b08": {
+      "resumen": "Simon Willison vuelve al pódcast de Lenny Rachitsky para charlar sobre un momento en que generar código con modelos de lenguaje extenso (LLM, large language model) ya está prácticamente resuelto, y la conversación pasa a qué hacer con esa capacidad de ahora en más. Le sirve a un médico que aprende análisis de datos porque da una mirada de referencia sobre hacia dónde va el uso cotidiano de la inteligencia artificial para programar y analizar datos.",
       "destacado": false
     },
-    "df7354f9899b": {
-      "resumen": "Hacker News repercute el caso de un usuario al que Google le suspendió la cuenta por su forma de usar Gemini, el modelo de inteligencia artificial de la empresa, sin que quede claro qué regla violó. Le sirve a un médico que aprende análisis de datos como advertencia de que depender de cuentas y servicios de IA en la nube implica un riesgo de acceso que conviene tener en cuenta antes de apoyar trabajo clínico o de investigación en esas plataformas.",
+    "1a22482e9138": {
+      "resumen": "Un sitio reunido por la comunidad de Hacker News documenta casos de usuarios que quedaron bloqueados de sus cuentas de Google sin explicación clara, un problema cada vez más comentado a medida que más servicios (incluida la inteligencia artificial de Google) dependen de esa cuenta única. Le sirve a un médico que aprende análisis de datos como alerta para no depender de una sola cuenta en la nube para guardar datos o trabajo de investigación.",
       "destacado": false
     },
-    "0829d1a275d8": {
-      "resumen": "Un blog de seguridad informática propone que las familias compartan un código de verificación en dos pasos (2FA, two-factor authentication) para poder recuperar cuentas entre sí en una emergencia, en lugar de depender de un único dispositivo. Le sirve a un médico que aprende análisis de datos como recordatorio práctico de cómo proteger el acceso a cuentas y bases de datos propias sin perder la posibilidad de recuperarlas.",
+    "ce156a41a2a4": {
+      "resumen": "Simon Willison anuncia sqlite-utils 4.2.2, una versión con varias correcciones de errores (bugfixes) para esta herramienta de línea de comandos que permite crear, consultar y transformar bases de datos SQLite, con aportes de numerosos colaboradores de la comunidad. Le sirve a un médico que aprende análisis de datos porque sqlite-utils es una vía simple para convertir planillas o datos crudos en una base consultable con SQL sin necesidad de armar un servidor de base de datos.",
       "destacado": false
     },
-    "d3e1deb2f1e0": {
-      "resumen": "Hacker News destaca un proyecto que reconstruyó el código fuente de los compiladores de DOS de Borland a partir de sus propios binarios, un ejercicio de arqueología de software más que un aporte aplicado. Tiene relación indirecta con el análisis de datos: muestra técnicas de ingeniería inversa que también se usan para auditar o recuperar código y modelos cuando se perdió el original.",
+    "8f5bc50ea270": {
+      "resumen": "Futurism reporta que el Servicio de Inmigración y Control de Aduanas de Estados Unidos (ICE) aumentó fuerte el uso de las cámaras Flock, un sistema de lectura automática de patentes (ALPR, automatic license plate reader) con reconocimiento asistido por algoritmos, para detectar y detener a inmigrantes. Le sirve a un médico que aprende análisis de datos como ejemplo de los dilemas éticos que trae cruzar bases de datos masivas y algoritmos de vigilancia con información sensible de las personas.",
       "destacado": false
     },
-    "319c1a171324": {
-      "resumen": "Un reporte en GitHub detalla que Google Antigravity, una herramienta para programar agentes de inteligencia artificial, consume hasta cuatro veces más cuota por token cuando se usa su protocolo \"custom-agent\". Le sirve a un médico que aprende análisis de datos porque muestra que, al armar o elegir herramientas de agentes de IA, conviene revisar cómo se cobra el uso antes de automatizar tareas, para no llevarse una sorpresa en el costo.",
+    "1af241637b31": {
+      "resumen": "Según Hacker News, un taller de criptografía del MIT (Instituto Tecnológico de Massachusetts) incluyó un panel dedicado a discutir resultados de investigación de Anthropic, la empresa detrás de los modelos Claude, probablemente vinculados a interpretabilidad o seguridad de modelos de lenguaje extenso (LLM). Le sirve a un médico que aprende análisis de datos porque muestra que entender \"por qué\" responde un modelo de inteligencia artificial, y no solo \"qué\" responde, ya es tema de discusión académica seria.",
       "destacado": false
     },
-    "20f3eac0269a": {
-      "resumen": "Los Pumas 7's cerraron el Seven de Dubái, primera fecha del Circuito Mundial de rugby seven, con la medalla de plata."
+    "b4134d649037": {
+      "resumen": "Un desarrollador explica en su blog por qué, pese a la demanda, no puede ofrecer una casilla de correo electrónico propia por solo un euro, repasando los costos reales de infraestructura, antispam y soporte que esconde un servicio aparentemente simple. Le sirve a un médico que aprende análisis de datos como recordatorio de que correr cualquier servicio o pipeline de datos \"en la nube\" tiene costos ocultos que conviene calcular antes de ofrecerlo o depender de él.",
+      "destacado": false
     },
-    "599cd1370872": {
-      "resumen": "El seleccionado de rugby venció a Escocia y terminó el año con una victoria que le devuelve algo de confianza de cara al Mundial."
+    "52f1eee8a60b": {
+      "resumen": "Los Pumas 7's sumaron puntos clave con su segundo puesto en el Seven de Dubái y así se reordenó la tabla general del Circuito Mundial de rugby seven."
     },
-    "94987a852db7": {
-      "resumen": "Fiji se consagró campeón del Seven de Dubái al vencer a Los Pumas 7's en la final, que se quedaron con el segundo puesto."
+    "6531b437df6a": {
+      "resumen": "Tobías Wade tuvo su primera presencia con la camiseta de Los Pumas, el seleccionado argentino de rugby."
+    },
+    "02ca2aa8c0ce": {
+      "resumen": "Tomás Albornoz terminó como goleador de la Nations Championship, una buena noticia individual para Los Pumas en el cierre del torneo."
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T10:03:42Z",
+  "generated_at": "2026-11-30T22:05:32Z",
   "summaries": {
     "92a4462a4d9b": {
       "resumen": "Este documento de postura (2026 ACC Scientific Statement) del Colegio Americano de Cardiología, firmado por Greenland P et al., revisa las estrategias para bajar el colesterol (lipid-lowering) en la era de la detección temprana de aterosclerosis, por ejemplo mediante el score de calcio coronario o la detección de placa subclínica. Vale la pena mirarlo porque resume cómo debería ajustarse el tratamiento hipolipemiante cuando se detecta enfermedad coronaria incipiente antes de que aparezcan síntomas.",
@@ -48,10 +48,6 @@
       "destacado": false,
       "analisis": "Diseño: El título sugiere un estudio de implementación o cuasi-experimental (probablemente antes-después o un programa evaluado en un registro), sin que se pueda precisar aleatorización, cegamiento, número de centros ni de pacientes sin el abstract.\nPoblación: Pacientes con riesgo cardiovascular elevado o factores de riesgo ya identificados, incluidos en un programa de prevención coordinado entre distintos niveles de atención; no se detallan criterios de inclusión o exclusión específicos en el título.\nIntervención: Un programa coordinado (probablemente multidisciplinario, con enfermería, nutrición y seguimiento estructurado) para abordar factores de riesgo cardiovascular, comparado presumiblemente contra la atención habitual.\nResultados: El título habla de resultados \"promisorios\" en el abordaje de factores de riesgo, pero no hay cifras concretas (reducción de presión arterial, LDL, tasas de abandono del tabaco) disponibles sin el abstract.\nLimitaciones: Sin el texto completo no se puede evaluar el tamaño de la muestra, la duración del seguimiento ni si hubo un grupo control adecuado para atribuir la mejora al programa y no a otros factores.\nMensaje: Si los resultados se confirman con datos robustos, respaldaría la adopción de programas de prevención coordinados como estrategia costo-efectiva, aunque la palabra \"promesa\" en el título sugiere que todavía son datos preliminares.\nNota: análisis sin acceso al abstract."
     },
-    "4a8254fd892d": {
-      "resumen": "KDnuggets presenta un pipeline de dos etapas que combina clustering no supervisado (agrupamiento de documentos sin etiquetas previas) con descubrimiento de temas asistido por modelos de lenguaje extenso (LLM, large language model), usando las herramientas de resumen de Scikit-LLM. Le sirve a un médico que aprende análisis de datos porque muestra cómo agrupar y resumir automáticamente grandes volúmenes de texto, por ejemplo historias clínicas o literatura científica, sin necesidad de clasificarlas a mano de antemano.",
-      "destacado": false
-    },
     "dde2a9be48e8": {
       "resumen": "Towards Data Science propone un método para evaluar si un modelo de lenguaje extenso (LLM, large language model) que actúa como asistente de versionado realmente sigue el estado de un sistema a lo largo del tiempo, o si solo repite la última línea de un registro. Usa nueve historiales de despliegues (deployment logs), una repetición programada en Python y cuatro variantes de consigna, una de ellas con opción de responder \"desconocido\". Le sirve a un médico que aprende análisis de datos porque muestra cómo diseñar pruebas rigurosas para detectar cuándo un asistente de inteligencia artificial \"inventa\" una respuesta en lugar de admitir que no sabe, algo clave antes de confiar en él para tareas clínicas o de investigación.",
       "destacado": true
@@ -64,34 +60,48 @@
       "resumen": "Simon Willison vuelve al pódcast de Lenny Rachitsky para charlar sobre un momento en que generar código con modelos de lenguaje extenso (LLM, large language model) ya está prácticamente resuelto, y la conversación pasa a qué hacer con esa capacidad de ahora en más. Le sirve a un médico que aprende análisis de datos porque da una mirada de referencia sobre hacia dónde va el uso cotidiano de la inteligencia artificial para programar y analizar datos.",
       "destacado": false
     },
-    "1a22482e9138": {
-      "resumen": "Un sitio reunido por la comunidad de Hacker News documenta casos de usuarios que quedaron bloqueados de sus cuentas de Google sin explicación clara, un problema cada vez más comentado a medida que más servicios (incluida la inteligencia artificial de Google) dependen de esa cuenta única. Le sirve a un médico que aprende análisis de datos como alerta para no depender de una sola cuenta en la nube para guardar datos o trabajo de investigación.",
-      "destacado": false
-    },
     "ce156a41a2a4": {
       "resumen": "Simon Willison anuncia sqlite-utils 4.2.2, una versión con varias correcciones de errores (bugfixes) para esta herramienta de línea de comandos que permite crear, consultar y transformar bases de datos SQLite, con aportes de numerosos colaboradores de la comunidad. Le sirve a un médico que aprende análisis de datos porque sqlite-utils es una vía simple para convertir planillas o datos crudos en una base consultable con SQL sin necesidad de armar un servidor de base de datos.",
       "destacado": false
     },
-    "8f5bc50ea270": {
-      "resumen": "Futurism reporta que el Servicio de Inmigración y Control de Aduanas de Estados Unidos (ICE) aumentó fuerte el uso de las cámaras Flock, un sistema de lectura automática de patentes (ALPR, automatic license plate reader) con reconocimiento asistido por algoritmos, para detectar y detener a inmigrantes. Le sirve a un médico que aprende análisis de datos como ejemplo de los dilemas éticos que trae cruzar bases de datos masivas y algoritmos de vigilancia con información sensible de las personas.",
+    "3522db5ee5b9": {
+      "resumen": "El blog Cardiology Trials repasa el ensayo ACTIVE W, que en pacientes con fibrilación auricular (FA) comparó la combinación de clopidogrel más aspirina contra la anticoagulación oral (OAC, oral anticoagulation) clásica con warfarina para prevenir eventos tromboembólicos. Vale la pena mirarlo porque fue uno de los estudios que terminó de consolidar a los anticoagulantes orales, y no a la doble antiagregación, como el estándar para prevenir el accidente cerebrovascular (ACV) en la FA.",
+      "destacado": false,
+      "analisis": "Diseño: Ensayo clínico aleatorizado (parte del programa ACTIVE), multicéntrico, abierto dado que compara estrategias farmacológicas distintas; no se puede precisar la cantidad exacta de centros ni de pacientes sin el abstract.\nPoblación: Pacientes con fibrilación auricular (FA) y al menos un factor de riesgo de accidente cerebrovascular (ACV), considerados aptos para recibir anticoagulación oral; el título no detalla otros criterios de inclusión o exclusión.\nIntervención: Clopidogrel más aspirina (doble antiagregación plaquetaria) versus anticoagulación oral (OAC) con warfarina ajustada a RIN (razón internacional normatizada) objetivo.\nResultados: No disponibles sin el abstract; el estudio es históricamente conocido por haberse interrumpido antes de lo previsto por mayor eficacia de la anticoagulación oral, pero no corresponde citar cifras puntuales sin verificarlas en el texto original.\nLimitaciones: Sin abstract no se puede evaluar el tamaño muestral, el tiempo de seguimiento ni el control del RIN alcanzado en la rama de warfarina, variable que suele influir mucho en estos resultados.\nMensaje: Este tipo de ensayos ayudó a definir que la anticoagulación oral, y no la doble antiagregación plaquetaria, es la estrategia de elección para prevenir el ACV en la fibrilación auricular, concepto que sigue vigente en las guías actuales.\nNota: análisis sin acceso al abstract."
+    },
+    "49d4438c8d10": {
+      "resumen": "El blog Cardiology Trials repasa el ensayo SPAF-III (Stroke Prevention in Atrial Fibrillation III), que en pacientes de alto riesgo con fibrilación auricular (FA) comparó la warfarina a dosis ajustada según el RIN (razón internacional normatizada) contra warfarina a dosis fija y baja combinada con aspirina. Vale la pena mirarlo porque es otro de los estudios clásicos que estableció la superioridad de la anticoagulación con dosis ajustada frente a esquemas combinados de menor intensidad en la prevención del ACV asociado a la FA.",
+      "destacado": false,
+      "analisis": "Diseño: Ensayo clínico aleatorizado, multicéntrico; por el nombre histórico (SPAF-III) habría comparado esquemas de dosificación distintos de warfarina de forma abierta; no se puede precisar el número exacto de centros ni de pacientes sin el abstract.\nPoblación: Pacientes con fibrilación auricular (FA) clasificados como de \"alto riesgo\" para accidente cerebrovascular (ACV) (por ejemplo por insuficiencia cardíaca, hipertensión arterial o episodio tromboembólico previo); el título no detalla otros criterios de inclusión o exclusión.\nIntervención: Warfarina a dosis ajustada según el RIN (razón internacional normatizada) objetivo versus warfarina a dosis fija y baja combinada con aspirina en dosis bajas.\nResultados: No disponibles sin el abstract; el estudio es históricamente conocido por haberse detenido antes de lo previsto al demostrarse superioridad de la warfarina a dosis ajustada, pero no corresponde citar cifras puntuales sin verificarlas en el texto original.\nLimitaciones: Sin abstract no se puede evaluar el tamaño muestral, la duración del seguimiento ni el grado de control del RIN alcanzado en cada rama, variable crítica en los estudios con warfarina.\nMensaje: Este ensayo refuerza, junto con otros estudios de la era SPAF, que en los pacientes de alto riesgo con fibrilación auricular la anticoagulación con dosis ajustada es superior a esquemas de menor intensidad combinados con antiagregación, principio que sigue orientando el manejo actual.\nNota: análisis sin acceso al abstract."
+    },
+    "2dbd708d310e": {
+      "resumen": "Un hilo de Hacker News (comunidad de noticias tecnológicas) relata el caso de un desarrollador cuya cuenta de Apple para desarrolladores fue suspendida hace 69 días sin que ningún humano responda sus consultas, solo respuestas automatizadas. Le sirve a un médico que aprende análisis de datos como advertencia sobre la dependencia de plataformas cerradas y procesos de soporte cada vez más automatizados, algo a tener en cuenta antes de construir herramientas o apps sobre ecosistemas propietarios.",
       "destacado": false
     },
-    "1af241637b31": {
-      "resumen": "Según Hacker News, un taller de criptografía del MIT (Instituto Tecnológico de Massachusetts) incluyó un panel dedicado a discutir resultados de investigación de Anthropic, la empresa detrás de los modelos Claude, probablemente vinculados a interpretabilidad o seguridad de modelos de lenguaje extenso (LLM). Le sirve a un médico que aprende análisis de datos porque muestra que entender \"por qué\" responde un modelo de inteligencia artificial, y no solo \"qué\" responde, ya es tema de discusión académica seria.",
+    "f5aee6a60fb2": {
+      "resumen": "Un posteo comentado en Hacker News explica la 'regla de unicidad' del Sudoku, una técnica lógica que asume que el rompecabezas tiene una sola solución para deducir casilleros sin necesidad de probar combinaciones. Le sirve a un médico que aprende análisis de datos porque ilustra, con un ejemplo intuitivo, cómo las restricciones lógicas (constraint satisfaction) pueden resolver problemas combinatorios de forma más eficiente que la fuerza bruta, una idea de base en optimización y programación.",
       "destacado": false
     },
-    "b4134d649037": {
-      "resumen": "Un desarrollador explica en su blog por qué, pese a la demanda, no puede ofrecer una casilla de correo electrónico propia por solo un euro, repasando los costos reales de infraestructura, antispam y soporte que esconde un servicio aparentemente simple. Le sirve a un médico que aprende análisis de datos como recordatorio de que correr cualquier servicio o pipeline de datos \"en la nube\" tiene costos ocultos que conviene calcular antes de ofrecerlo o depender de él.",
+    "6542b3c9f059": {
+      "resumen": "Un paper en arXiv (repositorio de preprints científicos) presenta los 'looped models' (modelos en bucle), una arquitectura que reutiliza varias veces las mismas capas de una red neuronal y logra predecir varios tokens a la vez de forma más rápida que los modelos tradicionales. Le sirve a un médico que aprende análisis de datos porque muestra una de las líneas de investigación actuales para acelerar los modelos de lenguaje extenso (LLM) sin necesariamente agrandarlos, algo clave para que la inteligencia artificial sea más accesible y económica de correr.",
       "destacado": false
     },
-    "52f1eee8a60b": {
-      "resumen": "Los Pumas 7's sumaron puntos clave con su segundo puesto en el Seven de Dubái y así se reordenó la tabla general del Circuito Mundial de rugby seven."
+    "bff1c51cc215": {
+      "resumen": "VideoCardz informa que Nvidia recortaría otro 20-30% la oferta de placas de video (GPU, graphics processing unit) para videojuegos del cuarto trimestre, en medio de la fuerte demanda de chips para entrenar e inferir modelos de inteligencia artificial. Le sirve a un médico que aprende análisis de datos porque explica por qué conseguir o alquilar poder de cómputo para proyectos propios de aprendizaje automático puede encarecerse o demorarse, al competir directamente con la demanda de la industria de IA.",
+      "destacado": false
     },
-    "6531b437df6a": {
-      "resumen": "Tobías Wade tuvo su primera presencia con la camiseta de Los Pumas, el seleccionado argentino de rugby."
+    "e51b4af2d0f1": {
+      "resumen": "Towards Data Science compara dos formas de que un modelo de lenguaje extenso (LLM) use herramientas externas: escribir código que las invoque ('code mode') versus el clásico 'tool calling' (llamada a funciones estructuradas), y encuentra que a partir de 16 herramientas disponibles el modo código se vuelve más eficiente. Le sirve a un médico que aprende análisis de datos porque es una guía práctica para diseñar agentes de inteligencia artificial propios: con pocas herramientas conviene el tool calling tradicional, pero con muchas, programarlas en código escala mejor.",
+      "destacado": false
     },
-    "02ca2aa8c0ce": {
-      "resumen": "Tomás Albornoz terminó como goleador de la Nations Championship, una buena noticia individual para Los Pumas en el cierre del torneo."
+    "1c72ef4cd8a8": {
+      "resumen": "El Nations Championship de rugby movió posiciones en el ranking mundial y así quedó la tabla tras la definición del torneo."
+    },
+    "f19f3ab28fd2": {
+      "resumen": "Los Pumas cerraron el Nations Championship con una victoria ante Escocia y se quedaron con el séptimo lugar del torneo."
+    },
+    "707ad9abb345": {
+      "resumen": "Juan Martín Scelzo celebró la victoria de Los Pumas y habló de la necesidad del equipo de liberarse de la tensión acumulada en el torneo."
     }
   }
 }

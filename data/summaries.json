@@ -1,12 +1,8 @@
 {
-  "generated_at": "2026-11-30T22:05:32Z",
+  "generated_at": "2026-12-01T10:04:36Z",
   "summaries": {
     "92a4462a4d9b": {
       "resumen": "Este documento de postura (2026 ACC Scientific Statement) del Colegio Americano de Cardiología, firmado por Greenland P et al., revisa las estrategias para bajar el colesterol (lipid-lowering) en la era de la detección temprana de aterosclerosis, por ejemplo mediante el score de calcio coronario o la detección de placa subclínica. Vale la pena mirarlo porque resume cómo debería ajustarse el tratamiento hipolipemiante cuando se detecta enfermedad coronaria incipiente antes de que aparezcan síntomas.",
-      "destacado": false
-    },
-    "6b257421a4d3": {
-      "resumen": "European Heart Journal (Revista Europea de Cardiología) publica una viñeta de imágenes que repasa el síndrome cardiovascular-renal-metabólico (CKM, cardiovascular-kidney-metabolic syndrome), la superposición entre enfermedad cardiovascular, renal y metabólica que la cardiología viene remarcando en los últimos años. Vale la pena mirarlo como actualización visual del concepto, aunque es una nota de imágenes y no un estudio original con resultados propios.",
       "destacado": false
     },
     "6f34b9146ebd": {
@@ -22,10 +18,6 @@
       "resumen": "Este artículo de JACC firmado por Krumholz HM et al. reflexiona, a modo de comentario, sobre el riesgo residual que muchas veces pasa inadvertido en la práctica clínica cardiovascular, incluso en pacientes bien tratados. Vale la pena mirarlo porque invita a repensar qué factores de riesgo se siguen subestimando más allá de los objetivos terapéuticos habituales (colesterol LDL, presión arterial, etc.).",
       "destacado": false
     },
-    "0123ee4fb16d": {
-      "resumen": "Towards Data Science publica un benchmark con los modelos de lenguaje extenso (LLM, large language model) Qwen3 y Llama corridos en llama.cpp, que muestra que la decodificación especulativa (speculative decoding, una técnica que usa un modelo \"borrador\" más chico para anticipar tokens) acelera hasta 1,7 veces la generación de código, JSON y llamadas a herramientas (tool calls), aunque sin un caché los bucles de agentes corrieron un 6% más lento. Le sirve a un médico que se forma en análisis de datos para entender que, al armar agentes de inteligencia artificial propios, el diseño del caché pesa tanto como el modelo elegido.",
-      "destacado": false
-    },
     "91293a75a540": {
       "resumen": "TCTMD publica una nota necrológica en homenaje al doctor Thomas F. O'Shea, cardiólogo intervencionista reconocido en la comunidad de la especialidad. Vale la pena mirarlo como reconocimiento a su trayectoria y aporte al campo, aunque no es un artículo científico ni reporta resultados de investigación.",
       "destacado": false
@@ -34,74 +26,81 @@
       "resumen": "TCTMD repasa, a partir de la experiencia de varios centros, cómo armar un programa de trasplante cardíaco con donantes en muerte circulatoria (DCD, donation after circulatory death), una alternativa que amplía el pool de donantes frente al donante en muerte cerebral tradicional. Vale la pena mirarlo porque resume lecciones prácticas de implementación, aunque es una nota de experiencia clínica y no un estudio con resultados cuantitativos propios.",
       "destacado": false
     },
-    "6f6435c7d658": {
-      "resumen": "TCTMD hace un resumen (wrap-up) de las novedades presentadas en el congreso TCT 2026 (Transcatheter Cardiovascular Therapeutics), el encuentro de referencia en cardiología intervencionista. Vale la pena mirarlo como panorama rápido de las principales presentaciones y tendencias del año, aunque es una nota periodística de cobertura y no un estudio original.",
+    "e775c3ce65c1": {
+      "resumen": "European Heart Journal publica un editorial que repasa lecciones de la epidemiología cardiovascular en tres frentes: las diferencias según sexo, el rol de la adiposidad (acumulación de grasa corporal) y el vínculo entre infecciones y enfermedad cardiovascular. Vale la pena mirarlo porque integra tres líneas de evidencia que suelen analizarse por separado, aunque es una pieza de opinión/revisión y no presenta un estudio original con resultados propios.",
       "destacado": false
     },
-    "172a0772dbfd": {
-      "resumen": "TCTMD reporta un estudio que vincula el trabajo nocturno con cambios subclínicos en el corazón detectados por imágenes (probablemente ecocardiograma o resonancia cardíaca), es decir alteraciones estructurales o funcionales tempranas sin síntomas. Vale la pena mirarlo porque suma evidencia sobre el impacto cardiovascular de los horarios de trabajo no convencionales, un factor de riesgo laboral poco explorado.",
+    "1f2df3c87cf3": {
+      "resumen": "TCTMD reporta que iniciativas de salud impulsadas por la comunidad lograron avances en el control de la presión arterial y en la reducción del riesgo cardiovascular. Vale la pena mirarlo porque muestra una alternativa a la atención médica tradicional para mejorar factores de riesgo a nivel poblacional, aunque la nota no detalla metodología ni magnitud de los resultados.",
       "destacado": false,
-      "analisis": "Diseño: Según el título se trataría de un estudio observacional (probablemente transversal o de cohorte) que compara hallazgos de imagen cardíaca entre trabajadores nocturnos y no nocturnos; sin el abstract no se puede precisar aleatorización, cegamiento, número de centros ni de pacientes.\nPoblación: Trabajadores activos, presumiblemente sin enfermedad cardiovascular establecida, estratificados según si realizan trabajo nocturno o turnos rotativos; el título no detalla criterios de inclusión o exclusión específicos.\nIntervención: No hay una intervención terapéutica; se compara la exposición al trabajo nocturno (probablemente turnos rotativos o nocturnos fijos) contra el trabajo diurno como \"comparador\".\nResultados: El título indica una asociación entre trabajo nocturno y cambios cardíacos subclínicos en imagen, pero no hay cifras (prevalencia, odds ratio, intervalos de confianza) disponibles sin el abstract.\nLimitaciones: Sin el texto completo no se puede evaluar el tamaño muestral, el ajuste por factores de confusión (tabaquismo, sedentarismo, apnea del sueño) ni si el diseño permite establecer causalidad.\nMensaje: De confirmarse con más detalle, reforzaría la idea de incorporar el horario laboral como variable a interrogar en la historia clínica cardiovascular, aunque se necesita el estudio completo para evaluar la magnitud real del riesgo.\nNota: análisis sin acceso al abstract."
+      "analisis": "Diseño: Por el título se trataría de uno o varios programas de salud comunitaria (probablemente cuasi-experimentales o registros de implementación) que evalúan el impacto sobre presión arterial y riesgo cardiovascular; sin el abstract no se puede precisar aleatorización, cegamiento, número de centros ni de participantes.\nPoblación: Personas de la comunidad general, presumiblemente con factores de riesgo cardiovascular (hipertensión arterial u otros), captadas a través de programas de base comunitaria; el título no especifica criterios de inclusión o exclusión.\nIntervención: Iniciativas de salud comunitaria (por ejemplo, agentes de salud locales, controles de presión arterial fuera del consultorio, educación) comparadas presumiblemente contra la atención habitual.\nResultados: El título menciona \"avances\" (strides) en el control de presión arterial y en la reducción de riesgo cardiovascular, pero no hay cifras (reducción de mmHg, razones de riesgo, intervalos de confianza) disponibles sin el abstract.\nLimitaciones: Sin el texto completo no se puede evaluar el tamaño de la muestra, la duración del seguimiento ni si existió un grupo control adecuado para atribuir la mejora al programa.\nMensaje: Si se confirma con datos sólidos, respaldaría la expansión de modelos de salud comunitaria como complemento de la atención médica formal para el control de factores de riesgo cardiovascular.\nNota: análisis sin acceso al abstract."
     },
-    "e0b08a4e0f72": {
-      "resumen": "TCTMD describe los resultados preliminares de un programa coordinado de prevención cardiovascular, orientado a abordar de manera integrada factores de riesgo como hipertensión, dislipemia, tabaquismo y sedentarismo. Vale la pena mirarlo porque ejemplifica cómo una estrategia organizada y multidisciplinaria podría mejorar el control de los factores de riesgo en la práctica real, más allá del consultorio individual.",
+    "837e3f2d38a7": {
+      "resumen": "TCTMD presenta el ensayo REDUCE, que evaluó si agregar espironolactona (un diurético ahorrador de potasio y antagonista de la aldosterona) potencia el descenso de la presión arterial en pacientes que ya tuvieron un accidente cerebrovascular (ACV). Vale la pena mirarlo porque el control estricto de la presión arterial es clave en la prevención secundaria del ACV y este fármaco económico podría sumar un escalón terapéutico eficaz.",
       "destacado": false,
-      "analisis": "Diseño: El título sugiere un estudio de implementación o cuasi-experimental (probablemente antes-después o un programa evaluado en un registro), sin que se pueda precisar aleatorización, cegamiento, número de centros ni de pacientes sin el abstract.\nPoblación: Pacientes con riesgo cardiovascular elevado o factores de riesgo ya identificados, incluidos en un programa de prevención coordinado entre distintos niveles de atención; no se detallan criterios de inclusión o exclusión específicos en el título.\nIntervención: Un programa coordinado (probablemente multidisciplinario, con enfermería, nutrición y seguimiento estructurado) para abordar factores de riesgo cardiovascular, comparado presumiblemente contra la atención habitual.\nResultados: El título habla de resultados \"promisorios\" en el abordaje de factores de riesgo, pero no hay cifras concretas (reducción de presión arterial, LDL, tasas de abandono del tabaco) disponibles sin el abstract.\nLimitaciones: Sin el texto completo no se puede evaluar el tamaño de la muestra, la duración del seguimiento ni si hubo un grupo control adecuado para atribuir la mejora al programa y no a otros factores.\nMensaje: Si los resultados se confirman con datos robustos, respaldaría la adopción de programas de prevención coordinados como estrategia costo-efectiva, aunque la palabra \"promesa\" en el título sugiere que todavía son datos preliminares.\nNota: análisis sin acceso al abstract."
+      "analisis": "Diseño: Por el nombre y el título se trataría de un ensayo clínico aleatorizado (probablemente abierto o con cegamiento parcial) que compara agregar espironolactona contra el tratamiento antihipertensivo habitual; no se puede precisar el número de centros ni de pacientes sin el abstract.\nPoblación: Pacientes con antecedente de accidente cerebrovascular (ACV) que mantienen presión arterial no controlada a pesar del tratamiento antihipertensivo de base; el título no detalla otros criterios de inclusión o exclusión.\nIntervención: Espironolactona agregada al tratamiento antihipertensivo habitual versus continuar solo con ese tratamiento (o placebo).\nResultados: El título indica que la espironolactona \"potencia\" el descenso de la presión arterial, pero no hay cifras (diferencia de mmHg, razón de riesgo, intervalo de confianza, valor de p) disponibles sin el abstract.\nLimitaciones: Sin el texto completo no se puede evaluar el tamaño muestral, la duración del seguimiento, el riesgo de hiperpotasemia asociado al fármaco ni si se reportaron eventos clínicos duros (nuevo ACV, mortalidad) además de la presión arterial.\nMensaje: De confirmarse con los números del estudio completo, posicionaría a la espironolactona como una opción adicional costo-efectiva para lograr metas de presión arterial en prevención secundaria del ACV, aunque habría que vigilar el potasio sérico.\nNota: análisis sin acceso al abstract."
     },
-    "dde2a9be48e8": {
-      "resumen": "Towards Data Science propone un método para evaluar si un modelo de lenguaje extenso (LLM, large language model) que actúa como asistente de versionado realmente sigue el estado de un sistema a lo largo del tiempo, o si solo repite la última línea de un registro. Usa nueve historiales de despliegues (deployment logs), una repetición programada en Python y cuatro variantes de consigna, una de ellas con opción de responder \"desconocido\". Le sirve a un médico que aprende análisis de datos porque muestra cómo diseñar pruebas rigurosas para detectar cuándo un asistente de inteligencia artificial \"inventa\" una respuesta en lugar de admitir que no sabe, algo clave antes de confiar en él para tareas clínicas o de investigación.",
+    "9d1f1388e9d3": {
+      "resumen": "La American Heart Association (Asociación Americana del Corazón) proyecta que la tasa de accidentes cerebrovasculares (ACV) se duplicará y los costos asociados se triplicarán para 2050. Vale la pena mirarlo porque este tipo de proyecciones epidemiológicas orienta las políticas de salud pública y la asignación de recursos para la prevención del ACV a largo plazo.",
+      "destacado": false,
+      "analisis": "Diseño: Se trataría de un estudio de proyección estadística (modelado epidemiológico y económico) elaborado por la American Heart Association, no de un ensayo clínico; sin el abstract no se puede precisar la metodología exacta del modelo ni las fuentes de datos utilizadas.\nPoblación: Población general de los Estados Unidos, proyectada hacia el año 2050 a partir de tendencias demográficas y de factores de riesgo cardiovascular actuales; el título no detalla subgrupos específicos.\nIntervención: No aplica una intervención terapéutica; el \"comparador\" sería el escenario actual de incidencia y costos de accidente cerebrovascular (ACV) proyectado hacia el futuro sin cambios en las tendencias.\nResultados: El título indica una duplicación de la tasa de ACV y una triplicación de los costos asociados hacia 2050, pero no hay cifras absolutas, intervalos de confianza ni supuestos del modelo disponibles sin el abstract.\nLimitaciones: Las proyecciones a tan largo plazo dependen fuertemente de los supuestos del modelo (envejecimiento poblacional, prevalencia de obesidad, hipertensión arterial, diabetes) y son sensibles a cambios en políticas de prevención que no pueden anticiparse con certeza.\nMensaje: Si bien no cambia la práctica clínica individual, este tipo de proyecciones refuerza la urgencia de fortalecer la prevención primaria del ACV (control de presión arterial, tabaquismo, diabetes) para evitar que se cumplan estos escenarios.\nNota: análisis sin acceso al abstract."
+    },
+    "c7fe22df3998": {
+      "resumen": "European Heart Journal publica los \"diez mandamientos\" para el manejo conjunto de la enfermedad cardiovascular y la enfermedad renal crónica (ERC), en referencia a la primera guía de la Sociedad Europea de Cardiología (ESC) dedicada a esta superposición publicada en 2026. Vale la pena mirarlo como resumen práctico y memorizable de los puntos clave de esa guía, aunque es una pieza de opinión y no un estudio original.",
+      "destacado": false
+    },
+    "a4567ceb1f1c": {
+      "resumen": "European Heart Journal entrevista a Charalambos Antoniades, dentro de su serie \"Leaders in Cardiology\" que perfila a referentes de la especialidad. Vale la pena mirarlo como semblanza de su trayectoria y sus aportes al campo, aunque es una nota biográfica y no reporta resultados de investigación propios.",
+      "destacado": false
+    },
+    "008e79103fab": {
+      "resumen": "Un paper alojado en el repositorio de matemática formal de Anthropic presenta algoritmos cuánticos de tiempo casi polinomial (quasi-polynomial) para resolver problemas de retículos (lattices) enteros y de módulo, la base matemática de buena parte de la criptografía poscuántica actual. Le sirve a un médico que aprende análisis de datos como disparador para entender por qué la seguridad de los sistemas que guardan datos clínicos podría necesitar actualizarse si la computación cuántica avanza más rápido de lo esperado.",
+      "destacado": false
+    },
+    "311197bf6929": {
+      "resumen": "Hacker News difunde la noticia de que la cadena estadounidense Best Buy volverá a vender medios físicos (discos, Blu-ray) en sus locales. No tiene relación directa con ciencia de datos ni inteligencia artificial, pero aparece en esta sección por ser una de las noticias más comentadas del día en esa comunidad tecnológica; no aporta contenido específico para un médico que aprende análisis de datos.",
+      "destacado": false
+    },
+    "cca000f6b00f": {
+      "resumen": "El grupo CIRG publica una evaluación inicial de los hallazgos de Anthropic sobre criptografía basada en retículos (lattice cryptography), analizando qué tan sólidos son esos resultados y qué implicancias tendrían para los esquemas de cifrado que hoy se consideran resistentes a la computación cuántica. Le sirve a un médico que aprende análisis de datos para seguir el debate sobre la seguridad futura de los datos sensibles, incluidos los de salud, frente al avance de la computación cuántica.",
+      "destacado": false
+    },
+    "c8e3a76d5cfb": {
+      "resumen": "Usb2shell es una herramienta/demostración que logra obtener acceso de administrador (root) en Linux simplemente conectando un dispositivo USB, explotando fallas en cómo el sistema maneja periféricos nuevos. Le sirve a un médico que aprende análisis de datos como recordatorio de ciberseguridad básica: nunca conectar dispositivos USB desconocidos a computadoras que manejan datos clínicos o de investigación.",
+      "destacado": false
+    },
+    "1896c9221e1d": {
+      "resumen": "Simon Willison comparte 'Week Progress', una herramienta muy puntual que él mismo armó para traducir el porcentaje de uso de su cuota semanal de Claude Code (que se reinicia los miércoles) a días y horas restantes. Le sirve a un médico que aprende análisis de datos como ejemplo de cómo automatizar pequeños cálculos cotidianos con un script simple, en lugar de hacerlos de memoria cada vez.",
+      "destacado": false
+    },
+    "c23ffcca6638": {
+      "resumen": "Towards Data Science prueba, en una red neuronal de juguete con 40 neuronas, el fenómeno de 'superposición' (cuando una misma neurona codifica varias características a la vez) frente a la alternativa de tener neuronas 'limpias' que codifican una sola característica cada una, y mide qué tan bien se agrupan las características relacionadas en tres mundos sintéticos distintos. Le sirve a un médico que aprende análisis de datos porque ilustra, en un ejemplo chico y controlado, por qué interpretar qué aprende una red neuronal es difícil incluso en los casos más simples.",
+      "destacado": false
+    },
+    "63624e999ffa": {
+      "resumen": "Towards Data Science compara, sobre los datos de tráfico de Wikipedia de un músico (Buckethead), un modelo estadístico clásico de series de tiempo (SARIMAX) contra un simple promedio por día de la semana, y encuentra que SARIMAX sobreestimaba sistemáticamente el tráfico mientras que modelos más nuevos como TimesFM 2.5 y Chronos-2 superaron a ambos. Le sirve a un médico que aprende análisis de datos como lección concreta de que un modelo más sofisticado no siempre gana, y que vale la pena comparar siempre contra una base simple antes de confiar en algo complejo.",
       "destacado": true
     },
-    "8b6b82f76dc9": {
-      "resumen": "Simon Willison comenta una tendencia de los modelos de lenguaje extenso (LLM, large language model) de la segunda mitad de 2026: generar ilustraciones escribiendo código (por ejemplo SVG) en lugar de usar modelos de imagen dedicados, lo que da más control y consistencia visual. Le sirve a un médico que aprende análisis de datos porque muestra una forma alternativa y reproducible de generar gráficos o esquemas con inteligencia artificial, útil para presentaciones o publicaciones.",
+    "17c2bd9e8a74": {
+      "resumen": "KDnuggets actualiza la hoja de ruta para convertirse en científico de datos (data scientist) en 2026, marcando cómo cambió el perfil del rol en los últimos años, con más peso en herramientas de inteligencia artificial generativa e ingeniería de datos. Le sirve directamente a un médico en transición hacia el análisis de datos porque ofrece una guía concreta de qué habilidades priorizar para reconvertirse al rol.",
       "destacado": false
     },
-    "c14e84e29b08": {
-      "resumen": "Simon Willison vuelve al pódcast de Lenny Rachitsky para charlar sobre un momento en que generar código con modelos de lenguaje extenso (LLM, large language model) ya está prácticamente resuelto, y la conversación pasa a qué hacer con esa capacidad de ahora en más. Le sirve a un médico que aprende análisis de datos porque da una mirada de referencia sobre hacia dónde va el uso cotidiano de la inteligencia artificial para programar y analizar datos.",
+    "48259e14b193": {
+      "resumen": "Towards Data Science compara dos modelos de lenguaje extenso (LLM) para programar, GPT-6.2 Sol y Gemini 4 Neon, usando el benchmark SWE-sweep de Google (que dio 39% de aciertos a Neon en el entorno Antigravity y 8,3% a Sol en Codex) además de pruebas prácticas en cada entorno de desarrollo. Le sirve a un médico que aprende análisis de datos para orientarse sobre qué modelo y entorno conviene usar al programar scripts de análisis con asistencia de inteligencia artificial.",
       "destacado": false
     },
-    "ce156a41a2a4": {
-      "resumen": "Simon Willison anuncia sqlite-utils 4.2.2, una versión con varias correcciones de errores (bugfixes) para esta herramienta de línea de comandos que permite crear, consultar y transformar bases de datos SQLite, con aportes de numerosos colaboradores de la comunidad. Le sirve a un médico que aprende análisis de datos porque sqlite-utils es una vía simple para convertir planillas o datos crudos en una base consultable con SQL sin necesidad de armar un servidor de base de datos.",
+    "3f6b52fdf0e7": {
+      "resumen": "KDnuggets ofrece cinco scripts de Python para armar un primer agente de inteligencia artificial propio, cubriendo el uso de herramientas (tool use), planificación, memoria, recuperación de errores y seguridad. Le sirve a un médico que aprende análisis de datos como punto de partida práctico y guiado para experimentar con agentes de IA sin partir de cero.",
       "destacado": false
     },
-    "3522db5ee5b9": {
-      "resumen": "El blog Cardiology Trials repasa el ensayo ACTIVE W, que en pacientes con fibrilación auricular (FA) comparó la combinación de clopidogrel más aspirina contra la anticoagulación oral (OAC, oral anticoagulation) clásica con warfarina para prevenir eventos tromboembólicos. Vale la pena mirarlo porque fue uno de los estudios que terminó de consolidar a los anticoagulantes orales, y no a la doble antiagregación, como el estándar para prevenir el accidente cerebrovascular (ACV) en la FA.",
-      "destacado": false,
-      "analisis": "Diseño: Ensayo clínico aleatorizado (parte del programa ACTIVE), multicéntrico, abierto dado que compara estrategias farmacológicas distintas; no se puede precisar la cantidad exacta de centros ni de pacientes sin el abstract.\nPoblación: Pacientes con fibrilación auricular (FA) y al menos un factor de riesgo de accidente cerebrovascular (ACV), considerados aptos para recibir anticoagulación oral; el título no detalla otros criterios de inclusión o exclusión.\nIntervención: Clopidogrel más aspirina (doble antiagregación plaquetaria) versus anticoagulación oral (OAC) con warfarina ajustada a RIN (razón internacional normatizada) objetivo.\nResultados: No disponibles sin el abstract; el estudio es históricamente conocido por haberse interrumpido antes de lo previsto por mayor eficacia de la anticoagulación oral, pero no corresponde citar cifras puntuales sin verificarlas en el texto original.\nLimitaciones: Sin abstract no se puede evaluar el tamaño muestral, el tiempo de seguimiento ni el control del RIN alcanzado en la rama de warfarina, variable que suele influir mucho en estos resultados.\nMensaje: Este tipo de ensayos ayudó a definir que la anticoagulación oral, y no la doble antiagregación plaquetaria, es la estrategia de elección para prevenir el ACV en la fibrilación auricular, concepto que sigue vigente en las guías actuales.\nNota: análisis sin acceso al abstract."
+    "f635ead5090d": {
+      "resumen": "Los Pumas terminaron el año con un triunfo contundente sobre Escocia y cerraron así su participación en el Nations Championship."
     },
-    "49d4438c8d10": {
-      "resumen": "El blog Cardiology Trials repasa el ensayo SPAF-III (Stroke Prevention in Atrial Fibrillation III), que en pacientes de alto riesgo con fibrilación auricular (FA) comparó la warfarina a dosis ajustada según el RIN (razón internacional normatizada) contra warfarina a dosis fija y baja combinada con aspirina. Vale la pena mirarlo porque es otro de los estudios clásicos que estableció la superioridad de la anticoagulación con dosis ajustada frente a esquemas combinados de menor intensidad en la prevención del ACV asociado a la FA.",
-      "destacado": false,
-      "analisis": "Diseño: Ensayo clínico aleatorizado, multicéntrico; por el nombre histórico (SPAF-III) habría comparado esquemas de dosificación distintos de warfarina de forma abierta; no se puede precisar el número exacto de centros ni de pacientes sin el abstract.\nPoblación: Pacientes con fibrilación auricular (FA) clasificados como de \"alto riesgo\" para accidente cerebrovascular (ACV) (por ejemplo por insuficiencia cardíaca, hipertensión arterial o episodio tromboembólico previo); el título no detalla otros criterios de inclusión o exclusión.\nIntervención: Warfarina a dosis ajustada según el RIN (razón internacional normatizada) objetivo versus warfarina a dosis fija y baja combinada con aspirina en dosis bajas.\nResultados: No disponibles sin el abstract; el estudio es históricamente conocido por haberse detenido antes de lo previsto al demostrarse superioridad de la warfarina a dosis ajustada, pero no corresponde citar cifras puntuales sin verificarlas en el texto original.\nLimitaciones: Sin abstract no se puede evaluar el tamaño muestral, la duración del seguimiento ni el grado de control del RIN alcanzado en cada rama, variable crítica en los estudios con warfarina.\nMensaje: Este ensayo refuerza, junto con otros estudios de la era SPAF, que en los pacientes de alto riesgo con fibrilación auricular la anticoagulación con dosis ajustada es superior a esquemas de menor intensidad combinados con antiagregación, principio que sigue orientando el manejo actual.\nNota: análisis sin acceso al abstract."
+    "5868acf6288e": {
+      "resumen": "Ya se conocen los rivales de Los Pumas 7's para la segunda fecha del circuito mundial de rugby seven, que se disputará en Ciudad del Cabo."
     },
-    "2dbd708d310e": {
-      "resumen": "Un hilo de Hacker News (comunidad de noticias tecnológicas) relata el caso de un desarrollador cuya cuenta de Apple para desarrolladores fue suspendida hace 69 días sin que ningún humano responda sus consultas, solo respuestas automatizadas. Le sirve a un médico que aprende análisis de datos como advertencia sobre la dependencia de plataformas cerradas y procesos de soporte cada vez más automatizados, algo a tener en cuenta antes de construir herramientas o apps sobre ecosistemas propietarios.",
-      "destacado": false
-    },
-    "f5aee6a60fb2": {
-      "resumen": "Un posteo comentado en Hacker News explica la 'regla de unicidad' del Sudoku, una técnica lógica que asume que el rompecabezas tiene una sola solución para deducir casilleros sin necesidad de probar combinaciones. Le sirve a un médico que aprende análisis de datos porque ilustra, con un ejemplo intuitivo, cómo las restricciones lógicas (constraint satisfaction) pueden resolver problemas combinatorios de forma más eficiente que la fuerza bruta, una idea de base en optimización y programación.",
-      "destacado": false
-    },
-    "6542b3c9f059": {
-      "resumen": "Un paper en arXiv (repositorio de preprints científicos) presenta los 'looped models' (modelos en bucle), una arquitectura que reutiliza varias veces las mismas capas de una red neuronal y logra predecir varios tokens a la vez de forma más rápida que los modelos tradicionales. Le sirve a un médico que aprende análisis de datos porque muestra una de las líneas de investigación actuales para acelerar los modelos de lenguaje extenso (LLM) sin necesariamente agrandarlos, algo clave para que la inteligencia artificial sea más accesible y económica de correr.",
-      "destacado": false
-    },
-    "bff1c51cc215": {
-      "resumen": "VideoCardz informa que Nvidia recortaría otro 20-30% la oferta de placas de video (GPU, graphics processing unit) para videojuegos del cuarto trimestre, en medio de la fuerte demanda de chips para entrenar e inferir modelos de inteligencia artificial. Le sirve a un médico que aprende análisis de datos porque explica por qué conseguir o alquilar poder de cómputo para proyectos propios de aprendizaje automático puede encarecerse o demorarse, al competir directamente con la demanda de la industria de IA.",
-      "destacado": false
-    },
-    "e51b4af2d0f1": {
-      "resumen": "Towards Data Science compara dos formas de que un modelo de lenguaje extenso (LLM) use herramientas externas: escribir código que las invoque ('code mode') versus el clásico 'tool calling' (llamada a funciones estructuradas), y encuentra que a partir de 16 herramientas disponibles el modo código se vuelve más eficiente. Le sirve a un médico que aprende análisis de datos porque es una guía práctica para diseñar agentes de inteligencia artificial propios: con pocas herramientas conviene el tool calling tradicional, pero con muchas, programarlas en código escala mejor.",
-      "destacado": false
-    },
-    "1c72ef4cd8a8": {
-      "resumen": "El Nations Championship de rugby movió posiciones en el ranking mundial y así quedó la tabla tras la definición del torneo."
-    },
-    "f19f3ab28fd2": {
-      "resumen": "Los Pumas cerraron el Nations Championship con una victoria ante Escocia y se quedaron con el séptimo lugar del torneo."
-    },
-    "707ad9abb345": {
-      "resumen": "Juan Martín Scelzo celebró la victoria de Los Pumas y habló de la necesidad del equipo de liberarse de la tensión acumulada en el torneo."
+    "bc1601615cc3": {
+      "resumen": "Los Pumas 7's afrontarán la segunda etapa del circuito mundial en Ciudad del Cabo, del 5 al 6 de diciembre, con dos bajas en el plantel y la incorporación de un nuevo jugador."
     }
   }
 }

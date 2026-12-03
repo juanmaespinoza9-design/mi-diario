@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T22:06:11Z",
+  "generated_at": "2026-12-03T22:06:07Z",
   "summaries": {
     "cd3b43869006": {
       "resumen": "TCTMD entrevista a especialistas sobre el futuro del cierre de la aurícula izquierda (LAAC, left atrial appendage closure), un procedimiento percutáneo que busca prevenir el accidente cerebrovascular (ACV) en pacientes con fibrilación auricular que no toleran anticoagulación. Vale la pena mirarlo porque repasa hacia dónde va esta tecnología (nuevos dispositivos, indicaciones, evidencia pendiente), aunque es una nota de opinión/entrevista y no un estudio con resultados propios.",
@@ -9,17 +9,13 @@
       "resumen": "TCTMD resume en un boletín mensual las noticias más relevantes de noviembre para el equipo de cardiología intervencionista (CV, cardiovascular). Vale la pena mirarlo como repaso rápido de la actualidad del mes, aunque no aporta un estudio nuevo con resultados propios.",
       "destacado": false
     },
-    "93d7f6eeed01": {
-      "resumen": "TCTMD repasa las diez notas más leídas de noviembre en su sitio, una selección definida por el interés de sus propios lectores de cardiología intervencionista. Vale la pena mirarlo como termómetro de qué temas concentraron la atención de la comunidad este mes, aunque no es un estudio original.",
-      "destacado": false
-    },
     "e775c3ce65c1": {
       "resumen": "European Heart Journal publica un editorial que repasa lecciones de la epidemiología cardiovascular en tres frentes: las diferencias según sexo, el rol de la adiposidad (acumulación de grasa corporal) y el vínculo entre infecciones y enfermedad cardiovascular. Vale la pena mirarlo porque integra tres líneas de evidencia que suelen analizarse por separado, aunque es una pieza de opinión/revisión y no presenta un estudio original con resultados propios.",
       "destacado": false
     },
     "6f34b9146ebd": {
       "resumen": "Un artículo de JACC (Journal of the American College of Cardiology) firmado por Sun R et al. analiza el proceso de recuperación después de una cirugía cardíaca, la heterogeneidad entre pacientes y qué factores de riesgo modificables influyen en esa recuperación. Vale la pena mirarlo porque identificar esos factores ajustables permite diseñar estrategias de rehabilitación posoperatoria más personalizadas.",
-      "destacado": true,
+      "destacado": false,
       "analisis": "Diseño: A partir del título parecería un estudio observacional (probablemente de cohorte, o un análisis secundario de una cohorte quirúrgica) que describe el proceso y la heterogeneidad de la recuperación posoperatoria; no se puede precisar aleatorización, cegamiento, número de centros ni de pacientes sin el abstract.\nPoblación: Pacientes sometidos a cirugía cardíaca (bypass coronario, cirugía valvular u otra); el título no detalla criterios de inclusión o exclusión específicos.\nIntervención: No describe una intervención terapéutica puntual; evalúa la trayectoria de recuperación posoperatoria y su asociación con factores de riesgo modificables (por ejemplo control glucémico, manejo del dolor, movilización temprana), sin un comparador explícito.\nResultados: El título indica heterogeneidad en el proceso de recuperación y la existencia de factores de riesgo modificables asociados, pero no hay cifras de incidencia, razones de riesgo ni intervalos de confianza disponibles sin el abstract.\nLimitaciones: Sin abstract no se puede evaluar el tamaño de la muestra, el método usado para medir la recuperación (escalas, biomarcadores, reingresos) ni el ajuste por comorbilidades.\nMensaje: De confirmarse, reforzaría la idea de que la recuperación tras la cirugía cardíaca no es uniforme y que intervenir sobre factores modificables podría mejorar la rehabilitación posoperatoria, aunque se necesita el texto completo para cuantificar el impacto real.\nNota: análisis sin acceso al abstract."
     },
     "3718bb35f3c8": {
@@ -31,18 +27,6 @@
       "destacado": false,
       "analisis": "Diseño: Por el título parece un estudio de implementación o mejora de calidad (posiblemente cuasi-experimental, antes-después o aleatorizado por clúster) que evalúa alertas automáticas en la historia clínica electrónica; no se especifica aleatorización, cegamiento, número de centros ni de pacientes.\nPoblación: Pacientes con insuficiencia cardíaca con fracción de eyección reducida (ICFEr) elegibles para recibir un antagonista del receptor de mineralocorticoides (ARM) que todavía no lo tenían indicado.\nIntervención: Alerta automática en la historia clínica electrónica (HCE) dirigida al equipo tratante, comparada contra la atención habitual sin alerta.\nResultados: No disponibles sin el abstract; el título solo indica un aumento en la tasa de prescripción de ARM.\nLimitaciones: Los estudios de alertas electrónicas suelen tener seguimiento corto, riesgo de fatiga de alertas con pérdida de efecto en el tiempo, y dificultad para traducir el aumento de prescripción en una reducción real de eventos clínicos duros.\nMensaje: Herramientas simples de apoyo a la decisión clínica dentro de la historia clínica electrónica podrían ayudar a cerrar la brecha entre lo que recomiendan las guías y lo que efectivamente se prescribe en la práctica diaria.\nNota: análisis sin acceso al abstract."
     },
-    "9b933fa53b0f": {
-      "resumen": "Un artículo de JACC (Journal of the American College of Cardiology) que plantea el rol de la tomografía computada (TC) coronaria para detectar enfermedad aterosclerótica subclínica en personas sanas con factores de riesgo cardiovascular, antes de que aparezcan síntomas. Interesa porque discute si conviene adelantar el cribado por imágenes en la prevención primaria.",
-      "destacado": false
-    },
-    "ba99d2c8a8e6": {
-      "resumen": "Una reflexión de JACC (Journal of the American College of Cardiology) sobre el riesgo cardiovascular residual que persiste incluso en pacientes bien tratados con las terapias estándar, y por qué suele pasar desapercibido en la práctica clínica. Sirve para repensar qué factores de riesgo no estamos midiendo ni tratando.",
-      "destacado": false
-    },
-    "92a4462a4d9b": {
-      "resumen": "Declaración científica 2026 del Colegio Americano de Cardiología (ACC, American College of Cardiology) sobre cómo adaptar las estrategias para bajar el colesterol ahora que la detección temprana de aterosclerosis subclínica es cada vez más accesible. Importa porque va a influir en las futuras guías de prevención cardiovascular.",
-      "destacado": false
-    },
     "c7fe22df3998": {
       "resumen": "Artículo del European Heart Journal (Revista Europea del Corazón) con diez principios prácticos para manejar en conjunto la enfermedad cardiovascular y la enfermedad renal crónica, dos condiciones que se potencian mutuamente. Útil como guía rápida de cabecera para la práctica diaria.",
       "destacado": false
@@ -51,54 +35,71 @@
       "resumen": "Perfil de la serie 'Líderes en Cardiología' del European Heart Journal (Revista Europea del Corazón) dedicado a Charalambos Antoniades, investigador referente en imagen cardiovascular e inflamación coronaria. Una nota de color sobre el recorrido de una figura influyente de la especialidad.",
       "destacado": false
     },
-    "de23576704ff": {
-      "resumen": "Un debate de Hacker News sobre si empresas de inteligencia artificial (IA) como Anthropic y OpenAI deberían liberar al público los modelos internos más avanzados que usan antes de lanzarlos comercialmente. Le sirve a un médico que se mete en ciencia de datos para entender la brecha entre lo que se investiga y lo que efectivamente sale al mercado.",
+    "d6c8287043da": {
+      "resumen": "TCTMD reporta un estudio que vincula los sistemas de derivación automática (alertas disparadas por hallazgos ecocardiográficos) con una gestión más rápida de la estenosis aórtica severa (EAo, estrechamiento de la válvula aórtica), acortando el tiempo hasta la evaluación o el tratamiento. Vale la pena mirarlo porque la demora en derivar a estos pacientes es una causa conocida de peor pronóstico, y automatizar el proceso podría cerrar esa brecha.",
+      "destacado": true,
+      "analisis": "Diseño: Nota periodística de TCTMD sobre un estudio (probablemente observacional, de tipo antes-después o cohorte retrospectiva) que compara la derivación automática contra la derivación habitual en estenosis aórtica severa; sin el abstract no se puede precisar aleatorización, cegamiento, número de centros ni de pacientes.\nPoblación: Pacientes con diagnóstico ecocardiográfico de estenosis aórtica severa, candidatos a reemplazo valvular (quirúrgico o percutáneo, TAVI, implante percutáneo de válvula aórtica).\nIntervención: Sistema de derivación automática (alerta generada a partir del informe ecocardiográfico) comparado contra el circuito de derivación habitual, dependiente de que el médico tratante gestione la interconsulta.\nResultados: El título indica una gestión más rápida (menor tiempo hasta evaluación o intervención) con la derivación automática, pero no hay cifras de tiempos, razones de riesgo ni valores de p disponibles sin el abstract.\nLimitaciones: Sin abstract no se puede evaluar el tamaño de muestra, si hubo ajuste por gravedad basal al momento del diagnóstico, ni si el menor tiempo hasta el tratamiento se tradujo en menos eventos clínicos duros (mortalidad, internaciones).\nMensaje: Sugiere que digitalizar y automatizar la derivación desde el ecocardiograma podría acortar los tiempos de atención en estenosis aórtica severa, aunque falta el texto completo para confirmar el impacto clínico real.\nNota: análisis sin acceso al abstract."
+    },
+    "a083c658cf32": {
+      "resumen": "El Journal of the American College of Cardiology (JACC) publicó una fe de erratas sobre un artículo previo de la revista. No aporta contenido científico nuevo, pero conviene tenerla en cuenta para actualizar la referencia correcta de ese trabajo.",
       "destacado": false
     },
-    "265a605c6901": {
-      "resumen": "Análisis de una alerta de ciberseguridad de la Agencia de Seguridad Nacional de Estados Unidos (NSA, National Security Agency), discutido en la comunidad de Hacker News. Aporta una mirada sobre riesgos informáticos que también aplican a los sistemas de información en salud.",
+    "e67effe60409": {
+      "resumen": "Krumholz HM y colegas publican en JACC (Journal of the American College of Cardiology) una guía sobre cómo redactar mejor la sección de Métodos en los trabajos científicos de cardiología. Vale la pena mirarlo porque una sección de Métodos clara y completa es la base para poder juzgar la validez de cualquier estudio que uno lea.",
       "destacado": false
     },
-    "4b8bb2e5f3ee": {
-      "resumen": "El lenguaje de programación Zig mejoró su conversor de números de punto flotante (decimales), un componente técnico de bajo nivel pero crítico para la precisión de cualquier cálculo numérico. Un ejemplo de por qué los detalles de cómo una computadora maneja los decimales pueden afectar resultados en análisis de datos.",
+    "f10a571eabb0": {
+      "resumen": "European Heart Journal (Revista Europea del Corazón) presenta un perfil de CIBER-CV, la red española de investigación biomédica en enfermedades cardiovasculares que agrupa a setecientos científicos. Interesa como panorama de cómo se organiza la investigación cardiovascular colaborativa a gran escala.",
       "destacado": false
     },
-    "3c3a571be86a": {
-      "resumen": "Un motor de inteligencia artificial (IA) llamado Amber Eye ya juega al videojuego de cartas Slay the Spire a nivel casi profesional. Interesa porque muestra cómo técnicas de aprendizaje automático (machine learning) resuelven problemas de decisión secuencial bajo incertidumbre, algo trasladable a modelos de pronóstico clínico.",
+    "4ec7c84b0fe4": {
+      "resumen": "Salió la versión 26.11 de NixOS, una distribución de Linux que define todo el sistema y sus paquetes de forma declarativa y reproducible, con actualizaciones que se pueden revertir sin dejar el sistema roto. Le sirve a un médico que se mete en análisis de datos porque facilita armar entornos de trabajo reproducibles, un problema constante cuando se comparte código o se intenta replicar un análisis en otra computadora.",
       "destacado": false
     },
-    "256a6d1f470d": {
-      "resumen": "Guía sobre la predicción conforme (conformal prediction), una técnica estadística que le permite a un modelo de aprendizaje automático decir con qué grado de certeza hace cada predicción, en lugar de dar solo un número. Clave para un médico que analiza datos, porque cuantificar la incertidumbre es tan importante en estadística como en la clínica.",
+    "7a1fb5cf2686": {
+      "resumen": "Tailscale, una herramienta para armar redes privadas virtuales (VPN) entre dispositivos, incorporó en su versión 1.106 un intercambio de claves resistente a la computación cuántica (post-quantum). Le importa a un médico que maneja datos de pacientes porque refuerza la seguridad de las conexiones remotas por donde circulan esos datos, algo cada vez más exigido por la normativa de protección de datos en salud.",
+      "destacado": false
+    },
+    "27013ee30fa1": {
+      "resumen": "Prelude es un nuevo modelo de lenguaje europeo de 9000 millones de parámetros (9B), de código abierto, pensado como alternativa a los modelos cerrados de las grandes tecnológicas estadounidenses. Le sirve a un médico que aprende ciencia de datos porque un modelo abierto se puede instalar y ajustar localmente, sin mandar información sensible de pacientes a un servidor externo.",
+      "destacado": false
+    },
+    "82167a400b8f": {
+      "resumen": "La empresa Superlogical anunció que Rex, su herramienta antes con acceso limitado, ya está disponible para cualquier usuario. El título no detalla para qué sirve puntualmente, así que conviene tomarlo como una novedad a seguir más que como una herramienta ya evaluada.",
+      "destacado": false
+    },
+    "ba5a94c7d75e": {
+      "resumen": "KDnuggets presenta Laya, una alternativa de código abierto y rápida a Jev para correr modelos livianos de decisión con inteligencia artificial (IA) usando Python, sin necesitar placa de video (GPU). Le sirve a un médico que arranca en ciencia de datos porque muestra cómo clasificar información o generar predicciones estructuradas con herramientas simples, sin depender de hardware costoso.",
+      "destacado": false
+    },
+    "453de692709b": {
+      "resumen": "Towards Data Science explica, capa por capa, cómo se arma la pila (stack) de la computación cuántica: desde el hardware de qubits en competencia hasta los algoritmos y la traducción de código para cada arquitectura. Aporta una base conceptual sobre una tecnología que, a mediano plazo, podría acelerar simulaciones y modelos estadísticos complejos en investigación biomédica.",
+      "destacado": false
+    },
+    "55f81d7185f6": {
+      "resumen": "KDnuggets recopila diez herramientas de inteligencia artificial (IA) que potencian lo que puede hacer un asistente de programación (coding agent). Le sirve a un médico en transición a análisis de datos porque facilita elegir complementos concretos para escribir y depurar código con ayuda de IA, sin perder tiempo probando de a uno.",
+      "destacado": false
+    },
+    "2fb4bd4a40dd": {
+      "resumen": "Towards Data Science explica, con código en Python y la interfaz de programación (API) de OpenAI, dos estrategias para que un agente de inteligencia artificial (IA) maneje conversaciones largas: recortarlas (trimming) o resumirlas. Útil para un médico que empieza a programar sus propios asistentes de IA y necesita entender por qué y cómo se pierde contexto en una conversación extensa.",
+      "destacado": false
+    },
+    "f1e3b90038dc": {
+      "resumen": "Simon Willison cita una advertencia de Matthew Prince (director ejecutivo de Cloudflare) sobre la urgencia de migrar los sistemas encriptados hacia esquemas resistentes a la computación cuántica (post-quantum), sin poder dar todavía más detalles públicos. Le importa a un médico que maneja datos sensibles porque anticipa un cambio de fondo en cómo se va a proteger la información en los próximos años.",
+      "destacado": false
+    },
+    "e8a2dcab469a": {
+      "resumen": "Simon Willison presenta Datasette Charts, un nuevo complemento (plugin) de Datasette que sugiere automáticamente el tipo de gráfico más adecuado según la forma de los datos, sin necesidad de programarlo a mano. Le sirve mucho a un médico que está aprendiendo análisis de datos porque simplifica el paso de explorar una tabla a visualizarla, bajando la barrera de entrada a la estadística descriptiva.",
       "destacado": true
     },
-    "e96d6c7b945e": {
-      "resumen": "Explicación de los modelos de vectores de corrección de error (VECM, vector error correction model) con enfoque bayesiano, usados para medir efectos de largo plazo de una marca sobre las ventas. Sirve como introducción a las series de tiempo multivariadas, una herramienta que también se usa para analizar tendencias epidemiológicas a lo largo del tiempo.",
-      "destacado": false
+    "7e02faaa1212": {
+      "resumen": "¿Jugarán Los Pumas un partido como local fuera del país ante los All Blacks en el Rugby Championship 2027?"
     },
-    "e06643b652a9": {
-      "resumen": "Una selección de diez repositorios de GitHub con ejercicios para dominar el lenguaje de consulta estructurado (SQL, structured query language), la herramienta básica para extraer y ordenar datos de cualquier base de datos. Un buen punto de partida práctico para un médico que recién arranca en análisis de datos.",
-      "destacado": false
+    "aeb39b809e8f": {
+      "resumen": "Los días, horarios y rivales de Los Pumas 7's en la etapa de Ciudad del Cabo, que arranca el 3 de diciembre."
     },
-    "869ac6e7ec2c": {
-      "resumen": "Un detector de videos generados por inteligencia artificial (IA) mejoró su precisión visual, pero a cambio se volvió mucho peor para detectar audios falsos (deepfakes de voz), duplicando los que se le escapaban. Un buen ejemplo de un trade-off clásico en machine learning: optimizar una métrica puede empeorar otra sin que uno se dé cuenta.",
-      "destacado": false
-    },
-    "950eee3f42c8": {
-      "resumen": "Simon Willison explica cómo mejoró la importación de archivos CSV (valores separados por comas) grandes en Datasette, su herramienta de código abierto para explorar bases de datos. Útil para cualquiera que trabaje con planillas de datos clínicos o de investigación pesadas y quiera cargarlas sin que el programa se cuelgue.",
-      "destacado": false
-    },
-    "6b603d60703f": {
-      "resumen": "Nueva versión de prueba (1.0a46) de Datasette, la herramienta de código abierto para publicar y explorar bases de datos sin programar. Sirve para un médico en transición a análisis de datos porque permite consultar y compartir resultados sin necesidad de saber mucho de programación.",
-      "destacado": false
-    },
-    "bfde63b03911": {
-      "resumen": "Vuelve el ciclo de streaming Rugby Champagne Federal con una nueva emisión en vivo e invitados especiales."
-    },
-    "e8839f21d150": {
-      "resumen": "Juan Fernández Lobbe repasó el año de Los Pumas y remarcó qué aprendizajes se llevan de cara al Mundial de Australia."
-    },
-    "11b6a9a5bba6": {
-      "resumen": "Un nuevo capítulo del ciclo sobre cómo elevar el nivel del alto rendimiento en el rugby argentino."
+    "a60f9401c72f": {
+      "resumen": "Los horarios de Los Pumas 7's para sus partidos en el Seven de Ciudad del Cabo."
     }
   }
 }

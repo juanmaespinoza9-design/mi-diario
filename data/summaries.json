@@ -1,22 +1,13 @@
 {
-  "generated_at": "2026-12-04T10:03:28Z",
+  "generated_at": "2026-12-04T22:03:54Z",
   "summaries": {
     "cd3b43869006": {
       "resumen": "TCTMD entrevista a especialistas sobre el futuro del cierre de la aurícula izquierda (LAAC, left atrial appendage closure), un procedimiento percutáneo que busca prevenir el accidente cerebrovascular (ACV) en pacientes con fibrilación auricular que no toleran anticoagulación. Vale la pena mirarlo porque repasa hacia dónde va esta tecnología (nuevos dispositivos, indicaciones, evidencia pendiente), aunque es una nota de opinión/entrevista y no un estudio con resultados propios.",
       "destacado": false
     },
-    "357aea9f73d7": {
-      "resumen": "TCTMD resume en un boletín mensual las noticias más relevantes de noviembre para el equipo de cardiología intervencionista (CV, cardiovascular). Vale la pena mirarlo como repaso rápido de la actualidad del mes, aunque no aporta un estudio nuevo con resultados propios.",
-      "destacado": false
-    },
     "e775c3ce65c1": {
       "resumen": "European Heart Journal publica un editorial que repasa lecciones de la epidemiología cardiovascular en tres frentes: las diferencias según sexo, el rol de la adiposidad (acumulación de grasa corporal) y el vínculo entre infecciones y enfermedad cardiovascular. Vale la pena mirarlo porque integra tres líneas de evidencia que suelen analizarse por separado, aunque es una pieza de opinión/revisión y no presenta un estudio original con resultados propios.",
       "destacado": false
-    },
-    "6f34b9146ebd": {
-      "resumen": "Un artículo de JACC (Journal of the American College of Cardiology) firmado por Sun R et al. analiza el proceso de recuperación después de una cirugía cardíaca, la heterogeneidad entre pacientes y qué factores de riesgo modificables influyen en esa recuperación. Vale la pena mirarlo porque identificar esos factores ajustables permite diseñar estrategias de rehabilitación posoperatoria más personalizadas.",
-      "destacado": false,
-      "analisis": "Diseño: A partir del título parecería un estudio observacional (probablemente de cohorte, o un análisis secundario de una cohorte quirúrgica) que describe el proceso y la heterogeneidad de la recuperación posoperatoria; no se puede precisar aleatorización, cegamiento, número de centros ni de pacientes sin el abstract.\nPoblación: Pacientes sometidos a cirugía cardíaca (bypass coronario, cirugía valvular u otra); el título no detalla criterios de inclusión o exclusión específicos.\nIntervención: No describe una intervención terapéutica puntual; evalúa la trayectoria de recuperación posoperatoria y su asociación con factores de riesgo modificables (por ejemplo control glucémico, manejo del dolor, movilización temprana), sin un comparador explícito.\nResultados: El título indica heterogeneidad en el proceso de recuperación y la existencia de factores de riesgo modificables asociados, pero no hay cifras de incidencia, razones de riesgo ni intervalos de confianza disponibles sin el abstract.\nLimitaciones: Sin abstract no se puede evaluar el tamaño de la muestra, el método usado para medir la recuperación (escalas, biomarcadores, reingresos) ni el ajuste por comorbilidades.\nMensaje: De confirmarse, reforzaría la idea de que la recuperación tras la cirugía cardíaca no es uniforme y que intervenir sobre factores modificables podría mejorar la rehabilitación posoperatoria, aunque se necesita el texto completo para cuantificar el impacto real.\nNota: análisis sin acceso al abstract."
     },
     "3718bb35f3c8": {
       "resumen": "Repaso mensual de TCTMD con lo más relevante en cardiología de noviembre de 2026: una selección curada de las noticias, estudios y debates que marcaron la agenda del mes. Útil para no perderse nada importante sin tener que rastrear artículo por artículo.",
@@ -26,14 +17,6 @@
       "resumen": "Una intervención con alertas en la historia clínica electrónica (HCE) logró aumentar la indicación de antagonistas del receptor de mineralocorticoides (ARM) en pacientes con insuficiencia cardíaca con fracción de eyección reducida (ICFEr), una clase de fármacos subutilizada pese a su beneficio pronóstico probado. Relevante porque muestra una estrategia de bajo costo para cerrar la brecha entre lo que indican las guías y lo que se prescribe en la práctica real.",
       "destacado": false,
       "analisis": "Diseño: Por el título parece un estudio de implementación o mejora de calidad (posiblemente cuasi-experimental, antes-después o aleatorizado por clúster) que evalúa alertas automáticas en la historia clínica electrónica; no se especifica aleatorización, cegamiento, número de centros ni de pacientes.\nPoblación: Pacientes con insuficiencia cardíaca con fracción de eyección reducida (ICFEr) elegibles para recibir un antagonista del receptor de mineralocorticoides (ARM) que todavía no lo tenían indicado.\nIntervención: Alerta automática en la historia clínica electrónica (HCE) dirigida al equipo tratante, comparada contra la atención habitual sin alerta.\nResultados: No disponibles sin el abstract; el título solo indica un aumento en la tasa de prescripción de ARM.\nLimitaciones: Los estudios de alertas electrónicas suelen tener seguimiento corto, riesgo de fatiga de alertas con pérdida de efecto en el tiempo, y dificultad para traducir el aumento de prescripción en una reducción real de eventos clínicos duros.\nMensaje: Herramientas simples de apoyo a la decisión clínica dentro de la historia clínica electrónica podrían ayudar a cerrar la brecha entre lo que recomiendan las guías y lo que efectivamente se prescribe en la práctica diaria.\nNota: análisis sin acceso al abstract."
-    },
-    "c7fe22df3998": {
-      "resumen": "Artículo del European Heart Journal (Revista Europea del Corazón) con diez principios prácticos para manejar en conjunto la enfermedad cardiovascular y la enfermedad renal crónica, dos condiciones que se potencian mutuamente. Útil como guía rápida de cabecera para la práctica diaria.",
-      "destacado": false
-    },
-    "a4567ceb1f1c": {
-      "resumen": "Perfil de la serie 'Líderes en Cardiología' del European Heart Journal (Revista Europea del Corazón) dedicado a Charalambos Antoniades, investigador referente en imagen cardiovascular e inflamación coronaria. Una nota de color sobre el recorrido de una figura influyente de la especialidad.",
-      "destacado": false
     },
     "d6c8287043da": {
       "resumen": "TCTMD reporta un estudio que vincula los sistemas de derivación automática (alertas disparadas por hallazgos ecocardiográficos) con una gestión más rápida de la estenosis aórtica severa (EAo, estrechamiento de la válvula aórtica), acortando el tiempo hasta la evaluación o el tratamiento. Vale la pena mirarlo porque la demora en derivar a estos pacientes es una causa conocida de peor pronóstico, y automatizar el proceso podría cerrar esa brecha.",
@@ -48,25 +31,13 @@
       "resumen": "Krumholz HM y colegas publican en JACC (Journal of the American College of Cardiology) una guía sobre cómo redactar mejor la sección de Métodos en los trabajos científicos de cardiología. Vale la pena mirarlo porque una sección de Métodos clara y completa es la base para poder juzgar la validez de cualquier estudio que uno lea.",
       "destacado": false
     },
-    "f10a571eabb0": {
-      "resumen": "European Heart Journal (Revista Europea del Corazón) presenta un perfil de CIBER-CV, la red española de investigación biomédica en enfermedades cardiovasculares que agrupa a setecientos científicos. Interesa como panorama de cómo se organiza la investigación cardiovascular colaborativa a gran escala.",
-      "destacado": false
+    "04efa0876114": {
+      "resumen": "TCTMD repasa la evidencia del registro ORFAN sobre el índice de atenuación de la grasa perivascular (FAI score, fat attenuation index), un parámetro derivado de la angiotomografía coronaria que mide la inflamación de la grasa que rodea a las arterias coronarias. El FAI score gana terreno como predictor de riesgo cardiovascular que aportaría información adicional a la que ya brinda el puntaje de calcio coronario. Vale la pena mirarlo porque podría mejorar la estratificación de riesgo en pacientes con calcio coronario bajo o intermedio.",
+      "destacado": true,
+      "analisis": "Diseño: Nota periodística de TCTMD sobre datos del registro ORFAN, de tipo observacional y probablemente multicéntrico; sin el abstract no se puede precisar el número exacto de centros ni de pacientes incluidos.\nPoblación: Pacientes sometidos a angiotomografía coronaria en quienes se midió el índice de atenuación de la grasa perivascular (FAI score) junto con el puntaje de calcio coronario.\nIntervención: No hay una intervención terapéutica; se compara el valor predictivo del FAI score frente al puntaje de calcio coronario (o sumado a él) para predecir eventos cardiovasculares.\nResultados: El título indica que el FAI score \"gana terreno\" como predictor de riesgo más allá del calcio coronario, pero no hay cifras de razones de riesgo, áreas bajo la curva ni valores de p disponibles sin el abstract.\nLimitaciones: Sin el texto completo no se puede evaluar el tamaño de la muestra del registro ORFAN, el tiempo de seguimiento, ni si el beneficio predictivo se mantiene en distintos subgrupos de riesgo.\nMensaje: De confirmarse, la medición de la inflamación perivascular por tomografía podría sumarse al calcio coronario para refinar la estratificación de riesgo cardiovascular, aunque se necesita el estudio completo para cuantificar el beneficio incremental.\nNota: análisis sin acceso al abstract."
     },
-    "4ec7c84b0fe4": {
-      "resumen": "Salió la versión 26.11 de NixOS, una distribución de Linux que define todo el sistema y sus paquetes de forma declarativa y reproducible, con actualizaciones que se pueden revertir sin dejar el sistema roto. Le sirve a un médico que se mete en análisis de datos porque facilita armar entornos de trabajo reproducibles, un problema constante cuando se comparte código o se intenta replicar un análisis en otra computadora.",
-      "destacado": false
-    },
-    "7a1fb5cf2686": {
-      "resumen": "Tailscale, una herramienta para armar redes privadas virtuales (VPN) entre dispositivos, incorporó en su versión 1.106 un intercambio de claves resistente a la computación cuántica (post-quantum). Le importa a un médico que maneja datos de pacientes porque refuerza la seguridad de las conexiones remotas por donde circulan esos datos, algo cada vez más exigido por la normativa de protección de datos en salud.",
-      "destacado": false
-    },
-    "27013ee30fa1": {
-      "resumen": "Prelude es un nuevo modelo de lenguaje europeo de 9000 millones de parámetros (9B), de código abierto, pensado como alternativa a los modelos cerrados de las grandes tecnológicas estadounidenses. Le sirve a un médico que aprende ciencia de datos porque un modelo abierto se puede instalar y ajustar localmente, sin mandar información sensible de pacientes a un servidor externo.",
-      "destacado": false
-    },
-    "82167a400b8f": {
-      "resumen": "La empresa Superlogical anunció que Rex, su herramienta antes con acceso limitado, ya está disponible para cualquier usuario. El título no detalla para qué sirve puntualmente, así que conviene tomarlo como una novedad a seguir más que como una herramienta ya evaluada.",
-      "destacado": false
+    "4f6996c4b6c0": {
+      "resumen": "El Colegio Americano de Cardiología (ACC), la Asociación Americana del Corazón (AHA), la Sociedad de Insuficiencia Cardíaca de América (HFSA) y la Sociedad de Angiografía e Intervenciones Cardiovasculares (SCAI) publican en JACC (Journal of the American College of Cardiology) un documento de consenso sobre la formación avanzada en cardiología crítica (critical care cardiology), elaborado por el comité de gestión de competencias del ACC. Vale la pena mirarlo porque define qué conocimientos y destrezas debería tener un cardiólogo que se forma en terapia intensiva cardiovascular, un área de subespecialización cada vez más demandada."
     },
     "ba5a94c7d75e": {
       "resumen": "KDnuggets presenta Laya, una alternativa de código abierto y rápida a Jev para correr modelos livianos de decisión con inteligencia artificial (IA) usando Python, sin necesitar placa de video (GPU). Le sirve a un médico que arranca en ciencia de datos porque muestra cómo clasificar información o generar predicciones estructuradas con herramientas simples, sin depender de hardware costoso.",
@@ -76,30 +47,42 @@
       "resumen": "Towards Data Science explica, capa por capa, cómo se arma la pila (stack) de la computación cuántica: desde el hardware de qubits en competencia hasta los algoritmos y la traducción de código para cada arquitectura. Aporta una base conceptual sobre una tecnología que, a mediano plazo, podría acelerar simulaciones y modelos estadísticos complejos en investigación biomédica.",
       "destacado": false
     },
-    "55f81d7185f6": {
-      "resumen": "KDnuggets recopila diez herramientas de inteligencia artificial (IA) que potencian lo que puede hacer un asistente de programación (coding agent). Le sirve a un médico en transición a análisis de datos porque facilita elegir complementos concretos para escribir y depurar código con ayuda de IA, sin perder tiempo probando de a uno.",
+    "14801dcea69b": {
+      "resumen": "Simon Willison compila en su newsletter mensual para sponsors temas de inteligencia artificial (IA) tratados en distintos eventos y charlas de noviembre, como los puntos de inflexión en los modelos de lenguaje grandes (LLM, large language models) y su impacto en la productividad de los equipos de ingeniería. Le sirve a un médico que se inicia en ciencia de datos como termómetro de hacia dónde evoluciona el uso práctico de estas herramientas, aunque el contenido completo queda reservado a los sponsors.",
       "destacado": false
     },
-    "2fb4bd4a40dd": {
-      "resumen": "Towards Data Science explica, con código en Python y la interfaz de programación (API) de OpenAI, dos estrategias para que un agente de inteligencia artificial (IA) maneje conversaciones largas: recortarlas (trimming) o resumirlas. Útil para un médico que empieza a programar sus propios asistentes de IA y necesita entender por qué y cómo se pierde contexto en una conversación extensa.",
+    "5879a74fa27c": {
+      "resumen": "KDnuggets explora el Modelado de Próximo Concepto (NCM, next-concept modeling), una alternativa a los modelos de lenguaje grandes (LLM) tradicionales que genera texto de manera jerárquica, de lo general a lo específico, en lugar de predecir palabra por palabra. Le interesa a un médico que aprende ciencia de datos porque promete inferencias más rápidas y económicas, lo que podría abaratar el uso de inteligencia artificial en tareas de análisis de datos clínicos.",
       "destacado": false
     },
-    "f1e3b90038dc": {
-      "resumen": "Simon Willison cita una advertencia de Matthew Prince (director ejecutivo de Cloudflare) sobre la urgencia de migrar los sistemas encriptados hacia esquemas resistentes a la computación cuántica (post-quantum), sin poder dar todavía más detalles públicos. Le importa a un médico que maneja datos sensibles porque anticipa un cambio de fondo en cómo se va a proteger la información en los próximos años.",
-      "destacado": false
-    },
-    "e8a2dcab469a": {
-      "resumen": "Simon Willison presenta Datasette Charts, un nuevo complemento (plugin) de Datasette que sugiere automáticamente el tipo de gráfico más adecuado según la forma de los datos, sin necesidad de programarlo a mano. Le sirve mucho a un médico que está aprendiendo análisis de datos porque simplifica el paso de explorar una tabla a visualizarla, bajando la barrera de entrada a la estadística descriptiva.",
+    "67ce9b3f4c29": {
+      "resumen": "Towards Data Science enseña a construir un chatbot que responde preguntas sobre un PDF institucional usando generación aumentada por recuperación (RAG, retrieval-augmented generation) con incrustaciones (embeddings) del modelo MiniLM, corriendo sobre la infraestructura gratuita ZeroGPU de Hugging Face y sin necesidad de una base de datos vectorial. Le sirve a un médico que aprende ciencia de datos porque es un ejemplo práctico y de bajo costo para armar un asistente que responda preguntas frecuentes a partir de documentos propios, por ejemplo guías o protocolos de un servicio.",
       "destacado": true
     },
-    "7e02faaa1212": {
-      "resumen": "¿Jugarán Los Pumas un partido como local fuera del país ante los All Blacks en el Rugby Championship 2027?"
+    "0b4c6dd11f46": {
+      "resumen": "KDnuggets comparte cinco scripts breves en Python, sin dependencias externas, para automatizar tareas con modelos de lenguaje grandes (LLM) corridos localmente mediante Ollama: resumir notas, generar lotes de instrucciones (prompts), validar datos extraídos, buscar en apuntes propios y probar que un modelo sigue funcionando tras un cambio. Le sirve a un médico que aprende análisis de datos porque son ejemplos simples y reproducibles para empezar a automatizar tareas con inteligencia artificial local, sin depender de servicios externos ni exponer información sensible.",
+      "destacado": false
     },
-    "aeb39b809e8f": {
-      "resumen": "Los días, horarios y rivales de Los Pumas 7's en la etapa de Ciudad del Cabo, que arranca el 3 de diciembre."
+    "e7b0933be366": {
+      "resumen": "Towards Data Science detalla cómo el ajuste fino cuantizado (QLoRA, quantized low-rank adaptation), junto con técnicas de ahorro de memoria como el gradient checkpointing y el loss chunking, permitió entrenar un modelo de 27.000 millones de parámetros en una sola placa de video (GPU) de consumo, usando 2000 scripts generados por Claude Sonnet. Le sirve a un médico en ciencia de datos como ejemplo concreto de que entrenar o ajustar modelos grandes no siempre requiere infraestructura costosa.",
+      "destacado": false
     },
-    "a60f9401c72f": {
-      "resumen": "Los horarios de Los Pumas 7's para sus partidos en el Seven de Ciudad del Cabo."
+    "f15f71e32aec": {
+      "resumen": "Simon Willison muestra en un video, dentro de su serie de diciembre sobre Datasette, cómo crear tablas, insertar y actualizar datos, modificar su estructura y configurar relaciones de clave foránea y muchos a muchos en esta herramienta para explorar y publicar bases de datos. Le sirve a un médico que aprende análisis de datos porque Datasette es una forma accesible, sin necesitar programar mucho, de armar y consultar una base de datos propia, por ejemplo de pacientes o de eventos adversos.",
+      "destacado": false
+    },
+    "63a15405048f": {
+      "resumen": "Se publicó la versión 3.1a0 del complemento (plugin) datasette-graphql, que agrega una interfaz de programación (API) de tipo GraphQL a Datasette; la novedad principal es que las consultas ahora se ejecutan con los permisos del usuario autenticado, lo que permite usarlas en instancias y tablas que requieren inicio de sesión. Le sirve a un médico en ciencia de datos como ejemplo de cómo exponer de forma segura y controlada datos propios a otras aplicaciones.",
+      "destacado": false
+    },
+    "e5489e74a938": {
+      "resumen": "Los Pumas 7's ya tienen el plantel definido y los rivales confirmados para la nueva etapa del Circuito Mundial en Ciudad del Cabo."
+    },
+    "6ffe014c15ea": {
+      "resumen": "Guía con los días, horarios y la transmisión para seguir a Los Pumas 7's en la etapa de Ciudad del Cabo del Circuito Mundial."
+    },
+    "9ce4ca8b8bc2": {
+      "resumen": "Los Pumas 7's buscan la revancha en Ciudad del Cabo mientras GER vive un fin de semana a pleno con su tradicional torneo de rugby."
     }
   }
 }

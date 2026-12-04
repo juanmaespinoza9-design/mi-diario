@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T21:36:49.931418+00:00",
+ "generated_at": "2026-12-04T11:06:09.010841+00:00",
  "sections": [
   {
    "id": "cardiologia",
@@ -12,6 +12,14 @@
      "source": "TCTMD",
      "published": "2026-12-03T18:45:02+00:00",
      "id": "d6c8287043da"
+    },
+    {
+     "title": "2026 ACC/AHA/HFSA/SCAI Advanced Training Statement on Critical Care Cardiology: A Report of the ACC Competency Management Committee",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/43133829/",
+     "source": "JACC",
+     "published": "2026-12-03T00:00:00+00:00",
+     "copete": "Solomon MA et al. · Journal of the American College of Cardiology",
+     "id": "4f6996c4b6c0"
     },
     {
      "title": "Top Cardiology News for November 2026",
@@ -64,37 +72,6 @@
      "published": "2026-12-01T00:00:00+00:00",
      "copete": "Krumholz HM et al. · Journal of the American College of Cardiology",
      "id": "e67effe60409"
-    },
-    {
-     "title": "Process, Heterogeneity, and Modifiable Risk Factors of Postoperative Recovery After Cardiac Surgery",
-     "link": "https://pubmed.ncbi.nlm.nih.gov/43083520/",
-     "source": "JACC",
-     "published": "2026-11-25T00:00:00+00:00",
-     "copete": "Sun R et al. · Journal of the American College of Cardiology",
-     "id": "6f34b9146ebd"
-    },
-    {
-     "title": "Ten commandments for the management of cardiovascular disease and chronic kidney disease",
-     "link": "https://academic.oup.com/eurheartj/article/47/45/6702/9045823?rss=1",
-     "source": "European Heart Journal",
-     "published": "2026-11-13T00:00:00+00:00",
-     "copete": "In 2026, the ESC published its first guideline dedicated to the management of cardiovascular disease (CVD) and chronic kidney disease (CKD). 1 There are strong associations between CKD and many different CVDs, including acute and chronic…",
-     "id": "c7fe22df3998"
-    },
-    {
-     "title": "Leaders in Cardiology: Charalambos Antoniades",
-     "link": "https://academic.oup.com/eurheartj/article/47/45/6700/9040937?rss=1",
-     "source": "European Heart Journal",
-     "published": "2026-11-13T00:00:00+00:00",
-     "copete": "All correspondence relating to this paper should be sent to: ehj@gemelli-isola.it",
-     "id": "a4567ceb1f1c"
-    },
-    {
-     "title": "Seven hundred scientists, one network: inside CIBER-CV",
-     "link": "https://academic.oup.com/eurheartj/article/47/45/6697/9040892?rss=1",
-     "source": "European Heart Journal",
-     "published": "2026-11-13T00:00:00+00:00",
-     "id": "f10a571eabb0"
     }
    ]
   },
@@ -104,6 +81,54 @@
    "mode": "titulares",
    "items": [
     {
+     "title": "La figura de Rosario Central que está en duda para la semi contra Boca",
+     "link": "https://www.ole.com.ar/rosario-central/gaston-avila-rosario-central-baja-boca-semi-clausura_0_GJ48aOQy7y.html",
+     "source": "Olé — Primera",
+     "published": "2026-12-04T10:14:12+00:00",
+     "copete": "Gastón Ávila, máximo goleador del Canalla en el Torneo Clausura, sufrió una sobrecarga muscular ante Barracas en cuartos. ¿Llega al duelo frente al Xeneize?",
+     "id": "a9dd3c41d00c"
+    },
+    {
+     "title": "La \"revancha\" detrás del cruce de Ángel Correa contra Independiente",
+     "link": "https://www.ole.com.ar/river-plate/river-plate-angel-correa_0_UZYDIoekTl.html",
+     "source": "Olé — River",
+     "published": "2026-12-04T09:01:49+00:00",
+     "copete": "Después de 13 años, volverá a estar cara a cara con Independiente: la última vez le metió el gol con el que el Rojo perdió la categoría.",
+     "id": "b3d2e67c4a24"
+    },
+    {
+     "title": "Quinteros y Vélez: puede haber segundo capítulo",
+     "link": "https://www.ole.com.ar/velez/gustavoquinteros-velez-nelsonpugliese-ligaprofesional-martinpalermo-omarasad_0_rkZ6GhOMxR.html",
+     "source": "Olé — Primera",
+     "published": "2026-12-04T02:08:21+00:00",
+     "copete": "El entrenador, campeón con el Fortín en 2024, entró en la consideración para ser el reemplazante de Guillermo Barros Schelotto. Hay otros candidatos.",
+     "id": "4e9b27ce1d61"
+    },
+    {
+     "title": "Fuertes declaraciones de Matheu tras la derrota de la Reserva de Independiente",
+     "link": "https://www.ole.com.ar/independiente/carlosmatheu-reservadeindependiente-clausura-boca_0_NU5DgpvQQj.html",
+     "source": "Olé — Primera",
+     "published": "2026-12-04T01:49:13+00:00",
+     "copete": "El técnico aseguró que sería bueno que \"todos piensen en la institución, pongan a Independiente por delante y no los intereses personales\".",
+     "id": "d544d6d57dd7"
+    },
+    {
+     "title": "Talleres goleó 4-1 a River y jugará ante Boca la final del Clausura de Reserva",
+     "link": "https://www.ole.com.ar/futbol-primera/river-talleres-reserva-copa-proyeccion-semifinal_0_V2IxsQE3Fw.html",
+     "source": "Olé — River",
+     "published": "2026-12-03T23:57:50+00:00",
+     "copete": "Dávila, Gallard, Chiavassa y Ortiz marcaron los cuatro goles. Meloni había puesto en ventaja a River, que no logró sostener la distancia y terminó siendo goleado por el equipo de Acosta.",
+     "id": "889754f1ce7a"
+    },
+    {
+     "title": "El puesto que cambió de dueño en los playoff y abre una duda en River",
+     "link": "https://www.ole.com.ar/river-plate/river-leoponzio-marcosacuna-franciscoortega-independiente_0_j3V4jGNUZ8.html",
+     "source": "Olé — River",
+     "published": "2026-12-03T21:44:46+00:00",
+     "copete": "Acuña fue titular en octavos y Ortega arrancó en cuartos. Cómo se repartieron el lateral y qué dejó cada uno antes de la semifinal.",
+     "id": "561525fe492c"
+    },
+    {
      "title": "Quiénes son los pibes de River que se metieron en cuartos del Sub 17",
      "link": "https://www.ole.com.ar/river-plate/river-goytia-gimenez-escobar-seleccion-sub-17-argentina_0_9tydq1KRS7.html",
      "source": "Olé — River",
@@ -112,73 +137,12 @@
      "id": "59ed33ea9dbf"
     },
     {
-     "title": "Cambio de planes: Marcone frenó su renovación con Independiente",
-     "link": "https://www.ole.com.ar/futbol-primera/marcone-renovacion-contrato-independiente-freno_0_nretjiPMdB.html",
-     "source": "Olé — Primera",
-     "published": "2026-12-03T20:58:04+00:00",
-     "copete": "El capitán del Rojo tenía pactada su extensión de contrato por un año más, pero decidió demorarla para dentro de dos semanas. El motivo, acá.",
-     "id": "a8f10649fb0e"
-    },
-    {
-     "title": "¿Los Pumas jugarán un partido de local en el exterior ante los All Blacks durante el Rugby Championship 2027?",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYVp1WnRLemZZNThzTVVhNkNoSi1NbktYcHd4emtxZmZfYktzRnJydXAzdEszWWR5MWQ3WXJUaDhWX2tHbFlkM01EaWZMVEZGUENiNVBQa0J2TnZyNEd1YlNBWEswcXU0VWhiOWs1UGFQTnl4YUFiN3NCcWpXa0xyalU4a01nUGFaMWV4eUF0T29FMDdBUTB1YXMxeFlRLTdFWGpVTUtZdHlubXA1UDNKMFN4Vms1V0J5WWE3SnFJdlNCRWlZbE9nRlA5dHBkWGdqT19XdHBaRUprNTVVbmtR?oc=5",
-     "source": "ESPN Argentina",
-     "published": "2026-12-03T20:46:00+00:00",
-     "id": "7e02faaa1212"
-    },
-    {
-     "title": "Beligoy: imputado y sin secreto bancario",
-     "link": "https://www.ole.com.ar/informacion-general/federicobeligoy-lavadodedinero-afa-ramirogonzalez-danielrafecas_0_iuC3zXUnKL.html",
-     "source": "Olé — Primera",
-     "published": "2026-12-03T20:35:34+00:00",
-     "copete": "El fiscal Ramiro González ordenó abrir una investigación por su patrimonio y el juez federal Daniel Rafecas pidió 19 medidas de pruebas sobre el conductor de los árbitros por presunto lavado de dinero.",
-     "id": "de66a8a6cf3a"
-    },
-    {
-     "title": "Días, horarios y rivales de Los Pumas 7s en Ciudad del Cabo | 3 de diciembre de 2026",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQjhKY1BrWEFXeXN4NGZzZmNNT1ZINkZDSGpBdkhsNFFxcG9uSzFqY0pXMkxxeFNYQkljcHdOaFdsajloeHlzbl9aVGgwcU5aODFpRl94M2gwZ05YY1Y0aEM0My1YUDdTb3FCLXNkQ1hndGJraUZjVVMyQTd3M21fWjktdUZYUVlWcGpJV1V3a25fVkg2Zm10bUhqQWvSAaIBQVVfeXFMTWNfX2V6YTIta3pVSXFyd0R6aTkwNkNsbkxXTHpWQUdBLUppdDR2aDNhX3N4OTVDVTNKNFVxejBCSnNGcV9qNnVEd0tqVjJXM3g0dVc1WU9zNktqVmp3OFowc3c5Z2lqTVpEdzIwZUliQm5yd1dfdF9LTmlzNm5qelk4Q3dBTkN3MFNSVklSQmpkWDhMT3NEdmZZNGJjOTgtTmJB?oc=5",
-     "source": "Hoy Día Córdoba",
-     "published": "2026-12-03T20:35:08+00:00",
-     "id": "aeb39b809e8f"
-    },
-    {
      "title": "Fue refuerzo, está rezagado y es el único que le hizo goles a Independiente con la camiseta de River",
      "link": "https://www.ole.com.ar/river-plate/river-rafaelsantosborre-leonardoponzio-lucasbeltran-sebastiandriussi-torneoclausura_0_BGLl7s8x70.html",
      "source": "Olé — River",
      "published": "2026-12-03T20:11:01+00:00",
      "copete": "Un artillero letal aguarda agazapado en el banco para la semifinal: su temible peso histórico frente al clásico rival podría inclinar la balanza en Núñez.",
      "id": "aa2b51d80bd1"
-    },
-    {
-     "title": "Choque de rachas: los números que ilusionan a River y a Independiente",
-     "link": "https://www.ole.com.ar/river-plate/river-independiente-semifinal-clausura-monumental-jadsonviera-leoponzio_0_lHVyPOmMZu.html",
-     "source": "Olé — River",
-     "published": "2026-12-03T19:54:39+00:00",
-     "copete": "El Millonario llega fortalecido en Núñez mientras que el Rojo no pierde como visitante. ¿Qué pesará más en el Monumental?",
-     "id": "f805e7a088e0"
-    },
-    {
-     "title": "Horarios de Los Pumas 7's: cuándo juegan en el Seven de Ciudad del Cabo",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZjkwRTdpYlJ4c0dVZ0pSY0xqRjA1WTlQR0g5bnA4bkJzYWRPOFpucUllcy10aWRjVXpmblo0elVick9zMjI3djZyN01UV09CYUlEQlN0bHFFdnIwMFZpdVJwYk5aeFJzUktJemRPeU9Ga0p0NElPWkVVM1l2TGVjS3BBbUVqUE8yaW90NXFONy0xbUdqdTlHamh6aE9WMnJKZ18ybjNqZ1h6a25DUWlXaGdaal9tQXRJeWpzTWZmaThDTUU0dmI2amR1UGQ0Z1F5aDNCOA?oc=5",
-     "source": "ESPN Argentina",
-     "published": "2026-12-03T19:29:12+00:00",
-     "id": "a60f9401c72f"
-    },
-    {
-     "title": "El nuevo posteo de Teo Gutiérrez dedicado a River, ¿y con chicana encubierta?",
-     "link": "https://www.ole.com.ar/river-plate/teo-gutierrez-river_0_3kzgmo08xu.html",
-     "source": "Olé — River",
-     "published": "2026-12-03T19:15:03+00:00",
-     "copete": "El ex delantero colombiano compartió una imagen levantando la Recopa Sudamericana con una frase particular: “El famoso River Plate” y “Para nosotros ganar era fácil”.",
-     "id": "4ca835d1a689"
-    },
-    {
-     "title": "Juanfer Quintero y su confesión sobre Gallardo: \"Lo extraño todos los días\"",
-     "link": "https://www.ole.com.ar/river-plate/river-plate-juan-fernando-quintero-marcelo-gallardo-frase_0_6UmxyaB7Ou.html",
-     "source": "Olé — River",
-     "published": "2026-12-03T18:43:41+00:00",
-     "copete": "Desde Colombia, el ex River volvió a elogiar al Muñeco y le agradeció por haberle cambiado la mentalidad.",
-     "id": "da5de54b92be"
     }
    ]
   },
@@ -188,32 +152,48 @@
    "mode": "resumen",
    "items": [
     {
-     "title": "NixOS 26.11",
-     "link": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+     "title": "Intellectual Debt After Generative AI",
+     "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
      "source": "Hacker News (100+ puntos)",
-     "published": "2026-12-03T19:24:34+00:00",
-     "id": "4ec7c84b0fe4"
+     "published": "2026-12-04T07:24:44+00:00",
+     "id": "f199246e9990"
     },
     {
-     "title": "Post-quantum key exchange in Tailscale v1.106",
-     "link": "https://tailscale.com/blog/pqc-key-exchange",
+     "title": "Keeping HTTPS Connections Safe in Chrome",
+     "link": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
      "source": "Hacker News (100+ puntos)",
-     "published": "2026-12-03T18:29:02+00:00",
-     "id": "7a1fb5cf2686"
+     "published": "2026-12-04T05:16:56+00:00",
+     "id": "9cef87e0fc90"
     },
     {
-     "title": "Prelude 9B open European model",
-     "link": "https://openeurollm.eu/blog/prelude-announcement",
+     "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+     "link": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
      "source": "Hacker News (100+ puntos)",
-     "published": "2026-12-03T17:32:51+00:00",
-     "id": "27013ee30fa1"
+     "published": "2026-12-04T04:14:12+00:00",
+     "id": "0f95fa92ee4c"
     },
     {
-     "title": "Rex is now available to everyone",
-     "link": "https://www.superlogical.com/updates/rex-available-to-everyone",
+     "title": "Qwen4-35B-A3B",
+     "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
      "source": "Hacker News (100+ puntos)",
-     "published": "2026-12-03T17:20:53+00:00",
-     "id": "82167a400b8f"
+     "published": "2026-12-04T02:12:12+00:00",
+     "id": "d7c31a933606"
+    },
+    {
+     "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+     "link": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+     "source": "Simon Willison (IA)",
+     "published": "2026-12-03T23:59:21+00:00",
+     "copete": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also…",
+     "id": "f15f71e32aec"
+    },
+    {
+     "title": "datasette-graphql 3.1a0",
+     "link": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+     "source": "Simon Willison (IA)",
+     "published": "2026-12-03T19:04:57+00:00",
+     "copete": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication -…",
+     "id": "63a15405048f"
     },
     {
      "title": "Meet Laya: A Fast, Open-Source TypeSafe Jev Alternative That Runs Without a GPU",
@@ -246,22 +226,6 @@
      "published": "2026-12-03T12:00:00+00:00",
      "copete": "Part 1: How AI agents keep track of a conversation and what to do when it gets too long, with hands-on Python code The post AI Agent Memory Explained: Trimming vs. Summarization With the OpenAI API appeared first on Towards Data Science .",
      "id": "2fb4bd4a40dd"
-    },
-    {
-     "title": "Quoting Matthew Prince",
-     "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
-     "source": "Simon Willison (IA)",
-     "published": "2026-12-03T05:06:41+00:00",
-     "copete": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called…",
-     "id": "f1e3b90038dc"
-    },
-    {
-     "title": "Datasette Charts: Datasette Advent Day 2",
-     "link": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
-     "source": "Simon Willison (IA)",
-     "published": "2026-12-02T23:59:03+00:00",
-     "copete": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown…",
-     "id": "e8a2dcab469a"
     }
    ]
   },
@@ -271,100 +235,100 @@
    "mode": "titulares",
    "items": [
     {
-     "title": "El Gobierno cuestionó el informe sobre pobreza que hizo la UCA: “El problema parte de la base estadística del dato”",
-     "link": "https://www.lanacion.com.ar/politica/el-gobierno-cuestiono-el-informe-sobre-pobreza-que-hizo-la-uca-el-problema-parte-de-la-base-nid03122026/",
+     "title": "La nueva cosecha de trigo será la de mayor ingreso de dólares de la historia",
+     "link": "https://www.lanacion.com.ar/economia/campo/la-nueva-cosecha-de-trigo-sera-la-de-mayor-ingreso-de-dolares-de-la-historia-nid03122026/",
      "source": "La Nación",
-     "published": "2026-12-03T21:34:22+00:00",
-     "copete": "El Ministerio de Capital Humano ratificó al Indec como “única fuente oficial” para esa medición en la Argentina; los argumentos",
-     "id": "79dfa40160d1"
+     "published": "2026-12-04T11:03:10+00:00",
+     "copete": "La Bolsa de Cereales de Buenos Aires, que espera una producción de 25 millones de toneladas, aguarda ventas al exterior del ciclo 2026/2027 por US$4686 millones",
+     "id": "7a45294fb65d"
     },
     {
-     "title": "Abdiel y Neorelis: dos historias de aprendizaje que llegaron al reconocimiento escolar en República Dominicana",
-     "link": "https://www.infobae.com/educacion/2026/12/03/abdiel-y-neorelis-dos-historias-de-aprendizaje-que-llegaron-al-reconocimiento-escolar-en-republica-dominicana/",
-     "source": "Infobae",
-     "published": "2026-12-03T21:31:58+00:00",
-     "copete": "Los dos estudiantes desarrollaron sus intereses en direcciones diferentes: Neorelis profundizó su trabajo académico y Abdiel sumó experiencias de robótica, reciclaje y prevención sísmica.",
-     "id": "ac502490df90"
-    },
-    {
-     "title": "Precio del euro hoy en Guatemala: cotización de cierre del 3 de diciembre",
-     "link": "https://www.infobae.com/noticias/2026/12/03/precio-del-euro-hoy-en-guatemala-cotizacion-de-cierre-del-3-de-diciembre/",
-     "source": "Infobae",
-     "published": "2026-12-03T21:31:19+00:00",
-     "copete": "La moneda europea registra un avance respecto a la jornada anterior",
-     "id": "cbfa651b58ee"
-    },
-    {
-     "title": "Un informe del Vaticano cuestionó al Opus Dei y a otras siete entidades religiosas por su respuesta ante casos de abuso",
-     "link": "https://www.infobae.com/sociedad/2026/12/03/un-informe-del-vaticano-cuestiono-al-opus-dei-y-a-otras-siete-entidades-religiosas-por-su-respuesta-ante-casos-de-abuso/",
-     "source": "Infobae",
-     "published": "2026-12-03T21:30:16+00:00",
-     "copete": "La Pontificia Comisión para la Tutela de Menores difundió este jueves su tercer estudio anual que analizó la respuesta de estas organizaciones ante las denuncias contra miembros de la iglesia",
-     "id": "d11606923576"
-    },
-    {
-     "title": "Se pone en marcha la Ronda Base del Interclubes Profesional AAT 2026: los cruces, horarios y sedes",
-     "link": "https://www.infobae.com/deportes/2026/12/03/se-pone-en-marcha-la-ronda-base-del-interclubes-profesional-aat-2026-los-cruces-horarios-y-sedes/",
-     "source": "Infobae",
-     "published": "2026-12-03T21:30:12+00:00",
-     "copete": "Los partidos se jugarán bajo el formato de local y visitante durante tres jornadas: viernes 4, sábado 5 y domingo 6 de diciembre",
-     "id": "99121379f60b"
-    },
-    {
-     "title": "La Policía Nacional y Aduanas firman un acuerdo contra delitos aduaneros y tecnológicos en República Dominicana",
-     "link": "https://www.infobae.com/republica-dominicana/2026/12/03/la-policia-nacional-y-aduanas-firman-un-acuerdo-contra-delitos-aduaneros-y-tecnologicos-en-republica-dominicana/",
-     "source": "Infobae",
-     "published": "2026-12-03T21:30:11+00:00",
-     "copete": "El convenio contempla mobiliario, adecuación digital y personal de apoyo para reforzar las operaciones de la unidad cibernética encargada de casos complejos dentro de la Policía Nacional de República Dominicana",
-     "id": "4a3dee742e02"
-    },
-    {
-     "title": "El IRS podría otorgar un crédito fiscal de hasta US$3400 a parejas que declaren sus taxes a partir del 1° de enero del 2027",
-     "link": "https://www.lanacion.com.ar/estados-unidos/washington/el-irs-podria-otorgar-un-credito-fiscal-de-hasta-us3400-a-parejas-que-declaren-sus-taxes-a-partir-nid03122026/",
+     "title": "Colapinto quedó 15º en la primera práctica libre del Gran Premio de Abu Dhabi, la última fecha del 2026",
+     "link": "https://www.lanacion.com.ar/deportes/colapinto-quedo-15-en-la-primera-practica-libre-del-gran-premio-de-abu-dhabi-la-ultima-fecha-del-nid04122026/",
      "source": "La Nación",
-     "published": "2026-12-03T21:28:00+00:00",
-     "copete": "El crédito federal del IRS permite descontar hasta US$1700 por contribuyente por donar a becas escolares en EE.UU.",
-     "id": "f070f2560020"
+     "published": "2026-12-04T11:02:57+00:00",
+     "copete": "Max Verstappen lideró el podio en el circuito de Yas Marina",
+     "id": "f82ceb548d0f"
     },
     {
-     "title": "El desesperado pedido de auxilio de la Policía tras el accidente en Ezeiza que dejó tres muertos",
-     "link": "https://www.lanacion.com.ar/sociedad/el-desesperado-pedido-de-auxilio-de-la-policia-tras-el-accidente-en-ezeiza-que-dejo-tres-muertos-nid03122026/",
+     "title": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este viernes 4 de diciembre",
+     "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid04122026/",
      "source": "La Nación",
-     "published": "2026-12-03T21:27:42+00:00",
-     "copete": "Dos sargentos y un automovilista habían detenido su marcha para asistir en un choque cuando fueron embestidos por un camión sobre la Autopista Presidente Perón",
-     "id": "565b35c61fd5"
+     "published": "2026-12-04T11:02:56+00:00",
+     "copete": "Ayer la divisa oficial cerró a $1645 para la venta; por su parte, el dólar informal se ubicó en los $1665 para la misma operación",
+     "id": "ccb89cdb8fb2"
     },
     {
-     "title": "Las famosas argentinas que viajaron con Tini Stoessel a su despedida de soltera",
-     "link": "https://www.lanacion.com.ar/espectaculos/las-famosas-argentinas-que-viajaron-con-tini-stoessel-a-su-despedida-de-soltera-nid03122026/",
+     "title": "Precio del euro hoy en Chile: cotización de apertura del 4 de diciembre",
+     "link": "https://www.infobae.com/noticias/2026/12/04/precio-del-euro-hoy-en-chile-cotizacion-de-apertura-del-4-de-diciembre/",
+     "source": "Infobae",
+     "published": "2026-12-04T11:01:14+00:00",
+     "copete": "Este fue el comportamiento del euro durante los primeros minutos de la jornada",
+     "id": "8a5635a50034"
+    },
+    {
+     "title": "El proyecto de Brad Pitt en África: creó un refugio de siete hectáreas que hoy resguarda a especies amenazadas",
+     "link": "https://www.lanacion.com.ar/espectaculos/el-proyecto-de-brad-pitt-en-africa-creo-un-refugio-de-siete-hectareas-que-hoy-resguarda-a-especies-nid03122026/",
      "source": "La Nación",
-     "published": "2026-12-03T21:22:06+00:00",
-     "copete": "En la previa de su boda con Rodrigo De Paul, la cantante celebró en las playas de Brasil rodeada de su círculo más íntimo y mostró la intimidad del viaje en sus redes sociales",
-     "id": "df6743d13f5c"
+     "published": "2026-12-04T11:01:01+00:00",
+     "copete": "El actor respaldó la iniciativa mediante su fundación y permitió ampliar las instalaciones destinadas a la protección de felinos en Namibia",
+     "id": "ad7da6e016a1"
     },
     {
-     "title": "Los mensajes encriptados que envió Mauricio Macri en el documental sobre su mandato",
-     "link": "https://www.lanacion.com.ar/politica/los-mensajes-encriptados-que-envio-mauricio-macri-en-el-documental-sobre-su-mandato-nid03122026/",
+     "title": "El extraño caso del agricultor que en los últimos dos años compró más de 1000 balas por día",
+     "link": "https://www.lanacion.com.ar/seguridad/el-extrano-caso-del-agricultor-que-en-los-ultimos-dos-anos-compro-mas-de-1000-balas-por-dia-nid04122026/",
      "source": "La Nación",
-     "published": "2026-12-03T21:17:02+00:00",
-     "copete": "En La tarea conjunta, el expresidente les hizo reproches a Bullrich y Larreta y disparó dardos filosos contra sus exsocios en Cambiemos",
-     "id": "25215bd8c9f4"
+     "published": "2026-12-04T10:59:00+00:00",
+     "copete": "El misionero Claudio Roberto E. fue procesado sin prisión preventiva por entregar armas a personas sin las autorizaciones correspondientes",
+     "id": "3c59d7f90873"
     },
     {
-     "title": "Graham Greene, Enrique Wernicke y Sergio Pitol: lo que queda de los días",
-     "link": "https://www.clarin.com/revista-n/graham-greene-enrique-wernicke-sergio-pitol-queda-dias_0_mVAthwh9TD.html",
+     "title": "Franco Colapinto terminó 15° en la primera práctica libre del GP de Abu Dhabi: Max Verstappen fue el más veloz",
+     "link": "https://www.infobae.com/deportes/2026/12/04/franco-colapinto-afrontara-la-primera-practica-libres-del-gp-de-abu-dhabi-hora-tv-y-todo-lo-que-hay-que-saber/",
+     "source": "Infobae",
+     "published": "2026-12-04T10:57:40+00:00",
+     "copete": "El piloto argentino de Alpine busca cerrar la temporada lo más arriba posible en Yas Marina",
+     "id": "8568266f8391"
+    },
+    {
+     "title": "Woolworths, el mayor supermercado de Australia, sufrió un hackeo con datos de hasta 14 millones de clientes",
+     "link": "https://www.infobae.com/tecno/2026/12/04/woolworths-el-mayor-supermercado-de-australia-sufrio-un-hackeo-con-datos-de-hasta-14-millones-de-clientes/",
+     "source": "Infobae",
+     "published": "2026-12-04T10:54:57+00:00",
+     "copete": "Los atacantes accedieron a nombres, direcciones y teléfonos, pero no a claves ni datos bancarios; la empresa aún no sabe cuántas personas resultaron perjudicadas, pero estiman que podría ser el ataque más grande de la historia",
+     "id": "557933b29352"
+    },
+    {
+     "title": "Tragedia en Villa Pueyrredón: un hombre de 62 años murió tras un incendio en un edificio",
+     "link": "https://www.infobae.com/sociedad/policiales/2026/12/04/tragedia-en-villa-pueyrredon-un-hombre-de-62-anos-murio-tras-un-incendio-en-un-edificio/",
+     "source": "Infobae",
+     "published": "2026-12-04T10:54:38+00:00",
+     "copete": "Tres dotaciones de bomberos combatieron las llamas durante la noche en un edificio de la calle Gabriela Mistral. El fuego inició en un quincho. También se asistieron a dos personas en el lugar",
+     "id": "38aabc5ef572"
+    },
+    {
+     "title": "Cumbre del MERCOSUR: Milei asume la presidencia del bloque en un contexto de máxima tensión con Brasil",
+     "link": "https://www.infobae.com/politica/2026/12/04/cumbre-del-mercosur-en-vivo-milei-asume-la-presidencia-del-bloque-en-un-contexto-de-maxima-tension-con-brasil/",
+     "source": "Infobae",
+     "published": "2026-12-04T10:50:17+00:00",
+     "copete": "La 69ª cumbre de jefes de Estado se desarrolla en Montevideo, donde se dará el primer cara a cara entre el presidente argentino y Lula da Silva tras su reelección. Ayer fue el ecuentro de los cancilleres y hubo posiciones cruzadas por la…",
+     "id": "97a306b5c60c"
+    },
+    {
+     "title": "Dólar tarjeta hoy: a cuánto cotiza este viernes 04 de diciembre",
+     "link": "https://www.clarin.com/economia/dolar-tarjeta-hoy-cotiza-viernes-04-diciembre_0_ZFglNAHXi1.html",
      "source": "Clarín",
-     "published": "2026-12-03T20:13:41+00:00",
-     "copete": "Se publican sendos diarios del británico Graham Greene, del argentino Enrique Wernicke y del mexicano Sergio Pitol. Tres practicantes muy distintos de un género vivo.",
-     "id": "8012b7a16659"
+     "published": "2026-12-04T10:08:08+00:00",
+     "copete": "Mirá la cotización para la compra y venta del dólar tarjeta hoy. Cotizaciones, evolución, previsiones e información para el cambio de monedas.",
+     "id": "349f34d54374"
     },
     {
-     "title": "Jordi Cruz, chef español: \"Me gusta compartir lo que sé y que ese acto de aprender sea recíproco. Para enseñar, tengo que aprender previamente y esa es una motivación\"",
-     "link": "https://www.clarin.com/internacional/jordi-cruz-chef-espanol-gusta-compartir-acto-aprender-reciproco-ensenar-aprender-previamente-motivacion_0_IESJOVTPKQ.html",
+     "title": "Dólar CCL hoy: a cuánto cotiza este viernes 04 de diciembre",
+     "link": "https://www.clarin.com/economia/dolar-ccl-hoy-cotiza-viernes-04-diciembre_0_IPI3GNig16.html",
      "source": "Clarín",
-     "published": "2026-12-03T20:01:35+00:00",
-     "copete": "El jurado de MasterChef contó cómo su trabajo en las redes sociales lo impulsa a seguir formándose. Además, habló de su pasión por la cocina y de los sueños que aún tiene por cumplir.",
-     "id": "41b9049c3f9f"
+     "published": "2026-12-04T10:08:08+00:00",
+     "copete": "Mirá la cotización para la compra y venta del dólar CCL hoy. Cotizaciones, evolución, previsiones e información para el cambio de monedas.",
+     "id": "aa457abd158a"
     }
    ]
   },
@@ -374,84 +338,84 @@
    "mode": "titulares",
    "items": [
     {
+     "title": "Operar con el paciente despierto: la revolucionaria técnica quirúrgica que protege las áreas del cerebro responsables del lenguaje",
+     "link": "https://www.bbc.com/mundo/articles/crz9d4qnned4o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Mundo",
+     "published": "2026-12-04T10:55:32+00:00",
+     "copete": "La cirugía cerebral en pacientes multilingües mientras están despiertos está transformando nuestra comprensión de cómo se codifica el lenguaje en el cerebro.",
+     "id": "96a9d218e50d"
+    },
+    {
+     "title": "Vídeo | Elecciones en España: ¿se afianza la ultraderecha en la UE?",
+     "link": "https://elpais.com/internacional/2026-12-04/video-elecciones-en-espana-se-afianza-la-ultraderecha-en-la-ue.html",
+     "source": "El País Internacional",
+     "published": "2026-12-04T10:41:31+00:00",
+     "copete": "La victoria electoral del PP y Vox ahonda la derechización de los Veintisiete y socava el contrapeso socialdemócrata",
+     "id": "74d16eadd867"
+    },
+    {
+     "title": "Francia y el Reino Unido tachan de “disparate” y “burda falsificación” el supuesto plan de las potencias europeas para atacar territorio ruso",
+     "link": "https://elpais.com/internacional/2026-12-04/francia-y-el-reino-unido-tachan-de-disparate-y-burda-falsificacion-el-supuesto-plan-de-las-potencias-europeas-para-atacar-territorio-ruso.html",
+     "source": "El País Internacional",
+     "published": "2026-12-04T10:18:00+00:00",
+     "copete": "“Por supuesto que es falso, la cuestión es por qué se ha hecho”, afirma el embajador británico tras ser convocado por el Kremlin para dar explicaciones",
+     "id": "df9148b6225f"
+    },
+    {
+     "title": "Young Africans increasingly keen to study and work in China, report shows",
+     "link": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-04T09:59:28+00:00",
+     "copete": "Economic and educational opportunities remain key drivers of migration in several African countries.",
+     "id": "e84d95a01b30"
+    },
+    {
+     "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
+     "link": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-04T09:35:40+00:00",
+     "copete": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.",
+     "id": "e573c36e631b"
+    },
+    {
+     "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+     "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-04T09:21:24+00:00",
+     "copete": "A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern.",
+     "id": "21a6cb4d8951"
+    },
+    {
+     "title": "Al menos cinco muertos por un incidente en un centro de investigación nuclear en Rusia",
+     "link": "https://elpais.com/internacional/2026-12-04/al-menos-cinco-muertos-por-un-incidente-serio-en-un-centro-de-investigacion-nuclear-en-rusia.html",
+     "source": "El País Internacional",
+     "published": "2026-12-04T09:05:47+00:00",
+     "copete": "La institución informa de que el suceso tuvo lugar en una zona “de armas no nucleares” de Sarov, una ciudad cerrada y secreta destinada al desarrollo del arsenal atómico",
+     "id": "9d4823fc668c"
+    },
+    {
      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
-     "published": "2026-12-03T21:35:35+00:00",
+     "published": "2026-12-04T07:16:32+00:00",
      "copete": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
      "id": "91357d3317b1"
     },
     {
-     "title": "La sorpresiva y polémica destitución del presidente del comité noruego que otorga el premio Nobel de la Paz",
-     "link": "https://www.bbc.com/mundo/articles/cq074x9x357po?at_medium=RSS&at_campaign=rss",
+     "title": "Qué puede cambiar para los inmigrantes en España tras la victoria de PP y Vox en las elecciones",
+     "link": "https://www.bbc.com/mundo/articles/ck24e6dmjdglo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Mundo",
-     "published": "2026-12-03T20:35:32+00:00",
-     "copete": "Los defensores del Premio Nobel de la Paz creen que la salida de Jørgen Watne Frydnes podría poner en entredicho la independencia del comité.",
-     "id": "024c697e6a62"
+     "published": "2026-12-04T05:01:09+00:00",
+     "copete": "El tema migratorio fue clave durante la campaña electoral en España y Vox ya adelantó que sus líneas clave serán la \"prioridad nacional\" y la \"remigración\".",
+     "id": "0bb1cd22bfe3"
     },
     {
-     "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-     "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-03T20:08:37+00:00",
-     "copete": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-     "id": "7dac2d359bf9"
-    },
-    {
-     "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-     "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-03T19:10:57+00:00",
-     "copete": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
-     "id": "79e6a29c5f8f"
-    },
-    {
-     "title": "China seeks to regulate relationships between humans and robots",
-     "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-03T18:53:03+00:00",
-     "copete": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
-     "id": "91ebe589a2fc"
-    },
-    {
-     "title": "Las tecnológicas piden con urgencia que se adopte una seguridad avanzada online ante la amenaza de la computación cuántica y la IA",
-     "link": "https://www.bbc.com/mundo/articles/crz9dvy4kv4vo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Mundo",
-     "published": "2026-12-03T18:44:41+00:00",
-     "copete": "Los expertos explican cómo los avances en inteligencia artificial y computación cuántica podrían afectar a los sistemas de seguridad digital y qué medidas se están tomando para adaptarlos a las nuevas tecnologías.",
-     "id": "2c1769ff6a39"
-    },
-    {
-     "title": "Rusia acusa sin pruebas a Europa de planear una “guerra nuclear” y de querer tomar Kaliningrado",
-     "link": "https://elpais.com/internacional/2026-12-03/rusia-acusa-sin-pruebas-a-europa-de-planear-una-guerra-nuclear-y-de-querer-tomar-kaliningrado.html",
+     "title": "Expulsar migrantes es más fácil de decir que de hacer: Meloni no logra cambiar las cifras en cuatro años",
+     "link": "https://elpais.com/internacional/2026-12-04/expulsar-migrantes-es-mas-facil-de-decir-que-de-hacer-meloni-no-logra-cambiar-las-cifras-en-cuatro-anos.html",
      "source": "El País Internacional",
-     "published": "2026-12-03T18:28:51+00:00",
-     "copete": "La propaganda rusa publica de forma sincronizada una supuesta charla entre Macron y Burnham",
-     "id": "d7d9ed88b586"
-    },
-    {
-     "title": "Qué es la \"remigración\" que propone el partido Vox en España",
-     "link": "https://www.bbc.com/mundo/watch/c8wy5rq1wqdpo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Mundo",
-     "published": "2026-12-03T18:13:54+00:00",
-     "copete": "Te contamos en este video de dónde surge esta idea y por qué genera tanta controversia.",
-     "id": "32e1c5d79774"
-    },
-    {
-     "title": "\"Nos hemos quedado sin superlativos para describirlo\": el fenómeno de El Niño de 2026 se convierte en el más fuerte desde que existen registros, según la ONU",
-     "link": "https://www.bbc.com/mundo/articles/c6m25jee3xgxo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Mundo",
-     "published": "2026-12-03T17:55:02+00:00",
-     "copete": "Según la agencia meteorológica y climática de la ONU, el fenómeno de El Niño de este año es el más intenso desde que se tienen registros.",
-     "id": "8004b05b6445"
-    },
-    {
-     "title": "Hezbolá eleva la tensión en Líbano en respuesta a la decisión del Gobierno de juzgarlo por su actividad militar",
-     "link": "https://elpais.com/internacional/2026-12-03/hezbola-eleva-la-tension-en-libano-en-respuesta-a-la-decision-del-gobierno-de-juzgarlo-por-su-actividad-militar.html",
-     "source": "El País Internacional",
-     "published": "2026-12-03T17:05:41+00:00",
-     "copete": "El intento del Gobierno de Beirut de implementar la reciente ilegalización de la milicia chií saca a la calle a sus seguidores en medio de un fuerte despliegue de soldados por la ciudad",
-     "id": "681c0d67c1d8"
+     "published": "2026-12-04T04:45:01+00:00",
+     "copete": "El Gobierno italiano ha duplicado el gasto en repatriaciones, pero los datos son similares o menores a los del pasado, incluso con Ejecutivos de centro-izquierda. En esencia, depende de la voluntad de los países de origen",
+     "id": "1fa8d1468296"
     }
    ]
   }
@@ -470,6 +434,11 @@
   {
    "section": "cardiologia",
    "feed": "NEJM Cardiología (PubMed)",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "section": "deportes",
+   "feed": "Los Pumas (Google News)",
    "error": "HTTP Error 429: Too Many Requests"
   },
   {

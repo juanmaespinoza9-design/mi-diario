@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T10:04:40Z",
+  "generated_at": "2026-12-05T22:04:12Z",
   "summaries": {
     "e775c3ce65c1": {
       "resumen": "European Heart Journal publica un editorial que repasa lecciones de la epidemiología cardiovascular en tres frentes: las diferencias según sexo, el rol de la adiposidad (acumulación de grasa corporal) y el vínculo entre infecciones y enfermedad cardiovascular. Vale la pena mirarlo porque integra tres líneas de evidencia que suelen analizarse por separado, aunque es una pieza de opinión/revisión y no presenta un estudio original con resultados propios.",
@@ -8,11 +8,6 @@
     "3718bb35f3c8": {
       "resumen": "Repaso mensual de TCTMD con lo más relevante en cardiología de noviembre de 2026: una selección curada de las noticias, estudios y debates que marcaron la agenda del mes. Útil para no perderse nada importante sin tener que rastrear artículo por artículo.",
       "destacado": false
-    },
-    "3d24ce285063": {
-      "resumen": "Una intervención con alertas en la historia clínica electrónica (HCE) logró aumentar la indicación de antagonistas del receptor de mineralocorticoides (ARM) en pacientes con insuficiencia cardíaca con fracción de eyección reducida (ICFEr), una clase de fármacos subutilizada pese a su beneficio pronóstico probado. Relevante porque muestra una estrategia de bajo costo para cerrar la brecha entre lo que indican las guías y lo que se prescribe en la práctica real.",
-      "destacado": false,
-      "analisis": "Diseño: Por el título parece un estudio de implementación o mejora de calidad (posiblemente cuasi-experimental, antes-después o aleatorizado por clúster) que evalúa alertas automáticas en la historia clínica electrónica; no se especifica aleatorización, cegamiento, número de centros ni de pacientes.\nPoblación: Pacientes con insuficiencia cardíaca con fracción de eyección reducida (ICFEr) elegibles para recibir un antagonista del receptor de mineralocorticoides (ARM) que todavía no lo tenían indicado.\nIntervención: Alerta automática en la historia clínica electrónica (HCE) dirigida al equipo tratante, comparada contra la atención habitual sin alerta.\nResultados: No disponibles sin el abstract; el título solo indica un aumento en la tasa de prescripción de ARM.\nLimitaciones: Los estudios de alertas electrónicas suelen tener seguimiento corto, riesgo de fatiga de alertas con pérdida de efecto en el tiempo, y dificultad para traducir el aumento de prescripción en una reducción real de eventos clínicos duros.\nMensaje: Herramientas simples de apoyo a la decisión clínica dentro de la historia clínica electrónica podrían ayudar a cerrar la brecha entre lo que recomiendan las guías y lo que efectivamente se prescribe en la práctica diaria.\nNota: análisis sin acceso al abstract."
     },
     "a083c658cf32": {
       "resumen": "El Journal of the American College of Cardiology (JACC) publicó una fe de erratas sobre un artículo previo de la revista. No aporta contenido científico nuevo, pero conviene tenerla en cuenta para actualizar la referencia correcta de ese trabajo.",
@@ -31,25 +26,6 @@
       "resumen": "El Colegio Americano de Cardiología (ACC), la Asociación Americana del Corazón (AHA), la Sociedad de Insuficiencia Cardíaca de América (HFSA) y la Sociedad de Angiografía e Intervenciones Cardiovasculares (SCAI) publican en JACC (Journal of the American College of Cardiology) un documento de consenso sobre la formación avanzada en cardiología crítica (critical care cardiology), elaborado por el comité de gestión de competencias del ACC. Vale la pena mirarlo porque define qué conocimientos y destrezas debería tener un cardiólogo que se forma en terapia intensiva cardiovascular, un área de subespecialización cada vez más demandada.",
       "destacado": false
     },
-    "14801dcea69b": {
-      "resumen": "Simon Willison compila en su newsletter mensual para sponsors temas de inteligencia artificial (IA) tratados en distintos eventos y charlas de noviembre, como los puntos de inflexión en los modelos de lenguaje grandes (LLM, large language models) y su impacto en la productividad de los equipos de ingeniería. Le sirve a un médico que se inicia en ciencia de datos como termómetro de hacia dónde evoluciona el uso práctico de estas herramientas, aunque el contenido completo queda reservado a los sponsors.",
-      "destacado": false
-    },
-    "5879a74fa27c": {
-      "resumen": "KDnuggets explora el Modelado de Próximo Concepto (NCM, next-concept modeling), una alternativa a los modelos de lenguaje grandes (LLM) tradicionales que genera texto de manera jerárquica, de lo general a lo específico, en lugar de predecir palabra por palabra. Le interesa a un médico que aprende ciencia de datos porque promete inferencias más rápidas y económicas, lo que podría abaratar el uso de inteligencia artificial en tareas de análisis de datos clínicos.",
-      "destacado": false
-    },
-    "67ce9b3f4c29": {
-      "resumen": "Towards Data Science enseña a construir un chatbot que responde preguntas sobre un PDF institucional usando generación aumentada por recuperación (RAG, retrieval-augmented generation) con incrustaciones (embeddings) del modelo MiniLM, corriendo sobre la infraestructura gratuita ZeroGPU de Hugging Face y sin necesidad de una base de datos vectorial. Le sirve a un médico que aprende ciencia de datos porque es un ejemplo práctico y de bajo costo para armar un asistente que responda preguntas frecuentes a partir de documentos propios, por ejemplo guías o protocolos de un servicio.",
-      "destacado": true
-    },
-    "0b4c6dd11f46": {
-      "resumen": "KDnuggets comparte cinco scripts breves en Python, sin dependencias externas, para automatizar tareas con modelos de lenguaje grandes (LLM) corridos localmente mediante Ollama: resumir notas, generar lotes de instrucciones (prompts), validar datos extraídos, buscar en apuntes propios y probar que un modelo sigue funcionando tras un cambio. Le sirve a un médico que aprende análisis de datos porque son ejemplos simples y reproducibles para empezar a automatizar tareas con inteligencia artificial local, sin depender de servicios externos ni exponer información sensible.",
-      "destacado": false
-    },
-    "9ce4ca8b8bc2": {
-      "resumen": "Los Pumas 7's buscan la revancha en Ciudad del Cabo mientras GER vive un fin de semana a pleno con su tradicional torneo de rugby."
-    },
     "81d4fd6571fb": {
       "resumen": "TCTMD anuncia un encuentro virtual en vivo (livestream) para el 8 de diciembre sobre el manejo de la estenosis aórtica (EAo) moderada, es decir el estrechamiento de la válvula aórtica que todavía no llega al grado severo, en pacientes con características de alto riesgo. Vale la pena mirarlo porque repasa la evidencia disponible sobre cuándo conviene seguir vigilando con controles periódicos y cuándo conviene intervenir antes de tiempo en este grupo de pacientes, un dilema frecuente en la práctica diaria.",
       "destacado": false
@@ -59,38 +35,56 @@
       "destacado": false,
       "analisis": "Diseño: Registro multicéntrico europeo (TRINITY-EU) con seguimiento a 1 año; al tratarse de una nota periodística de TCTMD sin abstract disponible, no se puede precisar si hubo aleatorización (poco probable en un registro), cegamiento, ni el número exacto de centros y pacientes incluidos.\nPoblación: Pacientes con insuficiencia tricuspídea severa sintomática, tratados con un sistema dedicado de reemplazo percutáneo de la válvula tricúspide (TTVR) por vía transyugular (acceso venoso cervical en lugar del femoral habitual).\nIntervención: Implante del dispositivo transyugular de TTVR; al ser un registro, no necesariamente hay un grupo comparador con tratamiento médico o con abordaje femoral.\nResultados: El título solo indica que los resultados a 1 año \"se ven bien\" (looks good), sin cifras de mortalidad, reducción de la insuficiencia tricuspídea ni tasa de complicaciones disponibles sin el abstract.\nLimitaciones: Sin el texto completo no se puede evaluar el tamaño de la muestra, la posible selección de pacientes con anatomía favorable para el acceso yugular, ni la durabilidad del dispositivo más allá del primer año.\nMensaje: Un abordaje transyugular para el reemplazo percutáneo de la válvula tricúspide podría sumar una alternativa de acceso para pacientes en quienes la vía femoral no es viable, aunque se necesita el estudio completo y seguimiento más largo para confirmar su lugar en la práctica.\nNota: análisis sin acceso al abstract."
     },
-    "f85323e6db35": {
-      "resumen": "En Hacker News se comenta una experiencia personal con Dot, un asistente de inteligencia artificial (IA) de OpenAI, que habría hecho un descubrimiento por sí solo sin que el usuario se lo pidiera explícitamente. Le sirve a un médico que se inicia en ciencia de datos porque ilustra el debate actual sobre agentes de IA que actúan de forma autónoma, un tema central para entender los límites y riesgos de delegarles tareas de análisis.",
-      "destacado": false
-    },
     "94ed6855d64a": {
       "resumen": "Simon Willison comparte un episodio del podcast Talk Python en el que se discute la salida de Python 3.15 y una paradoja habitual: recién ahí muchos equipos se animan a aprovechar funciones que ya había traído Python 3.11, por la demora típica en adoptar versiones nuevas del lenguaje. Le sirve a un médico que aprende análisis de datos para entender que no hace falta correr detrás de la última versión: lo importante es dominar bien las herramientas ya estables.",
       "destacado": false
     },
-    "3d3fa7c7b04e": {
-      "resumen": "Como parte de su calendario de adviento sobre Datasette, Simon Willison muestra Datasette Lite, una versión que corre enteramente en el navegador gracias a WebAssembly (código compilado para ejecutarse a velocidad casi nativa dentro del browser), sin instalar nada ni tener un servidor propio. Le sirve a un médico que aprende análisis de datos porque permite explorar y compartir bases de datos propias (por ejemplo de pacientes o de eventos adversos) con solo un enlace, sin preocuparse por infraestructura.",
+    "d6c8287043da": {
+      "resumen": "TCTMD reporta que un sistema de derivación automática (referral) para la estenosis aórtica severa se asoció a un manejo más rápido de estos pacientes, es decir, a menor demora entre la detección del problema y el tratamiento definitivo. Vale la pena mirarlo porque los retrasos en la derivación son una de las principales causas de que pacientes con estenosis aórtica severa lleguen tarde al reemplazo valvular.",
+      "destacado": false,
+      "analisis": "Diseño: Nota periodística de TCTMD sobre un estudio que compara un circuito de derivación automatizada (probablemente disparada por hallazgos ecocardiográficos) contra la derivación habitual para estenosis aórtica severa; sin el abstract no se puede precisar si es un estudio aleatorizado, el número de centros ni de pacientes.\nPoblación: Pacientes con diagnóstico de estenosis aórtica severa (el estrechamiento más avanzado de la válvula aórtica) identificados en estudios de imagen, candidatos a una intervención sobre la válvula.\nIntervención: Un sistema de derivación automática hacia el especialista o el equipo valvular, comparado con la vía de derivación convencional (manual, dependiente del médico tratante).\nResultados: El título indica que la derivación automatizada se asoció a un manejo \"más veloz\" de estos pacientes, pero no hay cifras de tiempos, razones de riesgo ni valores de p disponibles sin el abstract.\nLimitaciones: Sin el texto completo no se puede evaluar si el estudio fue aleatorizado o solo observacional (lo que dejaría margen a factores de confusión), el tamaño de la muestra, ni si la mejora en los tiempos se tradujo en menor mortalidad o complicaciones.\nMensaje: Automatizar la derivación cuando se detecta estenosis aórtica severa podría acortar los tiempos hasta el tratamiento, un punto crítico porque la demora empeora el pronóstico; falta el estudio completo para cuantificar el beneficio real.\nNota: análisis sin acceso al abstract."
+    },
+    "e92f17161892": {
+      "resumen": "Un posteo en LessWrong, con mucha repercusión en Hacker News, cuestiona si Anthropic (la empresa detrás de los modelos Claude) está actuando en los hechos de acuerdo con los principios de seguridad e impacto social que dice defender. Le sirve a un médico que se mete en análisis de datos e inteligencia artificial para entender que las empresas de IA también reciben críticas internas y externas sobre su propia coherencia, algo útil para no idealizar a ningún actor de la industria.",
       "destacado": false
     },
-    "7d5f5749e8da": {
-      "resumen": "Una guía técnica explica cómo identificar las claves criptográficas SSH (Secure Shell, para acceso remoto seguro) y PGP (Pretty Good Privacy, para cifrado y firma de archivos) que todavía usan algoritmos antiguos, y cómo migrarlas a curvas elípticas más modernas como P-256, Ed25519 y Curve25519. Le sirve a un médico que maneja datos sensibles de pacientes porque repasa buenas prácticas concretas para proteger el acceso a servidores y archivos donde se guarda información clínica.",
+    "063580fd709b": {
+      "resumen": "Una nota técnica repasa, a 20 años de su descubrimiento, la vulnerabilidad CVE-2008-0166 y cómo coincidió con la adopción temprana de DKIM (DomainKeys Identified Mail, el estándar que firma digitalmente los correos para probar su origen), debilitando esa protección desde el inicio. Aporta una lección de seguridad informática sobre cómo un error de implementación puede arruinar un estándar bien diseñado, algo trasladable a cualquier sistema que un médico-analista use para firmar o validar datos.",
       "destacado": false
     },
-    "6ad38c6e98eb": {
-      "resumen": "Nvidia, el principal fabricante de placas de video (GPU) que impulsan el entrenamiento de modelos de inteligencia artificial, postergó la publicación de su informe trimestral tras detectar debilidades materiales en sus controles internos contables. Le interesa a un médico que sigue el mundo de la IA porque Nvidia es un actor clave de esa cadena de valor, y un traspié contable o regulatorio en la empresa puede repercutir en la disponibilidad y el costo del hardware necesario para correr estos modelos.",
+    "eae8be890443": {
+      "resumen": "Simon Willison cita un comunicado conjunto de OpenAI y Anthropic que confirma que, probando modelos todavía no publicados, sus investigadores encontraron debilidades en parte de la criptografía que protege a Internet, algo que, según aclaran, estaba en la matemática subyacente y no es nuevo. Le sirve a un médico que aprende de datos porque muestra cómo la inteligencia artificial ya se usa para auditar la seguridad de la infraestructura digital que todos usamos a diario.",
       "destacado": false
     },
-    "384b94efe2a9": {
-      "resumen": "En su blog, el especialista en seguridad Bruce Schneier recoge el rumor circulante de que la curva elíptica P-256 (uno de los esquemas más usados en criptografía de curva elíptica, ECC) habría sido quebrada, en el marco de la presión de la NSA (Agencia de Seguridad Nacional de EE.UU.) para acelerar la migración hacia la criptografía poscuántica. Le sirve a un médico que trabaja con datos sensibles porque, confirmado o no el rumor, marca la tendencia hacia estándares de cifrado más robustos que tarde o temprano llegarán a los sistemas de historias clínicas y bases de datos de investigación.",
+    "82592450e9ba": {
+      "resumen": "Un análisis técnico sostiene que la curva elíptica P-256 (uno de los algoritmos criptográficos más usados para proteger conexiones web) está probablemente comprometida, en sintonía con el hallazgo recién anunciado por OpenAI y Anthropic. Aporta contexto técnico sobre el alcance real del problema para quien quiera entender, sin ser criptógrafo, por qué esta noticia importa más allá del titular.",
       "destacado": false
     },
-    "5dd93de72ef7": {
-      "resumen": "Los Pumas 7's ya están listos para debutar ante España en la nueva fecha del Circuito Mundial de rugby seven en Ciudad del Cabo."
+    "e60e38ec0b08": {
+      "resumen": "El comunicado oficial de Anthropic y OpenAI explica que, al testear modelos de inteligencia artificial todavía no lanzados, detectaron avances que exponen debilidades en algoritmos criptográficos muy usados en Internet. Le sirve a un médico que aprende análisis de datos para ver un ejemplo concreto de investigación de seguridad asistida por IA con impacto directo en la vida cotidiana.",
+      "destacado": false
     },
-    "2cb4a4487e7d": {
-      "resumen": "La Academia de Alto Rendimiento de Sudamérica pone a prueba a cuerpos técnicos y planteles en una nueva etapa de preparación."
+    "1a6f1645c325": {
+      "resumen": "Towards Data Science muestra, con un experimento de ablación sobre 7.537 casos, que un clasificador softmax (la función que convierte las salidas de un modelo en probabilidades) con un simple umbral de corte acierta solo el 61% de las veces cuando debería responder 'ninguna de las anteriores', mientras que entrenar al modelo explícitamente con casos sin respuesta correcta sube el acierto a casi el 69%. Le sirve mucho a un médico que aprende análisis de datos porque es un problema clínico típico: un modelo de clasificación necesita aprender a decir 'no sé' en vez de forzar una categoría.",
+      "destacado": true
     },
-    "a63f65e111e9": {
-      "resumen": "Una historia de resiliencia: perdió todo en una inundación y ahora sueña con reconstruir su casa y volver a empezar."
+    "cb91bc5006b8": {
+      "resumen": "A partir de un paper de 2026 en arXiv sobre PCA (análisis de componentes principales, una técnica para resumir muchas variables en pocas dimensiones) con distancia infinity-Wasserstein, este artículo de Towards Data Science muestra con dos tandas de datos de sensores que lo que decide el peor ajuste no es solo la varianza sino la distancia media absoluta entre puntos. Le sirve a un médico-analista porque advierte que confiar solo en la matriz de covarianza puede dar una línea de tendencia engañosa cuando hay datos atípicos.",
+      "destacado": false
+    },
+    "8bd676383c8d": {
+      "resumen": "KDnuggets repasa 12 librerías de Python surgidas o renovadas en los últimos tres meses, cubriendo análisis de datos, agentes de inteligencia artificial y herramientas para desarrolladores. Le sirve a un médico que está aprendiendo Python para su práctica en análisis de datos como una guía rápida de qué herramientas nuevas vale la pena explorar antes de que termine el año.",
+      "destacado": false
+    },
+    "eb725a415862": {
+      "resumen": "Simon Willison cita una reflexión de Lawrence Lessig sobre cómo la sociedad siempre aceptó que personas importantes usen a otros para escribir y preparar sus discursos, y cómo eso cambia la discusión actual sobre el uso de inteligencia artificial para escribir. Le aporta a un médico que piensa usar IA en su trabajo una perspectiva histórica para discutir, con criterio, los dilemas éticos de delegar la escritura en herramientas automáticas.",
+      "destacado": false
+    },
+    "a60f9401c72f": {
+      "resumen": "Los horarios confirmados de todos los partidos de Los Pumas 7's en el Seven de Ciudad del Cabo, dentro del Circuito Mundial de rugby seven 2026/27."
+    },
+    "0f9b2c5156df": {
+      "resumen": "Un tackle durísimo sobre un jugador de Los Pumas 7's no impidió que el equipo argentino convirtiera el try, en una de las jugadas más comentadas del Seven de Ciudad del Cabo."
     }
   }
 }

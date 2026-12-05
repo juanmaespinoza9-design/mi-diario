@@ -1,10 +1,6 @@
 {
-  "generated_at": "2026-12-04T22:03:54Z",
+  "generated_at": "2026-12-05T10:04:40Z",
   "summaries": {
-    "cd3b43869006": {
-      "resumen": "TCTMD entrevista a especialistas sobre el futuro del cierre de la aurícula izquierda (LAAC, left atrial appendage closure), un procedimiento percutáneo que busca prevenir el accidente cerebrovascular (ACV) en pacientes con fibrilación auricular que no toleran anticoagulación. Vale la pena mirarlo porque repasa hacia dónde va esta tecnología (nuevos dispositivos, indicaciones, evidencia pendiente), aunque es una nota de opinión/entrevista y no un estudio con resultados propios.",
-      "destacado": false
-    },
     "e775c3ce65c1": {
       "resumen": "European Heart Journal publica un editorial que repasa lecciones de la epidemiología cardiovascular en tres frentes: las diferencias según sexo, el rol de la adiposidad (acumulación de grasa corporal) y el vínculo entre infecciones y enfermedad cardiovascular. Vale la pena mirarlo porque integra tres líneas de evidencia que suelen analizarse por separado, aunque es una pieza de opinión/revisión y no presenta un estudio original con resultados propios.",
       "destacado": false
@@ -17,11 +13,6 @@
       "resumen": "Una intervención con alertas en la historia clínica electrónica (HCE) logró aumentar la indicación de antagonistas del receptor de mineralocorticoides (ARM) en pacientes con insuficiencia cardíaca con fracción de eyección reducida (ICFEr), una clase de fármacos subutilizada pese a su beneficio pronóstico probado. Relevante porque muestra una estrategia de bajo costo para cerrar la brecha entre lo que indican las guías y lo que se prescribe en la práctica real.",
       "destacado": false,
       "analisis": "Diseño: Por el título parece un estudio de implementación o mejora de calidad (posiblemente cuasi-experimental, antes-después o aleatorizado por clúster) que evalúa alertas automáticas en la historia clínica electrónica; no se especifica aleatorización, cegamiento, número de centros ni de pacientes.\nPoblación: Pacientes con insuficiencia cardíaca con fracción de eyección reducida (ICFEr) elegibles para recibir un antagonista del receptor de mineralocorticoides (ARM) que todavía no lo tenían indicado.\nIntervención: Alerta automática en la historia clínica electrónica (HCE) dirigida al equipo tratante, comparada contra la atención habitual sin alerta.\nResultados: No disponibles sin el abstract; el título solo indica un aumento en la tasa de prescripción de ARM.\nLimitaciones: Los estudios de alertas electrónicas suelen tener seguimiento corto, riesgo de fatiga de alertas con pérdida de efecto en el tiempo, y dificultad para traducir el aumento de prescripción en una reducción real de eventos clínicos duros.\nMensaje: Herramientas simples de apoyo a la decisión clínica dentro de la historia clínica electrónica podrían ayudar a cerrar la brecha entre lo que recomiendan las guías y lo que efectivamente se prescribe en la práctica diaria.\nNota: análisis sin acceso al abstract."
-    },
-    "d6c8287043da": {
-      "resumen": "TCTMD reporta un estudio que vincula los sistemas de derivación automática (alertas disparadas por hallazgos ecocardiográficos) con una gestión más rápida de la estenosis aórtica severa (EAo, estrechamiento de la válvula aórtica), acortando el tiempo hasta la evaluación o el tratamiento. Vale la pena mirarlo porque la demora en derivar a estos pacientes es una causa conocida de peor pronóstico, y automatizar el proceso podría cerrar esa brecha.",
-      "destacado": true,
-      "analisis": "Diseño: Nota periodística de TCTMD sobre un estudio (probablemente observacional, de tipo antes-después o cohorte retrospectiva) que compara la derivación automática contra la derivación habitual en estenosis aórtica severa; sin el abstract no se puede precisar aleatorización, cegamiento, número de centros ni de pacientes.\nPoblación: Pacientes con diagnóstico ecocardiográfico de estenosis aórtica severa, candidatos a reemplazo valvular (quirúrgico o percutáneo, TAVI, implante percutáneo de válvula aórtica).\nIntervención: Sistema de derivación automática (alerta generada a partir del informe ecocardiográfico) comparado contra el circuito de derivación habitual, dependiente de que el médico tratante gestione la interconsulta.\nResultados: El título indica una gestión más rápida (menor tiempo hasta evaluación o intervención) con la derivación automática, pero no hay cifras de tiempos, razones de riesgo ni valores de p disponibles sin el abstract.\nLimitaciones: Sin abstract no se puede evaluar el tamaño de muestra, si hubo ajuste por gravedad basal al momento del diagnóstico, ni si el menor tiempo hasta el tratamiento se tradujo en menos eventos clínicos duros (mortalidad, internaciones).\nMensaje: Sugiere que digitalizar y automatizar la derivación desde el ecocardiograma podría acortar los tiempos de atención en estenosis aórtica severa, aunque falta el texto completo para confirmar el impacto clínico real.\nNota: análisis sin acceso al abstract."
     },
     "a083c658cf32": {
       "resumen": "El Journal of the American College of Cardiology (JACC) publicó una fe de erratas sobre un artículo previo de la revista. No aporta contenido científico nuevo, pero conviene tenerla en cuenta para actualizar la referencia correcta de ese trabajo.",
@@ -37,14 +28,7 @@
       "analisis": "Diseño: Nota periodística de TCTMD sobre datos del registro ORFAN, de tipo observacional y probablemente multicéntrico; sin el abstract no se puede precisar el número exacto de centros ni de pacientes incluidos.\nPoblación: Pacientes sometidos a angiotomografía coronaria en quienes se midió el índice de atenuación de la grasa perivascular (FAI score) junto con el puntaje de calcio coronario.\nIntervención: No hay una intervención terapéutica; se compara el valor predictivo del FAI score frente al puntaje de calcio coronario (o sumado a él) para predecir eventos cardiovasculares.\nResultados: El título indica que el FAI score \"gana terreno\" como predictor de riesgo más allá del calcio coronario, pero no hay cifras de razones de riesgo, áreas bajo la curva ni valores de p disponibles sin el abstract.\nLimitaciones: Sin el texto completo no se puede evaluar el tamaño de la muestra del registro ORFAN, el tiempo de seguimiento, ni si el beneficio predictivo se mantiene en distintos subgrupos de riesgo.\nMensaje: De confirmarse, la medición de la inflamación perivascular por tomografía podría sumarse al calcio coronario para refinar la estratificación de riesgo cardiovascular, aunque se necesita el estudio completo para cuantificar el beneficio incremental.\nNota: análisis sin acceso al abstract."
     },
     "4f6996c4b6c0": {
-      "resumen": "El Colegio Americano de Cardiología (ACC), la Asociación Americana del Corazón (AHA), la Sociedad de Insuficiencia Cardíaca de América (HFSA) y la Sociedad de Angiografía e Intervenciones Cardiovasculares (SCAI) publican en JACC (Journal of the American College of Cardiology) un documento de consenso sobre la formación avanzada en cardiología crítica (critical care cardiology), elaborado por el comité de gestión de competencias del ACC. Vale la pena mirarlo porque define qué conocimientos y destrezas debería tener un cardiólogo que se forma en terapia intensiva cardiovascular, un área de subespecialización cada vez más demandada."
-    },
-    "ba5a94c7d75e": {
-      "resumen": "KDnuggets presenta Laya, una alternativa de código abierto y rápida a Jev para correr modelos livianos de decisión con inteligencia artificial (IA) usando Python, sin necesitar placa de video (GPU). Le sirve a un médico que arranca en ciencia de datos porque muestra cómo clasificar información o generar predicciones estructuradas con herramientas simples, sin depender de hardware costoso.",
-      "destacado": false
-    },
-    "453de692709b": {
-      "resumen": "Towards Data Science explica, capa por capa, cómo se arma la pila (stack) de la computación cuántica: desde el hardware de qubits en competencia hasta los algoritmos y la traducción de código para cada arquitectura. Aporta una base conceptual sobre una tecnología que, a mediano plazo, podría acelerar simulaciones y modelos estadísticos complejos en investigación biomédica.",
+      "resumen": "El Colegio Americano de Cardiología (ACC), la Asociación Americana del Corazón (AHA), la Sociedad de Insuficiencia Cardíaca de América (HFSA) y la Sociedad de Angiografía e Intervenciones Cardiovasculares (SCAI) publican en JACC (Journal of the American College of Cardiology) un documento de consenso sobre la formación avanzada en cardiología crítica (critical care cardiology), elaborado por el comité de gestión de competencias del ACC. Vale la pena mirarlo porque define qué conocimientos y destrezas debería tener un cardiólogo que se forma en terapia intensiva cardiovascular, un área de subespecialización cada vez más demandada.",
       "destacado": false
     },
     "14801dcea69b": {
@@ -63,26 +47,50 @@
       "resumen": "KDnuggets comparte cinco scripts breves en Python, sin dependencias externas, para automatizar tareas con modelos de lenguaje grandes (LLM) corridos localmente mediante Ollama: resumir notas, generar lotes de instrucciones (prompts), validar datos extraídos, buscar en apuntes propios y probar que un modelo sigue funcionando tras un cambio. Le sirve a un médico que aprende análisis de datos porque son ejemplos simples y reproducibles para empezar a automatizar tareas con inteligencia artificial local, sin depender de servicios externos ni exponer información sensible.",
       "destacado": false
     },
-    "e7b0933be366": {
-      "resumen": "Towards Data Science detalla cómo el ajuste fino cuantizado (QLoRA, quantized low-rank adaptation), junto con técnicas de ahorro de memoria como el gradient checkpointing y el loss chunking, permitió entrenar un modelo de 27.000 millones de parámetros en una sola placa de video (GPU) de consumo, usando 2000 scripts generados por Claude Sonnet. Le sirve a un médico en ciencia de datos como ejemplo concreto de que entrenar o ajustar modelos grandes no siempre requiere infraestructura costosa.",
-      "destacado": false
-    },
-    "f15f71e32aec": {
-      "resumen": "Simon Willison muestra en un video, dentro de su serie de diciembre sobre Datasette, cómo crear tablas, insertar y actualizar datos, modificar su estructura y configurar relaciones de clave foránea y muchos a muchos en esta herramienta para explorar y publicar bases de datos. Le sirve a un médico que aprende análisis de datos porque Datasette es una forma accesible, sin necesitar programar mucho, de armar y consultar una base de datos propia, por ejemplo de pacientes o de eventos adversos.",
-      "destacado": false
-    },
-    "63a15405048f": {
-      "resumen": "Se publicó la versión 3.1a0 del complemento (plugin) datasette-graphql, que agrega una interfaz de programación (API) de tipo GraphQL a Datasette; la novedad principal es que las consultas ahora se ejecutan con los permisos del usuario autenticado, lo que permite usarlas en instancias y tablas que requieren inicio de sesión. Le sirve a un médico en ciencia de datos como ejemplo de cómo exponer de forma segura y controlada datos propios a otras aplicaciones.",
-      "destacado": false
-    },
-    "e5489e74a938": {
-      "resumen": "Los Pumas 7's ya tienen el plantel definido y los rivales confirmados para la nueva etapa del Circuito Mundial en Ciudad del Cabo."
-    },
-    "6ffe014c15ea": {
-      "resumen": "Guía con los días, horarios y la transmisión para seguir a Los Pumas 7's en la etapa de Ciudad del Cabo del Circuito Mundial."
-    },
     "9ce4ca8b8bc2": {
       "resumen": "Los Pumas 7's buscan la revancha en Ciudad del Cabo mientras GER vive un fin de semana a pleno con su tradicional torneo de rugby."
+    },
+    "81d4fd6571fb": {
+      "resumen": "TCTMD anuncia un encuentro virtual en vivo (livestream) para el 8 de diciembre sobre el manejo de la estenosis aórtica (EAo) moderada, es decir el estrechamiento de la válvula aórtica que todavía no llega al grado severo, en pacientes con características de alto riesgo. Vale la pena mirarlo porque repasa la evidencia disponible sobre cuándo conviene seguir vigilando con controles periódicos y cuándo conviene intervenir antes de tiempo en este grupo de pacientes, un dilema frecuente en la práctica diaria.",
+      "destacado": false
+    },
+    "882319a0926b": {
+      "resumen": "TCTMD difunde los resultados a un año del registro europeo TRINITY-EU sobre un sistema dedicado de reemplazo percutáneo de la válvula tricúspide (TTVR, transcatheter tricuspid valve replacement) implantado por vía transyugular, es decir a través de una vena del cuello en lugar del abordaje femoral habitual. Vale la pena mirarlo porque la insuficiencia tricuspídea severa todavía tiene pocas opciones terapéuticas mínimamente invasivas, y una vía de acceso alternativa podría ampliar quién puede recibir este tipo de dispositivos.",
+      "destacado": false,
+      "analisis": "Diseño: Registro multicéntrico europeo (TRINITY-EU) con seguimiento a 1 año; al tratarse de una nota periodística de TCTMD sin abstract disponible, no se puede precisar si hubo aleatorización (poco probable en un registro), cegamiento, ni el número exacto de centros y pacientes incluidos.\nPoblación: Pacientes con insuficiencia tricuspídea severa sintomática, tratados con un sistema dedicado de reemplazo percutáneo de la válvula tricúspide (TTVR) por vía transyugular (acceso venoso cervical en lugar del femoral habitual).\nIntervención: Implante del dispositivo transyugular de TTVR; al ser un registro, no necesariamente hay un grupo comparador con tratamiento médico o con abordaje femoral.\nResultados: El título solo indica que los resultados a 1 año \"se ven bien\" (looks good), sin cifras de mortalidad, reducción de la insuficiencia tricuspídea ni tasa de complicaciones disponibles sin el abstract.\nLimitaciones: Sin el texto completo no se puede evaluar el tamaño de la muestra, la posible selección de pacientes con anatomía favorable para el acceso yugular, ni la durabilidad del dispositivo más allá del primer año.\nMensaje: Un abordaje transyugular para el reemplazo percutáneo de la válvula tricúspide podría sumar una alternativa de acceso para pacientes en quienes la vía femoral no es viable, aunque se necesita el estudio completo y seguimiento más largo para confirmar su lugar en la práctica.\nNota: análisis sin acceso al abstract."
+    },
+    "f85323e6db35": {
+      "resumen": "En Hacker News se comenta una experiencia personal con Dot, un asistente de inteligencia artificial (IA) de OpenAI, que habría hecho un descubrimiento por sí solo sin que el usuario se lo pidiera explícitamente. Le sirve a un médico que se inicia en ciencia de datos porque ilustra el debate actual sobre agentes de IA que actúan de forma autónoma, un tema central para entender los límites y riesgos de delegarles tareas de análisis.",
+      "destacado": false
+    },
+    "94ed6855d64a": {
+      "resumen": "Simon Willison comparte un episodio del podcast Talk Python en el que se discute la salida de Python 3.15 y una paradoja habitual: recién ahí muchos equipos se animan a aprovechar funciones que ya había traído Python 3.11, por la demora típica en adoptar versiones nuevas del lenguaje. Le sirve a un médico que aprende análisis de datos para entender que no hace falta correr detrás de la última versión: lo importante es dominar bien las herramientas ya estables.",
+      "destacado": false
+    },
+    "3d3fa7c7b04e": {
+      "resumen": "Como parte de su calendario de adviento sobre Datasette, Simon Willison muestra Datasette Lite, una versión que corre enteramente en el navegador gracias a WebAssembly (código compilado para ejecutarse a velocidad casi nativa dentro del browser), sin instalar nada ni tener un servidor propio. Le sirve a un médico que aprende análisis de datos porque permite explorar y compartir bases de datos propias (por ejemplo de pacientes o de eventos adversos) con solo un enlace, sin preocuparse por infraestructura.",
+      "destacado": false
+    },
+    "7d5f5749e8da": {
+      "resumen": "Una guía técnica explica cómo identificar las claves criptográficas SSH (Secure Shell, para acceso remoto seguro) y PGP (Pretty Good Privacy, para cifrado y firma de archivos) que todavía usan algoritmos antiguos, y cómo migrarlas a curvas elípticas más modernas como P-256, Ed25519 y Curve25519. Le sirve a un médico que maneja datos sensibles de pacientes porque repasa buenas prácticas concretas para proteger el acceso a servidores y archivos donde se guarda información clínica.",
+      "destacado": false
+    },
+    "6ad38c6e98eb": {
+      "resumen": "Nvidia, el principal fabricante de placas de video (GPU) que impulsan el entrenamiento de modelos de inteligencia artificial, postergó la publicación de su informe trimestral tras detectar debilidades materiales en sus controles internos contables. Le interesa a un médico que sigue el mundo de la IA porque Nvidia es un actor clave de esa cadena de valor, y un traspié contable o regulatorio en la empresa puede repercutir en la disponibilidad y el costo del hardware necesario para correr estos modelos.",
+      "destacado": false
+    },
+    "384b94efe2a9": {
+      "resumen": "En su blog, el especialista en seguridad Bruce Schneier recoge el rumor circulante de que la curva elíptica P-256 (uno de los esquemas más usados en criptografía de curva elíptica, ECC) habría sido quebrada, en el marco de la presión de la NSA (Agencia de Seguridad Nacional de EE.UU.) para acelerar la migración hacia la criptografía poscuántica. Le sirve a un médico que trabaja con datos sensibles porque, confirmado o no el rumor, marca la tendencia hacia estándares de cifrado más robustos que tarde o temprano llegarán a los sistemas de historias clínicas y bases de datos de investigación.",
+      "destacado": false
+    },
+    "5dd93de72ef7": {
+      "resumen": "Los Pumas 7's ya están listos para debutar ante España en la nueva fecha del Circuito Mundial de rugby seven en Ciudad del Cabo."
+    },
+    "2cb4a4487e7d": {
+      "resumen": "La Academia de Alto Rendimiento de Sudamérica pone a prueba a cuerpos técnicos y planteles en una nueva etapa de preparación."
+    },
+    "a63f65e111e9": {
+      "resumen": "Una historia de resiliencia: perdió todo en una inundación y ahora sueña con reconstruir su casa y volver a empezar."
     }
   }
 }

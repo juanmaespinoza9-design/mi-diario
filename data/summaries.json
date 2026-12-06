@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:04:12Z",
+  "generated_at": "2026-12-06T04:10:00Z",
   "summaries": {
     "e775c3ce65c1": {
       "resumen": "European Heart Journal publica un editorial que repasa lecciones de la epidemiología cardiovascular en tres frentes: las diferencias según sexo, el rol de la adiposidad (acumulación de grasa corporal) y el vínculo entre infecciones y enfermedad cardiovascular. Vale la pena mirarlo porque integra tres líneas de evidencia que suelen analizarse por separado, aunque es una pieza de opinión/revisión y no presenta un estudio original con resultados propios.",
@@ -35,10 +35,6 @@
       "destacado": false,
       "analisis": "Diseño: Registro multicéntrico europeo (TRINITY-EU) con seguimiento a 1 año; al tratarse de una nota periodística de TCTMD sin abstract disponible, no se puede precisar si hubo aleatorización (poco probable en un registro), cegamiento, ni el número exacto de centros y pacientes incluidos.\nPoblación: Pacientes con insuficiencia tricuspídea severa sintomática, tratados con un sistema dedicado de reemplazo percutáneo de la válvula tricúspide (TTVR) por vía transyugular (acceso venoso cervical en lugar del femoral habitual).\nIntervención: Implante del dispositivo transyugular de TTVR; al ser un registro, no necesariamente hay un grupo comparador con tratamiento médico o con abordaje femoral.\nResultados: El título solo indica que los resultados a 1 año \"se ven bien\" (looks good), sin cifras de mortalidad, reducción de la insuficiencia tricuspídea ni tasa de complicaciones disponibles sin el abstract.\nLimitaciones: Sin el texto completo no se puede evaluar el tamaño de la muestra, la posible selección de pacientes con anatomía favorable para el acceso yugular, ni la durabilidad del dispositivo más allá del primer año.\nMensaje: Un abordaje transyugular para el reemplazo percutáneo de la válvula tricúspide podría sumar una alternativa de acceso para pacientes en quienes la vía femoral no es viable, aunque se necesita el estudio completo y seguimiento más largo para confirmar su lugar en la práctica.\nNota: análisis sin acceso al abstract."
     },
-    "94ed6855d64a": {
-      "resumen": "Simon Willison comparte un episodio del podcast Talk Python en el que se discute la salida de Python 3.15 y una paradoja habitual: recién ahí muchos equipos se animan a aprovechar funciones que ya había traído Python 3.11, por la demora típica en adoptar versiones nuevas del lenguaje. Le sirve a un médico que aprende análisis de datos para entender que no hace falta correr detrás de la última versión: lo importante es dominar bien las herramientas ya estables.",
-      "destacado": false
-    },
     "d6c8287043da": {
       "resumen": "TCTMD reporta que un sistema de derivación automática (referral) para la estenosis aórtica severa se asoció a un manejo más rápido de estos pacientes, es decir, a menor demora entre la detección del problema y el tratamiento definitivo. Vale la pena mirarlo porque los retrasos en la derivación son una de las principales causas de que pacientes con estenosis aórtica severa lleguen tarde al reemplazo valvular.",
       "destacado": false,
@@ -48,20 +44,8 @@
       "resumen": "Un posteo en LessWrong, con mucha repercusión en Hacker News, cuestiona si Anthropic (la empresa detrás de los modelos Claude) está actuando en los hechos de acuerdo con los principios de seguridad e impacto social que dice defender. Le sirve a un médico que se mete en análisis de datos e inteligencia artificial para entender que las empresas de IA también reciben críticas internas y externas sobre su propia coherencia, algo útil para no idealizar a ningún actor de la industria.",
       "destacado": false
     },
-    "063580fd709b": {
-      "resumen": "Una nota técnica repasa, a 20 años de su descubrimiento, la vulnerabilidad CVE-2008-0166 y cómo coincidió con la adopción temprana de DKIM (DomainKeys Identified Mail, el estándar que firma digitalmente los correos para probar su origen), debilitando esa protección desde el inicio. Aporta una lección de seguridad informática sobre cómo un error de implementación puede arruinar un estándar bien diseñado, algo trasladable a cualquier sistema que un médico-analista use para firmar o validar datos.",
-      "destacado": false
-    },
     "eae8be890443": {
       "resumen": "Simon Willison cita un comunicado conjunto de OpenAI y Anthropic que confirma que, probando modelos todavía no publicados, sus investigadores encontraron debilidades en parte de la criptografía que protege a Internet, algo que, según aclaran, estaba en la matemática subyacente y no es nuevo. Le sirve a un médico que aprende de datos porque muestra cómo la inteligencia artificial ya se usa para auditar la seguridad de la infraestructura digital que todos usamos a diario.",
-      "destacado": false
-    },
-    "82592450e9ba": {
-      "resumen": "Un análisis técnico sostiene que la curva elíptica P-256 (uno de los algoritmos criptográficos más usados para proteger conexiones web) está probablemente comprometida, en sintonía con el hallazgo recién anunciado por OpenAI y Anthropic. Aporta contexto técnico sobre el alcance real del problema para quien quiera entender, sin ser criptógrafo, por qué esta noticia importa más allá del titular.",
-      "destacado": false
-    },
-    "e60e38ec0b08": {
-      "resumen": "El comunicado oficial de Anthropic y OpenAI explica que, al testear modelos de inteligencia artificial todavía no lanzados, detectaron avances que exponen debilidades en algoritmos criptográficos muy usados en Internet. Le sirve a un médico que aprende análisis de datos para ver un ejemplo concreto de investigación de seguridad asistida por IA con impacto directo en la vida cotidiana.",
       "destacado": false
     },
     "1a6f1645c325": {
@@ -76,15 +60,40 @@
       "resumen": "KDnuggets repasa 12 librerías de Python surgidas o renovadas en los últimos tres meses, cubriendo análisis de datos, agentes de inteligencia artificial y herramientas para desarrolladores. Le sirve a un médico que está aprendiendo Python para su práctica en análisis de datos como una guía rápida de qué herramientas nuevas vale la pena explorar antes de que termine el año.",
       "destacado": false
     },
-    "eb725a415862": {
-      "resumen": "Simon Willison cita una reflexión de Lawrence Lessig sobre cómo la sociedad siempre aceptó que personas importantes usen a otros para escribir y preparar sus discursos, y cómo eso cambia la discusión actual sobre el uso de inteligencia artificial para escribir. Le aporta a un médico que piensa usar IA en su trabajo una perspectiva histórica para discutir, con criterio, los dilemas éticos de delegar la escritura en herramientas automáticas.",
-      "destacado": false
-    },
     "a60f9401c72f": {
       "resumen": "Los horarios confirmados de todos los partidos de Los Pumas 7's en el Seven de Ciudad del Cabo, dentro del Circuito Mundial de rugby seven 2026/27."
     },
-    "0f9b2c5156df": {
-      "resumen": "Un tackle durísimo sobre un jugador de Los Pumas 7's no impidió que el equipo argentino convirtiera el try, en una de las jugadas más comentadas del Seven de Ciudad del Cabo."
+    "25ccf90f4c6e": {
+      "resumen": "Un artículo de opinión con mucha repercusión en Hacker News aplica al diseño de la memoria de los agentes de inteligencia artificial la idea de 'la lección amarga' (bitter lesson), el principio que sostiene que los métodos que aprovechan más cómputo y más datos terminan superando a los sistemas armados a mano con reglas específicas. Le sirve a un médico que aprende análisis de datos para entender el debate de fondo sobre si conviene programar reglas fijas para que un agente de IA recuerde información, o dejar que ese comportamiento emerja del aprendizaje con más datos y cómputo.",
+      "destacado": false
+    },
+    "3472e9852ecd": {
+      "resumen": "Simon Willison presenta en video a Datasette Agent, un asistente de inteligencia artificial integrado en Datasette (una herramienta para explorar bases de datos) que ayuda a analizar datos guardados en SQLite, un motor de base de datos liviano muy usado en proyectos chicos. Le sirve a un médico que aprende análisis de datos porque muestra cómo pedirle en lenguaje natural a un asistente de IA que explore una base de datos, sin tener que escribir todas las consultas SQL a mano.",
+      "destacado": false
+    },
+    "78c9d60c21dd": {
+      "resumen": "Simon Willison anuncia la versión 0.2a0 de datasette-llm, el complemento que se instala junto con Datasette Agent y que agrega a Datasette un subcomando 'llm' con los comandos estándar de la librería LLM, una herramienta de línea de comandos para interactuar con modelos de lenguaje. Le sirve a un médico que aprende análisis de datos porque muestra cómo integrar modelos de inteligencia artificial directamente en el flujo de trabajo de exploración de datos, sin salir de la herramienta.",
+      "destacado": false
+    },
+    "fdc93f0e96f0": {
+      "resumen": "Una página con buena repercusión en Hacker News defiende que el RSS (Really Simple Syndication, el formato estándar para suscribirse a actualizaciones de sitios web) sigue funcionando y es una forma simple de seguir fuentes de información sin depender de los algoritmos de las redes sociales. Le sirve a un médico que aprende análisis de datos porque el RSS es una fuente de datos estructurados fácil de automatizar, como la que alimenta este mismo diario.",
+      "destacado": false
+    },
+    "a80877ee8529": {
+      "resumen": "OpenBridge es un estándar de diseño abierto para interfaces de usuario industriales, como paneles de control de barcos y plantas, pensado para unificar cómo se muestran alarmas, controles y datos en tiempo real. Le sirve a un médico que aprende análisis de datos como ejemplo de cómo un buen diseño de interfaz facilita la lectura rápida de información crítica, un principio también aplicable a los tableros (dashboards) clínicos.",
+      "destacado": false
+    },
+    "1ddba4e65372": {
+      "resumen": "Los Pumas 7's golearon 40 a 12 a Australia y se metieron en semifinales del Seven de Ciudad del Cabo."
+    },
+    "6f7b712373b4": {
+      "resumen": "Un tackle muy fuerte sobre un jugador de Los Pumas 7's no impidió que el equipo convirtiera el try, una de las jugadas más comentadas del Seven de Ciudad del Cabo."
+    },
+    "f5756ca0615c": {
+      "resumen": "Selección de cartas de lectores de La Nación sobre el mensaje del Papa, la relación entre justicia e ideología, y el exceso de feriados en el calendario argentino."
+    },
+    "ffe998b052a3": {
+      "resumen": "Editorial de La Nación que destaca el compromiso y el profesionalismo de policías en el cumplimiento de su deber."
     }
   }
 }

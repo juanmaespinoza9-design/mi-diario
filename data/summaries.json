@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T04:10:00Z",
+  "generated_at": "2026-12-06T22:03:22Z",
   "summaries": {
     "e775c3ce65c1": {
       "resumen": "European Heart Journal publica un editorial que repasa lecciones de la epidemiología cardiovascular en tres frentes: las diferencias según sexo, el rol de la adiposidad (acumulación de grasa corporal) y el vínculo entre infecciones y enfermedad cardiovascular. Vale la pena mirarlo porque integra tres líneas de evidencia que suelen analizarse por separado, aunque es una pieza de opinión/revisión y no presenta un estudio original con resultados propios.",
@@ -40,32 +40,9 @@
       "destacado": false,
       "analisis": "Diseño: Nota periodística de TCTMD sobre un estudio que compara un circuito de derivación automatizada (probablemente disparada por hallazgos ecocardiográficos) contra la derivación habitual para estenosis aórtica severa; sin el abstract no se puede precisar si es un estudio aleatorizado, el número de centros ni de pacientes.\nPoblación: Pacientes con diagnóstico de estenosis aórtica severa (el estrechamiento más avanzado de la válvula aórtica) identificados en estudios de imagen, candidatos a una intervención sobre la válvula.\nIntervención: Un sistema de derivación automática hacia el especialista o el equipo valvular, comparado con la vía de derivación convencional (manual, dependiente del médico tratante).\nResultados: El título indica que la derivación automatizada se asoció a un manejo \"más veloz\" de estos pacientes, pero no hay cifras de tiempos, razones de riesgo ni valores de p disponibles sin el abstract.\nLimitaciones: Sin el texto completo no se puede evaluar si el estudio fue aleatorizado o solo observacional (lo que dejaría margen a factores de confusión), el tamaño de la muestra, ni si la mejora en los tiempos se tradujo en menor mortalidad o complicaciones.\nMensaje: Automatizar la derivación cuando se detecta estenosis aórtica severa podría acortar los tiempos hasta el tratamiento, un punto crítico porque la demora empeora el pronóstico; falta el estudio completo para cuantificar el beneficio real.\nNota: análisis sin acceso al abstract."
     },
-    "e92f17161892": {
-      "resumen": "Un posteo en LessWrong, con mucha repercusión en Hacker News, cuestiona si Anthropic (la empresa detrás de los modelos Claude) está actuando en los hechos de acuerdo con los principios de seguridad e impacto social que dice defender. Le sirve a un médico que se mete en análisis de datos e inteligencia artificial para entender que las empresas de IA también reciben críticas internas y externas sobre su propia coherencia, algo útil para no idealizar a ningún actor de la industria.",
-      "destacado": false
-    },
-    "eae8be890443": {
-      "resumen": "Simon Willison cita un comunicado conjunto de OpenAI y Anthropic que confirma que, probando modelos todavía no publicados, sus investigadores encontraron debilidades en parte de la criptografía que protege a Internet, algo que, según aclaran, estaba en la matemática subyacente y no es nuevo. Le sirve a un médico que aprende de datos porque muestra cómo la inteligencia artificial ya se usa para auditar la seguridad de la infraestructura digital que todos usamos a diario.",
-      "destacado": false
-    },
     "1a6f1645c325": {
       "resumen": "Towards Data Science muestra, con un experimento de ablación sobre 7.537 casos, que un clasificador softmax (la función que convierte las salidas de un modelo en probabilidades) con un simple umbral de corte acierta solo el 61% de las veces cuando debería responder 'ninguna de las anteriores', mientras que entrenar al modelo explícitamente con casos sin respuesta correcta sube el acierto a casi el 69%. Le sirve mucho a un médico que aprende análisis de datos porque es un problema clínico típico: un modelo de clasificación necesita aprender a decir 'no sé' en vez de forzar una categoría.",
       "destacado": true
-    },
-    "cb91bc5006b8": {
-      "resumen": "A partir de un paper de 2026 en arXiv sobre PCA (análisis de componentes principales, una técnica para resumir muchas variables en pocas dimensiones) con distancia infinity-Wasserstein, este artículo de Towards Data Science muestra con dos tandas de datos de sensores que lo que decide el peor ajuste no es solo la varianza sino la distancia media absoluta entre puntos. Le sirve a un médico-analista porque advierte que confiar solo en la matriz de covarianza puede dar una línea de tendencia engañosa cuando hay datos atípicos.",
-      "destacado": false
-    },
-    "8bd676383c8d": {
-      "resumen": "KDnuggets repasa 12 librerías de Python surgidas o renovadas en los últimos tres meses, cubriendo análisis de datos, agentes de inteligencia artificial y herramientas para desarrolladores. Le sirve a un médico que está aprendiendo Python para su práctica en análisis de datos como una guía rápida de qué herramientas nuevas vale la pena explorar antes de que termine el año.",
-      "destacado": false
-    },
-    "a60f9401c72f": {
-      "resumen": "Los horarios confirmados de todos los partidos de Los Pumas 7's en el Seven de Ciudad del Cabo, dentro del Circuito Mundial de rugby seven 2026/27."
-    },
-    "25ccf90f4c6e": {
-      "resumen": "Un artículo de opinión con mucha repercusión en Hacker News aplica al diseño de la memoria de los agentes de inteligencia artificial la idea de 'la lección amarga' (bitter lesson), el principio que sostiene que los métodos que aprovechan más cómputo y más datos terminan superando a los sistemas armados a mano con reglas específicas. Le sirve a un médico que aprende análisis de datos para entender el debate de fondo sobre si conviene programar reglas fijas para que un agente de IA recuerde información, o dejar que ese comportamiento emerja del aprendizaje con más datos y cómputo.",
-      "destacado": false
     },
     "3472e9852ecd": {
       "resumen": "Simon Willison presenta en video a Datasette Agent, un asistente de inteligencia artificial integrado en Datasette (una herramienta para explorar bases de datos) que ayuda a analizar datos guardados en SQLite, un motor de base de datos liviano muy usado en proyectos chicos. Le sirve a un médico que aprende análisis de datos porque muestra cómo pedirle en lenguaje natural a un asistente de IA que explore una base de datos, sin tener que escribir todas las consultas SQL a mano.",
@@ -75,25 +52,42 @@
       "resumen": "Simon Willison anuncia la versión 0.2a0 de datasette-llm, el complemento que se instala junto con Datasette Agent y que agrega a Datasette un subcomando 'llm' con los comandos estándar de la librería LLM, una herramienta de línea de comandos para interactuar con modelos de lenguaje. Le sirve a un médico que aprende análisis de datos porque muestra cómo integrar modelos de inteligencia artificial directamente en el flujo de trabajo de exploración de datos, sin salir de la herramienta.",
       "destacado": false
     },
-    "fdc93f0e96f0": {
-      "resumen": "Una página con buena repercusión en Hacker News defiende que el RSS (Really Simple Syndication, el formato estándar para suscribirse a actualizaciones de sitios web) sigue funcionando y es una forma simple de seguir fuentes de información sin depender de los algoritmos de las redes sociales. Le sirve a un médico que aprende análisis de datos porque el RSS es una fuente de datos estructurados fácil de automatizar, como la que alimenta este mismo diario.",
+    "e9a5d0e989d3": {
+      "resumen": "Simon Willison presenta Datasette Apps, aplicaciones hechas con HTML y JavaScript que corren adentro de Datasette (una herramienta de código abierto para explorar bases de datos) dentro de un entorno aislado (sandbox) con acceso controlado a los datos. Le sirve a un médico que aprende análisis de datos porque muestra cómo armar visualizaciones o mini-herramientas a medida sobre una base propia sin montar un backend completo.",
       "destacado": false
     },
-    "a80877ee8529": {
-      "resumen": "OpenBridge es un estándar de diseño abierto para interfaces de usuario industriales, como paneles de control de barcos y plantas, pensado para unificar cómo se muestran alarmas, controles y datos en tiempo real. Le sirve a un médico que aprende análisis de datos como ejemplo de cómo un buen diseño de interfaz facilita la lectura rápida de información crítica, un principio también aplicable a los tableros (dashboards) clínicos.",
+    "9365393c5cb8": {
+      "resumen": "Hacker News destaca una nota de The New Republic sobre Howard Lutnick, secretario de Comercio de Estados Unidos, acusado de haber interferido tanto en las investigaciones sobre Nvidia (el fabricante líder de chips para inteligencia artificial) que sus propios asesores terminaron llevando el caso al FBI. Le sirve a quien sigue la industria de la IA para entender las presiones políticas que rodean a los fabricantes de los chips que sostienen el entrenamiento de los modelos.",
       "destacado": false
     },
-    "1ddba4e65372": {
-      "resumen": "Los Pumas 7's golearon 40 a 12 a Australia y se metieron en semifinales del Seven de Ciudad del Cabo."
+    "0d84139e1919": {
+      "resumen": "Un sitio interactivo con repercusión en Hacker News explica qué tan rápido se podría romper una curva elíptica, es decir, resolver el problema del logaritmo discreto en curvas elípticas (ECDLP, elliptic curve discrete logarithm problem), la base matemática de buena parte de la criptografía actual. Le sirve a un médico que aprende análisis de datos para entender, de forma visual, por qué estos algoritmos siguen siendo seguros frente a las computadoras actuales.",
+      "destacado": false
     },
-    "6f7b712373b4": {
-      "resumen": "Un tackle muy fuerte sobre un jugador de Los Pumas 7's no impidió que el equipo convirtiera el try, una de las jugadas más comentadas del Seven de Ciudad del Cabo."
+    "ed059d0987ae": {
+      "resumen": "The Register cuenta que Project Gutenberg, la biblioteca digital de libros de dominio público, tuvo que salir de línea después de que un vándalo modificara páginas del sitio para convertirlas en una granja de enlaces (link farm) con fines de posicionamiento web fraudulento. Le sirve a quien trabaja con datos abiertos como recordatorio de que incluso los repositorios más confiables necesitan controles de seguridad activos para no ser manipulados.",
+      "destacado": false
     },
-    "f5756ca0615c": {
-      "resumen": "Selección de cartas de lectores de La Nación sobre el mensaje del Papa, la relación entre justicia e ideología, y el exceso de feriados en el calendario argentino."
+    "6fab362a94cc": {
+      "resumen": "Un blog con repercusión en Hacker News relata cómo el autor descifró el criptograma exhibido en la vidriera de un estudio jurídico de Zúrich, un acertijo de cifrado que llevaba tiempo sin resolverse públicamente. Le sirve a un médico que aprende análisis de datos como ejemplo entretenido de razonamiento lógico y de técnicas de criptoanálisis aplicadas paso a paso.",
+      "destacado": false
     },
-    "ffe998b052a3": {
-      "resumen": "Editorial de La Nación que destaca el compromiso y el profesionalismo de policías en el cumplimiento de su deber."
+    "3db01973841f": {
+      "resumen": "Towards Data Science muestra cómo compartir las mismas placas gráficas (GPU) entre una tarea de inferencia (hacer predicciones con un modelo ya entrenado) y otra de entrenamiento, usando NVIDIA MPS (Multi-Process Service), una tecnología que reparte memoria y prioridades entre procesos. En la prueba, correr el modelo Qwen3.8-27B junto a un entrenamiento de ViT (Vision Transformer, una red neuronal para imágenes) en cuatro GPU L40S generó 1,8 veces más demora en el primer token de respuesta y un 12,9% menos de rendimiento de entrenamiento. Le sirve a un médico que aprende análisis de datos para entender el costo real de compartir recursos de cómputo limitados entre distintas cargas de inteligencia artificial.",
+      "destacado": false
+    },
+    "e14705c2b8e7": {
+      "resumen": "Towards Data Science repasa seis patrones de arquitectura de inteligencia artificial para equipos de plataforma que ya superaron la etapa de prueba de concepto, incluyendo LiteLLM para manejar fallas entre proveedores de modelos, catálogos de herramientas bajo el protocolo MCP (Model Context Protocol) y reglas de control de acceso escritas en OPA Rego (Open Policy Agent), un lenguaje para políticas de autorización. Le sirve a un médico que aprende análisis de datos porque ordena, con ejemplos concretos, cómo volver más portables y auditables los sistemas de agentes de inteligencia artificial en producción.",
+      "destacado": false
+    },
+    "6a4a1c668169": {
+      "resumen": "Los Pumas 7's se quedaron con el título en la etapa de Ciudad del Cabo del Circuito Mundial de rugby seven, tras vencer a Sudáfrica en la final."
+    },
+    "a33c8e81d8b6": {
+      "resumen": "El seleccionado argentino de rugby seven goleó a Sudáfrica en la final y se quedó con la medalla de oro en Ciudad del Cabo."
+    },
+    "bf91a258b7ae": {
+      "resumen": "Los Pumas 7's vencieron a Sudáfrica en la final de Ciudad del Cabo y, con ese triunfo, pasaron a liderar el Circuito Mundial de rugby seven."
     }
   }
 }

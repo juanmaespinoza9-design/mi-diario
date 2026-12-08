@@ -1,12 +1,8 @@
 {
-  "generated_at": "2026-12-08T10:04:26Z",
+  "generated_at": "2026-12-08T22:04:51Z",
   "summaries": {
     "e775c3ce65c1": {
       "resumen": "European Heart Journal publica un editorial que repasa lecciones de la epidemiología cardiovascular en tres frentes: las diferencias según sexo, el rol de la adiposidad (acumulación de grasa corporal) y el vínculo entre infecciones y enfermedad cardiovascular. Vale la pena mirarlo porque integra tres líneas de evidencia que suelen analizarse por separado, aunque es una pieza de opinión/revisión y no presenta un estudio original con resultados propios.",
-      "destacado": false
-    },
-    "3718bb35f3c8": {
-      "resumen": "Repaso mensual de TCTMD con lo más relevante en cardiología de noviembre de 2026: una selección curada de las noticias, estudios y debates que marcaron la agenda del mes. Útil para no perderse nada importante sin tener que rastrear artículo por artículo.",
       "destacado": false
     },
     "a083c658cf32": {
@@ -44,14 +40,6 @@
       "resumen": "Towards Data Science compara tres gestores de paquetes de Python (pip, Poetry y uv) en tiempos reales de instalación, y uv resulta el más rápido en instalaciones con caché, con 6,89 segundos. Le sirve a un médico que aprende análisis de datos porque elegir bien la herramienta para instalar librerías ahorra tiempo en cualquier proyecto de ciencia de datos.",
       "destacado": false
     },
-    "d99213efcc9d": {
-      "resumen": "Towards Data Science explica cómo dotar a los agentes de inteligencia artificial que programan (coding agents) de una memoria en forma de grafo (graph memory), usando como ejemplo un plugin para Claude Code. Le sirve a un médico que aprende análisis de datos porque ilustra, con una herramienta que probablemente ya usa, cómo un asistente de IA puede recordar contexto entre sesiones de trabajo.",
-      "destacado": true
-    },
-    "b8f4e731b21d": {
-      "resumen": "El CEO de Allstate, la aseguradora estadounidense, reconoció que una caída masiva de sus sistemas tecnológicos fue intencional y necesaria, sin dar más precisiones sobre el motivo. Le sirve a un médico que aprende análisis de datos como ejemplo de que hasta las grandes empresas de tecnología a veces frenan sus propios sistemas a propósito, algo para tener en cuenta al pensar en la disponibilidad de los sistemas de datos propios.",
-      "destacado": false
-    },
     "a941d232ddf2": {
       "resumen": "Simon Willison presenta una actualización de LLM, su herramienta de línea de comandos para modelos de lenguaje grande (LLM, large language model), que ahora suma razonamiento explícito, compatibilidad con los endpoints de OpenAI y conexión con Datasette, su herramienta para explorar bases de datos. Le sirve a un médico que aprende análisis de datos porque muestra cómo usar modelos de IA desde la terminal para consultar y analizar datos propios sin depender de una interfaz web.",
       "destacado": false
@@ -60,34 +48,62 @@
       "resumen": "Simon Willison construyó, con ayuda de Claude Opus 5.5, una aplicación web para probar Transcribe 2, el nuevo modelo de reconocimiento de voz de código abierto de Cohere, que transcribe audio en tiempo real. Le sirve a un médico que aprende análisis de datos porque la transcripción automática puede ahorrar tiempo al pasar a texto historias clínicas dictadas o entrevistas de investigación.",
       "destacado": false
     },
-    "70c7d90a09f1": {
-      "resumen": "Se descubrió una falla de 21 años en el núcleo (kernel) de Linux que permite esquivar el firewall mediante paquetes IPv6 (el protocolo de direccionamiento de internet) armados a medida. Le sirve a un médico que aprende análisis de datos como recordatorio de que los servidores donde guarda o procesa información clínica necesitan actualizaciones de seguridad constantes, aunque el sistema lleve años funcionando sin problemas.",
+    "b64ac73845de": {
+      "resumen": "TCTMD difunde un metaanálisis sobre la reparación percutánea borde a borde transcatéter (T-TEER, transcatheter edge-to-edge repair) de la válvula mitral o tricúspide, que según el título se asocia a menos hospitalizaciones por insuficiencia cardíaca. Vale la pena mirarlo porque la T-TEER es una técnica cada vez más usada en la regurgitación valvular de pacientes de alto riesgo quirúrgico, y las reinternaciones por insuficiencia cardíaca son un desenlace clínicamente muy relevante.",
+      "destacado": false,
+      "analisis": "Diseño: Metaanálisis; el título no especifica si combina solo ensayos aleatorizados o también registros, y sin el abstract no se puede precisar el número de estudios ni de pacientes incluidos.\nPoblación: Pacientes con regurgitación valvular (mitral y/o tricúspide) tratados con reparación percutánea borde a borde transcatéter (T-TEER).\nIntervención: T-TEER frente a tratamiento médico u otra estrategia de comparación; el comparador exacto no puede precisarse sin el abstract.\nResultados: El título indica menos hospitalizaciones por insuficiencia cardíaca con T-TEER, pero no hay cifras de riesgo relativo, intervalos de confianza ni valor de p disponibles sin el abstract.\nLimitaciones: Un metaanálisis depende de la calidad y heterogeneidad de los estudios incluidos y puede estar sujeto a sesgo de publicación; sin el texto completo no se puede evaluar si mezcla estudios observacionales con ensayos aleatorizados.\nMensaje: Si se confirma, respalda el uso de T-TEER para reducir reinternaciones en pacientes seleccionados con regurgitación valvular significativa, aunque hace falta revisar el estudio completo para conocer la magnitud real del beneficio.\nNota: análisis sin acceso al abstract."
+    },
+    "ec23ee68ab62": {
+      "resumen": "El blog Cardiology Trials resume y discute el estudio BAFTA (Birmingham Atrial Fibrillation Treatment of the Aged Study), un ensayo clásico que comparó warfarina (anticoagulante oral) contra aspirina para prevenir el accidente cerebrovascular en pacientes añosos con fibrilación auricular. Vale la pena mirarlo porque sigue siendo una referencia clave para decidir la anticoagulación en pacientes mayores con fibrilación auricular, una población muy frecuente en la práctica diaria.",
+      "destacado": false,
+      "analisis": "Diseño: Ensayo clínico aleatorizado; el título no permite precisar cegamiento, número de centros ni tamaño de la muestra, y sin el abstract no se puede confirmar esos detalles.\nPoblación: Pacientes añosos ('aged') con fibrilación auricular, el grupo etario en el que suele ser más difícil equilibrar el beneficio antitrombótico con el riesgo de sangrado.\nIntervención: Warfarina (anticoagulante oral) frente a aspirina (antiagregante plaquetario) para prevenir el accidente cerebrovascular.\nResultados: El título no menciona resultados cuantitativos; sin el abstract no se puede dar la diferencia de eventos, intervalos de confianza ni valor de p.\nLimitaciones: Sin el texto completo no se puede evaluar la tasa de eventos hemorrágicos, el seguimiento perdido ni si los desenlaces se evaluaron de forma ciega.\nMensaje: Es uno de los trabajos que sustentan preferir la anticoagulación oral sobre la aspirina en fibrilación auricular, incluso en pacientes mayores, aunque conviene revisar el estudio completo para los detalles de seguridad.\nNota: análisis sin acceso al abstract."
+    },
+    "aad2bc560d91": {
+      "resumen": "El blog Cardiology Trials repasa en detalle el ensayo BAFTA (Birmingham Atrial Fibrillation Treatment of the Aged Study), que comparó warfarina (anticoagulante oral) contra aspirina para la prevención del accidente cerebrovascular en una población comunitaria de pacientes añosos con fibrilación auricular. Vale la pena mirarlo porque es uno de los estudios que consolidó la preferencia por la anticoagulación oral sobre la antiagregación en fibrilación auricular, incluso en adultos mayores.",
+      "destacado": false,
+      "analisis": "Diseño: Ensayo clínico aleatorizado para comparar warfarina contra aspirina; el título y el copete no detallan cegamiento, número de centros ni tamaño de muestra, y sin el abstract no se puede precisar con exactitud.\nPoblación: Pacientes de una población comunitaria ('community population'), de edad avanzada, con fibrilación auricular, candidatos a tratamiento antitrombótico.\nIntervención: Warfarina (anticoagulante oral, antagonista de la vitamina K) frente a aspirina (antiagregante plaquetario) para prevención del accidente cerebrovascular.\nResultados: El título y el copete no aportan cifras; sin el abstract no se puede dar la reducción de riesgo, los intervalos de confianza ni el valor de p.\nLimitaciones: Sin el texto completo no se puede evaluar el diseño exacto (aleatorización, cegamiento), el tamaño de la muestra ni la tasa de complicaciones hemorrágicas.\nMensaje: Refuerza que, en fibrilación auricular, la anticoagulación oral es preferible a la aspirina para prevenir el accidente cerebrovascular incluso en pacientes añosos de la comunidad, un mensaje vigente en las guías actuales.\nNota: análisis sin acceso al abstract."
+    },
+    "3522db5ee5b9": {
+      "resumen": "El blog Cardiology Trials repasa el ensayo ACTIVE W, que comparó la combinación de clopidogrel (antiagregante plaquetario) más aspirina contra la anticoagulación oral en pacientes con fibrilación auricular. Vale la pena mirarlo porque ayudó a definir que, en fibrilación auricular, la doble antiagregación no sustituye a la anticoagulación oral para prevenir eventos tromboembólicos.",
+      "destacado": false,
+      "analisis": "Diseño: Ensayo clínico aleatorizado; el título y el copete no detallan cegamiento, número de centros ni de pacientes, y sin el abstract no se puede precisar el diseño exacto.\nPoblación: Pacientes con fibrilación auricular y al menos un factor de riesgo para accidente cerebrovascular, candidatos a tratamiento antitrombótico.\nIntervención: Clopidogrel más aspirina (doble antiagregación plaquetaria) frente a anticoagulación oral (antagonista de la vitamina K).\nResultados: No hay cifras en el título ni en el copete; sin el abstract no se puede reportar la diferencia de eventos, los intervalos de confianza ni el valor de p.\nLimitaciones: Sin el texto completo no se puede evaluar la tasa de sangrado en cada rama, el seguimiento perdido ni el detalle del análisis estadístico.\nMensaje: Respalda no reemplazar la anticoagulación oral por la doble antiagregación plaquetaria para la prevención de eventos tromboembólicos en fibrilación auricular, un principio que en gran medida se mantiene vigente en la práctica actual.\nNota: análisis sin acceso al abstract."
+    },
+    "148b03902e4a": {
+      "resumen": "Un artículo de Inkl, difundido en Hacker News, señala que 19 senadores estadounidenses que participaron en una audiencia sobre las políticas de exportación de chips de Nvidia a China recibieron en conjunto 1,2 millones de dólares en donaciones vinculadas a Anthropic, una empresa de inteligencia artificial. Le sirve a un médico que aprende análisis de datos para tener presente que detrás de las decisiones regulatorias sobre inteligencia artificial también hay intereses económicos cruzados, algo a considerar al evaluar la neutralidad de cualquier política o estudio relacionado con estas tecnologías.",
       "destacado": false
     },
-    "80c9984d9231": {
-      "resumen": "Se reportó una vulnerabilidad que permite a usuarios sin privilegios de administrador apropiarse de puertos TCP (los canales de comunicación de red) en los núcleos de Linux desde la versión 4.11. Le sirve a un médico que aprende análisis de datos para entender que, incluso en un servidor compartido, un usuario común podría interferir con servicios de red mal configurados, algo a tener en cuenta si administra su propio entorno de análisis.",
+    "e57e32f7c1be": {
+      "resumen": "Google presenta Nano Banana 3, la nueva versión de su modelo de generación y edición de imágenes dentro de la familia de modelos Gemini. Le sirve a un médico que aprende análisis de datos porque este tipo de modelos multimodales de inteligencia artificial puede ayudar a crear o editar figuras, esquemas y material visual para presentaciones o publicaciones científicas de forma rápida.",
       "destacado": false
     },
-    "a309e17eedca": {
-      "resumen": "Cohere lanzó Transcribe 2, una familia de modelos de reconocimiento de voz de pesos abiertos (open-weight), con una versión completa y otra liviana ('nano'), bajo licencia Apache 2.0. Le sirve a un médico que aprende análisis de datos porque son modelos que se pueden instalar y correr localmente para transcribir audio sin depender de un servicio externo pago.",
+    "c35d5278e12b": {
+      "resumen": "Un artículo de opinión difundido en Hacker News advierte que la Unión Europea estaría impulsando por una vía indirecta el proyecto conocido como 'Chat Control', que habilitaría el escaneo masivo de mensajes privados para detectar contenido ilegal. Le sirve a un médico que aprende análisis de datos como ejemplo de la tensión entre la privacidad de los datos personales y las políticas de vigilancia digital, un debate relevante también para el manejo de datos clínicos sensibles.",
       "destacado": false
     },
-    "24b67f0386b3": {
-      "resumen": "KDnuggets muestra cómo extraer imágenes, PDF (formato de documento portátil) y videos de una página web con apenas dos líneas de código en Python, usando el extractor con inteligencia artificial de Olostep y esquemas personalizados en lugar de selectores de HTML o Beautiful Soup. Le sirve a un médico que aprende análisis de datos porque simplifica mucho la tarea de juntar material multimedia o documentos para un proyecto de investigación.",
+    "18938245c047": {
+      "resumen": "La Document Foundation informó un récord de descargas y donaciones para LibreOffice, la suite ofimática de código abierto. Le sirve a un médico que aprende análisis de datos como recordatorio de que existen alternativas gratuitas y de código abierto a los programas de oficina pagos, útiles para el trabajo diario con documentos y planillas de datos.",
       "destacado": false
     },
-    "49fa2ada5a6f": {
-      "resumen": "KDnuggets explica cómo Apache Iceberg (un formato de tablas para grandes volúmenes de datos) permite agregar, borrar, renombrar y ampliar columnas en Apache Spark y en BigQuery de Google Cloud sin romper los procesos (pipelines) que ya están funcionando, y cómo armar una compuerta que aplique solo los cambios seguros. Le sirve a un médico que aprende análisis de datos porque los conjuntos de datos clínicos cambian con el tiempo, y entender cómo manejar esos cambios sin perder información es clave para mantener una base de datos confiable.",
+    "2a180d9a18c9": {
+      "resumen": "Towards Data Science explica el aprendizaje federado (federated learning) aplicado a la inteligencia artificial generativa: una técnica que permite entrenar o ajustar modelos usando adaptadores LoRA (low-rank adaptation), agregación segura y privacidad diferencial, de modo que los datos sensibles de hospitales o bancos nunca salgan de sus propios servidores. Le sirve a un médico que aprende análisis de datos porque es exactamente el tipo de tecnología que permitiría entrenar modelos de inteligencia artificial con datos clínicos reales sin comprometer la privacidad de los pacientes.",
+      "destacado": true
+    },
+    "2b44d404f55c": {
+      "resumen": "Towards Data Science muestra cómo construir, con regresión logística ordinal, un modelo de calificación de riesgo crediticio de 7 grados para grandes empresas que rara vez incumplen sus pagos, con código en Python y R para validación cruzada temporal y otras técnicas estadísticas. Le sirve a un médico que aprende análisis de datos porque la regresión logística ordinal también se usa para clasificar desenlaces clínicos ordenados por gravedad (por ejemplo, estadios de una enfermedad), y el ejemplo funciona como guía práctica aplicable a ese tipo de problemas.",
       "destacado": false
     },
-    "de978c9a3b3a": {
-      "resumen": "Falleció Ricardo \"Gato\" Handley, uno de los históricos jugadores de Los Pumas que integraron la gira de 1965."
+    "370e6ca039d1": {
+      "resumen": "Simon Willison anuncia la versión 0.3a0 de datasette-llm, un complemento que permite elegir qué modelo de inteligencia artificial usar para cada tarea dentro de Datasette, su herramienta para explorar bases de datos, y restringir qué modelos están permitidos o bloqueados. Le sirve a un médico que aprende análisis de datos porque muestra cómo administrar de forma ordenada el uso de distintos modelos de IA dentro de un mismo proyecto de análisis de datos.",
+      "destacado": false
     },
-    "746d53d14c58": {
-      "resumen": "Murió Ricardo \"Gato\" Handley, que formó parte de la histórica gira de Los Pumas por Sudáfrica en 1965."
+    "a902ebbac47b": {
+      "resumen": "La Gaceta destaca que un jugador de Los Pumas fue elegido entre los mejores hookers (talonadores) del mundo en su posición."
     },
-    "c352dbe8d31d": {
-      "resumen": "Falleció el exrugbyista Ricardo \"Gato\" Handley, figura clave del plantel de Los Pumas en 1965."
+    "de5d8757a606": {
+      "resumen": "Desde Europa elogiaron a un jugador de Los Pumas y lo consideraron el mejor octavo (posición de tercera línea) del mundo en su puesto."
+    },
+    "78677ff62a90": {
+      "resumen": "El rugby inglés apuesta por dos jugadores de Los Pumas y confirmó la renovación de sus contratos en clubes de Inglaterra."
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T22:04:32Z",
+  "generated_at": "2026-12-08T10:04:26Z",
   "summaries": {
     "e775c3ce65c1": {
       "resumen": "European Heart Journal publica un editorial que repasa lecciones de la epidemiología cardiovascular en tres frentes: las diferencias según sexo, el rol de la adiposidad (acumulación de grasa corporal) y el vínculo entre infecciones y enfermedad cardiovascular. Vale la pena mirarlo porque integra tres líneas de evidencia que suelen analizarse por separado, aunque es una pieza de opinión/revisión y no presenta un estudio original con resultados propios.",
@@ -17,34 +17,8 @@
       "resumen": "Krumholz HM y colegas publican en JACC (Journal of the American College of Cardiology) una guía sobre cómo redactar mejor la sección de Métodos en los trabajos científicos de cardiología. Vale la pena mirarlo porque una sección de Métodos clara y completa es la base para poder juzgar la validez de cualquier estudio que uno lea.",
       "destacado": false
     },
-    "04efa0876114": {
-      "resumen": "TCTMD repasa la evidencia del registro ORFAN sobre el índice de atenuación de la grasa perivascular (FAI score, fat attenuation index), un parámetro derivado de la angiotomografía coronaria que mide la inflamación de la grasa que rodea a las arterias coronarias. El FAI score gana terreno como predictor de riesgo cardiovascular que aportaría información adicional a la que ya brinda el puntaje de calcio coronario. Vale la pena mirarlo porque podría mejorar la estratificación de riesgo en pacientes con calcio coronario bajo o intermedio.",
-      "destacado": true,
-      "analisis": "Diseño: Nota periodística de TCTMD sobre datos del registro ORFAN, de tipo observacional y probablemente multicéntrico; sin el abstract no se puede precisar el número exacto de centros ni de pacientes incluidos.\nPoblación: Pacientes sometidos a angiotomografía coronaria en quienes se midió el índice de atenuación de la grasa perivascular (FAI score) junto con el puntaje de calcio coronario.\nIntervención: No hay una intervención terapéutica; se compara el valor predictivo del FAI score frente al puntaje de calcio coronario (o sumado a él) para predecir eventos cardiovasculares.\nResultados: El título indica que el FAI score \"gana terreno\" como predictor de riesgo más allá del calcio coronario, pero no hay cifras de razones de riesgo, áreas bajo la curva ni valores de p disponibles sin el abstract.\nLimitaciones: Sin el texto completo no se puede evaluar el tamaño de la muestra del registro ORFAN, el tiempo de seguimiento, ni si el beneficio predictivo se mantiene en distintos subgrupos de riesgo.\nMensaje: De confirmarse, la medición de la inflamación perivascular por tomografía podría sumarse al calcio coronario para refinar la estratificación de riesgo cardiovascular, aunque se necesita el estudio completo para cuantificar el beneficio incremental.\nNota: análisis sin acceso al abstract."
-    },
     "4f6996c4b6c0": {
       "resumen": "El Colegio Americano de Cardiología (ACC), la Asociación Americana del Corazón (AHA), la Sociedad de Insuficiencia Cardíaca de América (HFSA) y la Sociedad de Angiografía e Intervenciones Cardiovasculares (SCAI) publican en JACC (Journal of the American College of Cardiology) un documento de consenso sobre la formación avanzada en cardiología crítica (critical care cardiology), elaborado por el comité de gestión de competencias del ACC. Vale la pena mirarlo porque define qué conocimientos y destrezas debería tener un cardiólogo que se forma en terapia intensiva cardiovascular, un área de subespecialización cada vez más demandada.",
-      "destacado": false
-    },
-    "81d4fd6571fb": {
-      "resumen": "TCTMD anuncia un encuentro virtual en vivo (livestream) para el 8 de diciembre sobre el manejo de la estenosis aórtica (EAo) moderada, es decir el estrechamiento de la válvula aórtica que todavía no llega al grado severo, en pacientes con características de alto riesgo. Vale la pena mirarlo porque repasa la evidencia disponible sobre cuándo conviene seguir vigilando con controles periódicos y cuándo conviene intervenir antes de tiempo en este grupo de pacientes, un dilema frecuente en la práctica diaria.",
-      "destacado": false
-    },
-    "882319a0926b": {
-      "resumen": "TCTMD difunde los resultados a un año del registro europeo TRINITY-EU sobre un sistema dedicado de reemplazo percutáneo de la válvula tricúspide (TTVR, transcatheter tricuspid valve replacement) implantado por vía transyugular, es decir a través de una vena del cuello en lugar del abordaje femoral habitual. Vale la pena mirarlo porque la insuficiencia tricuspídea severa todavía tiene pocas opciones terapéuticas mínimamente invasivas, y una vía de acceso alternativa podría ampliar quién puede recibir este tipo de dispositivos.",
-      "destacado": false,
-      "analisis": "Diseño: Registro multicéntrico europeo (TRINITY-EU) con seguimiento a 1 año; al tratarse de una nota periodística de TCTMD sin abstract disponible, no se puede precisar si hubo aleatorización (poco probable en un registro), cegamiento, ni el número exacto de centros y pacientes incluidos.\nPoblación: Pacientes con insuficiencia tricuspídea severa sintomática, tratados con un sistema dedicado de reemplazo percutáneo de la válvula tricúspide (TTVR) por vía transyugular (acceso venoso cervical en lugar del femoral habitual).\nIntervención: Implante del dispositivo transyugular de TTVR; al ser un registro, no necesariamente hay un grupo comparador con tratamiento médico o con abordaje femoral.\nResultados: El título solo indica que los resultados a 1 año \"se ven bien\" (looks good), sin cifras de mortalidad, reducción de la insuficiencia tricuspídea ni tasa de complicaciones disponibles sin el abstract.\nLimitaciones: Sin el texto completo no se puede evaluar el tamaño de la muestra, la posible selección de pacientes con anatomía favorable para el acceso yugular, ni la durabilidad del dispositivo más allá del primer año.\nMensaje: Un abordaje transyugular para el reemplazo percutáneo de la válvula tricúspide podría sumar una alternativa de acceso para pacientes en quienes la vía femoral no es viable, aunque se necesita el estudio completo y seguimiento más largo para confirmar su lugar en la práctica.\nNota: análisis sin acceso al abstract."
-    },
-    "3472e9852ecd": {
-      "resumen": "Simon Willison presenta en video a Datasette Agent, un asistente de inteligencia artificial integrado en Datasette (una herramienta para explorar bases de datos) que ayuda a analizar datos guardados en SQLite, un motor de base de datos liviano muy usado en proyectos chicos. Le sirve a un médico que aprende análisis de datos porque muestra cómo pedirle en lenguaje natural a un asistente de IA que explore una base de datos, sin tener que escribir todas las consultas SQL a mano.",
-      "destacado": false
-    },
-    "e9a5d0e989d3": {
-      "resumen": "Simon Willison presenta Datasette Apps, aplicaciones hechas con HTML y JavaScript que corren adentro de Datasette (una herramienta de código abierto para explorar bases de datos) dentro de un entorno aislado (sandbox) con acceso controlado a los datos. Le sirve a un médico que aprende análisis de datos porque muestra cómo armar visualizaciones o mini-herramientas a medida sobre una base propia sin montar un backend completo.",
-      "destacado": false
-    },
-    "3db01973841f": {
-      "resumen": "Towards Data Science muestra cómo compartir las mismas placas gráficas (GPU) entre una tarea de inferencia (hacer predicciones con un modelo ya entrenado) y otra de entrenamiento, usando NVIDIA MPS (Multi-Process Service), una tecnología que reparte memoria y prioridades entre procesos. En la prueba, correr el modelo Qwen3.8-27B junto a un entrenamiento de ViT (Vision Transformer, una red neuronal para imágenes) en cuatro GPU L40S generó 1,8 veces más demora en el primer token de respuesta y un 12,9% menos de rendimiento de entrenamiento. Le sirve a un médico que aprende análisis de datos para entender el costo real de compartir recursos de cómputo limitados entre distintas cargas de inteligencia artificial.",
       "destacado": false
     },
     "ba9c2f35034b": {
@@ -52,42 +26,68 @@
       "destacado": false,
       "analisis": "Diseño: Estudio de cohorte observacional con datos del seguimiento longitudinal de CARDIA (Coronary Artery Risk Development in Young Adults); sin el abstract no se puede precisar el número de centros ni de participantes analizados en este corte.\nPoblación: Adultos jóvenes incluidos originalmente en la cohorte CARDIA, con medición de glucemia en etapas tempranas y evaluación cognitiva posterior en la mediana edad.\nIntervención: No hay intervención terapéutica; se analiza la asociación observacional entre el nivel de glucemia en la juventud y el desempeño cognitivo años después.\nResultados: El título indica que una glucemia más elevada en la juventud se asocia a peor cognición en la mediana edad, pero no hay cifras de magnitud del efecto, intervalos de confianza ni valor de p disponibles sin el abstract.\nLimitaciones: Al ser un estudio observacional de cohorte no puede establecer causalidad y queda expuesto a factores de confusión (nivel socioeconómico, hábitos, comorbilidades); sin el texto completo no se puede evaluar el ajuste estadístico.\nMensaje: Refuerza la idea de que el control metabólico temprano podría tener impacto en la salud cognitiva a largo plazo, aunque se necesita el estudio completo para cuantificar el riesgo y descartar confusores.\nNota: análisis sin acceso al abstract."
     },
-    "b8cf42f2cd08": {
-      "resumen": "Materia-UI es una librería de componentes de interfaz (UI) de código abierto inspirada en la estética del videojuego Final Fantasy VII. Es un tema periférico para un médico que aprende análisis de datos, pero puede servir como caja de herramientas visual si en algún momento necesita armar un tablero o aplicación web prolija para mostrar resultados.",
+    "cb38b633464c": {
+      "resumen": "TCTMD despide a Alain Carpentier, el cirujano cardíaco francés que revolucionó la cirugía de la válvula mitral, fallecido a los 93 años. Vale la pena leerlo porque desarrolló técnicas de reparación valvular y bioprótesis que todavía se usan en el día a día del quirófano de cardiología.",
       "destacado": false
     },
-    "f7958679a1ae": {
-      "resumen": "Hilo de discusión en Hacker News sobre la filtración de datos que afectó a 274 millones de cuentas de DoorDash, la aplicación estadounidense de delivery. Le sirve a un médico que aprende análisis de datos como recordatorio de la importancia de proteger las bases de datos grandes, un riesgo que también aplica a la información clínica.",
-      "destacado": false
+    "b4cd986fe49f": {
+      "resumen": "TCTMD repasa los resultados a 3 y 5 años del estudio COMPARE-TAVI 1, que compara dos prótesis percutáneas para el reemplazo de la válvula aórtica (TAVI, transcatheter aortic valve implantation): Myval y Sapien. El título adelanta que no hubo sorpresas grandes entre ambos dispositivos a mediano plazo, un dato relevante para elegir qué válvula implantar.",
+      "destacado": true,
+      "analisis": "Diseño: Estudio comparativo (COMPARE-TAVI 1) entre dos prótesis transcatéter para reemplazo valvular aórtico (TAVI), con seguimiento reportado a 3 y 5 años; sin el abstract no se puede precisar si fue aleatorizado, el cegamiento ni el número de centros y pacientes.\nPoblación: Pacientes con estenosis aórtica severa sometidos a TAVI, candidatos a recibir indistintamente la prótesis Myval o la Sapien.\nIntervención: Implante percutáneo de la válvula Myval comparado contra la válvula Sapien (ambas bioprótesis transcatéter de uso habitual en TAVI).\nResultados: El título indica que no hubo \"grandes sorpresas\" entre ambos dispositivos a 3 y 5 años, lo que sugiere resultados comparables, pero no hay cifras de mortalidad, reintervención ni gradientes valvulares disponibles sin el abstract.\nLimitaciones: Sin el texto completo no se puede evaluar la tasa de seguimiento perdido a 5 años, el poder estadístico del estudio para detectar diferencias, ni posibles diferencias en subgrupos anatómicos.\nMensaje: Refuerza la noción de que ambas prótesis serían clínicamente equivalentes a mediano-largo plazo, lo que respalda elegir el dispositivo según disponibilidad y experiencia del operador antes que por diferencias de resultado.\nNota: análisis sin acceso al abstract."
+    },
+    "f282fd8d086e": {
+      "resumen": "TCTMD difunde datos a 5 años del estudio VIVA, que compara el reemplazo valvular aórtico percutáneo (TAVI) con la cirugía convencional (SAVR, surgical aortic valve replacement) en pacientes con anillo aórtico pequeño, un subgrupo técnicamente más desafiante. Vale la pena mirarlo porque este subgrupo suele tener más riesgo de desajuste prótesis-paciente, y los resultados a mediano plazo ayudan a decidir la estrategia de tratamiento.",
+      "destacado": false,
+      "analisis": "Diseño: Estudio comparativo (VIVA) entre TAVI y cirugía de reemplazo valvular aórtico (SAVR) con seguimiento a 5 años; sin el abstract no se puede precisar si hubo aleatorización, cegamiento, ni el número de centros y pacientes incluidos.\nPoblación: Pacientes con estenosis aórtica severa y anillo aórtico pequeño, un subgrupo anatómico asociado a mayor riesgo de desajuste prótesis-paciente.\nIntervención: Reemplazo valvular aórtico percutáneo (TAVI) comparado contra reemplazo valvular aórtico quirúrgico (SAVR) convencional.\nResultados: El título indica resultados \"similares\" a 5 años entre ambas estrategias, pero no hay cifras de mortalidad, reintervención ni gradientes valvulares disponibles sin el abstract.\nLimitaciones: Sin el texto completo no se puede evaluar el tamaño de la muestra, la tasa de seguimiento perdido a 5 años, ni si el anillo pequeño se definió de forma uniforme entre pacientes.\nMensaje: Sugiere que, incluso en el anillo aórtico pequeño, el TAVI sería una alternativa razonable a la cirugía a mediano plazo, lo que amplía las opciones de tratamiento mínimamente invasivo en este subgrupo.\nNota: análisis sin acceso al abstract."
     },
     "bfdb98390642": {
       "resumen": "Towards Data Science compara tres gestores de paquetes de Python (pip, Poetry y uv) en tiempos reales de instalación, y uv resulta el más rápido en instalaciones con caché, con 6,89 segundos. Le sirve a un médico que aprende análisis de datos porque elegir bien la herramienta para instalar librerías ahorra tiempo en cualquier proyecto de ciencia de datos.",
-      "destacado": false
-    },
-    "95496d182cfd": {
-      "resumen": "Hacker News destaca una noticia de negocios: Tesla y SpaceX, las empresas de Elon Musk, dieron por terminadas las conversaciones para una posible fusión entre ambas compañías. Es un tema periférico para la ciencia de datos, pero circula en esa comunidad por el peso tecnológico de ambas empresas.",
       "destacado": false
     },
     "d99213efcc9d": {
       "resumen": "Towards Data Science explica cómo dotar a los agentes de inteligencia artificial que programan (coding agents) de una memoria en forma de grafo (graph memory), usando como ejemplo un plugin para Claude Code. Le sirve a un médico que aprende análisis de datos porque ilustra, con una herramienta que probablemente ya usa, cómo un asistente de IA puede recordar contexto entre sesiones de trabajo.",
       "destacado": true
     },
-    "97e21cfd9562": {
-      "resumen": "Se difundió un exploit de ejecución remota de código (RCE, remote code execution) en TeamViewer, el programa de acceso remoto a computadoras. Para un médico que aprende análisis de datos es un recordatorio de mantener actualizado el software que usa para trabajar remotamente con sus bases de datos o servidores.",
+    "b8f4e731b21d": {
+      "resumen": "El CEO de Allstate, la aseguradora estadounidense, reconoció que una caída masiva de sus sistemas tecnológicos fue intencional y necesaria, sin dar más precisiones sobre el motivo. Le sirve a un médico que aprende análisis de datos como ejemplo de que hasta las grandes empresas de tecnología a veces frenan sus propios sistemas a propósito, algo para tener en cuenta al pensar en la disponibilidad de los sistemas de datos propios.",
       "destacado": false
     },
-    "21811669dfc5": {
-      "resumen": "Simon Willison repasa errores frecuentes ('code smells') en el diseño de interfaces para aplicaciones que usan modelos de lenguaje grande (LLM, large language model) y cómo evitarlos. Le sirve a un médico que aprende análisis de datos porque, si construye alguna herramienta propia con inteligencia artificial, ayuda a anticipar fallas comunes de usabilidad.",
+    "a941d232ddf2": {
+      "resumen": "Simon Willison presenta una actualización de LLM, su herramienta de línea de comandos para modelos de lenguaje grande (LLM, large language model), que ahora suma razonamiento explícito, compatibilidad con los endpoints de OpenAI y conexión con Datasette, su herramienta para explorar bases de datos. Le sirve a un médico que aprende análisis de datos porque muestra cómo usar modelos de IA desde la terminal para consultar y analizar datos propios sin depender de una interfaz web.",
       "destacado": false
     },
-    "5f9f943566ea": {
-      "resumen": "Falleció Ricardo “Gato” Handley, uno de los históricos jugadores de Los Pumas, el seleccionado argentino de rugby."
+    "a465ea7fa9e6": {
+      "resumen": "Simon Willison construyó, con ayuda de Claude Opus 5.5, una aplicación web para probar Transcribe 2, el nuevo modelo de reconocimiento de voz de código abierto de Cohere, que transcribe audio en tiempo real. Le sirve a un médico que aprende análisis de datos porque la transcripción automática puede ahorrar tiempo al pasar a texto historias clínicas dictadas o entrevistas de investigación.",
+      "destacado": false
     },
-    "94645c41930f": {
-      "resumen": "Murió Ricardo “Gato” Handley, integrante del plantel de Los Pumas que hizo historia en 1965."
+    "70c7d90a09f1": {
+      "resumen": "Se descubrió una falla de 21 años en el núcleo (kernel) de Linux que permite esquivar el firewall mediante paquetes IPv6 (el protocolo de direccionamiento de internet) armados a medida. Le sirve a un médico que aprende análisis de datos como recordatorio de que los servidores donde guarda o procesa información clínica necesitan actualizaciones de seguridad constantes, aunque el sistema lleve años funcionando sin problemas.",
+      "destacado": false
     },
-    "e75203d3365f": {
-      "resumen": "Falleció Ricardo “Gato” Handley, uno de los referentes históricos de Los Pumas."
+    "80c9984d9231": {
+      "resumen": "Se reportó una vulnerabilidad que permite a usuarios sin privilegios de administrador apropiarse de puertos TCP (los canales de comunicación de red) en los núcleos de Linux desde la versión 4.11. Le sirve a un médico que aprende análisis de datos para entender que, incluso en un servidor compartido, un usuario común podría interferir con servicios de red mal configurados, algo a tener en cuenta si administra su propio entorno de análisis.",
+      "destacado": false
+    },
+    "a309e17eedca": {
+      "resumen": "Cohere lanzó Transcribe 2, una familia de modelos de reconocimiento de voz de pesos abiertos (open-weight), con una versión completa y otra liviana ('nano'), bajo licencia Apache 2.0. Le sirve a un médico que aprende análisis de datos porque son modelos que se pueden instalar y correr localmente para transcribir audio sin depender de un servicio externo pago.",
+      "destacado": false
+    },
+    "24b67f0386b3": {
+      "resumen": "KDnuggets muestra cómo extraer imágenes, PDF (formato de documento portátil) y videos de una página web con apenas dos líneas de código en Python, usando el extractor con inteligencia artificial de Olostep y esquemas personalizados en lugar de selectores de HTML o Beautiful Soup. Le sirve a un médico que aprende análisis de datos porque simplifica mucho la tarea de juntar material multimedia o documentos para un proyecto de investigación.",
+      "destacado": false
+    },
+    "49fa2ada5a6f": {
+      "resumen": "KDnuggets explica cómo Apache Iceberg (un formato de tablas para grandes volúmenes de datos) permite agregar, borrar, renombrar y ampliar columnas en Apache Spark y en BigQuery de Google Cloud sin romper los procesos (pipelines) que ya están funcionando, y cómo armar una compuerta que aplique solo los cambios seguros. Le sirve a un médico que aprende análisis de datos porque los conjuntos de datos clínicos cambian con el tiempo, y entender cómo manejar esos cambios sin perder información es clave para mantener una base de datos confiable.",
+      "destacado": false
+    },
+    "de978c9a3b3a": {
+      "resumen": "Falleció Ricardo \"Gato\" Handley, uno de los históricos jugadores de Los Pumas que integraron la gira de 1965."
+    },
+    "746d53d14c58": {
+      "resumen": "Murió Ricardo \"Gato\" Handley, que formó parte de la histórica gira de Los Pumas por Sudáfrica en 1965."
+    },
+    "c352dbe8d31d": {
+      "resumen": "Falleció el exrugbyista Ricardo \"Gato\" Handley, figura clave del plantel de Los Pumas en 1965."
     }
   }
 }

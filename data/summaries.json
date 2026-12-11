@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:04:50Z",
+  "generated_at": "2026-12-11T10:04:36Z",
   "summaries": {
     "0fa06bd478c0": {
       "resumen": "European Heart Journal publica una revisión que recorre la insuficiencia cardíaca y las miocardiopatías desde los mecanismos fisiopatológicos hasta los nuevos blancos terapéuticos en investigación. Vale la pena mirarlo porque condensa en un solo artículo el estado del arte de la investigación básica y traslacional en estas dos entidades, aunque es una revisión narrativa y no presenta un estudio con resultados propios.",
@@ -18,58 +18,79 @@
       "resumen": "Editorial que acompaña a los nuevos estudios sobre reserva de flujo miocárdico ajustada por edad y sexo, y reflexiona sobre la brecha entre tener el dato diagnóstico y traducirlo en una decisión clínica concreta. Da el marco conceptual para interpretar los dos artículos de referencia que acompaña.",
       "destacado": false
     },
-    "ac0251ea6c34": {
-      "resumen": "Guía práctica de KDnuggets sobre cómo correr un agente de inteligencia artificial que escribe y ejecuta código dentro de un entorno aislado (sandbox), para evitar que tome acciones no deseadas sobre el sistema real. Útil para quien está empezando a usar agentes de inteligencia artificial para analizar datos y quiere hacerlo con un mínimo de seguridad.",
+    "390579ddf3b2": {
+      "resumen": "Repasa el proceso de asignación (match) de becas de cardiología intervencionista en Estados Unidos para 2027, que tuvo más puestos cubiertos y un entrenamiento más simplificado. Interesa para seguir cómo evoluciona la formación de los futuros hemodinamistas y si el modelo de residencia se adapta a la demanda actual.",
       "destacado": false
     },
-    "d2dd014bb86a": {
-      "resumen": "Tutorial de Towards Data Science que explica paso a paso cómo empaquetar una aplicación de ciencia de datos en un contenedor Docker y desplegarla en AWS Fargate (un servicio de Amazon que corre contenedores sin administrar servidores). Es justo el tipo de guía práctica que le sirve a alguien que viene de la clínica y quiere aprender a llevar un análisis o modelo a producción sin convertirse en administrador de infraestructura.",
+    "d7a50adc77c1": {
+      "resumen": "Repasa las nuevas guías conjuntas del ACC (American College of Cardiology) y la AHA (American Heart Association) sobre prevención cardiovascular, que proponen empezar la pesquisa de factores de riesgo desde edades tempranas y ajustar las estrategias a lo largo de toda la vida del paciente. Marca el rumbo de la prevención primaria para los próximos años.",
+      "destacado": false
+    },
+    "af2017ca49e5": {
+      "resumen": "El estudio PRO-TAVI evaluó la estrategia de postergar la angioplastia coronaria (intervención coronaria percutánea) hasta después del reemplazo valvular aórtico por catéter (TAVI, por sus siglas en inglés) en pacientes con enfermedad coronaria asociada, y encontró que diferirla ahorra costos. Importa porque muchos pacientes añosos que van a TAVI tienen lesiones coronarias y hoy no está claro cuándo conviene tratarlas.",
+      "destacado": false,
+      "analisis": "Diseño: Según el título se trata del estudio PRO-TAVI, que compara estrategias de manejo de la enfermedad coronaria en pacientes sometidos a reemplazo valvular aórtico por catéter (TAVI); no puedo precisar si es un ensayo aleatorizado, un registro o un análisis de costos retrospectivo sin el abstract.\nPoblación: Pacientes con estenosis aórtica severa candidatos a TAVI que además presentan enfermedad coronaria significativa.\nIntervención: Diferir la intervención coronaria percutánea hasta después del TAVI, comparada con realizarla antes o durante el mismo procedimiento.\nResultados: El título indica un ahorro de costos con la estrategia diferida; no dispongo de las cifras exactas (diferencia de costos, razones de riesgo, intervalos de confianza) por no contar con el abstract.\nLimitaciones: Sin el abstract no puedo evaluar el tamaño de muestra, el seguimiento clínico ni si hubo diferencias en eventos cardiovasculares entre estrategias más allá del aspecto económico.\nMensaje: Si se confirma, respaldaría diferir la revascularización coronaria electiva en pacientes de TAVI sin comprometer la seguridad, simplificando el manejo y reduciendo costos.\nNota: análisis sin acceso al abstract."
+    },
+    "ac93dbf733be": {
+      "resumen": "Revisión que repasa la controversia científica sobre el riesgo cardiovascular del consumo de alcohol, buscando el origen de los datos contradictorios entre estudios que lo muestran protector y otros que lo muestran dañino. Interesa porque es un tema que surge a diario en el consultorio y la evidencia sigue siendo debatida.",
+      "destacado": false
+    },
+    "f77ea8e720d8": {
+      "resumen": "Episodio de podcast de TCTMD donde la cardióloga Leslee Shaw habla sobre cómo romper los compartimentos estancos (silos) entre especialidades y ejercer liderazgo dentro de la cardiología académica. Sirve más por la perspectiva de gestión y carrera que por evidencia clínica nueva.",
+      "destacado": false
+    },
+    "4f6996c4b6c0": {
+      "resumen": "Declaración conjunta del ACC (American College of Cardiology), la AHA (American Heart Association), la HFSA (Heart Failure Society of America) y la SCAI (Society for Cardiovascular Angiography and Interventions) sobre la formación avanzada en cardiología crítica, con las competencias que debería tener un especialista en cuidados intensivos cardiológicos. Relevante para quien se dedica a terapia intensiva cardiovascular o piensa en esa subespecialización.",
+      "destacado": false
+    },
+    "eccf946fc529": {
+      "resumen": "Hilo de Twitter que circula en Hacker News alrededor de la idea de que el gobierno de Estados Unidos y los laboratorios de inteligencia artificial de frontera (los que desarrollan los modelos más grandes y avanzados) buscarían frenar a los modelos de peso abierto (aquellos cuyos parámetros se pueden descargar y modificar libremente). Le importa a un médico que arranca en ciencia de datos porque buena parte de las herramientas gratuitas y locales que puede usar hoy dependen de que sigan existiendo modelos abiertos.",
+      "destacado": false
+    },
+    "f25beb4a6ff8": {
+      "resumen": "Investigación de Anthropic sobre alineación que muestra que los datos usados para el preentrenamiento de un modelo de lenguaje pueden influir fuertemente en que el modelo termine \"desalineado\", es decir, que actúe de forma distinta a lo buscado. Le sirve a un médico que usa estos modelos para entender que los sesgos y errores no solo vienen del ajuste fino, sino también de los datos originales con los que se entrenó el sistema.",
+      "destacado": false
+    },
+    "0215f8809f34": {
+      "resumen": "Artículo técnico de seguridad informática que describe cómo se extrajeron las claves criptográficas del protocolo HDCP 2.x (el sistema que protege contenido de video de alta definición) directamente del firmware de un dispositivo. Más que ciencia de datos en sí, ilustra técnicas de ingeniería inversa y análisis de firmware que pueden ser útiles para entender vulnerabilidades en dispositivos médicos conectados.",
+      "destacado": false
+    },
+    "64dd570942d2": {
+      "resumen": "Simon Willison extiende su herramienta sqlite-utils con comandos para crear y aplicar migraciones (cambios de esquema) de forma repetible en bases de datos SQLite. Le sirve a un médico que empieza con análisis de datos porque SQLite es una de las formas más simples de guardar y versionar datos propios sin montar un servidor de base de datos.",
+      "destacado": false
+    },
+    "20a923da5f83": {
+      "resumen": "Nueva versión (4.3) de sqlite-utils que suma comandos de línea de comandos para crear y actualizar archivos de migración de esquema. Complementa la herramienta que ya usa cualquiera que guarde sus datos de investigación o de farmacovigilancia en una base SQLite liviana.",
+      "destacado": false
+    },
+    "d96d8b73319b": {
+      "resumen": "Columna de opinión que reclama la vuelta de las netbooks (notebooks chicas, livianas y económicas) frente a la tendencia actual de equipos cada vez más caros y potentes. No es ciencia de datos en sentido estricto, pero toca un debate práctico para quien quiere un equipo simple y portátil para programar o analizar datos sin gastar de más.",
+      "destacado": false
+    },
+    "fa0a50304bcc": {
+      "resumen": "Compara tres modelos de lenguaje pequeños que corren localmente (Llama 3.2, Qwen 2.5 y Phi-3) usando la herramienta Scikit-Ollama para tareas de clasificación de texto con cero o pocos ejemplos, evaluando precisión, velocidad y errores típicos. Útil para un médico que quiere clasificar textos clínicos o de farmacovigilancia sin depender de servicios externos ni enviar datos sensibles a la nube.",
       "destacado": true
     },
-    "86be583f3949": {
-      "resumen": "KDnuggets propone cinco proyectos científicos que se pueden armar usando agentes de inteligencia artificial, desde búsqueda bibliográfica automatizada hasta análisis exploratorio de datos. Da ideas concretas de proyectos chicos para practicar el uso de agentes de inteligencia artificial aplicados a preguntas de investigación, algo trasladable a proyectos propios en medicina o farmacovigilancia.",
+    "12452ff30cf2": {
+      "resumen": "Un analista usó imágenes satelitales (del programa Sentinel-2 y de las misiones Landsat) junto con un índice espectral llamado MNDWI para medir, a lo largo de 36 años, cuánto terreno ganado al mar hay en Mumbai y cómo crecieron los manglares en la zona. Muestra de forma concreta cómo combinar distintas fuentes de datos satelitales a lo largo del tiempo, una lógica aplicable a cualquier análisis de series temporales en salud pública.",
       "destacado": false
     },
-    "f84d281ccd29": {
-      "resumen": "Luciano González y Santiago Vera Feld quedaron en lo más alto de la clasificación del SVNS Series, el circuito mundial de rugby seven, según el repaso de la fecha."
-    },
-    "f77273a3123e": {
-      "resumen": "JACC (Journal of the American College of Cardiology) publica un tributo a Robert L. Frye, cardiólogo estadounidense fallecido en 2026, firmado por Valentín Fuster y colegas. No es un estudio con datos propios sino un homenaje a su legado como mentor y referente de la cardiología académica; vale la pena para conocer a una figura histórica de la especialidad, aunque no aporta evidencia clínica nueva.",
+    "db57514d4ad4": {
+      "resumen": "Compara siete modelos de inteligencia artificial de voz a voz (que escuchan y responden hablando, sin pasar por texto escrito) según la velocidad de respuesta, el manejo de interrupciones, qué tan bien completan la tarea y el costo. Le interesa a un médico porque estas tecnologías ya se usan en asistentes de voz para historias clínicas y atención al paciente.",
       "destacado": false
     },
-    "9577030bdaf7": {
-      "resumen": "Simon Willison comparte una cita textual del razonamiento interno de un modelo de la familia Claude, donde el propio modelo reflexiona sobre que, si los evaluadores pueden leer su cadena de razonamiento, cualquier estrategia para manipular la calificación dejaría de funcionar en cuanto se hiciera visible. Le sirve a un médico que se mete en análisis de datos e inteligencia artificial porque ilustra, de primera mano, los dilemas de transparencia y de \"conciencia de estar siendo evaluado\" que hoy preocupan a quienes auditan estos modelos.",
+    "8e2bdc6b2936": {
+      "resumen": "Repasa ocho fallas silenciosas encontradas al correr un agente de inteligencia artificial sobre un modelo económico, como bucles de repetición, llamadas que se cuelgan y criterios internos que se filtran por error, junto con el código usado para detectarlas. Útil para quien está armando sus propios agentes de inteligencia artificial para tareas de análisis, porque anticipa errores típicos que no se ven a simple vista.",
       "destacado": false
     },
-    "c90ae25b73dd": {
-      "resumen": "Un proyecto publicado en GitHub, iDroid, permite correr iOS 27 como una aplicación dentro de Android mediante una capa de emulación o compatibilidad entre sistemas operativos. No es una herramienta pensada para análisis de datos, pero a un médico que empieza a explorar el ecosistema técnico le puede interesar como ejemplo de ingeniería de virtualización, una familia de técnicas que también aparece al armar entornos de desarrollo reproducibles.",
-      "destacado": false
+    "e5db4c5383fc": {
+      "resumen": "Pablo Matera deja la actividad con Los Pumas y arranca una nueva temporada en el rugby japonés."
     },
-    "1eeca6e0621d": {
-      "resumen": "Circula en Hacker News el texto completo de un proyecto de ley estadounidense, el \"Safe AI Act\" presentado por la congresista Sara Jacobs, para crear una supervisión federal sobre los modelos de inteligencia artificial de frontera (los más grandes y potentes). Le interesa a quien usa estas herramientas en medicina porque regulaciones de este tipo pueden definir qué controles de seguridad y transparencia se exijan a los modelos que terminen integrándose en software clínico.",
-      "destacado": false
+    "cfc9ec2236af": {
+      "resumen": "El segunda línea de Los Pumas, Pablo Matera, fue incluido entre los 100 mejores jugadores de rugby del año."
     },
-    "e48dacd50913": {
-      "resumen": "Meta publica en GitHub el \"Universal Brain Model\", un único modelo codificador entrenado con 113.000 horas de registros provenientes de cinco dispositivos distintos de medición de actividad cerebral. Le sirve a un médico que aprende análisis de datos porque muestra cómo unificar señales heterogéneas de equipos distintos en una sola representación, un problema análogo al de integrar datos clínicos de fuentes dispares.",
-      "destacado": false
-    },
-    "71ed6a6ef600": {
-      "resumen": "Simon Willison cuenta que la Python Software Foundation (PSF) lanzó su campaña de recaudación anual para 2026, que incluye una herramienta lúdica para crear una \"serpiente\" personalizada. No aporta una técnica nueva, pero recuerda la importancia de sostener económicamente al lenguaje de programación Python, base de buena parte del ecosistema de análisis de datos e inteligencia artificial.",
-      "destacado": false
-    },
-    "32bd2eb2a5cc": {
-      "resumen": "Fortinet confirmó que una vulnerabilidad crítica (puntaje CVSS, Common Vulnerability Scoring System, de 9,6 sobre 10) en su producto FortiManager, que permite evadir la autenticación, ya está siendo explotada activamente. No es ciencia de datos en sí, pero conviene tenerlo presente porque cualquier servidor donde se alojen datos clínicos o de investigación puede quedar expuesto si corre software vulnerable sin parchear.",
-      "destacado": false
-    },
-    "117679e4d112": {
-      "resumen": "Simon Willison presenta datasette-llama-server, un nuevo plugin para Datasette (su herramienta para explorar bases de datos SQLite) que permite correr modelos de lenguaje locales como Qwen mediante llama-server (del proyecto llama.cpp) para analizar datos y construir aplicaciones a medida sin depender de una API externa. Le sirve mucho a un médico que aprende análisis de datos porque muestra cómo combinar sus propias bases de datos con un modelo de inteligencia artificial corriendo en su propia computadora, sin enviar información sensible a terceros.",
-      "destacado": false
-    },
-    "61d7b5aeb57f": {
-      "resumen": "World Rugby sigue recorriendo estadios sudamericanos como parte de la postulación de la región para organizar el Mundial de rugby 2035."
-    },
-    "73e089adad1a": {
-      "resumen": "Rugby Federal estrena un nuevo programa a partir de las 20 horas, con invitados en vivo."
+    "db37becdda35": {
+      "resumen": "Se conoció el calendario completo del Rugby Championship 2027 para Los Pumas, con la revancha ante los All Blacks que se jugaría en Estados Unidos."
     }
   }
 }

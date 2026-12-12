@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-11T10:04:36Z",
+  "generated_at": "2026-12-12T10:04:56Z",
   "summaries": {
-    "0fa06bd478c0": {
-      "resumen": "European Heart Journal publica una revisión que recorre la insuficiencia cardíaca y las miocardiopatías desde los mecanismos fisiopatológicos hasta los nuevos blancos terapéuticos en investigación. Vale la pena mirarlo porque condensa en un solo artículo el estado del arte de la investigación básica y traslacional en estas dos entidades, aunque es una revisión narrativa y no presenta un estudio con resultados propios.",
-      "destacado": false
-    },
-    "8d2bc194b202": {
-      "resumen": "Editorial que comenta los nuevos valores de referencia de reserva de flujo miocárdico ajustados por edad y sexo, publicados en un estudio compañero, y discute cómo deberían actualizarse los umbrales usados para definir isquemia significativa en los estudios de perfusión cardíaca. Importa porque esos puntos de corte se usan a diario para decidir revascularización.",
-      "destacado": false
-    },
-    "45b7477a8019": {
-      "resumen": "Estudio que establece valores de referencia de la reserva de flujo miocárdico (el cociente entre el flujo coronario máximo tras vasodilatación y el flujo en reposo, medido por tomografía por emisión de positrones o PET) ajustados por edad y sexo en una población de referencia. Importa porque los puntos de corte actuales no siempre consideran esas diferencias, lo que puede llevar a sobre o subdiagnosticar isquemia microvascular según el paciente.",
+    "f54295250122": {
+      "resumen": "TRIPLACE es un análisis que compara tres estrategias ante la insuficiencia tricuspídea significativa: el reemplazo valvular tricuspídeo transcatéter (TTVR, por sus siglas en inglés), la reparación borde a borde tricuspídea transcatéter (T-TEER) y el tratamiento médico solo, buscando ayudar a decidir qué paciente se beneficia de cada opción y en qué momento. Importa porque la insuficiencia tricuspídea tiene cada vez más dispositivos disponibles y todavía no hay un algoritmo claro de selección.",
       "destacado": true,
-      "analisis": "Diseño: Estudio de cohorte que analiza una población de referencia para derivar valores normales de reserva de flujo miocárdico (RFM) medida por PET, estratificados por edad y sexo; no es un ensayo aleatorizado.\nPoblación: Según el título, individuos de distinta edad y sexo utilizados como población de referencia; no queda claro si son sujetos sanos o de bajo riesgo cardiovascular.\nIntervención: No aplica tratamiento; se trata de la medición y comparación de la RFM entre subgrupos de edad y sexo.\nResultados: No cuento con el abstract original para citar los valores numéricos de referencia ni los intervalos de confianza.\nLimitaciones: Sin el abstract no puedo evaluar el tamaño muestral, la representatividad de la población de referencia ni si hubo validación externa.\nMensaje: Si se confirman diferencias relevantes por edad y sexo, esto podría justificar ajustar los umbrales diagnósticos de isquemia microvascular en lugar de usar un valor de corte único para todos los pacientes.\nNota: análisis sin acceso al abstract."
-    },
-    "0410fccea012": {
-      "resumen": "Editorial que acompaña a los nuevos estudios sobre reserva de flujo miocárdico ajustada por edad y sexo, y reflexiona sobre la brecha entre tener el dato diagnóstico y traducirlo en una decisión clínica concreta. Da el marco conceptual para interpretar los dos artículos de referencia que acompaña.",
-      "destacado": false
+      "analisis": "Diseño: Según el título, TRIPLACE parece ser un registro o análisis comparativo (no queda claro si es un ensayo aleatorizado) que agrupa datos de pacientes tratados con reemplazo valvular tricuspídeo transcatéter, reparación borde a borde transcatéter o tratamiento médico exclusivo.\nPoblación: Pacientes con insuficiencia tricuspídea significativa evaluados para terapia transcatéter; el título no detalla criterios de inclusión o exclusión.\nIntervención: Comparación entre TTVR, T-TEER y tratamiento médico solo, sin precisar si hubo asignación aleatoria entre los tres brazos.\nResultados: No cuento con cifras (razones de riesgo, intervalos de confianza) porque no pude acceder al abstract.\nLimitaciones: Sin el abstract no puedo evaluar el tamaño de muestra, el tiempo de seguimiento ni si el diseño permite comparaciones causales válidas entre los tres grupos.\nMensaje: Si los datos de TRIPLACE ayudan a perfilar qué pacientes se benefician de cada estrategia, podría mejorar la selección de terapia frente a la insuficiencia tricuspídea en la práctica diaria.\nNota: análisis sin acceso al abstract."
     },
     "390579ddf3b2": {
       "resumen": "Repasa el proceso de asignación (match) de becas de cardiología intervencionista en Estados Unidos para 2027, que tuvo más puestos cubiertos y un entrenamiento más simplificado. Interesa para seguir cómo evoluciona la formación de los futuros hemodinamistas y si el modelo de residencia se adapta a la demanda actual.",
@@ -31,66 +19,75 @@
       "destacado": false,
       "analisis": "Diseño: Según el título se trata del estudio PRO-TAVI, que compara estrategias de manejo de la enfermedad coronaria en pacientes sometidos a reemplazo valvular aórtico por catéter (TAVI); no puedo precisar si es un ensayo aleatorizado, un registro o un análisis de costos retrospectivo sin el abstract.\nPoblación: Pacientes con estenosis aórtica severa candidatos a TAVI que además presentan enfermedad coronaria significativa.\nIntervención: Diferir la intervención coronaria percutánea hasta después del TAVI, comparada con realizarla antes o durante el mismo procedimiento.\nResultados: El título indica un ahorro de costos con la estrategia diferida; no dispongo de las cifras exactas (diferencia de costos, razones de riesgo, intervalos de confianza) por no contar con el abstract.\nLimitaciones: Sin el abstract no puedo evaluar el tamaño de muestra, el seguimiento clínico ni si hubo diferencias en eventos cardiovasculares entre estrategias más allá del aspecto económico.\nMensaje: Si se confirma, respaldaría diferir la revascularización coronaria electiva en pacientes de TAVI sin comprometer la seguridad, simplificando el manejo y reduciendo costos.\nNota: análisis sin acceso al abstract."
     },
+    "5ccad87022e4": {
+      "resumen": "Artículo de opinión de Harlan Krumholz y colegas en JACC (Journal of the American College of Cardiology) que reflexiona sobre cómo conversar sobre prevención cardiovascular con un paciente de 30 años, cuando el riesgo a corto plazo es bajo pero las decisiones de estilo de vida pesan a largo plazo. Sirve para pensar la comunicación de riesgo con pacientes jóvenes, un desafío habitual en el consultorio.",
+      "destacado": false
+    },
+    "d3102002214e": {
+      "resumen": "Allen NB y colegas analizan en JACC a qué pacientes no logran captar bien las ecuaciones de riesgo cardiovascular tradicionales y proponen un enfoque de evaluación de riesgo integrado para manejar esa incertidumbre. Interesa porque las calculadoras de riesgo que se usan a diario (como PREVENT) tienen puntos ciegos conocidos en ciertas poblaciones.",
+      "destacado": false
+    },
     "ac93dbf733be": {
       "resumen": "Revisión que repasa la controversia científica sobre el riesgo cardiovascular del consumo de alcohol, buscando el origen de los datos contradictorios entre estudios que lo muestran protector y otros que lo muestran dañino. Interesa porque es un tema que surge a diario en el consultorio y la evidencia sigue siendo debatida.",
       "destacado": false
     },
-    "f77ea8e720d8": {
-      "resumen": "Episodio de podcast de TCTMD donde la cardióloga Leslee Shaw habla sobre cómo romper los compartimentos estancos (silos) entre especialidades y ejercer liderazgo dentro de la cardiología académica. Sirve más por la perspectiva de gestión y carrera que por evidencia clínica nueva.",
+    "0fa06bd478c0": {
+      "resumen": "European Heart Journal publica una revisión que recorre la insuficiencia cardíaca y las miocardiopatías desde los mecanismos fisiopatológicos hasta los nuevos blancos terapéuticos en investigación. Vale la pena mirarlo porque condensa en un solo artículo el estado del arte de la investigación básica y traslacional en estas dos entidades, aunque es una revisión narrativa y no presenta un estudio con resultados propios.",
       "destacado": false
     },
-    "4f6996c4b6c0": {
-      "resumen": "Declaración conjunta del ACC (American College of Cardiology), la AHA (American Heart Association), la HFSA (Heart Failure Society of America) y la SCAI (Society for Cardiovascular Angiography and Interventions) sobre la formación avanzada en cardiología crítica, con las competencias que debería tener un especialista en cuidados intensivos cardiológicos. Relevante para quien se dedica a terapia intensiva cardiovascular o piensa en esa subespecialización.",
+    "d0c88e90dd38": {
+      "resumen": "Brewer LC y colegas discuten en JACC si la ecuación de riesgo PREVENT (Predicting Risk of cardiovascular disease EVENTs) de la American Heart Association funciona igual de bien en poblaciones diversas y distintos contextos sociales. Importa porque PREVENT ya se está incorporando a la práctica y conviene conocer sus límites de validez externa.",
       "destacado": false
     },
-    "eccf946fc529": {
-      "resumen": "Hilo de Twitter que circula en Hacker News alrededor de la idea de que el gobierno de Estados Unidos y los laboratorios de inteligencia artificial de frontera (los que desarrollan los modelos más grandes y avanzados) buscarían frenar a los modelos de peso abierto (aquellos cuyos parámetros se pueden descargar y modificar libremente). Le importa a un médico que arranca en ciencia de datos porque buena parte de las herramientas gratuitas y locales que puede usar hoy dependen de que sigan existiendo modelos abiertos.",
+    "da4847d847ea": {
+      "resumen": "Le VT y colegas plantean en JACC que la prevención primaria cardiovascular actual —con pesquisa de múltiples factores de riesgo, uso de calculadoras y discusión de terapias— ya no entra en la consulta tradicional de 15 minutos, y ponen en discusión cómo rediseñar la atención para sostener una prevención de calidad.",
       "destacado": false
     },
-    "f25beb4a6ff8": {
-      "resumen": "Investigación de Anthropic sobre alineación que muestra que los datos usados para el preentrenamiento de un modelo de lenguaje pueden influir fuertemente en que el modelo termine \"desalineado\", es decir, que actúe de forma distinta a lo buscado. Le sirve a un médico que usa estos modelos para entender que los sesgos y errores no solo vienen del ajuste fino, sino también de los datos originales con los que se entrenó el sistema.",
+    "8176e92ea46f": {
+      "resumen": "Nota de Artificial Analysis que compara el nuevo modelo GPT-6.3 Astra de OpenAI con Claude Fable 5.2 de Anthropic en un benchmark de inteligencia, donde queda apenas un punto por debajo pero con un costo por tarea unas cuatro veces menor. Le sirve a quien recién arranca en ciencia de datos para elegir qué modelo de lenguaje conviene usar según el balance entre calidad y costo en sus propios proyectos.",
       "destacado": false
     },
-    "0215f8809f34": {
-      "resumen": "Artículo técnico de seguridad informática que describe cómo se extrajeron las claves criptográficas del protocolo HDCP 2.x (el sistema que protege contenido de video de alta definición) directamente del firmware de un dispositivo. Más que ciencia de datos en sí, ilustra técnicas de ingeniería inversa y análisis de firmware que pueden ser útiles para entender vulnerabilidades en dispositivos médicos conectados.",
+    "3a2ab550d381": {
+      "resumen": "Hilo de Twitter citado en Hacker News que denuncia que IBM habría prohibido a sus empleados comunicarse públicamente sobre un incidente vinculado a HashiCorp. No es ciencia de datos en sentido estricto, pero sirve como ejemplo de cómo las grandes empresas tecnológicas manejan (o esconden) los incidentes que pueden afectar herramientas que cualquier analista usa a diario.",
+      "destacado": false
+    },
+    "622c21d527f9": {
+      "resumen": "Anuncio oficial de OpenAI de GPT-6.3 Astra, su nuevo modelo de lenguaje de gran escala (LLM, por sus siglas en inglés). Le sirve a un médico que usa estas herramientas para mantenerse al tanto de las capacidades y límites del modelo que probablemente termine usando en sus análisis o consultas diarias.",
+      "destacado": false
+    },
+    "c060040431d3": {
+      "resumen": "El lenguaje de programación Jank, una variante de Clojure pensada para compilarse de forma nativa, cambia de nombre a ClojureNative para dejar en claro su compatibilidad con ese ecosistema. Es un tema de nicho para programadores, de interés secundario para quien recién se inicia en análisis de datos salvo que use Clojure.",
+      "destacado": false
+    },
+    "bfb91a490072": {
+      "resumen": "El artículo prueba si la inteligencia artificial puede aprobar una entrevista de ciencia de datos pero fallar en el trabajo real, comparando cómo responde a preguntas técnicas claras frente a pedidos de negocio ambiguos. Le sirve a un médico que estudia ciencia de datos para entender que la IA ayuda con el código, pero todavía no reemplaza el criterio para interpretar pedidos poco claros del mundo real.",
+      "destacado": false
+    },
+    "8be9de13cbb8": {
+      "resumen": "Compara el motor de bases de datos DuckDB con Amazon Athena v3 procesando 316 gigabytes de datos en formato Parquet (un formato columnar muy usado para análisis), con un benchmark estándar de la industria. Le sirve a quien aprende análisis de datos porque DuckDB es una herramienta liviana y gratuita, cada vez más usada para analizar grandes volúmenes de datos sin necesitar un servidor de base de datos complejo.",
+      "destacado": false
+    },
+    "40f5096d95a4": {
+      "resumen": "Tutorial en Python para visualizar cómo un modelo de lenguaje de tipo mezcla de expertos (Mixture-of-Experts, una arquitectura donde distintas subredes se activan según la consulta) decide qué partes de la red usar para cada palabra o token. Le sirve a un médico que estudia ciencia de datos para entender, con código concreto, cómo funcionan por dentro los modelos de inteligencia artificial que ya usa a diario.",
+      "destacado": true
+    },
+    "d8446ceb28c6": {
+      "resumen": "El autor probó 40 sistemas de traducción automática, incluyendo modelos de lenguaje locales (que corren en la propia computadora sin depender de la nube), y encontró que rinden bien salvo en los casos más difíciles. Le interesa a un médico que maneja información sensible porque muestra que hoy es posible traducir textos sin enviar datos a servicios externos, aunque con límites de calidad en textos complejos.",
+      "destacado": false
+    },
+    "6e30fdad958f": {
+      "resumen": "Simon Willison difunde que la empresa Trail of Bits encontró vulnerabilidades críticas sin parchear en orjson, una librería muy popular de Python para procesar JSON de forma rápida. Le importa a cualquiera que use Python para ciencia de datos porque esta librería suele estar como dependencia oculta de otras herramientas, y conviene revisar si la usa antes de procesar datos de fuentes no confiables.",
       "destacado": false
     },
     "64dd570942d2": {
       "resumen": "Simon Willison extiende su herramienta sqlite-utils con comandos para crear y aplicar migraciones (cambios de esquema) de forma repetible en bases de datos SQLite. Le sirve a un médico que empieza con análisis de datos porque SQLite es una de las formas más simples de guardar y versionar datos propios sin montar un servidor de base de datos.",
       "destacado": false
     },
-    "20a923da5f83": {
-      "resumen": "Nueva versión (4.3) de sqlite-utils que suma comandos de línea de comandos para crear y actualizar archivos de migración de esquema. Complementa la herramienta que ya usa cualquiera que guarde sus datos de investigación o de farmacovigilancia en una base SQLite liviana.",
-      "destacado": false
+    "a77d90bba467": {
+      "resumen": "Un jugador de Los Pumas fue elegido entre los mejores del mundo que juegan en el exterior, destacado como 'el más contundente' del plantel que dirige Felipe Contepomi."
     },
-    "d96d8b73319b": {
-      "resumen": "Columna de opinión que reclama la vuelta de las netbooks (notebooks chicas, livianas y económicas) frente a la tendencia actual de equipos cada vez más caros y potentes. No es ciencia de datos en sentido estricto, pero toca un debate práctico para quien quiere un equipo simple y portátil para programar o analizar datos sin gastar de más.",
-      "destacado": false
-    },
-    "fa0a50304bcc": {
-      "resumen": "Compara tres modelos de lenguaje pequeños que corren localmente (Llama 3.2, Qwen 2.5 y Phi-3) usando la herramienta Scikit-Ollama para tareas de clasificación de texto con cero o pocos ejemplos, evaluando precisión, velocidad y errores típicos. Útil para un médico que quiere clasificar textos clínicos o de farmacovigilancia sin depender de servicios externos ni enviar datos sensibles a la nube.",
-      "destacado": true
-    },
-    "12452ff30cf2": {
-      "resumen": "Un analista usó imágenes satelitales (del programa Sentinel-2 y de las misiones Landsat) junto con un índice espectral llamado MNDWI para medir, a lo largo de 36 años, cuánto terreno ganado al mar hay en Mumbai y cómo crecieron los manglares en la zona. Muestra de forma concreta cómo combinar distintas fuentes de datos satelitales a lo largo del tiempo, una lógica aplicable a cualquier análisis de series temporales en salud pública.",
-      "destacado": false
-    },
-    "db57514d4ad4": {
-      "resumen": "Compara siete modelos de inteligencia artificial de voz a voz (que escuchan y responden hablando, sin pasar por texto escrito) según la velocidad de respuesta, el manejo de interrupciones, qué tan bien completan la tarea y el costo. Le interesa a un médico porque estas tecnologías ya se usan en asistentes de voz para historias clínicas y atención al paciente.",
-      "destacado": false
-    },
-    "8e2bdc6b2936": {
-      "resumen": "Repasa ocho fallas silenciosas encontradas al correr un agente de inteligencia artificial sobre un modelo económico, como bucles de repetición, llamadas que se cuelgan y criterios internos que se filtran por error, junto con el código usado para detectarlas. Útil para quien está armando sus propios agentes de inteligencia artificial para tareas de análisis, porque anticipa errores típicos que no se ven a simple vista.",
-      "destacado": false
-    },
-    "e5db4c5383fc": {
-      "resumen": "Pablo Matera deja la actividad con Los Pumas y arranca una nueva temporada en el rugby japonés."
-    },
-    "cfc9ec2236af": {
-      "resumen": "El segunda línea de Los Pumas, Pablo Matera, fue incluido entre los 100 mejores jugadores de rugby del año."
-    },
-    "db37becdda35": {
-      "resumen": "Se conoció el calendario completo del Rugby Championship 2027 para Los Pumas, con la revancha ante los All Blacks que se jugaría en Estados Unidos."
+    "aa4c4c919666": {
+      "resumen": "Repaso de los partidos de este fin de semana en los clubes europeos donde juegan los jugadores de Los Pumas convocados por Felipe Contepomi."
     }
   }
 }

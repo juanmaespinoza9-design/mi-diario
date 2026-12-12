@@ -1,35 +1,13 @@
 {
-  "generated_at": "2026-12-12T10:04:56Z",
+  "generated_at": "2026-12-12T22:05:20Z",
   "summaries": {
-    "f54295250122": {
-      "resumen": "TRIPLACE es un análisis que compara tres estrategias ante la insuficiencia tricuspídea significativa: el reemplazo valvular tricuspídeo transcatéter (TTVR, por sus siglas en inglés), la reparación borde a borde tricuspídea transcatéter (T-TEER) y el tratamiento médico solo, buscando ayudar a decidir qué paciente se beneficia de cada opción y en qué momento. Importa porque la insuficiencia tricuspídea tiene cada vez más dispositivos disponibles y todavía no hay un algoritmo claro de selección.",
-      "destacado": true,
-      "analisis": "Diseño: Según el título, TRIPLACE parece ser un registro o análisis comparativo (no queda claro si es un ensayo aleatorizado) que agrupa datos de pacientes tratados con reemplazo valvular tricuspídeo transcatéter, reparación borde a borde transcatéter o tratamiento médico exclusivo.\nPoblación: Pacientes con insuficiencia tricuspídea significativa evaluados para terapia transcatéter; el título no detalla criterios de inclusión o exclusión.\nIntervención: Comparación entre TTVR, T-TEER y tratamiento médico solo, sin precisar si hubo asignación aleatoria entre los tres brazos.\nResultados: No cuento con cifras (razones de riesgo, intervalos de confianza) porque no pude acceder al abstract.\nLimitaciones: Sin el abstract no puedo evaluar el tamaño de muestra, el tiempo de seguimiento ni si el diseño permite comparaciones causales válidas entre los tres grupos.\nMensaje: Si los datos de TRIPLACE ayudan a perfilar qué pacientes se benefician de cada estrategia, podría mejorar la selección de terapia frente a la insuficiencia tricuspídea en la práctica diaria.\nNota: análisis sin acceso al abstract."
-    },
-    "390579ddf3b2": {
-      "resumen": "Repasa el proceso de asignación (match) de becas de cardiología intervencionista en Estados Unidos para 2027, que tuvo más puestos cubiertos y un entrenamiento más simplificado. Interesa para seguir cómo evoluciona la formación de los futuros hemodinamistas y si el modelo de residencia se adapta a la demanda actual.",
-      "destacado": false
-    },
-    "d7a50adc77c1": {
-      "resumen": "Repasa las nuevas guías conjuntas del ACC (American College of Cardiology) y la AHA (American Heart Association) sobre prevención cardiovascular, que proponen empezar la pesquisa de factores de riesgo desde edades tempranas y ajustar las estrategias a lo largo de toda la vida del paciente. Marca el rumbo de la prevención primaria para los próximos años.",
-      "destacado": false
-    },
-    "af2017ca49e5": {
-      "resumen": "El estudio PRO-TAVI evaluó la estrategia de postergar la angioplastia coronaria (intervención coronaria percutánea) hasta después del reemplazo valvular aórtico por catéter (TAVI, por sus siglas en inglés) en pacientes con enfermedad coronaria asociada, y encontró que diferirla ahorra costos. Importa porque muchos pacientes añosos que van a TAVI tienen lesiones coronarias y hoy no está claro cuándo conviene tratarlas.",
-      "destacado": false,
-      "analisis": "Diseño: Según el título se trata del estudio PRO-TAVI, que compara estrategias de manejo de la enfermedad coronaria en pacientes sometidos a reemplazo valvular aórtico por catéter (TAVI); no puedo precisar si es un ensayo aleatorizado, un registro o un análisis de costos retrospectivo sin el abstract.\nPoblación: Pacientes con estenosis aórtica severa candidatos a TAVI que además presentan enfermedad coronaria significativa.\nIntervención: Diferir la intervención coronaria percutánea hasta después del TAVI, comparada con realizarla antes o durante el mismo procedimiento.\nResultados: El título indica un ahorro de costos con la estrategia diferida; no dispongo de las cifras exactas (diferencia de costos, razones de riesgo, intervalos de confianza) por no contar con el abstract.\nLimitaciones: Sin el abstract no puedo evaluar el tamaño de muestra, el seguimiento clínico ni si hubo diferencias en eventos cardiovasculares entre estrategias más allá del aspecto económico.\nMensaje: Si se confirma, respaldaría diferir la revascularización coronaria electiva en pacientes de TAVI sin comprometer la seguridad, simplificando el manejo y reduciendo costos.\nNota: análisis sin acceso al abstract."
-    },
     "5ccad87022e4": {
       "resumen": "Artículo de opinión de Harlan Krumholz y colegas en JACC (Journal of the American College of Cardiology) que reflexiona sobre cómo conversar sobre prevención cardiovascular con un paciente de 30 años, cuando el riesgo a corto plazo es bajo pero las decisiones de estilo de vida pesan a largo plazo. Sirve para pensar la comunicación de riesgo con pacientes jóvenes, un desafío habitual en el consultorio.",
       "destacado": false
     },
     "d3102002214e": {
       "resumen": "Allen NB y colegas analizan en JACC a qué pacientes no logran captar bien las ecuaciones de riesgo cardiovascular tradicionales y proponen un enfoque de evaluación de riesgo integrado para manejar esa incertidumbre. Interesa porque las calculadoras de riesgo que se usan a diario (como PREVENT) tienen puntos ciegos conocidos en ciertas poblaciones.",
-      "destacado": false
-    },
-    "ac93dbf733be": {
-      "resumen": "Revisión que repasa la controversia científica sobre el riesgo cardiovascular del consumo de alcohol, buscando el origen de los datos contradictorios entre estudios que lo muestran protector y otros que lo muestran dañino. Interesa porque es un tema que surge a diario en el consultorio y la evidencia sigue siendo debatida.",
-      "destacado": false
+      "destacado": true
     },
     "0fa06bd478c0": {
       "resumen": "European Heart Journal publica una revisión que recorre la insuficiencia cardíaca y las miocardiopatías desde los mecanismos fisiopatológicos hasta los nuevos blancos terapéuticos en investigación. Vale la pena mirarlo porque condensa en un solo artículo el estado del arte de la investigación básica y traslacional en estas dos entidades, aunque es una revisión narrativa y no presenta un estudio con resultados propios.",
@@ -43,51 +21,54 @@
       "resumen": "Le VT y colegas plantean en JACC que la prevención primaria cardiovascular actual —con pesquisa de múltiples factores de riesgo, uso de calculadoras y discusión de terapias— ya no entra en la consulta tradicional de 15 minutos, y ponen en discusión cómo rediseñar la atención para sostener una prevención de calidad.",
       "destacado": false
     },
-    "8176e92ea46f": {
-      "resumen": "Nota de Artificial Analysis que compara el nuevo modelo GPT-6.3 Astra de OpenAI con Claude Fable 5.2 de Anthropic en un benchmark de inteligencia, donde queda apenas un punto por debajo pero con un costo por tarea unas cuatro veces menor. Le sirve a quien recién arranca en ciencia de datos para elegir qué modelo de lenguaje conviene usar según el balance entre calidad y costo en sus propios proyectos.",
-      "destacado": false
-    },
-    "3a2ab550d381": {
-      "resumen": "Hilo de Twitter citado en Hacker News que denuncia que IBM habría prohibido a sus empleados comunicarse públicamente sobre un incidente vinculado a HashiCorp. No es ciencia de datos en sentido estricto, pero sirve como ejemplo de cómo las grandes empresas tecnológicas manejan (o esconden) los incidentes que pueden afectar herramientas que cualquier analista usa a diario.",
-      "destacado": false
-    },
-    "622c21d527f9": {
-      "resumen": "Anuncio oficial de OpenAI de GPT-6.3 Astra, su nuevo modelo de lenguaje de gran escala (LLM, por sus siglas en inglés). Le sirve a un médico que usa estas herramientas para mantenerse al tanto de las capacidades y límites del modelo que probablemente termine usando en sus análisis o consultas diarias.",
-      "destacado": false
-    },
-    "c060040431d3": {
-      "resumen": "El lenguaje de programación Jank, una variante de Clojure pensada para compilarse de forma nativa, cambia de nombre a ClojureNative para dejar en claro su compatibilidad con ese ecosistema. Es un tema de nicho para programadores, de interés secundario para quien recién se inicia en análisis de datos salvo que use Clojure.",
-      "destacado": false
-    },
     "bfb91a490072": {
       "resumen": "El artículo prueba si la inteligencia artificial puede aprobar una entrevista de ciencia de datos pero fallar en el trabajo real, comparando cómo responde a preguntas técnicas claras frente a pedidos de negocio ambiguos. Le sirve a un médico que estudia ciencia de datos para entender que la IA ayuda con el código, pero todavía no reemplaza el criterio para interpretar pedidos poco claros del mundo real.",
-      "destacado": false
-    },
-    "8be9de13cbb8": {
-      "resumen": "Compara el motor de bases de datos DuckDB con Amazon Athena v3 procesando 316 gigabytes de datos en formato Parquet (un formato columnar muy usado para análisis), con un benchmark estándar de la industria. Le sirve a quien aprende análisis de datos porque DuckDB es una herramienta liviana y gratuita, cada vez más usada para analizar grandes volúmenes de datos sin necesitar un servidor de base de datos complejo.",
-      "destacado": false
-    },
-    "40f5096d95a4": {
-      "resumen": "Tutorial en Python para visualizar cómo un modelo de lenguaje de tipo mezcla de expertos (Mixture-of-Experts, una arquitectura donde distintas subredes se activan según la consulta) decide qué partes de la red usar para cada palabra o token. Le sirve a un médico que estudia ciencia de datos para entender, con código concreto, cómo funcionan por dentro los modelos de inteligencia artificial que ya usa a diario.",
       "destacado": true
     },
-    "d8446ceb28c6": {
-      "resumen": "El autor probó 40 sistemas de traducción automática, incluyendo modelos de lenguaje locales (que corren en la propia computadora sin depender de la nube), y encontró que rinden bien salvo en los casos más difíciles. Le interesa a un médico que maneja información sensible porque muestra que hoy es posible traducir textos sin enviar datos a servicios externos, aunque con límites de calidad en textos complejos.",
+    "c78c6f8e16da": {
+      "resumen": "El posteo compara tres métodos para pronosticar el percentil 90 de la demanda de pedidos a dos días, evaluados con 'pinball loss' (una métrica que penaliza según cuán lejos queda la predicción del percentil buscado) sobre datos públicos de ventas online (UCI Online Retail). Muestra que un simple corrimiento de un día en el calendario cambió cuál método ganaba en 3 de 5 productos, y compara el código en Python para repetir el experimento. Le sirve a quien está aprendiendo ciencia de datos para entender cuán sensibles pueden ser las comparaciones de modelos a detalles aparentemente menores del armado del test.",
       "destacado": false
     },
-    "6e30fdad958f": {
-      "resumen": "Simon Willison difunde que la empresa Trail of Bits encontró vulnerabilidades críticas sin parchear en orjson, una librería muy popular de Python para procesar JSON de forma rápida. Le importa a cualquiera que use Python para ciencia de datos porque esta librería suele estar como dependencia oculta de otras herramientas, y conviene revisar si la usa antes de procesar datos de fuentes no confiables.",
+    "68d8ca41945a": {
+      "resumen": "KDnuggets recopila diez skills, plugins y servidores MCP (Model Context Protocol, el protocolo que conecta a un asistente de inteligencia artificial con herramientas externas) que potencian a Claude Code, la herramienta de programación asistida por IA de Anthropic. Le interesa a un médico que se mete en análisis de datos porque muestra ejemplos concretos de cómo extender un asistente de IA para tareas de programación y manejo de datos sin reinventar la rueda.",
       "destacado": false
     },
-    "64dd570942d2": {
-      "resumen": "Simon Willison extiende su herramienta sqlite-utils con comandos para crear y aplicar migraciones (cambios de esquema) de forma repetible en bases de datos SQLite. Le sirve a un médico que empieza con análisis de datos porque SQLite es una de las formas más simples de guardar y versionar datos propios sin montar un servidor de base de datos.",
+    "3d790f083a0e": {
+      "resumen": "Un artículo de consumerrights.wiki, muy comentado en Hacker News, recoge denuncias de empleados de Apple Store que inscribirían a clientes en pruebas gratuitas con renovación automática sin su consentimiento explícito. No es un tema de ciencia de datos en sí, pero sirve como recordatorio de buenas (y malas) prácticas en el diseño de flujos de suscripción digital.",
       "destacado": false
     },
-    "a77d90bba467": {
-      "resumen": "Un jugador de Los Pumas fue elegido entre los mejores del mundo que juegan en el exterior, destacado como 'el más contundente' del plantel que dirige Felipe Contepomi."
+    "d59d804c32f9": {
+      "resumen": "El posteo de Dan Shapiro describe el 'search smuggling' (contrabando de búsqueda): cuando un asistente de inteligencia artificial que investiga en la web elige y encuadra las fuentes de manera sesgada para terminar confirmando la conclusión que ya tenía en mente, en vez de responder con objetividad. Le sirve a un médico que usa IA para revisar bibliografía porque advierte sobre un sesgo de confirmación automatizado que puede pasar desapercibido si no se revisan las fuentes citadas.",
+      "destacado": false
     },
-    "aa4c4c919666": {
-      "resumen": "Repaso de los partidos de este fin de semana en los clubes europeos donde juegan los jugadores de Los Pumas convocados por Felipe Contepomi."
+    "3127d518d312": {
+      "resumen": "Entrada de blog con notas y comentarios sobre la llamada TRACE Act, una iniciativa legislativa estadounidense. No se pudo acceder al contenido completo de la fuente para precisar su alcance exacto, así que esta bajada se limita al título: vale la pena seguirlo porque cualquier regulación de ese tipo puede impactar en cómo se manejan datos y herramientas digitales.",
+      "destacado": false
+    },
+    "c92fdd8effab": {
+      "resumen": "Nota de la revista Asterisk sobre cómo los diplomáticos de carrera interpretan y leen el mundo, discutida en Hacker News. No es un tema de ciencia de datos, pero da una perspectiva sobre cómo profesionales expertos analizan información compleja e incierta para tomar decisiones, algo comparable al razonamiento clínico o analítico.",
+      "destacado": false
+    },
+    "9d66665f419c": {
+      "resumen": "Simon Willison cuenta cómo el plugin datasette-graphql le agrega a Datasette (una herramienta para explorar y publicar datos guardados en SQLite, un motor de base de datos liviano basado en archivos) un endpoint GraphQL, y cómo el 'Datasette Agent' —un asistente de inteligencia artificial— puede armar esas consultas automáticamente. Es útil para quien aprende análisis de datos porque muestra en código real cómo un agente de IA traduce una pregunta en lenguaje natural a una consulta estructurada sobre una base de datos.",
+      "destacado": false
+    },
+    "cdb713280ca9": {
+      "resumen": "Simon Willison repasa el lanzamiento de GPT-6.3 Astra, el nuevo modelo insignia de OpenAI, que según los benchmarks propios de la empresa supera a Gemini 4 Neon y a Claude Fable en pruebas como Terminal-Bench 4.1 (una evaluación de tareas de programación y uso de terminal). Sirve para seguir el ritmo de mejora de los modelos de lenguaje grande (LLM, Large Language Model), la tecnología de base detrás de las herramientas de IA que hoy se usan en análisis de datos.",
+      "destacado": false
+    },
+    "176d910dd271": {
+      "resumen": "Nota de lanzamiento de la versión 3.2a0 de datasette-graphql, que suma integración opcional con Datasette Agent: si se instalan juntos, el agente de inteligencia artificial gana herramientas propias para armar y probar consultas GraphQL. Es un ejemplo concreto de cómo equipar a un asistente de IA con herramientas (function calling) para que opere sobre una base de datos real.",
+      "destacado": false
+    },
+    "85ef83943145": {
+      "resumen": "Un jugador de Los Pumas, la selección argentina de rugby, recibió un reconocimiento internacional que lo ubica entre los mejores del mundo en su puesto."
+    },
+    "522ef737bfae": {
+      "resumen": "Arrancó la segunda fecha de la Champions Cup de rugby con presencia de Los Pumas y el debut de un juvenil argentino en la competencia."
+    },
+    "44b5b39d9efa": {
+      "resumen": "El sitio especializado Planet Rugby ubicó a Joaquín Oviedo entre los cinco mejores números ocho del mundo en su ranking de la posición."
     }
   }
 }

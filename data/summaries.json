@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:05:20Z",
+  "generated_at": "2026-12-13T10:04:47Z",
   "summaries": {
     "5ccad87022e4": {
       "resumen": "Artículo de opinión de Harlan Krumholz y colegas en JACC (Journal of the American College of Cardiology) que reflexiona sobre cómo conversar sobre prevención cardiovascular con un paciente de 30 años, cuando el riesgo a corto plazo es bajo pero las decisiones de estilo de vida pesan a largo plazo. Sirve para pensar la comunicación de riesgo con pacientes jóvenes, un desafío habitual en el consultorio.",
@@ -7,7 +7,7 @@
     },
     "d3102002214e": {
       "resumen": "Allen NB y colegas analizan en JACC a qué pacientes no logran captar bien las ecuaciones de riesgo cardiovascular tradicionales y proponen un enfoque de evaluación de riesgo integrado para manejar esa incertidumbre. Interesa porque las calculadoras de riesgo que se usan a diario (como PREVENT) tienen puntos ciegos conocidos en ciertas poblaciones.",
-      "destacado": true
+      "destacado": false
     },
     "0fa06bd478c0": {
       "resumen": "European Heart Journal publica una revisión que recorre la insuficiencia cardíaca y las miocardiopatías desde los mecanismos fisiopatológicos hasta los nuevos blancos terapéuticos en investigación. Vale la pena mirarlo porque condensa en un solo artículo el estado del arte de la investigación básica y traslacional en estas dos entidades, aunque es una revisión narrativa y no presenta un estudio con resultados propios.",
@@ -21,54 +21,76 @@
       "resumen": "Le VT y colegas plantean en JACC que la prevención primaria cardiovascular actual —con pesquisa de múltiples factores de riesgo, uso de calculadoras y discusión de terapias— ya no entra en la consulta tradicional de 15 minutos, y ponen en discusión cómo rediseñar la atención para sostener una prevención de calidad.",
       "destacado": false
     },
+    "f54295250122": {
+      "resumen": "Datos del registro TRIPLACE comparan, en pacientes con insuficiencia tricuspídea significativa, tres caminos terapéuticos: reemplazo valvular tricuspídeo transcatéter (TTVR, Transcatheter Tricuspid Valve Replacement), reparación borde a borde transcatéter (T-TEER, Transcatheter Tricuspid Edge-to-Edge Repair) o tratamiento médico solo, para ayudar a definir qué paciente se beneficia con cada estrategia y en qué momento. Interesa porque la insuficiencia tricuspídea severa recién empieza a tener opciones percutáneas y todavía no está claro a quién ofrecer cada una.",
+      "destacado": true,
+      "analisis": "Diseño: Análisis de datos del registro TRIPLACE (observacional), según lo comunicado por TCTMD; no se dispone del número exacto de centros ni de pacientes a partir del título y la nota periodística.\nPoblación: Pacientes con insuficiencia tricuspídea significativa evaluados para definir conducta entre tratamiento médico, T-TEER o TTVR; los criterios de inclusión y exclusión puntuales no están detallados en esta fuente.\nIntervención: Comparación entre TTVR (reemplazo valvular tricuspídeo transcatéter), T-TEER (reparación borde a borde transcatéter) y tratamiento médico óptimo.\nResultados: No disponibles en la fuente consultada (nota periodística de TCTMD, sin acceso al estudio original ni a cifras de eventos).\nLimitaciones: Diseño observacional con riesgo de confusión por indicación, ya que los pacientes no se asignan al azar a cada estrategia; ausencia de datos de seguimiento a largo plazo en la nota; posible heterogeneidad entre los centros del registro.\nMensaje: Aporta evidencia de la práctica real para ayudar a elegir la estrategia (médica, reparación o reemplazo) según el perfil del paciente con insuficiencia tricuspídea, en un terreno donde todavía escasea la evidencia aleatorizada.\nNota: análisis sin acceso al abstract."
+    },
+    "390579ddf3b2": {
+      "resumen": "Nota de TCTMD sobre los resultados del Match 2027 de Cardiología Intervencionista en Estados Unidos, que muestra más posiciones cubiertas y cambios hacia un entrenamiento más simplificado. Sirve para seguir cómo evoluciona la formación de los futuros hemodinamistas, aunque es una nota informativa sobre el proceso de residencias/becas y no un estudio clínico.",
+      "destacado": false
+    },
+    "d7a50adc77c1": {
+      "resumen": "TCTMD resume las nuevas guías conjuntas del Colegio Americano de Cardiología (ACC, American College of Cardiology) y la Asociación Americana del Corazón (AHA, American Heart Association) sobre prevención cardiovascular, que proponen arrancar la prevención temprano en la vida y ajustarla después según el riesgo individual. Vale la pena mirarlo porque son guías que probablemente cambien recomendaciones de pesquisa y tratamiento preventivo en la práctica diaria.",
+      "destacado": false
+    },
+    "af2017ca49e5": {
+      "resumen": "TCTMD reporta datos del estudio PRO-TAVI, que evaluó postergar la angioplastia coronaria (PCI, Percutaneous Coronary Intervention) hasta después del implante valvular aórtico percutáneo (TAVI, Transcatheter Aortic Valve Implantation) en pacientes con enfermedad coronaria concomitante, y encontró que esa secuencia reduce costos. Importa porque define el orden óptimo de intervenciones en pacientes con estenosis aórtica y enfermedad coronaria, un escenario clínico frecuente.",
+      "destacado": false,
+      "analisis": "Diseño: Estudio PRO-TAVI, según lo descripto en la nota de TCTMD; no se dispone del detalle exacto de aleatorización, número de centros ni de pacientes a partir del título y la cobertura periodística.\nPoblación: Pacientes con estenosis aórtica severa candidatos a TAVI (implante valvular aórtico percutáneo) que además presentan enfermedad coronaria significativa concomitante; los criterios de inclusión y exclusión puntuales no están disponibles en esta fuente.\nIntervención: Comparación entre diferir la PCI (angioplastia coronaria) hasta después del TAVI versus realizarla antes o en conjunto con el procedimiento valvular.\nResultados: La nota reporta un beneficio en términos de costos con la estrategia de diferir la PCI; no se cuenta con cifras de eventos clínicos (razones de riesgo, intervalos de confianza) por no tener acceso al estudio original.\nLimitaciones: La falta de acceso al abstract impide valorar el tamaño del efecto clínico y la solidez estadística; un desenlace económico no siempre se traduce en diferencias de morbimortalidad; posible heterogeneidad según la complejidad coronaria de cada paciente.\nMensaje: Sugiere que, en pacientes seleccionados, posponer la revascularización coronaria hasta después del TAVI podría ser una estrategia costo-efectiva, aunque la decisión de secuencia debería seguir individualizándose según la anatomía coronaria y el riesgo isquémico.\nNota: análisis sin acceso al abstract."
+    },
+    "ac93dbf733be": {
+      "resumen": "TCTMD cubre una revisión que repasa el debate científico sobre el riesgo cardiovascular asociado al consumo de alcohol, un tema donde los estudios observacionales muestran resultados contradictorios según el diseño. Interesa porque el consejo de consumo \"moderado\" que se da en el consultorio está siendo revisado a la luz de nueva evidencia.",
+      "destacado": false
+    },
     "bfb91a490072": {
       "resumen": "El artículo prueba si la inteligencia artificial puede aprobar una entrevista de ciencia de datos pero fallar en el trabajo real, comparando cómo responde a preguntas técnicas claras frente a pedidos de negocio ambiguos. Le sirve a un médico que estudia ciencia de datos para entender que la IA ayuda con el código, pero todavía no reemplaza el criterio para interpretar pedidos poco claros del mundo real.",
       "destacado": true
     },
     "c78c6f8e16da": {
-      "resumen": "El posteo compara tres métodos para pronosticar el percentil 90 de la demanda de pedidos a dos días, evaluados con 'pinball loss' (una métrica que penaliza según cuán lejos queda la predicción del percentil buscado) sobre datos públicos de ventas online (UCI Online Retail). Muestra que un simple corrimiento de un día en el calendario cambió cuál método ganaba en 3 de 5 productos, y compara el código en Python para repetir el experimento. Le sirve a quien está aprendiendo ciencia de datos para entender cuán sensibles pueden ser las comparaciones de modelos a detalles aparentemente menores del armado del test.",
+      "resumen": "El posteo compara tres métodos para pronosticar el percentil 90 de la demanda de pedidos a dos días, evaluados con 'pinball loss' (una métrica que penaliza según cuán lejos queda la predicción del percentil buscado) sobre datos públicos de ventas online (UCI Online Retail). Muestra que un simple corrimiento de un día en el calendario cambió cuál método ganaba en 3 de 5 productos, y comparte el código en Python para repetir el experimento. Le sirve a quien está aprendiendo ciencia de datos para entender cuán sensibles pueden ser las comparaciones de modelos a detalles aparentemente menores del armado del test.",
       "destacado": false
     },
     "68d8ca41945a": {
       "resumen": "KDnuggets recopila diez skills, plugins y servidores MCP (Model Context Protocol, el protocolo que conecta a un asistente de inteligencia artificial con herramientas externas) que potencian a Claude Code, la herramienta de programación asistida por IA de Anthropic. Le interesa a un médico que se mete en análisis de datos porque muestra ejemplos concretos de cómo extender un asistente de IA para tareas de programación y manejo de datos sin reinventar la rueda.",
       "destacado": false
     },
-    "3d790f083a0e": {
-      "resumen": "Un artículo de consumerrights.wiki, muy comentado en Hacker News, recoge denuncias de empleados de Apple Store que inscribirían a clientes en pruebas gratuitas con renovación automática sin su consentimiento explícito. No es un tema de ciencia de datos en sí, pero sirve como recordatorio de buenas (y malas) prácticas en el diseño de flujos de suscripción digital.",
-      "destacado": false
-    },
-    "d59d804c32f9": {
-      "resumen": "El posteo de Dan Shapiro describe el 'search smuggling' (contrabando de búsqueda): cuando un asistente de inteligencia artificial que investiga en la web elige y encuadra las fuentes de manera sesgada para terminar confirmando la conclusión que ya tenía en mente, en vez de responder con objetividad. Le sirve a un médico que usa IA para revisar bibliografía porque advierte sobre un sesgo de confirmación automatizado que puede pasar desapercibido si no se revisan las fuentes citadas.",
-      "destacado": false
-    },
-    "3127d518d312": {
-      "resumen": "Entrada de blog con notas y comentarios sobre la llamada TRACE Act, una iniciativa legislativa estadounidense. No se pudo acceder al contenido completo de la fuente para precisar su alcance exacto, así que esta bajada se limita al título: vale la pena seguirlo porque cualquier regulación de ese tipo puede impactar en cómo se manejan datos y herramientas digitales.",
-      "destacado": false
-    },
-    "c92fdd8effab": {
-      "resumen": "Nota de la revista Asterisk sobre cómo los diplomáticos de carrera interpretan y leen el mundo, discutida en Hacker News. No es un tema de ciencia de datos, pero da una perspectiva sobre cómo profesionales expertos analizan información compleja e incierta para tomar decisiones, algo comparable al razonamiento clínico o analítico.",
-      "destacado": false
-    },
     "9d66665f419c": {
       "resumen": "Simon Willison cuenta cómo el plugin datasette-graphql le agrega a Datasette (una herramienta para explorar y publicar datos guardados en SQLite, un motor de base de datos liviano basado en archivos) un endpoint GraphQL, y cómo el 'Datasette Agent' —un asistente de inteligencia artificial— puede armar esas consultas automáticamente. Es útil para quien aprende análisis de datos porque muestra en código real cómo un agente de IA traduce una pregunta en lenguaje natural a una consulta estructurada sobre una base de datos.",
       "destacado": false
     },
-    "cdb713280ca9": {
-      "resumen": "Simon Willison repasa el lanzamiento de GPT-6.3 Astra, el nuevo modelo insignia de OpenAI, que según los benchmarks propios de la empresa supera a Gemini 4 Neon y a Claude Fable en pruebas como Terminal-Bench 4.1 (una evaluación de tareas de programación y uso de terminal). Sirve para seguir el ritmo de mejora de los modelos de lenguaje grande (LLM, Large Language Model), la tecnología de base detrás de las herramientas de IA que hoy se usan en análisis de datos.",
+    "f44c2232bc72": {
+      "resumen": "Hacker News destaca una nota sobre cómo Seagate vendió toda su producción de discos duros (HDD, Hard Disk Drive) del año próximo y sigue subiendo precios sin tocar techo, en medio de una escasez que ya lleva 14 trimestres. Le sirve a quien trabaja con datos porque el almacenamiento masivo —necesario para guardar bases de datos e imágenes médicas, por ejemplo— se está volviendo más caro y escaso, algo para tener en cuenta al planificar infraestructura.",
       "destacado": false
     },
-    "176d910dd271": {
-      "resumen": "Nota de lanzamiento de la versión 3.2a0 de datasette-graphql, que suma integración opcional con Datasette Agent: si se instalan juntos, el agente de inteligencia artificial gana herramientas propias para armar y probar consultas GraphQL. Es un ejemplo concreto de cómo equipar a un asistente de IA con herramientas (function calling) para que opere sobre una base de datos real.",
+    "40e34f264d16": {
+      "resumen": "El blog de Microsoft Edge anuncia que instalar una aplicación web progresiva (PWA, Progressive Web App) —una página web que funciona como una app instalable— ahora es más simple desde el navegador. Le interesa a alguien que arranca en desarrollo porque muestra una vía liviana para convertir un panel de datos o dashboard propio en algo instalable, sin pasar por una tienda de aplicaciones.",
       "destacado": false
     },
-    "85ef83943145": {
-      "resumen": "Un jugador de Los Pumas, la selección argentina de rugby, recibió un reconocimiento internacional que lo ubica entre los mejores del mundo en su puesto."
+    "ebe3f0e51b86": {
+      "resumen": "Simon Willison presenta un video donde muestra el nuevo plugin datasette-auth-atproto, que permite iniciar sesión en Datasette (herramienta para explorar y publicar datos guardados en SQLite) usando una cuenta de Bluesky u otro identificador compatible con el protocolo AT, además de explicar cómo funcionan los permisos en Datasette. Le sirve a quien aprende análisis de datos porque muestra, con código real, cómo agregar autenticación de usuarios a una herramienta de datos propia.",
+      "destacado": false
     },
-    "522ef737bfae": {
-      "resumen": "Arrancó la segunda fecha de la Champions Cup de rugby con presencia de Los Pumas y el debut de un juvenil argentino en la competencia."
+    "3f095e39711b": {
+      "resumen": "Nota de lanzamiento de la versión 0.1 del plugin datasette-auth-atproto, que permite iniciar sesión en cualquier instancia de Datasette usando una cuenta de Bluesky u otro identificador del protocolo AT (AT Protocol). Interesa porque es un ejemplo concreto de cómo sumar un método de autenticación moderno y descentralizado a una aplicación de datos propia.",
+      "destacado": false
     },
-    "44b5b39d9efa": {
-      "resumen": "El sitio especializado Planet Rugby ubicó a Joaquín Oviedo entre los cinco mejores números ocho del mundo en su ranking de la posición."
+    "05e71a1c0e21": {
+      "resumen": "Hacker News comenta que una demostración generada con ayuda de inteligencia artificial de OpenAI de la Hipótesis de Riemann Extendida —un problema abierto central de la teoría de números— pasó las verificaciones del asistente de pruebas formales Lean. Le sirve a quien se interesa por ciencia de datos e inteligencia artificial porque ilustra hasta dónde está llegando la IA en razonamiento matemático riguroso y verificable, más allá de generar texto plausible.",
+      "destacado": false
+    },
+    "2ad653dffea3": {
+      "resumen": "El autor describe cómo detectó imágenes reutilizadas o duplicadas en papers de investigación sobre Alzheimer, un hallazgo que sugiere datos manipulados o reciclados entre estudios distintos. Le sirve a un médico que se forma en análisis de datos porque muestra cómo las herramientas de comparación de imágenes y datos pueden usarse para auditar la integridad de la literatura científica.",
+      "destacado": false
+    },
+    "7b3246700df0": {
+      "resumen": "Dirigentes de World Rugby visitaron el estadio de Rosario Central como parte de la inspección de sedes sudamericanas para el Mundial de Rugby 2035, y en la ciudad crece la expectativa por ser una de las elegidas."
+    },
+    "877c997f4bf4": {
+      "resumen": "World Rugby recorre y evalúa distintos estadios sudamericanos como posibles sedes del Mundial de Rugby de 2035, en el marco de la definición de las sedes del torneo."
+    },
+    "c30db79f8458": {
+      "resumen": "Representantes de World Rugby inspeccionaron el estadio Gigante de Arroyito, de Rosario Central, como parte de la evaluación de posibles sedes para el Mundial de Rugby 2035."
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T10:04:03Z",
+  "generated_at": "2026-12-14T22:05:38Z",
   "summaries": {
     "5ccad87022e4": {
       "resumen": "Artículo de opinión de Harlan Krumholz y colegas en JACC (Journal of the American College of Cardiology) que reflexiona sobre cómo conversar sobre prevención cardiovascular con un paciente de 30 años, cuando el riesgo a corto plazo es bajo pero las decisiones de estilo de vida pesan a largo plazo. Sirve para pensar la comunicación de riesgo con pacientes jóvenes, un desafío habitual en el consultorio.",
@@ -7,7 +7,8 @@
     },
     "d3102002214e": {
       "resumen": "Allen NB y colegas analizan en JACC a qué pacientes no logran captar bien las ecuaciones de riesgo cardiovascular tradicionales y proponen un enfoque de evaluación de riesgo integrado para manejar esa incertidumbre. Interesa porque las calculadoras de riesgo que se usan a diario (como PREVENT) tienen puntos ciegos conocidos en ciertas poblaciones.",
-      "destacado": false
+      "destacado": false,
+      "analisis": "Diseño: Artículo de perspectiva/análisis conceptual publicado en JACC (Journal of the American College of Cardiology); el título y la fuente no precisan si incluye un análisis empírico propio, ni número de centros o de pacientes.\nPoblación: Pacientes evaluados con ecuaciones de riesgo cardiovascular tradicionales (como PREVENT, Predicting Risk of cardiovascular disease EVENTs), con foco en los subgrupos donde esas calculadoras subestiman o sobreestiman el riesgo real.\nIntervención: Propuesta de un enfoque de evaluación de riesgo integrado, que combine la ecuación de riesgo con otros datos clínicos y de contexto en vez de depender de un único puntaje.\nResultados: No disponibles en esta fuente; no hay cifras de desempeño (sensibilidad, calibración) por no contar con el abstract.\nLimitaciones: Por tratarse de una perspectiva, es posible que sintetice evidencia previa en lugar de reportar datos originales propios; no se conoce el método con que se identificaron los \"puntos ciegos\" de las ecuaciones.\nMensaje: Invita a no usar las calculadoras de riesgo de forma aislada y a sumar juicio clínico e información social/contextual en los pacientes donde la ecuación puede fallar.\nNota: análisis sin acceso al abstract."
     },
     "0fa06bd478c0": {
       "resumen": "European Heart Journal publica una revisión que recorre la insuficiencia cardíaca y las miocardiopatías desde los mecanismos fisiopatológicos hasta los nuevos blancos terapéuticos en investigación. Vale la pena mirarlo porque condensa en un solo artículo el estado del arte de la investigación básica y traslacional en estas dos entidades, aunque es una revisión narrativa y no presenta un estudio con resultados propios.",
@@ -15,7 +16,8 @@
     },
     "d0c88e90dd38": {
       "resumen": "Brewer LC y colegas discuten en JACC si la ecuación de riesgo PREVENT (Predicting Risk of cardiovascular disease EVENTs) de la American Heart Association funciona igual de bien en poblaciones diversas y distintos contextos sociales. Importa porque PREVENT ya se está incorporando a la práctica y conviene conocer sus límites de validez externa.",
-      "destacado": false
+      "destacado": false,
+      "analisis": "Diseño: Artículo publicado en JACC que discute el desempeño de la ecuación PREVENT (Predicting Risk of cardiovascular disease EVENTs) de la American Heart Association; el título no precisa si es un análisis de validación original ni cuántas cohortes o pacientes incluyó.\nPoblación: Poblaciones diversas por raza, etnia y contexto socioeconómico en las que se discutiría la validez externa de PREVENT frente a la población en la que fue desarrollada.\nIntervención: Análisis crítico del desempeño de la ecuación PREVENT entre distintos grupos poblacionales y contextos sociales.\nResultados: No disponibles en esta fuente; no hay cifras de calibración ni discriminación por no contar con el abstract.\nLimitaciones: Sin el texto completo no se puede valorar la solidez metodológica del análisis ni si usa cohortes reales o es una discusión teórica; posible heterogeneidad entre las poblaciones comparadas.\nMensaje: Alerta sobre la necesidad de validar externamente las ecuaciones de riesgo (como PREVENT) antes de aplicarlas sin ajustes en poblaciones distintas a las de desarrollo, algo relevante porque PREVENT ya se está adoptando en la práctica.\nNota: análisis sin acceso al abstract."
     },
     "da4847d847ea": {
       "resumen": "Le VT y colegas plantean en JACC que la prevención primaria cardiovascular actual —con pesquisa de múltiples factores de riesgo, uso de calculadoras y discusión de terapias— ya no entra en la consulta tradicional de 15 minutos, y ponen en discusión cómo rediseñar la atención para sostener una prevención de calidad.",
@@ -43,54 +45,54 @@
       "resumen": "TCTMD cubre una revisión que repasa el debate científico sobre el riesgo cardiovascular asociado al consumo de alcohol, un tema donde los estudios observacionales muestran resultados contradictorios según el diseño. Interesa porque el consejo de consumo \"moderado\" que se da en el consultorio está siendo revisado a la luz de nueva evidencia.",
       "destacado": false
     },
-    "c78c6f8e16da": {
-      "resumen": "El posteo compara tres métodos para pronosticar el percentil 90 de la demanda de pedidos a dos días, evaluados con 'pinball loss' (una métrica que penaliza según cuán lejos queda la predicción del percentil buscado) sobre datos públicos de ventas online (UCI Online Retail). Muestra que un simple corrimiento de un día en el calendario cambió cuál método ganaba en 3 de 5 productos, y comparte el código en Python para repetir el experimento. Le sirve a quien está aprendiendo ciencia de datos para entender cuán sensibles pueden ser las comparaciones de modelos a detalles aparentemente menores del armado del test.",
-      "destacado": false
-    },
-    "68d8ca41945a": {
-      "resumen": "KDnuggets recopila diez skills, plugins y servidores MCP (Model Context Protocol, el protocolo que conecta a un asistente de inteligencia artificial con herramientas externas) que potencian a Claude Code, la herramienta de programación asistida por IA de Anthropic. Le interesa a un médico que se mete en análisis de datos porque muestra ejemplos concretos de cómo extender un asistente de IA para tareas de programación y manejo de datos sin reinventar la rueda.",
-      "destacado": false
-    },
     "ebe3f0e51b86": {
       "resumen": "Simon Willison presenta un video donde muestra el nuevo plugin datasette-auth-atproto, que permite iniciar sesión en Datasette (herramienta para explorar y publicar datos guardados en SQLite) usando una cuenta de Bluesky u otro identificador compatible con el protocolo AT, además de explicar cómo funcionan los permisos en Datasette. Le sirve a quien aprende análisis de datos porque muestra, con código real, cómo agregar autenticación de usuarios a una herramienta de datos propia.",
-      "destacado": false
-    },
-    "3f095e39711b": {
-      "resumen": "Nota de lanzamiento de la versión 0.1 del plugin datasette-auth-atproto, que permite iniciar sesión en cualquier instancia de Datasette usando una cuenta de Bluesky u otro identificador del protocolo AT (AT Protocol). Interesa porque es un ejemplo concreto de cómo sumar un método de autenticación moderno y descentralizado a una aplicación de datos propia.",
       "destacado": false
     },
     "ae819e39d3f5": {
       "resumen": "Simon Willison comenta que GPT-6.3 Astra, el nuevo modelo de inteligencia artificial generativa de OpenAI lanzado hace apenas 48 horas, se destaca especialmente en la generación de video y el modelado 3D, más de lo esperado para este tipo de herramienta. Le sirve a un médico que se inicia en ciencia de datos para dimensionar qué tan rápido avanzan las capacidades multimodales de la IA, más allá de la generación de texto.",
       "destacado": false
     },
-    "4fe17e090b07": {
-      "resumen": "Hilo mensual de Hacker News (foro de noticias de tecnología) donde la comunidad cuenta en qué proyectos está trabajando durante diciembre de 2026. Le da a quien aprende ciencia de datos un pulso informal de qué herramientas, lenguajes y problemas están probando otros programadores y analistas en este momento.",
-      "destacado": false
-    },
-    "aac73b5de730": {
-      "resumen": "Reporte de una caída global de los servicios de Microsoft Azure (una de las principales nubes de cómputo donde se alojan aplicaciones y bases de datos), publicado en la página oficial de estado del servicio. Le sirve a quien trabaja con datos en la nube para recordar que hasta la infraestructura de los grandes proveedores puede fallar y conviene prever planes de contingencia.",
-      "destacado": false
-    },
-    "d3f217c09bf6": {
-      "resumen": "Hacker News destaca el lanzamiento de Gravity Linux, una distribución de Linux (sistema operativo de código abierto) que ya soporta los chips M4 de Apple con Vulkan 1.4 (una interfaz para aprovechar la placa de video), en medio de rumores sobre el inminente lanzamiento del chip M5. Interesa a quien hace análisis de datos porque Linux es el sistema operativo más usado para correr herramientas de ciencia de datos y entrenar modelos, y ampliar el soporte en hardware Apple suma opciones de trabajo.",
-      "destacado": false
-    },
-    "d80592ee5eb6": {
-      "resumen": "El posteo estima que la inteligencia artificial generativa ya produce, cada 15 días, un volumen de texto equivalente a todo el internet público disponible, comparando el output de los modelos de lenguaje con el tamaño estimado de la web indexada. Le sirve a quien se mete en análisis de datos para dimensionar cuánto contenido generado por IA va a convivir con el contenido humano en las fuentes que de ahora en más se usan para entrenar y analizar datos.",
-      "destacado": false
-    },
     "e9b0a805e678": {
       "resumen": "Towards Data Science simula el comportamiento de un detector de textos escritos por inteligencia artificial con una tasa de falsos positivos del 1% (la que reclama Turnitin), y muestra que al repetir la prueba sobre 20 textos ese error se concentra: el 97,8% de las marcas falsas repetidas recaen sobre apenas el 12% de los autores. Le interesa a quien analiza datos porque es un ejemplo claro de cómo una tasa de error que parece chica a nivel global puede resultar muy injusta para un subgrupo específico.",
       "destacado": true
     },
-    "b0c66e52a42d": {
-      "resumen": "Crece la chance de que Los Pumas enfrenten a los Springboks de Sudáfrica en un estadio de Estados Unidos, dentro de la estrategia de llevar el Rugby Championship a nuevos mercados."
+    "e13d2ec93b89": {
+      "resumen": "KDnuggets compara cinco agentes de inteligencia artificial (IA) autoalojados —AnythingLLM, OpenClaw, n8n, Dify y OpenHands— que se pueden correr en niveles gratuitos de hosting, con comandos de instalación y una mirada realista de qué tareas puede sostener un modelo gratuito. Le sirve a un médico que arranca en análisis de datos porque muestra opciones concretas y sin costo para experimentar con agentes de IA propios, sin depender de servicios pagos en la nube.",
+      "destacado": false
     },
-    "d62758fab6a1": {
-      "resumen": "De cara al Rugby Championship 2027, se evalúa mudar uno de los cruces entre Los Pumas y los Springboks de Sudáfrica a una sede neutral fuera de ambos países."
+    "1f8e1fd86fa0": {
+      "resumen": "Hacker News destaca el anuncio de DeepSeek-V4.1-Flash-1214, una nueva versión del modelo de lenguaje (LLM, Large Language Model) rápido y económico de la empresa china DeepSeek. Le interesa a quien aprende análisis de datos porque estos modelos \"flash\" de bajo costo son una alternativa accesible para correr tareas de inteligencia artificial generativa a gran escala sin presupuesto corporativo.",
+      "destacado": false
     },
-    "2dfa35510266": {
-      "resumen": "El deportista argentino Juan Patricio Batac cuenta lo que significa para él representar a la Selección con la camiseta albiceleste."
+    "69dafa045f29": {
+      "resumen": "Towards Data Science propone un marco de cinco niveles para convertir el conocimiento tácito de una organización (desde documentos hasta decisiones de expertos ya registradas) en una capa de experiencia utilizable por sistemas de inteligencia artificial, construida en tres fases: codificar, alinear y potenciar, cada una con su propia métrica. Le sirve a un médico que estudia análisis de datos porque plantea cómo estructurar el conocimiento clínico propio para que sea aprovechable por herramientas de IA.",
+      "destacado": false
+    },
+    "e7d93eb0202b": {
+      "resumen": "Hacker News discute un informe sobre fallas de GitHub Sponsors, la plataforma de financiamiento para desarrolladores de código abierto, que seguiría sin pagarles miles de dólares acumulados a varios colaboradores. Le interesa a quien usa herramientas de ciencia de datos porque buena parte del ecosistema de inteligencia artificial y análisis de datos (bibliotecas de Python, frameworks) depende de proyectos de código abierto sostenidos por este tipo de financiamiento.",
+      "destacado": false
+    },
+    "4ce359c16313": {
+      "resumen": "Un usuario reporta en Hacker News que la interfaz de línea de comandos (CLI, Command Line Interface) de Google Antigravity escribió 287 gigabytes en disco en poco más de tres horas solo para generar un archivo de registro (log) de tareas en segundo plano de apenas 25 megabytes. Le sirve a quien se inicia en análisis de datos como advertencia sobre el riesgo de bugs de logging descontrolado en herramientas de IA/automatización, capaces de agotar el espacio en disco sin que el usuario lo note.",
+      "destacado": false
+    },
+    "1e1e90cba2d3": {
+      "resumen": "Hacker News comparte una retrospectiva técnica sobre un sistema de realidad virtual fotográfica que corría a 30 cuadros por segundo (FPS, Frames Per Second) en una computadora con procesador Pentium de 90 MHz allá por 1994. Es más una curiosidad de historia de la computación que ciencia de datos aplicada, pero le sirve a quien programa para dimensionar cuánto rendimiento se podía exprimir de hardware muy limitado con ingeniería prolija.",
+      "destacado": false
+    },
+    "01e948f56401": {
+      "resumen": "Simon Willison presenta el nuevo comando \"shot-scraper video\" de su herramienta shot-scraper, que permite grabar en video las acciones de un agente de inteligencia artificial mientras interactúa con páginas web, útil para documentar o auditar su comportamiento. Le sirve a quien aprende análisis de datos y automatización porque es una forma simple de generar evidencia visual reproducible del trabajo de un agente, sin armar infraestructura de grabación desde cero.",
+      "destacado": false
+    },
+    "7c8cfc3588b8": {
+      "resumen": "La URBA (Unión de Rugby de Buenos Aires) cerró la temporada 2026 sin los ascensos y descensos previstos, en medio de la previa al recambio de autoridades con un nuevo presidente en camino."
+    },
+    "b719eaae3c72": {
+      "resumen": "Los Pumas sumarían un partido ante Sudáfrica en Miami como parte del calendario del Rugby Championship 2027."
+    },
+    "f565b90ac4e5": {
+      "resumen": "El club Dogos volverá a jugar de local en su antigua sede para la temporada 2027 del SRAM (Súper Rugby Americas)."
     }
   }
 }

@@ -1,27 +1,15 @@
 {
-  "generated_at": "2026-12-15T10:01:00Z",
+  "generated_at": "2026-12-15T22:05:47Z",
   "summaries": {
     "5ccad87022e4": {
       "resumen": "Artículo de opinión de Harlan Krumholz y colegas en JACC (Journal of the American College of Cardiology) que reflexiona sobre cómo conversar sobre prevención cardiovascular con un paciente de 30 años, cuando el riesgo a corto plazo es bajo pero las decisiones de estilo de vida pesan a largo plazo. Sirve para pensar la comunicación de riesgo con pacientes jóvenes, un desafío habitual en el consultorio.",
-      "destacado": false
+      "destacado": false,
+      "analisis": "Diseño: Artículo de perspectiva en JACC (Journal of the American College of Cardiology) centrado en la comunicación clínica, según el título y la fuente en PubMed; no se dispone de datos sobre si incluye información original, número de pacientes o centros.\nPoblación: Pacientes jóvenes, en torno a los 30 años, sin enfermedad cardiovascular establecida pero con factores de riesgo o antecedentes familiares a considerar.\nIntervención: Discusión sobre cómo abordar la conversación de prevención cardiovascular (estilo de vida, factores de riesgo) en una consulta con un paciente joven.\nResultados: No aplica o no disponibles: por tratarse de un artículo de perspectiva no se esperan resultados cuantitativos propios, y no se cuenta con el abstract para confirmarlo.\nLimitaciones: Al ser una perspectiva, probablemente refleje la opinión de los autores más que evidencia original; no se conoce si cita datos poblacionales concretos.\nMensaje: Aporta un marco práctico para discutir prevención cardiovascular con pacientes jóvenes, un escenario frecuente en el consultorio donde el riesgo a corto plazo es bajo pero las decisiones de hoy pesan a largo plazo.\nNota: análisis sin acceso al abstract."
     },
     "d3102002214e": {
       "resumen": "Allen NB y colegas analizan en JACC a qué pacientes no logran captar bien las ecuaciones de riesgo cardiovascular tradicionales y proponen un enfoque de evaluación de riesgo integrado para manejar esa incertidumbre. Interesa porque las calculadoras de riesgo que se usan a diario (como PREVENT) tienen puntos ciegos conocidos en ciertas poblaciones.",
       "destacado": false,
       "analisis": "Diseño: Artículo de perspectiva/análisis conceptual publicado en JACC (Journal of the American College of Cardiology); el título y la fuente no precisan si incluye un análisis empírico propio, ni número de centros o de pacientes.\nPoblación: Pacientes evaluados con ecuaciones de riesgo cardiovascular tradicionales (como PREVENT, Predicting Risk of cardiovascular disease EVENTs), con foco en los subgrupos donde esas calculadoras subestiman o sobreestiman el riesgo real.\nIntervención: Propuesta de un enfoque de evaluación de riesgo integrado, que combine la ecuación de riesgo con otros datos clínicos y de contexto en vez de depender de un único puntaje.\nResultados: No disponibles en esta fuente; no hay cifras de desempeño (sensibilidad, calibración) por no contar con el abstract.\nLimitaciones: Por tratarse de una perspectiva, es posible que sintetice evidencia previa en lugar de reportar datos originales propios; no se conoce el método con que se identificaron los \"puntos ciegos\" de las ecuaciones.\nMensaje: Invita a no usar las calculadoras de riesgo de forma aislada y a sumar juicio clínico e información social/contextual en los pacientes donde la ecuación puede fallar.\nNota: análisis sin acceso al abstract."
-    },
-    "0fa06bd478c0": {
-      "resumen": "European Heart Journal publica una revisión que recorre la insuficiencia cardíaca y las miocardiopatías desde los mecanismos fisiopatológicos hasta los nuevos blancos terapéuticos en investigación. Vale la pena mirarlo porque condensa en un solo artículo el estado del arte de la investigación básica y traslacional en estas dos entidades, aunque es una revisión narrativa y no presenta un estudio con resultados propios.",
-      "destacado": false
-    },
-    "d0c88e90dd38": {
-      "resumen": "Brewer LC y colegas discuten en JACC si la ecuación de riesgo PREVENT (Predicting Risk of cardiovascular disease EVENTs) de la American Heart Association funciona igual de bien en poblaciones diversas y distintos contextos sociales. Importa porque PREVENT ya se está incorporando a la práctica y conviene conocer sus límites de validez externa.",
-      "destacado": false,
-      "analisis": "Diseño: Artículo publicado en JACC que discute el desempeño de la ecuación PREVENT (Predicting Risk of cardiovascular disease EVENTs) de la American Heart Association; el título no precisa si es un análisis de validación original ni cuántas cohortes o pacientes incluyó.\nPoblación: Poblaciones diversas por raza, etnia y contexto socioeconómico en las que se discutiría la validez externa de PREVENT frente a la población en la que fue desarrollada.\nIntervención: Análisis crítico del desempeño de la ecuación PREVENT entre distintos grupos poblacionales y contextos sociales.\nResultados: No disponibles en esta fuente; no hay cifras de calibración ni discriminación por no contar con el abstract.\nLimitaciones: Sin el texto completo no se puede valorar la solidez metodológica del análisis ni si usa cohortes reales o es una discusión teórica; posible heterogeneidad entre las poblaciones comparadas.\nMensaje: Alerta sobre la necesidad de validar externamente las ecuaciones de riesgo (como PREVENT) antes de aplicarlas sin ajustes en poblaciones distintas a las de desarrollo, algo relevante porque PREVENT ya se está adoptando en la práctica.\nNota: análisis sin acceso al abstract."
-    },
-    "da4847d847ea": {
-      "resumen": "Le VT y colegas plantean en JACC que la prevención primaria cardiovascular actual —con pesquisa de múltiples factores de riesgo, uso de calculadoras y discusión de terapias— ya no entra en la consulta tradicional de 15 minutos, y ponen en discusión cómo rediseñar la atención para sostener una prevención de calidad.",
-      "destacado": false
     },
     "f54295250122": {
       "resumen": "Datos del registro TRIPLACE comparan, en pacientes con insuficiencia tricuspídea significativa, tres caminos terapéuticos: reemplazo valvular tricuspídeo transcatéter (TTVR, Transcatheter Tricuspid Valve Replacement), reparación borde a borde transcatéter (T-TEER, Transcatheter Tricuspid Edge-to-Edge Repair) o tratamiento médico solo, para ayudar a definir qué paciente se beneficia con cada estrategia y en qué momento. Interesa porque la insuficiencia tricuspídea severa recién empieza a tener opciones percutáneas y todavía no está claro a quién ofrecer cada una.",
@@ -32,67 +20,75 @@
       "resumen": "Nota de TCTMD sobre los resultados del Match 2027 de Cardiología Intervencionista en Estados Unidos, que muestra más posiciones cubiertas y cambios hacia un entrenamiento más simplificado. Sirve para seguir cómo evoluciona la formación de los futuros hemodinamistas, aunque es una nota informativa sobre el proceso de residencias/becas y no un estudio clínico.",
       "destacado": false
     },
-    "d7a50adc77c1": {
-      "resumen": "TCTMD resume las nuevas guías conjuntas del Colegio Americano de Cardiología (ACC, American College of Cardiology) y la Asociación Americana del Corazón (AHA, American Heart Association) sobre prevención cardiovascular, que proponen arrancar la prevención temprano en la vida y ajustarla después según el riesgo individual. Vale la pena mirarlo porque son guías que probablemente cambien recomendaciones de pesquisa y tratamiento preventivo en la práctica diaria.",
-      "destacado": false
-    },
-    "af2017ca49e5": {
-      "resumen": "TCTMD reporta datos del estudio PRO-TAVI, que evaluó postergar la angioplastia coronaria (PCI, Percutaneous Coronary Intervention) hasta después del implante valvular aórtico percutáneo (TAVI, Transcatheter Aortic Valve Implantation) en pacientes con enfermedad coronaria concomitante, y encontró que esa secuencia reduce costos. Importa porque define el orden óptimo de intervenciones en pacientes con estenosis aórtica y enfermedad coronaria, un escenario clínico frecuente.",
-      "destacado": false,
-      "analisis": "Diseño: Estudio PRO-TAVI, según lo descripto en la nota de TCTMD; no se dispone del detalle exacto de aleatorización, número de centros ni de pacientes a partir del título y la cobertura periodística.\nPoblación: Pacientes con estenosis aórtica severa candidatos a TAVI (implante valvular aórtico percutáneo) que además presentan enfermedad coronaria significativa concomitante; los criterios de inclusión y exclusión puntuales no están disponibles en esta fuente.\nIntervención: Comparación entre diferir la PCI (angioplastia coronaria) hasta después del TAVI versus realizarla antes o en conjunto con el procedimiento valvular.\nResultados: La nota reporta un beneficio en términos de costos con la estrategia de diferir la PCI; no se cuenta con cifras de eventos clínicos (razones de riesgo, intervalos de confianza) por no tener acceso al estudio original.\nLimitaciones: La falta de acceso al abstract impide valorar el tamaño del efecto clínico y la solidez estadística; un desenlace económico no siempre se traduce en diferencias de morbimortalidad; posible heterogeneidad según la complejidad coronaria de cada paciente.\nMensaje: Sugiere que, en pacientes seleccionados, posponer la revascularización coronaria hasta después del TAVI podría ser una estrategia costo-efectiva, aunque la decisión de secuencia debería seguir individualizándose según la anatomía coronaria y el riesgo isquémico.\nNota: análisis sin acceso al abstract."
-    },
-    "ac93dbf733be": {
-      "resumen": "TCTMD cubre una revisión que repasa el debate científico sobre el riesgo cardiovascular asociado al consumo de alcohol, un tema donde los estudios observacionales muestran resultados contradictorios según el diseño. Interesa porque el consejo de consumo \"moderado\" que se da en el consultorio está siendo revisado a la luz de nueva evidencia.",
-      "destacado": false
-    },
-    "ebe3f0e51b86": {
-      "resumen": "Simon Willison presenta un video donde muestra el nuevo plugin datasette-auth-atproto, que permite iniciar sesión en Datasette (herramienta para explorar y publicar datos guardados en SQLite) usando una cuenta de Bluesky u otro identificador compatible con el protocolo AT, además de explicar cómo funcionan los permisos en Datasette. Le sirve a quien aprende análisis de datos porque muestra, con código real, cómo agregar autenticación de usuarios a una herramienta de datos propia.",
-      "destacado": false
-    },
     "ae819e39d3f5": {
       "resumen": "Simon Willison comenta que GPT-6.3 Astra, el nuevo modelo de inteligencia artificial generativa de OpenAI lanzado hace apenas 48 horas, se destaca especialmente en la generación de video y el modelado 3D, más de lo esperado para este tipo de herramienta. Le sirve a un médico que se inicia en ciencia de datos para dimensionar qué tan rápido avanzan las capacidades multimodales de la IA, más allá de la generación de texto.",
       "destacado": false
     },
-    "e9b0a805e678": {
-      "resumen": "Towards Data Science simula el comportamiento de un detector de textos escritos por inteligencia artificial con una tasa de falsos positivos del 1% (la que reclama Turnitin), y muestra que al repetir la prueba sobre 20 textos ese error se concentra: el 97,8% de las marcas falsas repetidas recaen sobre apenas el 12% de los autores. Le interesa a quien analiza datos porque es un ejemplo claro de cómo una tasa de error que parece chica a nivel global puede resultar muy injusta para un subgrupo específico.",
+    "09eccb51adf3": {
+      "resumen": "Revisión en el European Heart Journal (EHJ) que repasa los mecanismos de la aterosclerosis coronaria, el rol de la imagen intravascular (como el ultrasonido intracoronario o la tomografía de coherencia óptica) para caracterizar la placa, y las nuevas estrategias terapéuticas en estudio para la cardiopatía isquémica. Vale la pena mirarlo porque condensa en un solo artículo el estado actual del diagnóstico por imágenes y el tratamiento de la enfermedad coronaria, aunque es una revisión narrativa y no un estudio con resultados propios.",
+      "destacado": false
+    },
+    "e3e5fec85862": {
+      "resumen": "Nota de TCTMD que resume lo más relevante presentado en el congreso 2026 de la American Heart Association (AHA), la principal cita anual de cardiología de Estados Unidos. Sirve para tener un pantallazo rápido de las novedades del congreso sin rastrear cada estudio por separado, aunque al ser un resumen periodístico no reemplaza la lectura de los trabajos originales.",
+      "destacado": false
+    },
+    "1af7c85fbec7": {
+      "resumen": "TCTMD cubre un documento de consenso de sociedades estadounidenses que fija estándares de formación para cardiólogos dedicados a cuidados críticos cardiovasculares. Interesa porque define qué competencias debería tener un cardiólogo intensivista, un perfil cada vez más demandado en las unidades coronarias.",
+      "destacado": false
+    },
+    "ffccc6574f26": {
+      "resumen": "TCTMD reporta que, de forma sostenida, las cardiólogas mujeres reciben menos pagos de la industria (por consultoría o investigación, por ejemplo) que sus colegas varones. Importa porque pone un número a una brecha de género que puede influir en oportunidades de investigación y liderazgo dentro de la especialidad.",
+      "destacado": false,
+      "analisis": "Diseño: Análisis de datos de pagos de la industria a cardiólogos (probablemente a partir de un registro público como el Open Payments de Estados Unidos), según lo descripto por TCTMD; el título no precisa el período estudiado ni el método estadístico exacto.\nPoblación: Médicos cardiólogos, varones y mujeres, registrados en bases de pagos de la industria farmacéutica y de dispositivos en Estados Unidos.\nIntervención: Comparación de los montos de pago de la industria recibidos por cardiólogas mujeres frente a cardiólogos varones.\nResultados: No disponibles en esta fuente; la nota indica que la brecha es sostenida en el tiempo, pero no se cuenta con cifras concretas de diferencia de montos ni con intervalos de confianza.\nLimitaciones: Al tratarse de datos de pagos declarados, pueden no reflejar toda la actividad profesional ni ajustar por antigüedad o tipo de práctica; sin el abstract no se puede valorar el ajuste estadístico realizado.\nMensaje: Documenta una inequidad de género persistente en los ingresos por industria dentro de la cardiología, algo a tener presente al pensar en paridad y oportunidades dentro de la especialidad.\nNota: análisis sin acceso al abstract."
+    },
+    "12f4029df10b": {
+      "resumen": "Listado institucional del European Heart Journal (EHJ) que agradece y nombra a los revisores que colaboraron con la revista durante 2025. Es una nota administrativa de la publicación, sin contenido científico propio, pero reconoce el trabajo de revisión por pares que sostiene la calidad de la revista.",
+      "destacado": false
+    },
+    "e21b346c5ee0": {
+      "resumen": "El autor cuenta cómo construyó más de 20 canalizaciones de datos (pipelines) en tres meses apoyándose en modelos de lenguaje de gran escala (LLM, Large Language Model), y cómo el cuello de botella dejó de ser escribir código para pasar a ser el diseño de la arquitectura de cada pipeline. Le sirve a un médico que se inicia en análisis de datos porque muestra, de primera mano, qué cambia al trabajar con asistencia de IA: se gana velocidad de escritura pero sigue haciendo falta criterio para diseñar bien el flujo de datos.",
+      "destacado": false
+    },
+    "63400dc6d7e5": {
+      "resumen": "Artículo técnico que plantea dejar de lado ciertos componentes tradicionales del \"network edge\" (el borde de red, la capa de infraestructura que conecta los sistemas internos con internet) por considerarlos innecesariamente complejos. Puede interesarle a quien da sus primeros pasos en datos para entender, en términos generales, cómo se simplifican las arquitecturas de infraestructura que terminan sosteniendo cualquier proyecto de análisis de datos.",
+      "destacado": false
+    },
+    "1135b00329c4": {
+      "resumen": "Matemáticos verificaron formalmente, usando el asistente de demostración Lean (un lenguaje que chequea paso a paso la validez lógica de una prueba matemática), una serie de demostraciones elaboradas junto con el modelo de inteligencia artificial Claude. Le interesa a quien aprende análisis de datos porque es un ejemplo concreto de cómo auditar y validar de forma rigurosa el trabajo producido con IA, algo trasladable a validar modelos o resultados en medicina y datos.",
+      "destacado": false
+    },
+    "365b56319311": {
+      "resumen": "Simon Willison muestra la función \"extract columns\" de Datasette (herramienta para explorar y publicar datos guardados en SQLite), que permite tomar valores repetidos de una tabla y convertirlos en una tabla de referencia aparte, normalizando los datos. Le sirve a un médico que aprende análisis de datos porque es un ejemplo práctico de cómo limpiar y organizar mejor una base de datos real sin escribir SQL (Structured Query Language, el lenguaje para consultar bases de datos) complejo.",
+      "destacado": false
+    },
+    "028845f08757": {
+      "resumen": "Simon Willison comparte una cita breve de Sarah Drasner, referente en desarrollo web, en su blog personal donde suele comentar tecnología, datos e inteligencia artificial. Es un posteo corto, pero sigue el pulso de las voces con trayectoria en tecnología, algo útil para quien recién se inicia en el mundo de los datos y la IA.",
+      "destacado": false
+    },
+    "6d941193a2c2": {
+      "resumen": "Simon Willison anuncia la versión 4.4 de sqlite-utils, su herramienta de línea de comandos para crear, consultar y transformar bases de datos SQLite. Le sirve a quien aprende análisis de datos porque sqlite-utils es una vía simple para pasar de archivos CSV o JSON a una base de datos consultable, sin necesidad de un gestor de bases de datos complejo.",
+      "destacado": false
+    },
+    "ecfcf8a89c39": {
+      "resumen": "Comunicado oficial del Ministerio de Economía y Finanzas de Francia que confirma un acceso no autorizado a su sistema de información. Aunque no es estrictamente ciencia de datos, sirve como recordatorio de ciberseguridad: cualquiera que maneje bases de datos sensibles (como historias clínicas) debería tomar nota de este tipo de incidentes en organismos públicos.",
+      "destacado": false
+    },
+    "b72d1ae6a7ad": {
+      "resumen": "El artículo muestra dos conjuntos de datos con matrices de correlación prácticamente idénticas que, sin embargo, hacen que un perceptrón multicapa (MLP, Multilayer Perceptron, un tipo de red neuronal) rinda 32,6 puntos porcentuales distinto en precisión entre uno y otro. Es un buen recordatorio, en la línea del cuarteto de Anscombe, de que mirar solo las correlaciones entre variables puede ocultar diferencias profundas en los datos que sí afectan el desempeño de un modelo, algo clave para no sacar conclusiones apresuradas al analizar datos clínicos.",
       "destacado": true
     },
-    "e13d2ec93b89": {
-      "resumen": "KDnuggets compara cinco agentes de inteligencia artificial (IA) autoalojados —AnythingLLM, OpenClaw, n8n, Dify y OpenHands— que se pueden correr en niveles gratuitos de hosting, con comandos de instalación y una mirada realista de qué tareas puede sostener un modelo gratuito. Le sirve a un médico que arranca en análisis de datos porque muestra opciones concretas y sin costo para experimentar con agentes de IA propios, sin depender de servicios pagos en la nube.",
+    "bd42b539a06d": {
+      "resumen": "Guía de KDnuggets con siete pasos para configurar revisiones de código automáticas usando Claude Code, la herramienta de línea de comandos de inteligencia artificial de Anthropic. Le puede servir a un médico que está aprendiendo a programar y analizar datos para empezar a automatizar el control de calidad de sus propios scripts sin depender de un equipo de desarrollo.",
       "destacado": false
     },
-    "1f8e1fd86fa0": {
-      "resumen": "Hacker News destaca el anuncio de DeepSeek-V4.1-Flash-1214, una nueva versión del modelo de lenguaje (LLM, Large Language Model) rápido y económico de la empresa china DeepSeek. Le interesa a quien aprende análisis de datos porque estos modelos \"flash\" de bajo costo son una alternativa accesible para correr tareas de inteligencia artificial generativa a gran escala sin presupuesto corporativo.",
-      "destacado": false
+    "4c27af458275": {
+      "resumen": "Un ranking global ubicó a seis jugadores de Los Pumas entre los 100 mejores del mundo, aunque también quedaron afuera del listado algunos nombres esperados."
     },
-    "69dafa045f29": {
-      "resumen": "Towards Data Science propone un marco de cinco niveles para convertir el conocimiento tácito de una organización (desde documentos hasta decisiones de expertos ya registradas) en una capa de experiencia utilizable por sistemas de inteligencia artificial, construida en tres fases: codificar, alinear y potenciar, cada una con su propia métrica. Le sirve a un médico que estudia análisis de datos porque plantea cómo estructurar el conocimiento clínico propio para que sea aprovechable por herramientas de IA.",
-      "destacado": false
+    "32a6286e09ad": {
+      "resumen": "La URBA (Unión de Rugby de Buenos Aires) realizó su fiesta de cierre de temporada, coronó a los campeones y distinguió a los mejores jugadores del año."
     },
-    "e7d93eb0202b": {
-      "resumen": "Hacker News discute un informe sobre fallas de GitHub Sponsors, la plataforma de financiamiento para desarrolladores de código abierto, que seguiría sin pagarles miles de dólares acumulados a varios colaboradores. Le interesa a quien usa herramientas de ciencia de datos porque buena parte del ecosistema de inteligencia artificial y análisis de datos (bibliotecas de Python, frameworks) depende de proyectos de código abierto sostenidos por este tipo de financiamiento.",
-      "destacado": false
-    },
-    "4ce359c16313": {
-      "resumen": "Un usuario reporta en Hacker News que la interfaz de línea de comandos (CLI, Command Line Interface) de Google Antigravity escribió 287 gigabytes en disco en poco más de tres horas solo para generar un archivo de registro (log) de tareas en segundo plano de apenas 25 megabytes. Le sirve a quien se inicia en análisis de datos como advertencia sobre el riesgo de bugs de logging descontrolado en herramientas de IA/automatización, capaces de agotar el espacio en disco sin que el usuario lo note.",
-      "destacado": false
-    },
-    "1e1e90cba2d3": {
-      "resumen": "Hacker News comparte una retrospectiva técnica sobre un sistema de realidad virtual fotográfica que corría a 30 cuadros por segundo (FPS, Frames Per Second) en una computadora con procesador Pentium de 90 MHz allá por 1994. Es más una curiosidad de historia de la computación que ciencia de datos aplicada, pero le sirve a quien programa para dimensionar cuánto rendimiento se podía exprimir de hardware muy limitado con ingeniería prolija.",
-      "destacado": false
-    },
-    "01e948f56401": {
-      "resumen": "Simon Willison presenta el nuevo comando \"shot-scraper video\" de su herramienta shot-scraper, que permite grabar en video las acciones de un agente de inteligencia artificial mientras interactúa con páginas web, útil para documentar o auditar su comportamiento. Le sirve a quien aprende análisis de datos y automatización porque es una forma simple de generar evidencia visual reproducible del trabajo de un agente, sin armar infraestructura de grabación desde cero.",
-      "destacado": false
-    },
-    "7c8cfc3588b8": {
-      "resumen": "La URBA (Unión de Rugby de Buenos Aires) cerró la temporada 2026 sin los ascensos y descensos previstos, en medio de la previa al recambio de autoridades con un nuevo presidente en camino."
-    },
-    "b719eaae3c72": {
-      "resumen": "Los Pumas sumarían un partido ante Sudáfrica en Miami como parte del calendario del Rugby Championship 2027."
-    },
-    "f565b90ac4e5": {
-      "resumen": "El club Dogos volverá a jugar de local en su antigua sede para la temporada 2027 del SRAM (Súper Rugby Americas)."
+    "ae43185ff8e7": {
+      "resumen": "Al igual que Los Pumas, la selección de rugby de Francia reorganiza su cuerpo técnico de cara a la Copa del Mundo."
     }
   }
 }

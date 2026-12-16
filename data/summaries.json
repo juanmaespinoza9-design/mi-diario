@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T10:04:32Z",
+  "generated_at": "2026-12-16T22:05:30Z",
   "summaries": {
     "5ccad87022e4": {
       "resumen": "Artículo de opinión de Harlan Krumholz y colegas en JACC (Journal of the American College of Cardiology) que reflexiona sobre cómo conversar sobre prevención cardiovascular con un paciente de 30 años, cuando el riesgo a corto plazo es bajo pero las decisiones de estilo de vida pesan a largo plazo. Sirve para pensar la comunicación de riesgo con pacientes jóvenes, un desafío habitual en el consultorio.",
@@ -30,12 +30,8 @@
     },
     "44d2a660b57f": {
       "resumen": "Un estudio grande en Estados Unidos no encontró una asociación sólida entre el cambio de horario de verano (horario de verano, Daylight Saving Time) y un mayor riesgo de eventos de salud, como infartos o accidentes cerebrovasculares. Vale la pena mirarlo porque todos los años se reaviva el debate sobre si el cambio de hora afecta al corazón, y esta evidencia poblacional ayuda a poner paños fríos al tema.",
-      "destacado": true,
+      "destacado": false,
       "analisis": "Diseño: Según el título de TCTMD, se trata de un estudio observacional de gran tamaño realizado en Estados Unidos (probablemente un análisis poblacional o de registros de salud); no se dispone de precisiones sobre aleatorización, cegamiento ni número exacto de centros o pacientes por no contar con el artículo original.\nPoblación: Población general de Estados Unidos expuesta a los cambios de horario de verano (Daylight Saving Time), sin que la fuente especifique criterios de inclusión o exclusión puntuales.\nIntervención: No aplica una intervención activa: se compara la ocurrencia de eventos de salud (cardiovasculares y de otro tipo) en los períodos cercanos al cambio de hora frente a períodos sin cambio.\nResultados: El título indica que no se halló asociación entre el cambio de horario y un mayor riesgo de salud, pero no se dispone de las cifras (razones de riesgo, intervalos de confianza) por no contar con el abstract.\nLimitaciones: Al ser un estudio observacional, no puede establecer causalidad y queda expuesto a factores de confusión no medidos; tampoco se conoce el tipo de eventos relevados ni el tiempo de seguimiento.\nMensaje: Aporta tranquilidad epidemiológica frente a la preocupación recurrente de que el cambio de horario de verano dispare eventos cardiovasculares, aunque conviene esperar la publicación completa para confirmar el hallazgo.\nNota: análisis sin acceso al abstract."
-    },
-    "3a970fc3c903": {
-      "resumen": "Transmisión educativa en vivo de un caso de cardiología intervencionista en el Piedmont Hospital de Atlanta, centrada en el uso de balones liberadores de fármaco (drug coated balloons) en lesiones coronarias complejas. Sirve para ver en la práctica cómo se resuelven casos técnicamente difíciles, aunque es contenido formativo y no un estudio con resultados propios.",
-      "destacado": false
     },
     "6c42fa4d53be": {
       "resumen": "Columna de opinión en TCTMD que se pregunta qué le falta todavía a la formación en cardiología intervencionista y estructural para estar a la altura de una especialidad que cambia rápido. Interesa para pensar qué competencias conviene reforzar en la formación de becarios y especialistas, aunque es una reflexión y no releva datos propios.",
@@ -49,40 +45,8 @@
       "resumen": "Simon Willison anuncia la versión 1.0a49 de Datasette, su herramienta para explorar y publicar datos guardados en SQLite, con la función de extracción de columnas que convierte valores repetidos en una tabla de referencia aparte. Le sirve a quien aprende análisis de datos porque muestra una forma simple de normalizar una base de datos sin escribir consultas SQL (Structured Query Language) complejas.",
       "destacado": false
     },
-    "8d286c5d2a39": {
-      "resumen": "Nota de seguridad informática que advierte cómo las herramientas de ataque basadas en inteligencia artificial están acelerando la explotación de vulnerabilidades en sistemas con deuda técnica (código viejo o mal mantenido). Le sirve a un médico que maneja datos sensibles para entender que la IA también elevó el riesgo del lado de los atacantes, no solo las herramientas defensivas.",
-      "destacado": false
-    },
-    "467051d5f6b2": {
-      "resumen": "Voyage AI, una empresa de inteligencia artificial, presenta una técnica que usa modelos de lenguaje de gran escala (LLM, Large Language Model) para lograr compresión de datos sin pérdida mucho más rápida que los métodos tradicionales. Le aporta a un médico que aprende análisis de datos una idea concreta de cómo la inteligencia artificial generativa puede optimizar tareas de almacenamiento y procesamiento de información más allá de generar texto.",
-      "destacado": true
-    },
-    "8aae19edda24": {
-      "resumen": "Una fundación dedicada a la inteligencia artificial abierta publicó un pedido al Congreso de Estados Unidos para proteger el desarrollo de modelos de código abierto y de pesos abiertos (open-weight), frente a regulaciones que podrían favorecer solo a las grandes empresas. Le interesa a quien aprende análisis de datos porque el futuro regulatorio de la IA abierta define qué herramientas van a seguir disponibles de forma gratuita y transparente para seguir aprendiendo.",
-      "destacado": false
-    },
-    "a20a939e35b4": {
-      "resumen": "El sitio de reviews Rtings descubrió que el firmware (software interno) de un televisor contenía código que mencionaba su nombre, aparentemente para detectar sus pruebas y mostrar mejores resultados de forma artificial. Sirve como caso de estudio sobre cómo los fabricantes pueden manipular mediciones automatizadas, un principio aplicable a desconfiar de benchmarks de IA preparados de antemano.",
-      "destacado": false
-    },
     "003613e8777d": {
       "resumen": "Simon Willison describe cómo usa Fly Sprites, un entorno aislado (sandbox) de ejecución de código, para que su Datasette Agent (asistente de inteligencia artificial sobre bases de datos) pueda correr código de forma segura sin arriesgar el sistema principal. Le sirve a quien aprende análisis de datos para entender por qué conviene aislar la ejecución de código generado por IA antes de confiar en sus resultados.",
-      "destacado": false
-    },
-    "b69a3a9d6ad2": {
-      "resumen": "Lanzamiento de un nuevo plugin para Datasette Agent que permite que las sesiones del asistente de inteligencia artificial ejecuten código dentro de un entorno aislado (sandbox) impulsado por Fly Sprites 2.0. Es un ejemplo práctico de cómo sumar capas de seguridad cuando se deja que una IA ejecute código sobre datos propios.",
-      "destacado": false
-    },
-    "f74b2789b16c": {
-      "resumen": "Guía de KDnuggets sobre tres patrones de valores centinela (sentinel values) en Python para distinguir, sin ambigüedad, cuándo un dato está realmente vacío o faltante. Le sirve a un médico que está aprendiendo a programar porque evita errores sutiles al limpiar y validar bases de datos clínicas.",
-      "destacado": false
-    },
-    "1e29d5a854ef": {
-      "resumen": "Tutorial de Towards Data Science que explica por qué los totales de una matriz en Power BI (herramienta de inteligencia de negocios de Microsoft) a veces no coinciden con la suma de sus columnas, y cómo corregirlo con Totales Visuales o una medida DAX (Data Analysis Expressions) específica. Útil para un médico que arma reportes o tableros con datos de su servicio y necesita que los números cierren.",
-      "destacado": false
-    },
-    "11934bdc5f33": {
-      "resumen": "El autor puso a competir a tres agentes de inteligencia artificial independientes para resolver una versión miniatura del problema criptográfico de Bitcoin, y analiza qué implican los resultados para la seguridad futura de esa criptomoneda. Le sirve a quien aprende de datos e inteligencia artificial para dimensionar, con un ejemplo concreto, qué tan lejos (o cerca) están los agentes de IA actuales de romper esquemas criptográficos reales.",
       "destacado": false
     },
     "c8df62f7226d": {
@@ -91,8 +55,49 @@
     "a77e36d7af14": {
       "resumen": "El velocista argentino Marcos Moneta probó suerte en los 100 metros llanos y se midió, en tiempo, contra la marca histórica de Usain Bolt."
     },
-    "88116ec96b03": {
-      "resumen": "La historia de Alejandro Allub, el cordobés que combina su paso por Los Pumas con una carrera en medicina, con la disciplina deportiva como hilo conductor."
+    "e620b9133eab": {
+      "resumen": "TRANSFORM II es un ensayo clínico aleatorizado que comparó un balón liberador de sirolimus (fármaco antiproliferativo) frente a un stent liberador de everolimus (DES, stent liberador de fármaco) en lesiones coronarias nativas de novo, con seguimiento a un año. Vale la pena mirarlo porque es un estudio de no inferioridad grande y multicéntrico que suma evidencia a favor de evitar el implante permanente de un stent en ciertas lesiones coronarias.",
+      "destacado": true,
+      "analisis": "Diseño: Ensayo clínico aleatorizado, multicéntrico, de no inferioridad, con 1842 pacientes en alrededor de 53 centros de 11 países de Europa, Asia y América del Sur; según la cobertura de TCTMD, la aleatorización se realizó recién después de una preparación exitosa de la lesión.\nPoblación: Pacientes con lesiones coronarias nativas de novo (sin stent previo), descriptos por los investigadores como una población \"superselectiva\" tras la preparación de la lesión.\nIntervención: Balón liberador de sirolimus (fármaco antiproliferativo; MagicTouch) frente al comparador activo, un stent liberador de everolimus (DES, drug-eluting stent).\nResultados: El criterio de valoración principal, falla de la lesión tratada (target-lesion failure) a 12 meses, fue del 2.1% con el balón frente al 2.4% con el stent, cumpliendo el objetivo de no inferioridad (p = 0.004). El uso de stent de rescate (bailout stenting) en el grupo balón fue del 7.6%, más bajo que el aproximadamente 20% reportado en el ensayo SELUTION DeNovo según el discutidor del estudio.\nLimitaciones: Tasas de falla de la lesión tratada más bajas de lo esperado por los propios investigadores, lo que genera dudas sobre selección de pacientes y experiencia de los operadores; población descripta como altamente seleccionada, lo que podría limitar la generalización a la práctica diaria; seguimiento de solo 12 meses, aunque está previsto extenderlo a 5 años para evaluar eventos tardíos relacionados con el dispositivo.\nMensaje: Suma evidencia a favor de las estrategias \"sin dejar nada implantado\" (leave nothing behind) con balones liberadores de fármaco en lesiones coronarias de novo seleccionadas, aunque conviene esperar el seguimiento a más largo plazo y la publicación completa (aceptada, según el patrocinador, en The Lancet) antes de cambiar la práctica rutinaria."
+    },
+    "bae6f99563b6": {
+      "resumen": "Documento de la American College of Cardiology (Colegio Americano de Cardiología) que establece los estándares de entrenamiento avanzado en cardio-oncología, la subespecialidad que atiende los efectos cardiovasculares del cáncer y de sus tratamientos. Vale la pena mirarlo porque define qué competencias debería certificar un cardiólogo que se forma en esta área, cada vez más relevante por la mayor sobrevida de los pacientes oncológicos.",
+      "destacado": false
+    },
+    "71d2cb80c888": {
+      "resumen": "Los Pumitas ya saben cuál será su recorrido en el Mundial Juvenil de Rugby 2027, que se disputará en Georgia con un nuevo formato de eliminación directa."
+    },
+    "85e46afb51ef": {
+      "resumen": "Una empresa lanzó un calefón doméstico que, además de calentar agua, aloja dos placas gráficas RTX 4090 (GPU, unidad de procesamiento gráfico) para correr cargas de inteligencia artificial y reutilizar su calor residual, por una suscripción mensual. Le sirve a un médico que aprende de datos para dimensionar cuánto cuesta y cuánto calor genera entrenar o correr modelos de IA, un costo de infraestructura que suele quedar oculto detrás de la nube.",
+      "destacado": false
+    },
+    "a86a87e2bac1": {
+      "resumen": "El blog de fast.ai advierte que delegar la resolución de problemas a asistentes de inteligencia artificial puede erosionar habilidades de identificación del problema (\"problem finding\") que décadas de investigación en educación consideran clave para resolver problemas de forma efectiva. Le sirve a un médico que está aprendiendo análisis de datos para no saltear la etapa de entender bien el problema antes de pedirle una solución a la IA.",
+      "destacado": false
+    },
+    "bc9e82c2ed0c": {
+      "resumen": "Según esta nota, la aseguradora estadounidense Allstate viene sufriendo ataques casi continuos con herramientas basadas en inteligencia artificial contra sus sistemas, lo que afectó la disponibilidad de sus servicios. Le sirve a un médico que maneja datos sensibles de pacientes para dimensionar cómo la IA también potenció la capacidad ofensiva de los atacantes contra infraestructura digital, no solo las defensas.",
+      "destacado": false
+    },
+    "49d14c1f92e5": {
+      "resumen": "Google presentó Gemini Titanium, una variante de su modelo de inteligencia artificial Gemini orientada a la ciberdefensa de punta (\"frontier cyber defense\"), pensada para detectar y responder a amenazas informáticas avanzadas. Le sirve a un médico que aprende de datos para ver cómo las grandes empresas de IA empiezan a ofrecer modelos especializados por dominio, más allá del asistente de uso general.",
+      "destacado": false
+    },
+    "2276eee07a82": {
+      "resumen": "KDnuggets explica por qué los paneles sintéticos (datos de comportamiento simulados por IA) agilizan la investigación conductual pero producen datos excesivamente confiados y poco realistas, y por qué conviene mantener revisión humana (\"human-in-the-loop\") en el circuito. Le sirve a un médico que aprende análisis de datos para desconfiar de resultados demasiado prolijos generados por IA y diseñar flujos de trabajo que deriven los casos dudosos a una persona.",
+      "destacado": false
+    },
+    "36d58cca9cfa": {
+      "resumen": "Towards Data Science propone cinco prácticas para que un equipo de análisis use la inteligencia artificial de forma pareja: horarios de consulta, instrucciones reutilizables (prompts) compartidas y una regla de gobierno, experimentar rápido pero escalar con cuidado. Le sirve a un médico que lidera o integra un equipo de análisis de datos para ordenar el uso cotidiano de la IA sin perder control de calidad.",
+      "destacado": false
+    },
+    "2e041648194f": {
+      "resumen": "KDnuggets repasa siete conceptos estadísticos que incluso quienes trabajan con datos siguen interpretando mal, no por errores de cálculo sino por malentender qué significa realmente el número (por ejemplo el valor de p o un intervalo de confianza). Le sirve especialmente a un médico que está aprendiendo análisis de datos porque esos mismos malentendidos estadísticos son frecuentes al leer artículos científicos clínicos y conviene identificarlos a tiempo.",
+      "destacado": true
+    },
+    "ebfd7f1e726a": {
+      "resumen": "Towards Data Science plantea que la ciencia de datos se dividió en dos caminos: uno más cercano al lenguaje de consulta estructurada (SQL) y a los experimentos A/B, y otro centrado en Python de producción y diseño de sistemas de aprendizaje automático (machine learning), con tres preguntas para elegir el propio rumbo. Le sirve a un médico en transición hacia el análisis de datos para orientar qué perfil conviene desarrollar según sus intereses.",
+      "destacado": false
     }
   }
 }

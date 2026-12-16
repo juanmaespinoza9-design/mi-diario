@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:05:47Z",
+  "generated_at": "2026-12-16T10:04:32Z",
   "summaries": {
     "5ccad87022e4": {
       "resumen": "Artículo de opinión de Harlan Krumholz y colegas en JACC (Journal of the American College of Cardiology) que reflexiona sobre cómo conversar sobre prevención cardiovascular con un paciente de 30 años, cuando el riesgo a corto plazo es bajo pero las decisiones de estilo de vida pesan a largo plazo. Sirve para pensar la comunicación de riesgo con pacientes jóvenes, un desafío habitual en el consultorio.",
@@ -11,25 +11,8 @@
       "destacado": false,
       "analisis": "Diseño: Artículo de perspectiva/análisis conceptual publicado en JACC (Journal of the American College of Cardiology); el título y la fuente no precisan si incluye un análisis empírico propio, ni número de centros o de pacientes.\nPoblación: Pacientes evaluados con ecuaciones de riesgo cardiovascular tradicionales (como PREVENT, Predicting Risk of cardiovascular disease EVENTs), con foco en los subgrupos donde esas calculadoras subestiman o sobreestiman el riesgo real.\nIntervención: Propuesta de un enfoque de evaluación de riesgo integrado, que combine la ecuación de riesgo con otros datos clínicos y de contexto en vez de depender de un único puntaje.\nResultados: No disponibles en esta fuente; no hay cifras de desempeño (sensibilidad, calibración) por no contar con el abstract.\nLimitaciones: Por tratarse de una perspectiva, es posible que sintetice evidencia previa en lugar de reportar datos originales propios; no se conoce el método con que se identificaron los \"puntos ciegos\" de las ecuaciones.\nMensaje: Invita a no usar las calculadoras de riesgo de forma aislada y a sumar juicio clínico e información social/contextual en los pacientes donde la ecuación puede fallar.\nNota: análisis sin acceso al abstract."
     },
-    "f54295250122": {
-      "resumen": "Datos del registro TRIPLACE comparan, en pacientes con insuficiencia tricuspídea significativa, tres caminos terapéuticos: reemplazo valvular tricuspídeo transcatéter (TTVR, Transcatheter Tricuspid Valve Replacement), reparación borde a borde transcatéter (T-TEER, Transcatheter Tricuspid Edge-to-Edge Repair) o tratamiento médico solo, para ayudar a definir qué paciente se beneficia con cada estrategia y en qué momento. Interesa porque la insuficiencia tricuspídea severa recién empieza a tener opciones percutáneas y todavía no está claro a quién ofrecer cada una.",
-      "destacado": true,
-      "analisis": "Diseño: Análisis de datos del registro TRIPLACE (observacional), según lo comunicado por TCTMD; no se dispone del número exacto de centros ni de pacientes a partir del título y la nota periodística.\nPoblación: Pacientes con insuficiencia tricuspídea significativa evaluados para definir conducta entre tratamiento médico, T-TEER o TTVR; los criterios de inclusión y exclusión puntuales no están detallados en esta fuente.\nIntervención: Comparación entre TTVR (reemplazo valvular tricuspídeo transcatéter), T-TEER (reparación borde a borde transcatéter) y tratamiento médico óptimo.\nResultados: No disponibles en la fuente consultada (nota periodística de TCTMD, sin acceso al estudio original ni a cifras de eventos).\nLimitaciones: Diseño observacional con riesgo de confusión por indicación, ya que los pacientes no se asignan al azar a cada estrategia; ausencia de datos de seguimiento a largo plazo en la nota; posible heterogeneidad entre los centros del registro.\nMensaje: Aporta evidencia de la práctica real para ayudar a elegir la estrategia (médica, reparación o reemplazo) según el perfil del paciente con insuficiencia tricuspídea, en un terreno donde todavía escasea la evidencia aleatorizada.\nNota: análisis sin acceso al abstract."
-    },
-    "390579ddf3b2": {
-      "resumen": "Nota de TCTMD sobre los resultados del Match 2027 de Cardiología Intervencionista en Estados Unidos, que muestra más posiciones cubiertas y cambios hacia un entrenamiento más simplificado. Sirve para seguir cómo evoluciona la formación de los futuros hemodinamistas, aunque es una nota informativa sobre el proceso de residencias/becas y no un estudio clínico.",
-      "destacado": false
-    },
-    "ae819e39d3f5": {
-      "resumen": "Simon Willison comenta que GPT-6.3 Astra, el nuevo modelo de inteligencia artificial generativa de OpenAI lanzado hace apenas 48 horas, se destaca especialmente en la generación de video y el modelado 3D, más de lo esperado para este tipo de herramienta. Le sirve a un médico que se inicia en ciencia de datos para dimensionar qué tan rápido avanzan las capacidades multimodales de la IA, más allá de la generación de texto.",
-      "destacado": false
-    },
     "09eccb51adf3": {
       "resumen": "Revisión en el European Heart Journal (EHJ) que repasa los mecanismos de la aterosclerosis coronaria, el rol de la imagen intravascular (como el ultrasonido intracoronario o la tomografía de coherencia óptica) para caracterizar la placa, y las nuevas estrategias terapéuticas en estudio para la cardiopatía isquémica. Vale la pena mirarlo porque condensa en un solo artículo el estado actual del diagnóstico por imágenes y el tratamiento de la enfermedad coronaria, aunque es una revisión narrativa y no un estudio con resultados propios.",
-      "destacado": false
-    },
-    "e3e5fec85862": {
-      "resumen": "Nota de TCTMD que resume lo más relevante presentado en el congreso 2026 de la American Heart Association (AHA), la principal cita anual de cardiología de Estados Unidos. Sirve para tener un pantallazo rápido de las novedades del congreso sin rastrear cada estudio por separado, aunque al ser un resumen periodístico no reemplaza la lectura de los trabajos originales.",
       "destacado": false
     },
     "1af7c85fbec7": {
@@ -45,50 +28,71 @@
       "resumen": "Listado institucional del European Heart Journal (EHJ) que agradece y nombra a los revisores que colaboraron con la revista durante 2025. Es una nota administrativa de la publicación, sin contenido científico propio, pero reconoce el trabajo de revisión por pares que sostiene la calidad de la revista.",
       "destacado": false
     },
-    "e21b346c5ee0": {
-      "resumen": "El autor cuenta cómo construyó más de 20 canalizaciones de datos (pipelines) en tres meses apoyándose en modelos de lenguaje de gran escala (LLM, Large Language Model), y cómo el cuello de botella dejó de ser escribir código para pasar a ser el diseño de la arquitectura de cada pipeline. Le sirve a un médico que se inicia en análisis de datos porque muestra, de primera mano, qué cambia al trabajar con asistencia de IA: se gana velocidad de escritura pero sigue haciendo falta criterio para diseñar bien el flujo de datos.",
+    "44d2a660b57f": {
+      "resumen": "Un estudio grande en Estados Unidos no encontró una asociación sólida entre el cambio de horario de verano (horario de verano, Daylight Saving Time) y un mayor riesgo de eventos de salud, como infartos o accidentes cerebrovasculares. Vale la pena mirarlo porque todos los años se reaviva el debate sobre si el cambio de hora afecta al corazón, y esta evidencia poblacional ayuda a poner paños fríos al tema.",
+      "destacado": true,
+      "analisis": "Diseño: Según el título de TCTMD, se trata de un estudio observacional de gran tamaño realizado en Estados Unidos (probablemente un análisis poblacional o de registros de salud); no se dispone de precisiones sobre aleatorización, cegamiento ni número exacto de centros o pacientes por no contar con el artículo original.\nPoblación: Población general de Estados Unidos expuesta a los cambios de horario de verano (Daylight Saving Time), sin que la fuente especifique criterios de inclusión o exclusión puntuales.\nIntervención: No aplica una intervención activa: se compara la ocurrencia de eventos de salud (cardiovasculares y de otro tipo) en los períodos cercanos al cambio de hora frente a períodos sin cambio.\nResultados: El título indica que no se halló asociación entre el cambio de horario y un mayor riesgo de salud, pero no se dispone de las cifras (razones de riesgo, intervalos de confianza) por no contar con el abstract.\nLimitaciones: Al ser un estudio observacional, no puede establecer causalidad y queda expuesto a factores de confusión no medidos; tampoco se conoce el tipo de eventos relevados ni el tiempo de seguimiento.\nMensaje: Aporta tranquilidad epidemiológica frente a la preocupación recurrente de que el cambio de horario de verano dispare eventos cardiovasculares, aunque conviene esperar la publicación completa para confirmar el hallazgo.\nNota: análisis sin acceso al abstract."
+    },
+    "3a970fc3c903": {
+      "resumen": "Transmisión educativa en vivo de un caso de cardiología intervencionista en el Piedmont Hospital de Atlanta, centrada en el uso de balones liberadores de fármaco (drug coated balloons) en lesiones coronarias complejas. Sirve para ver en la práctica cómo se resuelven casos técnicamente difíciles, aunque es contenido formativo y no un estudio con resultados propios.",
       "destacado": false
     },
-    "63400dc6d7e5": {
-      "resumen": "Artículo técnico que plantea dejar de lado ciertos componentes tradicionales del \"network edge\" (el borde de red, la capa de infraestructura que conecta los sistemas internos con internet) por considerarlos innecesariamente complejos. Puede interesarle a quien da sus primeros pasos en datos para entender, en términos generales, cómo se simplifican las arquitecturas de infraestructura que terminan sosteniendo cualquier proyecto de análisis de datos.",
+    "6c42fa4d53be": {
+      "resumen": "Columna de opinión en TCTMD que se pregunta qué le falta todavía a la formación en cardiología intervencionista y estructural para estar a la altura de una especialidad que cambia rápido. Interesa para pensar qué competencias conviene reforzar en la formación de becarios y especialistas, aunque es una reflexión y no releva datos propios.",
       "destacado": false
     },
-    "1135b00329c4": {
-      "resumen": "Matemáticos verificaron formalmente, usando el asistente de demostración Lean (un lenguaje que chequea paso a paso la validez lógica de una prueba matemática), una serie de demostraciones elaboradas junto con el modelo de inteligencia artificial Claude. Le interesa a quien aprende análisis de datos porque es un ejemplo concreto de cómo auditar y validar de forma rigurosa el trabajo producido con IA, algo trasladable a validar modelos o resultados en medicina y datos.",
+    "b13f8a88682f": {
+      "resumen": "Nueva guía conjunta de las sociedades estadounidenses de cardiología (AHA/ACC, entre otras) para el manejo de la miocardiopatía hipertrófica, publicada en JACC (Journal of the American College of Cardiology). Vale la pena mirarla porque actualiza los criterios de diagnóstico, estratificación de riesgo y tratamiento de una enfermedad genética del corazón frecuente en la práctica clínica diaria.",
       "destacado": false
     },
-    "365b56319311": {
-      "resumen": "Simon Willison muestra la función \"extract columns\" de Datasette (herramienta para explorar y publicar datos guardados en SQLite), que permite tomar valores repetidos de una tabla y convertirlos en una tabla de referencia aparte, normalizando los datos. Le sirve a un médico que aprende análisis de datos porque es un ejemplo práctico de cómo limpiar y organizar mejor una base de datos real sin escribir SQL (Structured Query Language, el lenguaje para consultar bases de datos) complejo.",
+    "ab07df395bcb": {
+      "resumen": "Simon Willison anuncia la versión 1.0a49 de Datasette, su herramienta para explorar y publicar datos guardados en SQLite, con la función de extracción de columnas que convierte valores repetidos en una tabla de referencia aparte. Le sirve a quien aprende análisis de datos porque muestra una forma simple de normalizar una base de datos sin escribir consultas SQL (Structured Query Language) complejas.",
       "destacado": false
     },
-    "028845f08757": {
-      "resumen": "Simon Willison comparte una cita breve de Sarah Drasner, referente en desarrollo web, en su blog personal donde suele comentar tecnología, datos e inteligencia artificial. Es un posteo corto, pero sigue el pulso de las voces con trayectoria en tecnología, algo útil para quien recién se inicia en el mundo de los datos y la IA.",
+    "8d286c5d2a39": {
+      "resumen": "Nota de seguridad informática que advierte cómo las herramientas de ataque basadas en inteligencia artificial están acelerando la explotación de vulnerabilidades en sistemas con deuda técnica (código viejo o mal mantenido). Le sirve a un médico que maneja datos sensibles para entender que la IA también elevó el riesgo del lado de los atacantes, no solo las herramientas defensivas.",
       "destacado": false
     },
-    "6d941193a2c2": {
-      "resumen": "Simon Willison anuncia la versión 4.4 de sqlite-utils, su herramienta de línea de comandos para crear, consultar y transformar bases de datos SQLite. Le sirve a quien aprende análisis de datos porque sqlite-utils es una vía simple para pasar de archivos CSV o JSON a una base de datos consultable, sin necesidad de un gestor de bases de datos complejo.",
-      "destacado": false
-    },
-    "ecfcf8a89c39": {
-      "resumen": "Comunicado oficial del Ministerio de Economía y Finanzas de Francia que confirma un acceso no autorizado a su sistema de información. Aunque no es estrictamente ciencia de datos, sirve como recordatorio de ciberseguridad: cualquiera que maneje bases de datos sensibles (como historias clínicas) debería tomar nota de este tipo de incidentes en organismos públicos.",
-      "destacado": false
-    },
-    "b72d1ae6a7ad": {
-      "resumen": "El artículo muestra dos conjuntos de datos con matrices de correlación prácticamente idénticas que, sin embargo, hacen que un perceptrón multicapa (MLP, Multilayer Perceptron, un tipo de red neuronal) rinda 32,6 puntos porcentuales distinto en precisión entre uno y otro. Es un buen recordatorio, en la línea del cuarteto de Anscombe, de que mirar solo las correlaciones entre variables puede ocultar diferencias profundas en los datos que sí afectan el desempeño de un modelo, algo clave para no sacar conclusiones apresuradas al analizar datos clínicos.",
+    "467051d5f6b2": {
+      "resumen": "Voyage AI, una empresa de inteligencia artificial, presenta una técnica que usa modelos de lenguaje de gran escala (LLM, Large Language Model) para lograr compresión de datos sin pérdida mucho más rápida que los métodos tradicionales. Le aporta a un médico que aprende análisis de datos una idea concreta de cómo la inteligencia artificial generativa puede optimizar tareas de almacenamiento y procesamiento de información más allá de generar texto.",
       "destacado": true
     },
-    "bd42b539a06d": {
-      "resumen": "Guía de KDnuggets con siete pasos para configurar revisiones de código automáticas usando Claude Code, la herramienta de línea de comandos de inteligencia artificial de Anthropic. Le puede servir a un médico que está aprendiendo a programar y analizar datos para empezar a automatizar el control de calidad de sus propios scripts sin depender de un equipo de desarrollo.",
+    "8aae19edda24": {
+      "resumen": "Una fundación dedicada a la inteligencia artificial abierta publicó un pedido al Congreso de Estados Unidos para proteger el desarrollo de modelos de código abierto y de pesos abiertos (open-weight), frente a regulaciones que podrían favorecer solo a las grandes empresas. Le interesa a quien aprende análisis de datos porque el futuro regulatorio de la IA abierta define qué herramientas van a seguir disponibles de forma gratuita y transparente para seguir aprendiendo.",
       "destacado": false
     },
-    "4c27af458275": {
-      "resumen": "Un ranking global ubicó a seis jugadores de Los Pumas entre los 100 mejores del mundo, aunque también quedaron afuera del listado algunos nombres esperados."
+    "a20a939e35b4": {
+      "resumen": "El sitio de reviews Rtings descubrió que el firmware (software interno) de un televisor contenía código que mencionaba su nombre, aparentemente para detectar sus pruebas y mostrar mejores resultados de forma artificial. Sirve como caso de estudio sobre cómo los fabricantes pueden manipular mediciones automatizadas, un principio aplicable a desconfiar de benchmarks de IA preparados de antemano.",
+      "destacado": false
     },
-    "32a6286e09ad": {
-      "resumen": "La URBA (Unión de Rugby de Buenos Aires) realizó su fiesta de cierre de temporada, coronó a los campeones y distinguió a los mejores jugadores del año."
+    "003613e8777d": {
+      "resumen": "Simon Willison describe cómo usa Fly Sprites, un entorno aislado (sandbox) de ejecución de código, para que su Datasette Agent (asistente de inteligencia artificial sobre bases de datos) pueda correr código de forma segura sin arriesgar el sistema principal. Le sirve a quien aprende análisis de datos para entender por qué conviene aislar la ejecución de código generado por IA antes de confiar en sus resultados.",
+      "destacado": false
     },
-    "ae43185ff8e7": {
-      "resumen": "Al igual que Los Pumas, la selección de rugby de Francia reorganiza su cuerpo técnico de cara a la Copa del Mundo."
+    "b69a3a9d6ad2": {
+      "resumen": "Lanzamiento de un nuevo plugin para Datasette Agent que permite que las sesiones del asistente de inteligencia artificial ejecuten código dentro de un entorno aislado (sandbox) impulsado por Fly Sprites 2.0. Es un ejemplo práctico de cómo sumar capas de seguridad cuando se deja que una IA ejecute código sobre datos propios.",
+      "destacado": false
+    },
+    "f74b2789b16c": {
+      "resumen": "Guía de KDnuggets sobre tres patrones de valores centinela (sentinel values) en Python para distinguir, sin ambigüedad, cuándo un dato está realmente vacío o faltante. Le sirve a un médico que está aprendiendo a programar porque evita errores sutiles al limpiar y validar bases de datos clínicas.",
+      "destacado": false
+    },
+    "1e29d5a854ef": {
+      "resumen": "Tutorial de Towards Data Science que explica por qué los totales de una matriz en Power BI (herramienta de inteligencia de negocios de Microsoft) a veces no coinciden con la suma de sus columnas, y cómo corregirlo con Totales Visuales o una medida DAX (Data Analysis Expressions) específica. Útil para un médico que arma reportes o tableros con datos de su servicio y necesita que los números cierren.",
+      "destacado": false
+    },
+    "11934bdc5f33": {
+      "resumen": "El autor puso a competir a tres agentes de inteligencia artificial independientes para resolver una versión miniatura del problema criptográfico de Bitcoin, y analiza qué implican los resultados para la seguridad futura de esa criptomoneda. Le sirve a quien aprende de datos e inteligencia artificial para dimensionar, con un ejemplo concreto, qué tan lejos (o cerca) están los agentes de IA actuales de romper esquemas criptográficos reales.",
+      "destacado": false
+    },
+    "c8df62f7226d": {
+      "resumen": "Último programa del año de Rugby Champagne Federal, con mucha información, invitados en vivo y el cierre de la temporada."
+    },
+    "a77e36d7af14": {
+      "resumen": "El velocista argentino Marcos Moneta probó suerte en los 100 metros llanos y se midió, en tiempo, contra la marca histórica de Usain Bolt."
+    },
+    "88116ec96b03": {
+      "resumen": "La historia de Alejandro Allub, el cordobés que combina su paso por Los Pumas con una carrera en medicina, con la disciplina deportiva como hilo conductor."
     }
   }
 }

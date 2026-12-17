@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:05:30Z",
+  "generated_at": "2026-12-17T10:04:15Z",
   "summaries": {
     "5ccad87022e4": {
       "resumen": "Artículo de opinión de Harlan Krumholz y colegas en JACC (Journal of the American College of Cardiology) que reflexiona sobre cómo conversar sobre prevención cardiovascular con un paciente de 30 años, cuando el riesgo a corto plazo es bajo pero las decisiones de estilo de vida pesan a largo plazo. Sirve para pensar la comunicación de riesgo con pacientes jóvenes, un desafío habitual en el consultorio.",
@@ -19,15 +19,6 @@
       "resumen": "TCTMD cubre un documento de consenso de sociedades estadounidenses que fija estándares de formación para cardiólogos dedicados a cuidados críticos cardiovasculares. Interesa porque define qué competencias debería tener un cardiólogo intensivista, un perfil cada vez más demandado en las unidades coronarias.",
       "destacado": false
     },
-    "ffccc6574f26": {
-      "resumen": "TCTMD reporta que, de forma sostenida, las cardiólogas mujeres reciben menos pagos de la industria (por consultoría o investigación, por ejemplo) que sus colegas varones. Importa porque pone un número a una brecha de género que puede influir en oportunidades de investigación y liderazgo dentro de la especialidad.",
-      "destacado": false,
-      "analisis": "Diseño: Análisis de datos de pagos de la industria a cardiólogos (probablemente a partir de un registro público como el Open Payments de Estados Unidos), según lo descripto por TCTMD; el título no precisa el período estudiado ni el método estadístico exacto.\nPoblación: Médicos cardiólogos, varones y mujeres, registrados en bases de pagos de la industria farmacéutica y de dispositivos en Estados Unidos.\nIntervención: Comparación de los montos de pago de la industria recibidos por cardiólogas mujeres frente a cardiólogos varones.\nResultados: No disponibles en esta fuente; la nota indica que la brecha es sostenida en el tiempo, pero no se cuenta con cifras concretas de diferencia de montos ni con intervalos de confianza.\nLimitaciones: Al tratarse de datos de pagos declarados, pueden no reflejar toda la actividad profesional ni ajustar por antigüedad o tipo de práctica; sin el abstract no se puede valorar el ajuste estadístico realizado.\nMensaje: Documenta una inequidad de género persistente en los ingresos por industria dentro de la cardiología, algo a tener presente al pensar en paridad y oportunidades dentro de la especialidad.\nNota: análisis sin acceso al abstract."
-    },
-    "12f4029df10b": {
-      "resumen": "Listado institucional del European Heart Journal (EHJ) que agradece y nombra a los revisores que colaboraron con la revista durante 2025. Es una nota administrativa de la publicación, sin contenido científico propio, pero reconoce el trabajo de revisión por pares que sostiene la calidad de la revista.",
-      "destacado": false
-    },
     "44d2a660b57f": {
       "resumen": "Un estudio grande en Estados Unidos no encontró una asociación sólida entre el cambio de horario de verano (horario de verano, Daylight Saving Time) y un mayor riesgo de eventos de salud, como infartos o accidentes cerebrovasculares. Vale la pena mirarlo porque todos los años se reaviva el debate sobre si el cambio de hora afecta al corazón, y esta evidencia poblacional ayuda a poner paños fríos al tema.",
       "destacado": false,
@@ -41,20 +32,6 @@
       "resumen": "Nueva guía conjunta de las sociedades estadounidenses de cardiología (AHA/ACC, entre otras) para el manejo de la miocardiopatía hipertrófica, publicada en JACC (Journal of the American College of Cardiology). Vale la pena mirarla porque actualiza los criterios de diagnóstico, estratificación de riesgo y tratamiento de una enfermedad genética del corazón frecuente en la práctica clínica diaria.",
       "destacado": false
     },
-    "ab07df395bcb": {
-      "resumen": "Simon Willison anuncia la versión 1.0a49 de Datasette, su herramienta para explorar y publicar datos guardados en SQLite, con la función de extracción de columnas que convierte valores repetidos en una tabla de referencia aparte. Le sirve a quien aprende análisis de datos porque muestra una forma simple de normalizar una base de datos sin escribir consultas SQL (Structured Query Language) complejas.",
-      "destacado": false
-    },
-    "003613e8777d": {
-      "resumen": "Simon Willison describe cómo usa Fly Sprites, un entorno aislado (sandbox) de ejecución de código, para que su Datasette Agent (asistente de inteligencia artificial sobre bases de datos) pueda correr código de forma segura sin arriesgar el sistema principal. Le sirve a quien aprende análisis de datos para entender por qué conviene aislar la ejecución de código generado por IA antes de confiar en sus resultados.",
-      "destacado": false
-    },
-    "c8df62f7226d": {
-      "resumen": "Último programa del año de Rugby Champagne Federal, con mucha información, invitados en vivo y el cierre de la temporada."
-    },
-    "a77e36d7af14": {
-      "resumen": "El velocista argentino Marcos Moneta probó suerte en los 100 metros llanos y se midió, en tiempo, contra la marca histórica de Usain Bolt."
-    },
     "e620b9133eab": {
       "resumen": "TRANSFORM II es un ensayo clínico aleatorizado que comparó un balón liberador de sirolimus (fármaco antiproliferativo) frente a un stent liberador de everolimus (DES, stent liberador de fármaco) en lesiones coronarias nativas de novo, con seguimiento a un año. Vale la pena mirarlo porque es un estudio de no inferioridad grande y multicéntrico que suma evidencia a favor de evitar el implante permanente de un stent en ciertas lesiones coronarias.",
       "destacado": true,
@@ -62,25 +39,6 @@
     },
     "bae6f99563b6": {
       "resumen": "Documento de la American College of Cardiology (Colegio Americano de Cardiología) que establece los estándares de entrenamiento avanzado en cardio-oncología, la subespecialidad que atiende los efectos cardiovasculares del cáncer y de sus tratamientos. Vale la pena mirarlo porque define qué competencias debería certificar un cardiólogo que se forma en esta área, cada vez más relevante por la mayor sobrevida de los pacientes oncológicos.",
-      "destacado": false
-    },
-    "71d2cb80c888": {
-      "resumen": "Los Pumitas ya saben cuál será su recorrido en el Mundial Juvenil de Rugby 2027, que se disputará en Georgia con un nuevo formato de eliminación directa."
-    },
-    "85e46afb51ef": {
-      "resumen": "Una empresa lanzó un calefón doméstico que, además de calentar agua, aloja dos placas gráficas RTX 4090 (GPU, unidad de procesamiento gráfico) para correr cargas de inteligencia artificial y reutilizar su calor residual, por una suscripción mensual. Le sirve a un médico que aprende de datos para dimensionar cuánto cuesta y cuánto calor genera entrenar o correr modelos de IA, un costo de infraestructura que suele quedar oculto detrás de la nube.",
-      "destacado": false
-    },
-    "a86a87e2bac1": {
-      "resumen": "El blog de fast.ai advierte que delegar la resolución de problemas a asistentes de inteligencia artificial puede erosionar habilidades de identificación del problema (\"problem finding\") que décadas de investigación en educación consideran clave para resolver problemas de forma efectiva. Le sirve a un médico que está aprendiendo análisis de datos para no saltear la etapa de entender bien el problema antes de pedirle una solución a la IA.",
-      "destacado": false
-    },
-    "bc9e82c2ed0c": {
-      "resumen": "Según esta nota, la aseguradora estadounidense Allstate viene sufriendo ataques casi continuos con herramientas basadas en inteligencia artificial contra sus sistemas, lo que afectó la disponibilidad de sus servicios. Le sirve a un médico que maneja datos sensibles de pacientes para dimensionar cómo la IA también potenció la capacidad ofensiva de los atacantes contra infraestructura digital, no solo las defensas.",
-      "destacado": false
-    },
-    "49d14c1f92e5": {
-      "resumen": "Google presentó Gemini Titanium, una variante de su modelo de inteligencia artificial Gemini orientada a la ciberdefensa de punta (\"frontier cyber defense\"), pensada para detectar y responder a amenazas informáticas avanzadas. Le sirve a un médico que aprende de datos para ver cómo las grandes empresas de IA empiezan a ofrecer modelos especializados por dominio, más allá del asistente de uso general.",
       "destacado": false
     },
     "2276eee07a82": {
@@ -98,6 +56,54 @@
     "ebfd7f1e726a": {
       "resumen": "Towards Data Science plantea que la ciencia de datos se dividió en dos caminos: uno más cercano al lenguaje de consulta estructurada (SQL) y a los experimentos A/B, y otro centrado en Python de producción y diseño de sistemas de aprendizaje automático (machine learning), con tres preguntas para elegir el propio rumbo. Le sirve a un médico en transición hacia el análisis de datos para orientar qué perfil conviene desarrollar según sus intereses.",
       "destacado": false
+    },
+    "0f164abaf101": {
+      "resumen": "OCEANIC-STROKE es un ensayo clínico de fase 3 que evaluó asundexián (un inhibidor oral del factor XIa) sumado al tratamiento antiplaquetario estándar para la prevención secundaria del accidente cerebrovascular isquémico no cardioembólico. Vale la pena mirarlo porque los inhibidores del factor XIa buscan separar el efecto antitrombótico del riesgo de sangrado frente a los anticoagulantes clásicos, y este estudio puso a prueba esa estrategia en pacientes con alto riesgo de recurrencia.",
+      "destacado": false,
+      "analisis": "Diseño: Ensayo clínico aleatorizado de fase 3, presentado como \"late-breaking\" según la cobertura de TCTMD; no se dispone de información sobre cegamiento, número de centros o de pacientes por no contar con el abstract.\nPoblación: Pacientes con accidente cerebrovascular isquémico no cardioembólico reciente, bajo tratamiento antiplaquetario estándar.\nIntervención: Agregado de asundexián (inhibidor oral del factor XIa) o placebo al tratamiento antiplaquetario de base.\nResultados: No disponibles por no contar con el abstract ni el artículo original.\nLimitaciones: Sin el artículo completo no se puede evaluar el riesgo de sesgo, el poder estadístico ni si el estudio llegó a su desenlace primario según lo planeado.\nMensaje: Los inhibidores del factor XIa son una clase en desarrollo activo para la prevención secundaria del accidente cerebrovascular; conviene esperar la publicación completa antes de sacar conclusiones para la práctica.\nNota: análisis sin acceso al abstract."
+    },
+    "0fc2d784926e": {
+      "resumen": "La newsletter Cardiology Trials repasa el ensayo RE-LY (Randomized Evaluation of Long-Term Anticoagulation Therapy), el estudio que comparó dabigatrán (un anticoagulante oral directo) frente a warfarina en pacientes con fibrilación auricular. Vale la pena mirarlo porque fue el ensayo que abrió la puerta a los anticoagulantes orales directos como alternativa a los antagonistas de la vitamina K, hoy de uso cotidiano.",
+      "destacado": false,
+      "analisis": "Diseño: Ensayo clínico aleatorizado, el RE-LY (Randomized Evaluation of Long-Term Anticoagulation Therapy), descripto aquí mediante una reseña de la newsletter Cardiology Trials y no del artículo original; no se cuenta con el abstract para precisar número de centros, de pacientes ni el tipo de cegamiento.\nPoblación: Pacientes con fibrilación auricular y al menos un factor de riesgo adicional de accidente cerebrovascular, candidatos a anticoagulación crónica.\nIntervención: Dabigatrán (anticoagulante oral directo inhibidor de la trombina) en dos dosis frente a warfarina (antagonista de la vitamina K) ajustada por RIN (razón internacional normalizada).\nResultados: No disponibles en esta fuente por tratarse de una reseña y no del artículo original; no se cuenta con cifras propias para citar.\nLimitaciones: Al depender de una reseña de terceros y no del abstract original, existe riesgo de que se simplifiquen u omitan matices metodológicos del ensayo original.\nMensaje: El RE-LY fue uno de los ensayos fundacionales que habilitó el uso de los anticoagulantes orales directos en fibrilación auricular, y revisarlo ayuda a entender por qué hoy son la primera opción frente a los antagonistas de la vitamina K en la mayoría de los pacientes.\nNota: análisis sin acceso al abstract."
+    },
+    "ec23ee68ab62": {
+      "resumen": "La newsletter Cardiology Trials resume y discute el ensayo BAFTA (Birmingham Atrial Fibrillation Treatment of the Aged Study), que comparó warfarina frente a aspirina en pacientes añosos con fibrilación auricular. Vale la pena mirarlo porque fue uno de los estudios que mostró que, incluso en pacientes mayores, la anticoagulación con warfarina es más eficaz que la aspirina para prevenir el accidente cerebrovascular.",
+      "destacado": false,
+      "analisis": "Diseño: Ensayo clínico aleatorizado, el BAFTA (Birmingham Atrial Fibrillation Treatment of the Aged Study), descripto aquí mediante una reseña de la newsletter Cardiology Trials y no del artículo original; no se dispone de número de centros, de pacientes ni del tipo de cegamiento por no contar con el abstract.\nPoblación: Pacientes de edad avanzada con fibrilación auricular, un grupo históricamente subrepresentado en los ensayos de anticoagulación.\nIntervención: Warfarina (antagonista de la vitamina K) frente a aspirina (antiagregante plaquetario) para la prevención de accidente cerebrovascular.\nResultados: No disponibles en esta fuente por tratarse de una reseña y no del artículo original; no se cuenta con cifras propias para citar.\nLimitaciones: Al depender de una reseña de terceros existe riesgo de que se omitan matices metodológicos del ensayo original; además, al centrarse en adultos mayores, su extrapolación a pacientes más jóvenes es limitada.\nMensaje: Refuerza que, también en el paciente añoso con fibrilación auricular, la anticoagulación oral suele ser preferible a la aspirina para prevenir el accidente cerebrovascular, siempre que el riesgo de sangrado lo permita.\nNota: análisis sin acceso al abstract."
+    },
+    "dcbe77c527a1": {
+      "resumen": "PgBouncer, el pooler de conexiones más usado para bases de datos PostgreSQL, lanzó la versión 1.26.2 que corrige diez vulnerabilidades, incluida una que permitía iniciar sesión usando el hash MD5 de la contraseña en lugar de la contraseña real. Le sirve a un médico que aprende análisis de datos para recordar que la infraestructura de bases de datos, y no solo el código de análisis, también necesita actualizarse por seguridad.",
+      "destacado": false
+    },
+    "b5bd8a025f35": {
+      "resumen": "Un aviso de seguridad en la lista de correo oss-sec describe una vulnerabilidad de escalamiento de privilegios que afecta a todas las versiones del kernel de Linux desde la 4.20. Le sirve a un médico que aprende análisis de datos para dimensionar la importancia de mantener actualizados los servidores y entornos donde corren sus análisis, ya que una falla de este tipo podría comprometer toda la máquina.",
+      "destacado": false
+    },
+    "89b84e528391": {
+      "resumen": "Simon Willison presenta las \"Enrichments\" de Datasette, una función que permite correr operaciones (como geocodificación o resúmenes con inteligencia artificial) directamente sobre las filas de una tabla publicada con esta herramienta de exploración de datos. Le sirve a un médico que aprende análisis de datos porque Datasette es una forma simple de publicar y explorar bases de datos propias, como series de casos o registros, sin escribir demasiado código.",
+      "destacado": false
+    },
+    "3d0c313841b4": {
+      "resumen": "Un hilo de Hacker News alerta que Canadá aprobó el proyecto de ley C-22, calificado por los usuarios como una norma que debilita la privacidad, y que ya estaría llevando a empresas de tecnología a irse del país. Le sirve a un médico que aprende análisis de datos para seguir de cerca cómo cambian las reglas de privacidad y manejo de datos, algo que también afecta el trabajo con datos de pacientes.",
+      "destacado": false
+    },
+    "7ae2946bb0aa": {
+      "resumen": "En Hacker News, una persona de 80 años cuenta cómo construyó con inteligencia artificial un espacio para dialogar y reflexionar (wisdomtable.ai). Le sirve a un médico que aprende análisis de datos como ejemplo de que hoy, incluso sin formación técnica previa, se puede prototipar una aplicación con IA, bajando la barrera de entrada para animarse a crear las propias herramientas.",
+      "destacado": false
+    },
+    "bdb9f3aa8db7": {
+      "resumen": "Simon Willison comparte la tira cómica xkcd número 3338, titulada \"Internet Friends\", una mirada humorística sobre los vínculos que se forjan en internet. Le sirve a un médico que aprende análisis de datos como una pausa liviana, al estilo del humor técnico que circula en esa comunidad.",
+      "destacado": false
+    },
+    "92dbf277edaf": {
+      "resumen": "Yacare XV afina la preparación para buscar su mejor actuación en el SRAM (Súper Regional Amateur) 2027."
+    },
+    "e648283568ed": {
+      "resumen": "La Unión de Rugby de Cuyo eligió nuevas autoridades."
+    },
+    "d46caa7cbef2": {
+      "resumen": "Un repaso de lo que dejó la última emisión de Rugby Champagne Federal, con invitados de lujo."
     }
   }
 }

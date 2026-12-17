@@ -1,22 +1,13 @@
 {
-  "generated_at": "2026-12-17T10:04:15Z",
+  "generated_at": "2026-12-17T22:04:07Z",
   "summaries": {
     "5ccad87022e4": {
       "resumen": "Artículo de opinión de Harlan Krumholz y colegas en JACC (Journal of the American College of Cardiology) que reflexiona sobre cómo conversar sobre prevención cardiovascular con un paciente de 30 años, cuando el riesgo a corto plazo es bajo pero las decisiones de estilo de vida pesan a largo plazo. Sirve para pensar la comunicación de riesgo con pacientes jóvenes, un desafío habitual en el consultorio.",
       "destacado": false,
       "analisis": "Diseño: Artículo de perspectiva en JACC (Journal of the American College of Cardiology) centrado en la comunicación clínica, según el título y la fuente en PubMed; no se dispone de datos sobre si incluye información original, número de pacientes o centros.\nPoblación: Pacientes jóvenes, en torno a los 30 años, sin enfermedad cardiovascular establecida pero con factores de riesgo o antecedentes familiares a considerar.\nIntervención: Discusión sobre cómo abordar la conversación de prevención cardiovascular (estilo de vida, factores de riesgo) en una consulta con un paciente joven.\nResultados: No aplica o no disponibles: por tratarse de un artículo de perspectiva no se esperan resultados cuantitativos propios, y no se cuenta con el abstract para confirmarlo.\nLimitaciones: Al ser una perspectiva, probablemente refleje la opinión de los autores más que evidencia original; no se conoce si cita datos poblacionales concretos.\nMensaje: Aporta un marco práctico para discutir prevención cardiovascular con pacientes jóvenes, un escenario frecuente en el consultorio donde el riesgo a corto plazo es bajo pero las decisiones de hoy pesan a largo plazo.\nNota: análisis sin acceso al abstract."
     },
-    "d3102002214e": {
-      "resumen": "Allen NB y colegas analizan en JACC a qué pacientes no logran captar bien las ecuaciones de riesgo cardiovascular tradicionales y proponen un enfoque de evaluación de riesgo integrado para manejar esa incertidumbre. Interesa porque las calculadoras de riesgo que se usan a diario (como PREVENT) tienen puntos ciegos conocidos en ciertas poblaciones.",
-      "destacado": false,
-      "analisis": "Diseño: Artículo de perspectiva/análisis conceptual publicado en JACC (Journal of the American College of Cardiology); el título y la fuente no precisan si incluye un análisis empírico propio, ni número de centros o de pacientes.\nPoblación: Pacientes evaluados con ecuaciones de riesgo cardiovascular tradicionales (como PREVENT, Predicting Risk of cardiovascular disease EVENTs), con foco en los subgrupos donde esas calculadoras subestiman o sobreestiman el riesgo real.\nIntervención: Propuesta de un enfoque de evaluación de riesgo integrado, que combine la ecuación de riesgo con otros datos clínicos y de contexto en vez de depender de un único puntaje.\nResultados: No disponibles en esta fuente; no hay cifras de desempeño (sensibilidad, calibración) por no contar con el abstract.\nLimitaciones: Por tratarse de una perspectiva, es posible que sintetice evidencia previa en lugar de reportar datos originales propios; no se conoce el método con que se identificaron los \"puntos ciegos\" de las ecuaciones.\nMensaje: Invita a no usar las calculadoras de riesgo de forma aislada y a sumar juicio clínico e información social/contextual en los pacientes donde la ecuación puede fallar.\nNota: análisis sin acceso al abstract."
-    },
     "09eccb51adf3": {
       "resumen": "Revisión en el European Heart Journal (EHJ) que repasa los mecanismos de la aterosclerosis coronaria, el rol de la imagen intravascular (como el ultrasonido intracoronario o la tomografía de coherencia óptica) para caracterizar la placa, y las nuevas estrategias terapéuticas en estudio para la cardiopatía isquémica. Vale la pena mirarlo porque condensa en un solo artículo el estado actual del diagnóstico por imágenes y el tratamiento de la enfermedad coronaria, aunque es una revisión narrativa y no un estudio con resultados propios.",
-      "destacado": false
-    },
-    "1af7c85fbec7": {
-      "resumen": "TCTMD cubre un documento de consenso de sociedades estadounidenses que fija estándares de formación para cardiólogos dedicados a cuidados críticos cardiovasculares. Interesa porque define qué competencias debería tener un cardiólogo intensivista, un perfil cada vez más demandado en las unidades coronarias.",
       "destacado": false
     },
     "44d2a660b57f": {
@@ -41,20 +32,8 @@
       "resumen": "Documento de la American College of Cardiology (Colegio Americano de Cardiología) que establece los estándares de entrenamiento avanzado en cardio-oncología, la subespecialidad que atiende los efectos cardiovasculares del cáncer y de sus tratamientos. Vale la pena mirarlo porque define qué competencias debería certificar un cardiólogo que se forma en esta área, cada vez más relevante por la mayor sobrevida de los pacientes oncológicos.",
       "destacado": false
     },
-    "2276eee07a82": {
-      "resumen": "KDnuggets explica por qué los paneles sintéticos (datos de comportamiento simulados por IA) agilizan la investigación conductual pero producen datos excesivamente confiados y poco realistas, y por qué conviene mantener revisión humana (\"human-in-the-loop\") en el circuito. Le sirve a un médico que aprende análisis de datos para desconfiar de resultados demasiado prolijos generados por IA y diseñar flujos de trabajo que deriven los casos dudosos a una persona.",
-      "destacado": false
-    },
     "36d58cca9cfa": {
       "resumen": "Towards Data Science propone cinco prácticas para que un equipo de análisis use la inteligencia artificial de forma pareja: horarios de consulta, instrucciones reutilizables (prompts) compartidas y una regla de gobierno, experimentar rápido pero escalar con cuidado. Le sirve a un médico que lidera o integra un equipo de análisis de datos para ordenar el uso cotidiano de la IA sin perder control de calidad.",
-      "destacado": false
-    },
-    "2e041648194f": {
-      "resumen": "KDnuggets repasa siete conceptos estadísticos que incluso quienes trabajan con datos siguen interpretando mal, no por errores de cálculo sino por malentender qué significa realmente el número (por ejemplo el valor de p o un intervalo de confianza). Le sirve especialmente a un médico que está aprendiendo análisis de datos porque esos mismos malentendidos estadísticos son frecuentes al leer artículos científicos clínicos y conviene identificarlos a tiempo.",
-      "destacado": true
-    },
-    "ebfd7f1e726a": {
-      "resumen": "Towards Data Science plantea que la ciencia de datos se dividió en dos caminos: uno más cercano al lenguaje de consulta estructurada (SQL) y a los experimentos A/B, y otro centrado en Python de producción y diseño de sistemas de aprendizaje automático (machine learning), con tres preguntas para elegir el propio rumbo. Le sirve a un médico en transición hacia el análisis de datos para orientar qué perfil conviene desarrollar según sus intereses.",
       "destacado": false
     },
     "0f164abaf101": {
@@ -62,34 +41,8 @@
       "destacado": false,
       "analisis": "Diseño: Ensayo clínico aleatorizado de fase 3, presentado como \"late-breaking\" según la cobertura de TCTMD; no se dispone de información sobre cegamiento, número de centros o de pacientes por no contar con el abstract.\nPoblación: Pacientes con accidente cerebrovascular isquémico no cardioembólico reciente, bajo tratamiento antiplaquetario estándar.\nIntervención: Agregado de asundexián (inhibidor oral del factor XIa) o placebo al tratamiento antiplaquetario de base.\nResultados: No disponibles por no contar con el abstract ni el artículo original.\nLimitaciones: Sin el artículo completo no se puede evaluar el riesgo de sesgo, el poder estadístico ni si el estudio llegó a su desenlace primario según lo planeado.\nMensaje: Los inhibidores del factor XIa son una clase en desarrollo activo para la prevención secundaria del accidente cerebrovascular; conviene esperar la publicación completa antes de sacar conclusiones para la práctica.\nNota: análisis sin acceso al abstract."
     },
-    "0fc2d784926e": {
-      "resumen": "La newsletter Cardiology Trials repasa el ensayo RE-LY (Randomized Evaluation of Long-Term Anticoagulation Therapy), el estudio que comparó dabigatrán (un anticoagulante oral directo) frente a warfarina en pacientes con fibrilación auricular. Vale la pena mirarlo porque fue el ensayo que abrió la puerta a los anticoagulantes orales directos como alternativa a los antagonistas de la vitamina K, hoy de uso cotidiano.",
-      "destacado": false,
-      "analisis": "Diseño: Ensayo clínico aleatorizado, el RE-LY (Randomized Evaluation of Long-Term Anticoagulation Therapy), descripto aquí mediante una reseña de la newsletter Cardiology Trials y no del artículo original; no se cuenta con el abstract para precisar número de centros, de pacientes ni el tipo de cegamiento.\nPoblación: Pacientes con fibrilación auricular y al menos un factor de riesgo adicional de accidente cerebrovascular, candidatos a anticoagulación crónica.\nIntervención: Dabigatrán (anticoagulante oral directo inhibidor de la trombina) en dos dosis frente a warfarina (antagonista de la vitamina K) ajustada por RIN (razón internacional normalizada).\nResultados: No disponibles en esta fuente por tratarse de una reseña y no del artículo original; no se cuenta con cifras propias para citar.\nLimitaciones: Al depender de una reseña de terceros y no del abstract original, existe riesgo de que se simplifiquen u omitan matices metodológicos del ensayo original.\nMensaje: El RE-LY fue uno de los ensayos fundacionales que habilitó el uso de los anticoagulantes orales directos en fibrilación auricular, y revisarlo ayuda a entender por qué hoy son la primera opción frente a los antagonistas de la vitamina K en la mayoría de los pacientes.\nNota: análisis sin acceso al abstract."
-    },
-    "ec23ee68ab62": {
-      "resumen": "La newsletter Cardiology Trials resume y discute el ensayo BAFTA (Birmingham Atrial Fibrillation Treatment of the Aged Study), que comparó warfarina frente a aspirina en pacientes añosos con fibrilación auricular. Vale la pena mirarlo porque fue uno de los estudios que mostró que, incluso en pacientes mayores, la anticoagulación con warfarina es más eficaz que la aspirina para prevenir el accidente cerebrovascular.",
-      "destacado": false,
-      "analisis": "Diseño: Ensayo clínico aleatorizado, el BAFTA (Birmingham Atrial Fibrillation Treatment of the Aged Study), descripto aquí mediante una reseña de la newsletter Cardiology Trials y no del artículo original; no se dispone de número de centros, de pacientes ni del tipo de cegamiento por no contar con el abstract.\nPoblación: Pacientes de edad avanzada con fibrilación auricular, un grupo históricamente subrepresentado en los ensayos de anticoagulación.\nIntervención: Warfarina (antagonista de la vitamina K) frente a aspirina (antiagregante plaquetario) para la prevención de accidente cerebrovascular.\nResultados: No disponibles en esta fuente por tratarse de una reseña y no del artículo original; no se cuenta con cifras propias para citar.\nLimitaciones: Al depender de una reseña de terceros existe riesgo de que se omitan matices metodológicos del ensayo original; además, al centrarse en adultos mayores, su extrapolación a pacientes más jóvenes es limitada.\nMensaje: Refuerza que, también en el paciente añoso con fibrilación auricular, la anticoagulación oral suele ser preferible a la aspirina para prevenir el accidente cerebrovascular, siempre que el riesgo de sangrado lo permita.\nNota: análisis sin acceso al abstract."
-    },
-    "dcbe77c527a1": {
-      "resumen": "PgBouncer, el pooler de conexiones más usado para bases de datos PostgreSQL, lanzó la versión 1.26.2 que corrige diez vulnerabilidades, incluida una que permitía iniciar sesión usando el hash MD5 de la contraseña en lugar de la contraseña real. Le sirve a un médico que aprende análisis de datos para recordar que la infraestructura de bases de datos, y no solo el código de análisis, también necesita actualizarse por seguridad.",
-      "destacado": false
-    },
-    "b5bd8a025f35": {
-      "resumen": "Un aviso de seguridad en la lista de correo oss-sec describe una vulnerabilidad de escalamiento de privilegios que afecta a todas las versiones del kernel de Linux desde la 4.20. Le sirve a un médico que aprende análisis de datos para dimensionar la importancia de mantener actualizados los servidores y entornos donde corren sus análisis, ya que una falla de este tipo podría comprometer toda la máquina.",
-      "destacado": false
-    },
     "89b84e528391": {
       "resumen": "Simon Willison presenta las \"Enrichments\" de Datasette, una función que permite correr operaciones (como geocodificación o resúmenes con inteligencia artificial) directamente sobre las filas de una tabla publicada con esta herramienta de exploración de datos. Le sirve a un médico que aprende análisis de datos porque Datasette es una forma simple de publicar y explorar bases de datos propias, como series de casos o registros, sin escribir demasiado código.",
-      "destacado": false
-    },
-    "3d0c313841b4": {
-      "resumen": "Un hilo de Hacker News alerta que Canadá aprobó el proyecto de ley C-22, calificado por los usuarios como una norma que debilita la privacidad, y que ya estaría llevando a empresas de tecnología a irse del país. Le sirve a un médico que aprende análisis de datos para seguir de cerca cómo cambian las reglas de privacidad y manejo de datos, algo que también afecta el trabajo con datos de pacientes.",
-      "destacado": false
-    },
-    "7ae2946bb0aa": {
-      "resumen": "En Hacker News, una persona de 80 años cuenta cómo construyó con inteligencia artificial un espacio para dialogar y reflexionar (wisdomtable.ai). Le sirve a un médico que aprende análisis de datos como ejemplo de que hoy, incluso sin formación técnica previa, se puede prototipar una aplicación con IA, bajando la barrera de entrada para animarse a crear las propias herramientas.",
       "destacado": false
     },
     "bdb9f3aa8db7": {
@@ -102,8 +55,41 @@
     "e648283568ed": {
       "resumen": "La Unión de Rugby de Cuyo eligió nuevas autoridades."
     },
-    "d46caa7cbef2": {
-      "resumen": "Un repaso de lo que dejó la última emisión de Rugby Champagne Federal, con invitados de lujo."
+    "499e8373801e": {
+      "resumen": "Un análisis secundario del ensayo LOOP (monitoreo continuo con registrador de bucle implantable, implantable loop recorder, para detectar fibrilación auricular en personas mayores con factores de riesgo) evaluó si la carga de fibrilación auricular detectada se relaciona con el riesgo genético subyacente del paciente. Vale la pena mirarlo porque ayuda a pensar si el perfil genético podría usarse para decidir a quién conviene monitorear más de cerca.",
+      "destacado": false,
+      "analisis": "Diseño: Análisis secundario (sub-análisis) del ensayo LOOP, un estudio aleatorizado que evaluó el monitoreo continuo con registrador de bucle implantable (implantable loop recorder) para la detección de fibrilación auricular; según el título de TCTMD, este análisis cruza la carga de fibrilación auricular detectada con el riesgo genético subyacente, probablemente mediante un puntaje de riesgo poligénico, sin que se disponga de datos sobre el número de pacientes incluidos en este sub-análisis puntual.\nPoblación: Subgrupo de participantes del ensayo LOOP, personas mayores con factores de riesgo cardiovascular pero sin diagnóstico previo de fibrilación auricular, en quienes se dispone de datos genéticos.\nIntervención: No hay una intervención activa nueva en este análisis: se compara la carga de fibrilación auricular (tiempo en arritmia) detectada por el monitoreo continuo según el riesgo genético estimado de cada paciente.\nResultados: No disponibles por no contar con el abstract ni el artículo original.\nLimitaciones: Al tratarse de un análisis secundario, tiene menor poder estadístico que el ensayo principal y riesgo de hallazgos por azar; tampoco se sabe si el riesgo genético se ajustó por otros factores de riesgo clínico conocidos.\nMensaje: Si se confirma la asociación entre riesgo genético y carga de fibrilación auricular, podría ayudar a priorizar a qué pacientes conviene monitorear de forma más intensiva, pero por ahora es un hallazgo exploratorio que no cambia la práctica.\nNota: análisis sin acceso al abstract."
+    },
+    "73d1e9b982b9": {
+      "resumen": "Declaración científica del Colegio Americano de Cardiología (ACC, American College of Cardiology) publicada en JACC (Journal of the American College of Cardiology) que repasa el manejo farmacológico del infarto agudo de miocardio: antiagregantes, anticoagulantes, betabloqueantes, estatinas y demás fármacos de uso habitual. Vale la pena mirarla porque condensa y actualiza en un solo documento de referencia las recomendaciones de tratamiento farmacológico del infarto.",
+      "destacado": false
+    },
+    "883d468a9108": {
+      "resumen": "OpenCode, una herramienta de código abierto para programar con asistencia de inteligencia artificial, abandonó Electron (el framework basado en navegador que usan muchas apps de escritorio) y reescribió su aplicación en Rust, logrando hasta 100 veces más velocidad y apenas 40 megabytes de uso de memoria RAM. Le sirve a un médico que aprende análisis de datos porque muestra cómo la elección de herramientas de desarrollo impacta directamente en la velocidad y el consumo de recursos de las aplicaciones que usa a diario.",
+      "destacado": false
+    },
+    "45a93c46fa75": {
+      "resumen": "La comunidad de Hacker News discute la aprobación en Canadá del proyecto de ley C-22, al que critican como un retroceso en materia de privacidad y regulación tecnológica. Le sirve a un médico que aprende análisis de datos para seguir de cerca cómo cambian las normas sobre privacidad y manejo de datos, algo que también afecta el trabajo con información de pacientes.",
+      "destacado": false
+    },
+    "2dca75d021ad": {
+      "resumen": "En un hilo de preguntas de Hacker News, un usuario cuenta que Google desactivó sin aviso el correo de facturación de su empresa, lo que generó preocupación por la dependencia de servicios en la nube de un solo proveedor. Le sirve a un médico que aprende análisis de datos como recordatorio de tener planes de respaldo cuando se depende de servicios externos para infraestructura crítica.",
+      "destacado": false
+    },
+    "867f4f31e36a": {
+      "resumen": "Se reportó una vulnerabilidad (CVE-2026-128988) en PHP que permite eludir el escape de comandos de shell mediante codificaciones de caracteres antiguas (legacy charsets), habilitando inyección de comandos (command injection) en sistemas vulnerables. Le sirve a un médico que aprende análisis de datos para entender que hasta funciones consideradas seguras pueden tener fallas, y para mantener siempre actualizado el software que procesa datos.",
+      "destacado": false
+    },
+    "4d01a1d77104": {
+      "resumen": "Un paper de arXiv de diciembre de 2026 comparó dos entornos (harnesses) para agentes de inteligencia artificial, Freehand y Codex, y encontró que Freehand redujo el costo por tarea un 49,2% en 11 comparaciones con modelos de última generación, aunque con el modelo GPT-6 Sol resolvió 5,7 tareas menos cada 100 intentos. Le sirve a un médico que aprende análisis de datos para entender que, al automatizar tareas con agentes de inteligencia artificial, conviene medir no solo el costo sino también la tasa de éxito antes de elegir una herramienta.",
+      "destacado": false
+    },
+    "8fbe45de2844": {
+      "resumen": "El artículo explica por qué una red neuronal sin entrenar puede favorecer una clase por sobre otra incluso cuando los datos de entrenamiento están balanceados, y muestra que decisiones de arquitectura como la función de activación ReLU, el max pooling (reducción por el valor máximo) y dónde se ubica la normalización determinan ese sesgo inicial. Le sirve a un médico que aprende análisis de datos porque ayuda a entender que un modelo de aprendizaje automático puede partir sesgado por su propio diseño, antes incluso de ver los datos, algo clave al interpretar resultados de clasificación.",
+      "destacado": true
+    },
+    "22f04725527c": {
+      "resumen": "El ex Puma Lucas Borges asumirá como nuevo presidente de la Unión de Rugby de Buenos Aires (URBA) en reemplazo de Rafael Silva."
     }
   }
 }

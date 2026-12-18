@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T10:04:36Z",
+  "generated_at": "2026-12-18T22:05:23Z",
   "summaries": {
     "5ccad87022e4": {
       "resumen": "Artículo de opinión de Harlan Krumholz y colegas en JACC (Journal of the American College of Cardiology) que reflexiona sobre cómo conversar sobre prevención cardiovascular con un paciente de 30 años, cuando el riesgo a corto plazo es bajo pero las decisiones de estilo de vida pesan a largo plazo. Sirve para pensar la comunicación de riesgo con pacientes jóvenes, un desafío habitual en el consultorio.",
@@ -10,19 +10,9 @@
       "resumen": "Revisión en el European Heart Journal (EHJ) que repasa los mecanismos de la aterosclerosis coronaria, el rol de la imagen intravascular (como el ultrasonido intracoronario o la tomografía de coherencia óptica) para caracterizar la placa, y las nuevas estrategias terapéuticas en estudio para la cardiopatía isquémica. Vale la pena mirarlo porque condensa en un solo artículo el estado actual del diagnóstico por imágenes y el tratamiento de la enfermedad coronaria, aunque es una revisión narrativa y no un estudio con resultados propios.",
       "destacado": false
     },
-    "44d2a660b57f": {
-      "resumen": "Un estudio grande en Estados Unidos no encontró una asociación sólida entre el cambio de horario de verano (horario de verano, Daylight Saving Time) y un mayor riesgo de eventos de salud, como infartos o accidentes cerebrovasculares. Vale la pena mirarlo porque todos los años se reaviva el debate sobre si el cambio de hora afecta al corazón, y esta evidencia poblacional ayuda a poner paños fríos al tema.",
-      "destacado": false,
-      "analisis": "Diseño: Según el título de TCTMD, se trata de un estudio observacional de gran tamaño realizado en Estados Unidos (probablemente un análisis poblacional o de registros de salud); no se dispone de precisiones sobre aleatorización, cegamiento ni número exacto de centros o pacientes por no contar con el artículo original.\nPoblación: Población general de Estados Unidos expuesta a los cambios de horario de verano (Daylight Saving Time), sin que la fuente especifique criterios de inclusión o exclusión puntuales.\nIntervención: No aplica una intervención activa: se compara la ocurrencia de eventos de salud (cardiovasculares y de otro tipo) en los períodos cercanos al cambio de hora frente a períodos sin cambio.\nResultados: El título indica que no se halló asociación entre el cambio de horario y un mayor riesgo de salud, pero no se dispone de las cifras (razones de riesgo, intervalos de confianza) por no contar con el abstract.\nLimitaciones: Al ser un estudio observacional, no puede establecer causalidad y queda expuesto a factores de confusión no medidos; tampoco se conoce el tipo de eventos relevados ni el tiempo de seguimiento.\nMensaje: Aporta tranquilidad epidemiológica frente a la preocupación recurrente de que el cambio de horario de verano dispare eventos cardiovasculares, aunque conviene esperar la publicación completa para confirmar el hallazgo.\nNota: análisis sin acceso al abstract."
-    },
     "b13f8a88682f": {
       "resumen": "Nueva guía conjunta de las sociedades estadounidenses de cardiología (AHA/ACC, entre otras) para el manejo de la miocardiopatía hipertrófica, publicada en JACC (Journal of the American College of Cardiology). Vale la pena mirarla porque actualiza los criterios de diagnóstico, estratificación de riesgo y tratamiento de una enfermedad genética del corazón frecuente en la práctica clínica diaria.",
       "destacado": false
-    },
-    "e620b9133eab": {
-      "resumen": "TRANSFORM II es un ensayo clínico aleatorizado que comparó un balón liberador de sirolimus (fármaco antiproliferativo) frente a un stent liberador de everolimus (DES, stent liberador de fármaco) en lesiones coronarias nativas de novo, con seguimiento a un año. Vale la pena mirarlo porque es un estudio de no inferioridad grande y multicéntrico que suma evidencia a favor de evitar el implante permanente de un stent en ciertas lesiones coronarias.",
-      "destacado": true,
-      "analisis": "Diseño: Ensayo clínico aleatorizado, multicéntrico, de no inferioridad, con 1842 pacientes en alrededor de 53 centros de 11 países de Europa, Asia y América del Sur; según la cobertura de TCTMD, la aleatorización se realizó recién después de una preparación exitosa de la lesión.\nPoblación: Pacientes con lesiones coronarias nativas de novo (sin stent previo), descriptos por los investigadores como una población \"superselectiva\" tras la preparación de la lesión.\nIntervención: Balón liberador de sirolimus (fármaco antiproliferativo; MagicTouch) frente al comparador activo, un stent liberador de everolimus (DES, drug-eluting stent).\nResultados: El criterio de valoración principal, falla de la lesión tratada (target-lesion failure) a 12 meses, fue del 2.1% con el balón frente al 2.4% con el stent, cumpliendo el objetivo de no inferioridad (p = 0.004). El uso de stent de rescate (bailout stenting) en el grupo balón fue del 7.6%, más bajo que el aproximadamente 20% reportado en el ensayo SELUTION DeNovo según el discutidor del estudio.\nLimitaciones: Tasas de falla de la lesión tratada más bajas de lo esperado por los propios investigadores, lo que genera dudas sobre selección de pacientes y experiencia de los operadores; población descripta como altamente seleccionada, lo que podría limitar la generalización a la práctica diaria; seguimiento de solo 12 meses, aunque está previsto extenderlo a 5 años para evaluar eventos tardíos relacionados con el dispositivo.\nMensaje: Suma evidencia a favor de las estrategias \"sin dejar nada implantado\" (leave nothing behind) con balones liberadores de fármaco en lesiones coronarias de novo seleccionadas, aunque conviene esperar el seguimiento a más largo plazo y la publicación completa (aceptada, según el patrocinador, en The Lancet) antes de cambiar la práctica rutinaria."
     },
     "bae6f99563b6": {
       "resumen": "Documento de la American College of Cardiology (Colegio Americano de Cardiología) que establece los estándares de entrenamiento avanzado en cardio-oncología, la subespecialidad que atiende los efectos cardiovasculares del cáncer y de sus tratamientos. Vale la pena mirarlo porque define qué competencias debería certificar un cardiólogo que se forma en esta área, cada vez más relevante por la mayor sobrevida de los pacientes oncológicos.",
@@ -30,7 +20,7 @@
     },
     "0f164abaf101": {
       "resumen": "OCEANIC-STROKE es un ensayo clínico de fase 3 que evaluó asundexián (un inhibidor oral del factor XIa) sumado al tratamiento antiplaquetario estándar para la prevención secundaria del accidente cerebrovascular isquémico no cardioembólico. Vale la pena mirarlo porque los inhibidores del factor XIa buscan separar el efecto antitrombótico del riesgo de sangrado frente a los anticoagulantes clásicos, y este estudio puso a prueba esa estrategia en pacientes con alto riesgo de recurrencia.",
-      "destacado": false,
+      "destacado": true,
       "analisis": "Diseño: Ensayo clínico aleatorizado de fase 3, presentado como \"late-breaking\" según la cobertura de TCTMD; no se dispone de información sobre cegamiento, número de centros o de pacientes por no contar con el abstract.\nPoblación: Pacientes con accidente cerebrovascular isquémico no cardioembólico reciente, bajo tratamiento antiplaquetario estándar.\nIntervención: Agregado de asundexián (inhibidor oral del factor XIa) o placebo al tratamiento antiplaquetario de base.\nResultados: No disponibles por no contar con el abstract ni el artículo original.\nLimitaciones: Sin el artículo completo no se puede evaluar el riesgo de sesgo, el poder estadístico ni si el estudio llegó a su desenlace primario según lo planeado.\nMensaje: Los inhibidores del factor XIa son una clase en desarrollo activo para la prevención secundaria del accidente cerebrovascular; conviene esperar la publicación completa antes de sacar conclusiones para la práctica.\nNota: análisis sin acceso al abstract."
     },
     "499e8373801e": {
@@ -42,22 +32,9 @@
       "resumen": "Declaración científica del Colegio Americano de Cardiología (ACC, American College of Cardiology) publicada en JACC (Journal of the American College of Cardiology) que repasa el manejo farmacológico del infarto agudo de miocardio: antiagregantes, anticoagulantes, betabloqueantes, estatinas y demás fármacos de uso habitual. Vale la pena mirarla porque condensa y actualiza en un solo documento de referencia las recomendaciones de tratamiento farmacológico del infarto.",
       "destacado": false
     },
-    "4d01a1d77104": {
-      "resumen": "Un paper de arXiv de diciembre de 2026 comparó dos entornos (harnesses) para agentes de inteligencia artificial, Freehand y Codex, y encontró que Freehand redujo el costo por tarea un 49,2% en 11 comparaciones con modelos de última generación, aunque con el modelo GPT-6 Sol resolvió 5,7 tareas menos cada 100 intentos. Le sirve a un médico que aprende análisis de datos para entender que, al automatizar tareas con agentes de inteligencia artificial, conviene medir no solo el costo sino también la tasa de éxito antes de elegir una herramienta.",
-      "destacado": true
-    },
     "d1351bc713d3": {
       "resumen": "Nuevas pautas estadounidenses endurecen los estándares para el manejo agudo de la hemorragia intracerebral (sangrado dentro del tejido cerebral), según reporta TCTMD. Vale la pena mirarlas porque actualizan los criterios de atención inicial —como el control estricto de la presión arterial— en un cuadro con alta mortalidad, donde protocolos más rigurosos pueden impactar en el pronóstico.",
       "destacado": false
-    },
-    "46532c8a8487": {
-      "resumen": "El ex jugador de Los Pumas Lucas Borges fue elegido nuevo presidente de la Unión de Rugby de Buenos Aires (URBA)."
-    },
-    "dc480759b1f0": {
-      "resumen": "Los Pumas 7s jugarán en enero el Súper Seven de Mar del Plata, torneo de preparación previo a la temporada de seven."
-    },
-    "fe654d586f59": {
-      "resumen": "Ya se designaron los árbitros que dirigirán los partidos del Seis Naciones 2027, el torneo europeo de rugby."
     },
     "d9b1f9b0879d": {
       "resumen": "Simon Willison cita a Hang Xu sobre cómo las herramientas de diseño con inteligencia artificial suelen arrancar generando algo amplio y complejo, al revés de la lógica clásica de un producto mínimo viable (MVP) que se va ampliando de a poco: acá el diseñador tiene que simplificar lo que la IA ya generó. Le sirve a un médico que aprende análisis de datos para entender cómo cambia el flujo de trabajo al prototipar con inteligencia artificial generativa en vez de construir gradualmente.",
@@ -67,33 +44,69 @@
       "resumen": "Simon Willison actualizó el plugin llm-openai-via-codex, que permite usar la sesión ya activa de OpenAI Codex o ChatGPT para acceder a sus modelos desde la herramienta de línea de comandos LLM, facturando todo a la suscripción que ya se paga. Le sirve a un médico que aprende análisis de datos porque muestra cómo aprovechar una suscripción contratada para experimentar con modelos de lenguaje desde la terminal, sin pagar la API por separado.",
       "destacado": false
     },
-    "df185622f887": {
-      "resumen": "El proyecto de código abierto NoModem logra conectividad LTE (cuarta generación de telefonía móvil) en un microcontrolador ESP32-S3 de 5 dólares, sin modem dedicado ni tarjeta SIM física. Le sirve a un médico que aprende análisis de datos como ejemplo de cómo el hardware abierto y barato amplía las posibilidades de recolectar datos de forma remota, por ejemplo para proyectos de monitoreo a bajo costo.",
+    "564176de4c94": {
+      "resumen": "Nota de TCTMD que plantea que, antes de indicar inhibidores del cotransportador sodio-glucosa tipo 2 (SGLT2) para prevenir la insuficiencia cardíaca, conviene mirar el riesgo cardiovascular global del paciente y no solo el beneficio puntual de la droga. Vale la pena mirarlo porque ayuda a priorizar a quién conviene indicarle esta clase de fármacos, cada vez más usada también fuera de la diabetes.",
+      "destacado": false,
+      "analisis": "Diseño: Nota de TCTMD que, a juzgar por el título, discute un enfoque de estratificación de riesgo para decidir el uso de inhibidores del cotransportador sodio-glucosa tipo 2 (SGLT2) en prevención de insuficiencia cardíaca; no queda claro si reporta un estudio original o es un comentario basado en evidencia previa, y no se cuenta con el abstract.\nPoblación: Pacientes en riesgo de insuficiencia cardíaca, probablemente con diabetes tipo 2, enfermedad renal crónica o factores de riesgo cardiovascular, candidatos a prevención primaria.\nIntervención: Uso de inhibidores del cotransportador sodio-glucosa tipo 2 (SGLT2) orientado por una evaluación del riesgo cardiovascular global, en comparación con indicarlos de forma uniforme a toda la población de riesgo.\nResultados: No disponibles por no contar con el abstract ni el artículo original.\nLimitaciones: Sin el texto completo no se puede saber si se trata de un análisis de datos de ensayos previos, un modelo de riesgo o una opinión editorial, ni evaluar su metodología.\nMensaje: Refuerza la idea de individualizar la indicación de los inhibidores SGLT2 según el riesgo global del paciente, en vez de indicarlos de manera homogénea a toda la población elegible.\nNota: análisis sin acceso al abstract."
+    },
+    "5410169de318": {
+      "resumen": "Cobertura de TCTMD sobre un análisis que muestra que el peso relativo de los factores de riesgo cardiovascular (hipertensión arterial, diabetes, tabaquismo, dislipemia, entre otros) varía según qué enfermedad cardiovascular se esté considerando, y no actúa igual en todas. Vale la pena mirarlo porque cuestiona la idea de aplicar el mismo puntaje de riesgo para distintas patologías cardiovasculares.",
+      "destacado": false,
+      "analisis": "Diseño: Según el título de TCTMD, se trataría de un análisis (probablemente de cohortes o de bases de datos poblacionales) que compara el peso de distintos factores de riesgo entre varias enfermedades cardiovasculares; no se cuenta con el abstract para precisar el tipo de estudio, el número de pacientes ni los centros participantes.\nPoblación: Probablemente cohortes poblacionales con seguimiento cardiovascular; no hay datos precisos de inclusión y exclusión por no contar con el abstract.\nIntervención: No aplica una intervención activa: se compararía la contribución relativa de cada factor de riesgo (hipertensión arterial, diabetes, tabaquismo, dislipemia) sobre distintos desenlaces cardiovasculares.\nResultados: No disponibles por no contar con el abstract ni el artículo original.\nLimitaciones: Sin el artículo completo no se puede juzgar el ajuste estadístico entre factores, el riesgo de factores de confusión ni la generalización a otras poblaciones.\nMensaje: Sugiere que los puntajes de riesgo cardiovascular podrían beneficiarse de ponderar los factores de riesgo de forma distinta según la enfermedad específica que se quiera predecir, en vez de usar un único puntaje genérico.\nNota: análisis sin acceso al abstract."
+    },
+    "2a661f566b2e": {
+      "resumen": "Reseña del blog Cardiology Trials sobre el ensayo AVERROES, que comparó apixaban (un anticoagulante oral directo) contra aspirina en pacientes con fibrilación auricular no aptos o reacios a recibir warfarina. Vale la pena mirarlo porque fue uno de los estudios que consolidó a los anticoagulantes orales directos como alternativa a la aspirina en la prevención del accidente cerebrovascular en fibrilación auricular.",
+      "destacado": false,
+      "analisis": "Diseño: Reseña del blog Cardiology Trials sobre el ensayo AVERROES, un ensayo clínico aleatorizado, doble ciego y multicéntrico; no se cuenta con el abstract original para precisar el número exacto de centros o de pacientes.\nPoblación: Pacientes con fibrilación auricular no valvular y al menos un factor de riesgo adicional de accidente cerebrovascular, considerados no aptos para tratamiento con warfarina o que la rechazaban.\nIntervención: Apixaban (anticoagulante oral directo) comparado contra aspirina (antiagregante plaquetario) para la prevención de accidente cerebrovascular y embolia sistémica.\nResultados: No se incluyen cifras puntuales por no contar con el abstract original; el estudio es ampliamente conocido por haberse detenido de forma anticipada al mostrar beneficio de apixaban, pero no se arriesga aquí ningún dato que no esté confirmado en la fuente.\nLimitaciones: Al tratarse de una reseña de blog y no del artículo original, no se puede verificar aquí el detalle metodológico completo ni los análisis de subgrupos.\nMensaje: Reforzó el rol de los anticoagulantes orales directos como alternativa superior a la aspirina en pacientes con fibrilación auricular que no podían o no querían usar warfarina.\nNota: análisis sin acceso al abstract."
+    },
+    "0fc2d784926e": {
+      "resumen": "Reseña del blog Cardiology Trials sobre el ensayo RE-LY, que comparó dabigatrán (un anticoagulante oral directo) contra warfarina en pacientes con fibrilación auricular. Vale la pena mirarlo porque fue el estudio pivotal que abrió la puerta a los anticoagulantes orales directos como alternativa a los antagonistas de la vitamina K como la warfarina.",
+      "destacado": false,
+      "analisis": "Diseño: Reseña del blog Cardiology Trials sobre el ensayo RE-LY, un ensayo clínico aleatorizado, multicéntrico y abierto (sin ciego) que comparó dosis de dabigatrán contra warfarina ajustada por INR (razón internacional normalizada); no se cuenta con el abstract original para precisar el número exacto de centros o de pacientes.\nPoblación: Pacientes con fibrilación auricular y al menos un factor de riesgo adicional de accidente cerebrovascular.\nIntervención: Dabigatrán (anticoagulante oral directo inhibidor de la trombina) en dos dosis, comparado contra warfarina con control del INR dentro de rango terapéutico.\nResultados: No se incluyen cifras puntuales por no contar con el abstract original; el estudio es ampliamente conocido por haber mostrado no inferioridad y superioridad de dabigatrán según la dosis frente a warfarina en la prevención de accidente cerebrovascular, pero no se arriesga aquí ningún dato que no esté confirmado en la fuente.\nLimitaciones: Al tratarse de una reseña de blog y no del artículo original, no se puede verificar aquí el detalle metodológico completo, el control del tiempo en rango terapéutico de warfarina ni los análisis de subgrupos.\nMensaje: Fue el ensayo que posicionó a los anticoagulantes orales directos como alternativa viable a la warfarina en fibrilación auricular, cambiando la práctica clínica en los años siguientes.\nNota: análisis sin acceso al abstract."
+    },
+    "51ee449fa4ff": {
+      "resumen": "Reporte del Servicio Geológico de Estados Unidos (USGS) sobre un sismo de magnitud 7,1 al este de Hokkaido, Japón, que llegó a los primeros puestos de Hacker News por su magnitud e interés general. No tiene relación directa con ciencia de datos o inteligencia artificial, pero aparece en esta sección por ser una noticia viral en esa comunidad tecnológica.",
       "destacado": false
     },
-    "33c883f1b4af": {
-      "resumen": "Hacker News promueve meet.hn, una guía para encontrar o armar encuentros presenciales de su comunidad en distintas ciudades. Le sirve a un médico que aprende análisis de datos para conectar con grupos locales de tecnología y ciencia de datos, una forma de intercambiar conocimientos fuera de lo online.",
+    "92642746f4c0": {
+      "resumen": "La agencia tributaria británica (HMRC) sufrió un robo de datos que afectó a 8,5 millones de personas y nunca se lo informó a las víctimas, según reporta The Record. Le sirve a un médico que aprende análisis de datos para dimensionar el riesgo de trabajar con bases de datos sensibles y la importancia de la transparencia y la gobernanza de datos ante una filtración.",
       "destacado": false
     },
-    "5c1623f0b86d": {
-      "resumen": "A juzgar por su nombre y por publicarse en un blog centrado en riesgos de seguridad a largo plazo, Mathocalypse Tracker parecería ser un proyecto que sigue de cerca los saltos de capacidad de la inteligencia artificial en matemáticas avanzadas. Sin más información que el título, vale la pena tenerlo en el radar como ejemplo de cómo se vigila el avance de estos modelos.",
+    "5b08f1191efa": {
+      "resumen": "Proyecto técnico que analiza y prioriza la salud de la red de torrents (sistema de descarga distribuida entre pares) de Anna's Archive, una biblioteca digital en la sombra que replica libros y papers. Le sirve a un médico que aprende análisis de datos como ejemplo de triage de datos a gran escala: cómo decidir qué partes de un conjunto masivo de archivos conviene preservar o redistribuir primero.",
       "destacado": false
     },
-    "1b66b2a55ac5": {
-      "resumen": "La empresa Physical Intelligence presentó π1, un nuevo modelo orientado a ampliar la autonomía física de los robots, según su propio blog. Le sirve a un médico que aprende análisis de datos para seguir cómo la inteligencia artificial avanza también en robótica, donde los mismos modelos de aprendizaje automático usados en datos empiezan a controlar acciones en el mundo físico.",
+    "30be574f6391": {
+      "resumen": "Google presentó Gemini Helium, una nueva versión de su familia de modelos de inteligencia artificial Gemini. Le sirve a un médico que aprende análisis de datos porque estos modelos son una herramienta cada vez más usada para analizar datos, generar código y resumir literatura médica, y conviene seguir de cerca sus mejoras.",
+      "destacado": true
+    },
+    "916e2c3ba0ab": {
+      "resumen": "KDnuggets argumenta que muchas preguntas de negocio se responden con SQL (el lenguaje de consulta de bases de datos), estadística descriptiva y métricas claras, sin necesidad de entrenar un modelo de aprendizaje automático (machine learning). Le sirve a un médico que aprende análisis de datos para no subestimar el valor de las herramientas más simples antes de saltar directo a modelos complejos.",
       "destacado": false
     },
-    "5e6e4b492d3a": {
-      "resumen": "Simon Willison cita a Gilad Edelman sobre cómo el uso de inteligencia artificial generativa para escribir afecta a quienes siguen redactando sus textos de forma genuina, con el esfuerzo que eso implica. Le sirve a un médico que aprende análisis de datos para pensar los límites éticos del uso de la inteligencia artificial generativa en la escritura y en la comunicación científica.",
+    "807c208d3c2f": {
+      "resumen": "Towards Data Science repasa cómo los atacantes pueden copiar modelos de inteligencia artificial por destilación o manipular datos, pesos y bases de conocimiento, y plantea tres principios de defensa: visibilidad, confianza limitada y gobernanza. Le sirve a un médico que aprende análisis de datos para entender los riesgos de seguridad al construir o usar modelos propios con datos sensibles.",
       "destacado": false
     },
-    "45ee1eeddecc": {
-      "resumen": "KDnuggets explica qué son los motores de inferencia autooptimizados (self-optimizing inference engines), sistemas de agentes de inteligencia artificial que detectan cuellos de botella, reescriben código de bajo nivel (kernels) y planificadores (schedulers), y conservan solo las mejoras verificadas. Le sirve a un médico que aprende análisis de datos para entender cómo se automatiza la optimización del software que corre los modelos de IA, algo que repercute en el costo y la velocidad de cualquier herramienta basada en ellos.",
+    "d476ff77b027": {
+      "resumen": "KDnuggets compara tres asistentes de programación con inteligencia artificial —Cursor, GitHub Copilot y Windsurf— para tareas de ciencia de datos, en un mercado cada vez más saturado de estas herramientas. Le sirve a un médico que aprende análisis de datos para elegir con criterio qué asistente de código conviene usar al escribir sus propios scripts de análisis.",
       "destacado": false
     },
-    "83e9320c3028": {
-      "resumen": "KDnuggets muestra cómo correr de forma local Ternary Bonsai 2.5, un modelo de inteligencia artificial para programar de 27.000 millones de parámetros comprimido a menos de 6 gigabytes mediante cuantización ternaria (una técnica que reduce drásticamente el tamaño del modelo), usando la herramienta llama.cpp. Le sirve a un médico que aprende análisis de datos para saber que hoy es posible correr modelos de IA bastante grandes en una computadora propia, sin depender de servicios en la nube.",
+    "c68c00571e65": {
+      "resumen": "Towards Data Science propone un método híbrido para evaluar sistemas que traducen lenguaje natural a SQL (el lenguaje de consulta de bases de datos), combinando alineación de tablas y verificación de afirmaciones para lograr alta precisión a menor costo que usar un modelo de lenguaje como juez. Le sirve a un médico que aprende análisis de datos para confiar mejor en las herramientas que generan consultas SQL automáticamente a partir de preguntas en lenguaje natural.",
       "destacado": false
+    },
+    "9198329a1213": {
+      "resumen": "Un repaso por los jugadores argentinos de Los Pumas que este fin de semana tendrán acción en distintas canchas del mundo."
+    },
+    "e6f05486bb74": {
+      "resumen": "Marcos Moneta, de Los Pumas 7s, corrió los 100 metros en 10,25 segundos, y en la nota repasan a cuánto quedó del récord."
+    },
+    "f8ae2062a9e7": {
+      "resumen": "La editorial universitaria Eudeba lanza una segunda liquidación online con libros de entre $5.000 y $12.000 para todo público."
+    },
+    "041e35bb8609": {
+      "resumen": "Un exjugador de Los Pumas de Bronce (el plantel que ganó el bronce mundial) asumirá como nuevo presidente de la Unión de Rugby de Buenos Aires (URBA)."
     }
   }
 }

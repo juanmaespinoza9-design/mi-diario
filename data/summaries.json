@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:04:07Z",
+  "generated_at": "2026-12-18T10:04:36Z",
   "summaries": {
     "5ccad87022e4": {
       "resumen": "Artículo de opinión de Harlan Krumholz y colegas en JACC (Journal of the American College of Cardiology) que reflexiona sobre cómo conversar sobre prevención cardiovascular con un paciente de 30 años, cuando el riesgo a corto plazo es bajo pero las decisiones de estilo de vida pesan a largo plazo. Sirve para pensar la comunicación de riesgo con pacientes jóvenes, un desafío habitual en el consultorio.",
@@ -15,10 +15,6 @@
       "destacado": false,
       "analisis": "Diseño: Según el título de TCTMD, se trata de un estudio observacional de gran tamaño realizado en Estados Unidos (probablemente un análisis poblacional o de registros de salud); no se dispone de precisiones sobre aleatorización, cegamiento ni número exacto de centros o pacientes por no contar con el artículo original.\nPoblación: Población general de Estados Unidos expuesta a los cambios de horario de verano (Daylight Saving Time), sin que la fuente especifique criterios de inclusión o exclusión puntuales.\nIntervención: No aplica una intervención activa: se compara la ocurrencia de eventos de salud (cardiovasculares y de otro tipo) en los períodos cercanos al cambio de hora frente a períodos sin cambio.\nResultados: El título indica que no se halló asociación entre el cambio de horario y un mayor riesgo de salud, pero no se dispone de las cifras (razones de riesgo, intervalos de confianza) por no contar con el abstract.\nLimitaciones: Al ser un estudio observacional, no puede establecer causalidad y queda expuesto a factores de confusión no medidos; tampoco se conoce el tipo de eventos relevados ni el tiempo de seguimiento.\nMensaje: Aporta tranquilidad epidemiológica frente a la preocupación recurrente de que el cambio de horario de verano dispare eventos cardiovasculares, aunque conviene esperar la publicación completa para confirmar el hallazgo.\nNota: análisis sin acceso al abstract."
     },
-    "6c42fa4d53be": {
-      "resumen": "Columna de opinión en TCTMD que se pregunta qué le falta todavía a la formación en cardiología intervencionista y estructural para estar a la altura de una especialidad que cambia rápido. Interesa para pensar qué competencias conviene reforzar en la formación de becarios y especialistas, aunque es una reflexión y no releva datos propios.",
-      "destacado": false
-    },
     "b13f8a88682f": {
       "resumen": "Nueva guía conjunta de las sociedades estadounidenses de cardiología (AHA/ACC, entre otras) para el manejo de la miocardiopatía hipertrófica, publicada en JACC (Journal of the American College of Cardiology). Vale la pena mirarla porque actualiza los criterios de diagnóstico, estratificación de riesgo y tratamiento de una enfermedad genética del corazón frecuente en la práctica clínica diaria.",
       "destacado": false
@@ -32,28 +28,10 @@
       "resumen": "Documento de la American College of Cardiology (Colegio Americano de Cardiología) que establece los estándares de entrenamiento avanzado en cardio-oncología, la subespecialidad que atiende los efectos cardiovasculares del cáncer y de sus tratamientos. Vale la pena mirarlo porque define qué competencias debería certificar un cardiólogo que se forma en esta área, cada vez más relevante por la mayor sobrevida de los pacientes oncológicos.",
       "destacado": false
     },
-    "36d58cca9cfa": {
-      "resumen": "Towards Data Science propone cinco prácticas para que un equipo de análisis use la inteligencia artificial de forma pareja: horarios de consulta, instrucciones reutilizables (prompts) compartidas y una regla de gobierno, experimentar rápido pero escalar con cuidado. Le sirve a un médico que lidera o integra un equipo de análisis de datos para ordenar el uso cotidiano de la IA sin perder control de calidad.",
-      "destacado": false
-    },
     "0f164abaf101": {
       "resumen": "OCEANIC-STROKE es un ensayo clínico de fase 3 que evaluó asundexián (un inhibidor oral del factor XIa) sumado al tratamiento antiplaquetario estándar para la prevención secundaria del accidente cerebrovascular isquémico no cardioembólico. Vale la pena mirarlo porque los inhibidores del factor XIa buscan separar el efecto antitrombótico del riesgo de sangrado frente a los anticoagulantes clásicos, y este estudio puso a prueba esa estrategia en pacientes con alto riesgo de recurrencia.",
       "destacado": false,
       "analisis": "Diseño: Ensayo clínico aleatorizado de fase 3, presentado como \"late-breaking\" según la cobertura de TCTMD; no se dispone de información sobre cegamiento, número de centros o de pacientes por no contar con el abstract.\nPoblación: Pacientes con accidente cerebrovascular isquémico no cardioembólico reciente, bajo tratamiento antiplaquetario estándar.\nIntervención: Agregado de asundexián (inhibidor oral del factor XIa) o placebo al tratamiento antiplaquetario de base.\nResultados: No disponibles por no contar con el abstract ni el artículo original.\nLimitaciones: Sin el artículo completo no se puede evaluar el riesgo de sesgo, el poder estadístico ni si el estudio llegó a su desenlace primario según lo planeado.\nMensaje: Los inhibidores del factor XIa son una clase en desarrollo activo para la prevención secundaria del accidente cerebrovascular; conviene esperar la publicación completa antes de sacar conclusiones para la práctica.\nNota: análisis sin acceso al abstract."
-    },
-    "89b84e528391": {
-      "resumen": "Simon Willison presenta las \"Enrichments\" de Datasette, una función que permite correr operaciones (como geocodificación o resúmenes con inteligencia artificial) directamente sobre las filas de una tabla publicada con esta herramienta de exploración de datos. Le sirve a un médico que aprende análisis de datos porque Datasette es una forma simple de publicar y explorar bases de datos propias, como series de casos o registros, sin escribir demasiado código.",
-      "destacado": false
-    },
-    "bdb9f3aa8db7": {
-      "resumen": "Simon Willison comparte la tira cómica xkcd número 3338, titulada \"Internet Friends\", una mirada humorística sobre los vínculos que se forjan en internet. Le sirve a un médico que aprende análisis de datos como una pausa liviana, al estilo del humor técnico que circula en esa comunidad.",
-      "destacado": false
-    },
-    "92dbf277edaf": {
-      "resumen": "Yacare XV afina la preparación para buscar su mejor actuación en el SRAM (Súper Regional Amateur) 2027."
-    },
-    "e648283568ed": {
-      "resumen": "La Unión de Rugby de Cuyo eligió nuevas autoridades."
     },
     "499e8373801e": {
       "resumen": "Un análisis secundario del ensayo LOOP (monitoreo continuo con registrador de bucle implantable, implantable loop recorder, para detectar fibrilación auricular en personas mayores con factores de riesgo) evaluó si la carga de fibrilación auricular detectada se relaciona con el riesgo genético subyacente del paciente. Vale la pena mirarlo porque ayuda a pensar si el perfil genético podría usarse para decidir a quién conviene monitorear más de cerca.",
@@ -64,32 +42,58 @@
       "resumen": "Declaración científica del Colegio Americano de Cardiología (ACC, American College of Cardiology) publicada en JACC (Journal of the American College of Cardiology) que repasa el manejo farmacológico del infarto agudo de miocardio: antiagregantes, anticoagulantes, betabloqueantes, estatinas y demás fármacos de uso habitual. Vale la pena mirarla porque condensa y actualiza en un solo documento de referencia las recomendaciones de tratamiento farmacológico del infarto.",
       "destacado": false
     },
-    "883d468a9108": {
-      "resumen": "OpenCode, una herramienta de código abierto para programar con asistencia de inteligencia artificial, abandonó Electron (el framework basado en navegador que usan muchas apps de escritorio) y reescribió su aplicación en Rust, logrando hasta 100 veces más velocidad y apenas 40 megabytes de uso de memoria RAM. Le sirve a un médico que aprende análisis de datos porque muestra cómo la elección de herramientas de desarrollo impacta directamente en la velocidad y el consumo de recursos de las aplicaciones que usa a diario.",
-      "destacado": false
-    },
-    "45a93c46fa75": {
-      "resumen": "La comunidad de Hacker News discute la aprobación en Canadá del proyecto de ley C-22, al que critican como un retroceso en materia de privacidad y regulación tecnológica. Le sirve a un médico que aprende análisis de datos para seguir de cerca cómo cambian las normas sobre privacidad y manejo de datos, algo que también afecta el trabajo con información de pacientes.",
-      "destacado": false
-    },
-    "2dca75d021ad": {
-      "resumen": "En un hilo de preguntas de Hacker News, un usuario cuenta que Google desactivó sin aviso el correo de facturación de su empresa, lo que generó preocupación por la dependencia de servicios en la nube de un solo proveedor. Le sirve a un médico que aprende análisis de datos como recordatorio de tener planes de respaldo cuando se depende de servicios externos para infraestructura crítica.",
-      "destacado": false
-    },
-    "867f4f31e36a": {
-      "resumen": "Se reportó una vulnerabilidad (CVE-2026-128988) en PHP que permite eludir el escape de comandos de shell mediante codificaciones de caracteres antiguas (legacy charsets), habilitando inyección de comandos (command injection) en sistemas vulnerables. Le sirve a un médico que aprende análisis de datos para entender que hasta funciones consideradas seguras pueden tener fallas, y para mantener siempre actualizado el software que procesa datos.",
-      "destacado": false
-    },
     "4d01a1d77104": {
       "resumen": "Un paper de arXiv de diciembre de 2026 comparó dos entornos (harnesses) para agentes de inteligencia artificial, Freehand y Codex, y encontró que Freehand redujo el costo por tarea un 49,2% en 11 comparaciones con modelos de última generación, aunque con el modelo GPT-6 Sol resolvió 5,7 tareas menos cada 100 intentos. Le sirve a un médico que aprende análisis de datos para entender que, al automatizar tareas con agentes de inteligencia artificial, conviene medir no solo el costo sino también la tasa de éxito antes de elegir una herramienta.",
-      "destacado": false
-    },
-    "8fbe45de2844": {
-      "resumen": "El artículo explica por qué una red neuronal sin entrenar puede favorecer una clase por sobre otra incluso cuando los datos de entrenamiento están balanceados, y muestra que decisiones de arquitectura como la función de activación ReLU, el max pooling (reducción por el valor máximo) y dónde se ubica la normalización determinan ese sesgo inicial. Le sirve a un médico que aprende análisis de datos porque ayuda a entender que un modelo de aprendizaje automático puede partir sesgado por su propio diseño, antes incluso de ver los datos, algo clave al interpretar resultados de clasificación.",
       "destacado": true
     },
-    "22f04725527c": {
-      "resumen": "El ex Puma Lucas Borges asumirá como nuevo presidente de la Unión de Rugby de Buenos Aires (URBA) en reemplazo de Rafael Silva."
+    "d1351bc713d3": {
+      "resumen": "Nuevas pautas estadounidenses endurecen los estándares para el manejo agudo de la hemorragia intracerebral (sangrado dentro del tejido cerebral), según reporta TCTMD. Vale la pena mirarlas porque actualizan los criterios de atención inicial —como el control estricto de la presión arterial— en un cuadro con alta mortalidad, donde protocolos más rigurosos pueden impactar en el pronóstico.",
+      "destacado": false
+    },
+    "46532c8a8487": {
+      "resumen": "El ex jugador de Los Pumas Lucas Borges fue elegido nuevo presidente de la Unión de Rugby de Buenos Aires (URBA)."
+    },
+    "dc480759b1f0": {
+      "resumen": "Los Pumas 7s jugarán en enero el Súper Seven de Mar del Plata, torneo de preparación previo a la temporada de seven."
+    },
+    "fe654d586f59": {
+      "resumen": "Ya se designaron los árbitros que dirigirán los partidos del Seis Naciones 2027, el torneo europeo de rugby."
+    },
+    "d9b1f9b0879d": {
+      "resumen": "Simon Willison cita a Hang Xu sobre cómo las herramientas de diseño con inteligencia artificial suelen arrancar generando algo amplio y complejo, al revés de la lógica clásica de un producto mínimo viable (MVP) que se va ampliando de a poco: acá el diseñador tiene que simplificar lo que la IA ya generó. Le sirve a un médico que aprende análisis de datos para entender cómo cambia el flujo de trabajo al prototipar con inteligencia artificial generativa en vez de construir gradualmente.",
+      "destacado": false
+    },
+    "f85ea63c6775": {
+      "resumen": "Simon Willison actualizó el plugin llm-openai-via-codex, que permite usar la sesión ya activa de OpenAI Codex o ChatGPT para acceder a sus modelos desde la herramienta de línea de comandos LLM, facturando todo a la suscripción que ya se paga. Le sirve a un médico que aprende análisis de datos porque muestra cómo aprovechar una suscripción contratada para experimentar con modelos de lenguaje desde la terminal, sin pagar la API por separado.",
+      "destacado": false
+    },
+    "df185622f887": {
+      "resumen": "El proyecto de código abierto NoModem logra conectividad LTE (cuarta generación de telefonía móvil) en un microcontrolador ESP32-S3 de 5 dólares, sin modem dedicado ni tarjeta SIM física. Le sirve a un médico que aprende análisis de datos como ejemplo de cómo el hardware abierto y barato amplía las posibilidades de recolectar datos de forma remota, por ejemplo para proyectos de monitoreo a bajo costo.",
+      "destacado": false
+    },
+    "33c883f1b4af": {
+      "resumen": "Hacker News promueve meet.hn, una guía para encontrar o armar encuentros presenciales de su comunidad en distintas ciudades. Le sirve a un médico que aprende análisis de datos para conectar con grupos locales de tecnología y ciencia de datos, una forma de intercambiar conocimientos fuera de lo online.",
+      "destacado": false
+    },
+    "5c1623f0b86d": {
+      "resumen": "A juzgar por su nombre y por publicarse en un blog centrado en riesgos de seguridad a largo plazo, Mathocalypse Tracker parecería ser un proyecto que sigue de cerca los saltos de capacidad de la inteligencia artificial en matemáticas avanzadas. Sin más información que el título, vale la pena tenerlo en el radar como ejemplo de cómo se vigila el avance de estos modelos.",
+      "destacado": false
+    },
+    "1b66b2a55ac5": {
+      "resumen": "La empresa Physical Intelligence presentó π1, un nuevo modelo orientado a ampliar la autonomía física de los robots, según su propio blog. Le sirve a un médico que aprende análisis de datos para seguir cómo la inteligencia artificial avanza también en robótica, donde los mismos modelos de aprendizaje automático usados en datos empiezan a controlar acciones en el mundo físico.",
+      "destacado": false
+    },
+    "5e6e4b492d3a": {
+      "resumen": "Simon Willison cita a Gilad Edelman sobre cómo el uso de inteligencia artificial generativa para escribir afecta a quienes siguen redactando sus textos de forma genuina, con el esfuerzo que eso implica. Le sirve a un médico que aprende análisis de datos para pensar los límites éticos del uso de la inteligencia artificial generativa en la escritura y en la comunicación científica.",
+      "destacado": false
+    },
+    "45ee1eeddecc": {
+      "resumen": "KDnuggets explica qué son los motores de inferencia autooptimizados (self-optimizing inference engines), sistemas de agentes de inteligencia artificial que detectan cuellos de botella, reescriben código de bajo nivel (kernels) y planificadores (schedulers), y conservan solo las mejoras verificadas. Le sirve a un médico que aprende análisis de datos para entender cómo se automatiza la optimización del software que corre los modelos de IA, algo que repercute en el costo y la velocidad de cualquier herramienta basada en ellos.",
+      "destacado": false
+    },
+    "83e9320c3028": {
+      "resumen": "KDnuggets muestra cómo correr de forma local Ternary Bonsai 2.5, un modelo de inteligencia artificial para programar de 27.000 millones de parámetros comprimido a menos de 6 gigabytes mediante cuantización ternaria (una técnica que reduce drásticamente el tamaño del modelo), usando la herramienta llama.cpp. Le sirve a un médico que aprende análisis de datos para saber que hoy es posible correr modelos de IA bastante grandes en una computadora propia, sin depender de servicios en la nube.",
+      "destacado": false
     }
   }
 }

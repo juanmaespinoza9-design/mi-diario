@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T20:41:18.940006+00:00",
+ "generated_at": "2026-12-19T01:25:38.728771+00:00",
  "sections": [
   {
    "id": "cardiologia",
@@ -33,14 +33,6 @@
      "source": "TCTMD",
      "published": "2026-12-17T16:17:40+00:00",
      "id": "499e8373801e"
-    },
-    {
-     "title": "Review of the AVERROES trial",
-     "link": "https://cardiologytrials.substack.com/p/review-of-the-averroes-trial",
-     "source": "Cardiology Trials",
-     "published": "2026-12-17T11:02:40+00:00",
-     "copete": "Apixaban versus aspirin in Patients with Atrial Fibrillation",
-     "id": "2a661f566b2e"
     },
     {
      "title": "Pharmacologic Management of Myocardial Infarction: 2026 ACC Scientific Statement: A Report of the American College of Cardiology",
@@ -82,20 +74,28 @@
      "id": "b13f8a88682f"
     },
     {
-     "title": "Review of the RE-LY trial",
-     "link": "https://cardiologytrials.substack.com/p/review-of-the-re-ly-trial",
-     "source": "Cardiology Trials",
-     "published": "2026-12-10T11:02:28+00:00",
-     "copete": "Dabigatran versus Warfarin in Patients with Atrial Fibrillation",
-     "id": "0fc2d784926e"
-    },
-    {
      "title": "Talking to a 30-Year-Old About Cardiovascular Prevention",
      "link": "https://pubmed.ncbi.nlm.nih.gov/43170773/",
      "source": "JACC",
      "published": "2026-12-10T00:00:00+00:00",
      "copete": "Krumholz HM et al. · Journal of the American College of Cardiology",
      "id": "5ccad87022e4"
+    },
+    {
+     "title": "Functional Coronary Angiography in STEMI. Reply",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/43159665/",
+     "source": "NEJM Cardiología",
+     "published": "2026-12-10T00:00:00+00:00",
+     "copete": "Biscaglia S et al. · The New England journal of medicine",
+     "id": "706bb939563b"
+    },
+    {
+     "title": "Functional Coronary Angiography in STEMI",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/43159664/",
+     "source": "NEJM Cardiología",
+     "published": "2026-12-10T00:00:00+00:00",
+     "copete": "Skalidis I et al. · The New England journal of medicine",
+     "id": "0867e15df50d"
     }
    ]
   },
@@ -105,44 +105,66 @@
    "mode": "titulares",
    "items": [
     {
-     "title": "Libertadores 2027: los bombos para el sorteo de grupos",
-     "link": "https://www.espn.com.ar/futbol/copa-libertadores/nota/_/id/17643590/libertadores-2027-bombos-para-sorteo-fase-grupos",
-     "source": "ESPN Argentina",
-     "published": "2026-12-18T22:11:11+00:00",
-     "copete": "Así se distribuirán los clasificados a la CONMEBOL Libertadores de cara al sorteo de la fase de grupos.",
-     "id": "9c7c8be05e2a"
-    },
-    {
-     "title": "Luis Díaz metió un golazo y adelantó a Bayern Munich vs. Werder Bremen",
-     "link": "https://www.espn.com.ar/futbol/alemania/nota/_/id/17635785/bayern-munich-vs-werder-bremen-video-goles-luis-diaz",
-     "source": "ESPN Argentina",
-     "published": "2026-12-18T22:02:57+00:00",
-     "copete": "Completó cinco anotaciones en diez partidos con el campeón alemán en esta campaña.",
-     "id": "190b2a1c2f0c"
-    },
-    {
-     "title": "Mundial 2030: FIFA confirmó cuándo arranca",
-     "link": "https://www.espn.com.ar/futbol/mundial/nota/_/id/17654062/mundial-2030-fifa-confirmo-cuando-comienza-otras-fechas-clave",
-     "source": "ESPN Argentina",
-     "published": "2026-12-18T21:56:21+00:00",
-     "copete": "Tras informar cómo se repartirán las plazas, la FIFA difundió fechas importantes de la próxima Copa del Mundo.",
-     "id": "cc8f561b998e"
-    },
-    {
-     "title": "Se sorteó la Copa del Rey, con los favoritos",
-     "link": "https://www.espn.com.ar/futbol/espana/nota/_/id/17653470/copa-del-rey-octavos-de-final-sorteo-barcelona-real-madrid",
-     "source": "ESPN Argentina",
-     "published": "2026-12-18T21:56:21+00:00",
-     "copete": "Hay 10 equipos de LaLiga aún en carrera en la competición.",
-     "id": "b78a7b2288b5"
-    },
-    {
-     "title": "Con Montiel, la lista de River para la final del Trofeo de Campeones ante Belgrano",
-     "link": "https://www.ole.com.ar/river-plate/river-plate-belgrano-trofeo-campeones-lista-leonardo-ponzio_0_OoMAFPclMu.html",
+     "title": "River - Belgrano: VAR semiautomático y cómo se define",
+     "link": "https://www.ole.com.ar/futbol-primera/river-belgrano-final-var-semiautomatico-zunino-kempes_0_1jOkmP32tf.html",
      "source": "Olé — River",
-     "published": "2026-12-18T20:10:11+00:00",
-     "copete": "Con Montiel entre algodones, Ponzio confirmó los convocados de River para viajar a Córdoba.",
-     "id": "c7159c0fa8d8"
+     "published": "2026-12-19T00:59:34+00:00",
+     "copete": "En el Trofeo de Campeones también se usará la tecnología que se activó en la final del Clausura. ¿Qué pasa en caso de empate?",
+     "id": "7374a8c7c6be"
+    },
+    {
+     "title": "Beltrán y Zelarayan palpitaron el duelo mirando de reojo a Boca: \"Es una motivación extra\"",
+     "link": "https://www.ole.com.ar/futbol-primera/lucasbeltran-lucaszelarayan-river-belgrano-kempes_0_AKQrh8TglZ.html",
+     "source": "Olé — River",
+     "published": "2026-12-19T00:41:42+00:00",
+     "copete": "El delantero de River y el símbolo de Belgrano se mostraron ilusionados en la antesala al Trofeo de Campeones.",
+     "id": "bb4daf0ed785"
+    },
+    {
+     "title": "Videos y fotos de la previa Belgrano - River",
+     "link": "https://www.ole.com.ar/futbol-primera/river-belgrano-fotos-videos-futbolargentino-kempes_0_EHph2ToVWW.html",
+     "source": "Olé — River",
+     "published": "2026-12-19T00:39:59+00:00",
+     "copete": "En el Pirata hubo banderazo y con el Millo una fuerte recepción de los hinchas. Mirá las mejores imágenes antes del Trofeo de Campeones.",
+     "id": "7fb6a8488b42"
+    },
+    {
+     "title": "Abaldo y la chance de ser la primera salida de Independiente en el mercado de pases",
+     "link": "https://www.ole.com.ar/futbol-primera/abaldo-independiente-aris-salonica-mercado-pases-salida_0_4iDiYiswDf.html",
+     "source": "Olé — Primera",
+     "published": "2026-12-19T00:23:23+00:00",
+     "copete": "El extremo uruguayo es buscado por el fútbol europeo y podría partir a préstamo con obligación de compra. Desde el Rojo hay optimismo en concretar la salida.",
+     "id": "36ed6278d135"
+    },
+    {
+     "title": "Locura por el campeón: el espectacular recibimiento a River en Córdoba",
+     "link": "https://www.ole.com.ar/river-plate/river-plate-leonardo-ponzio-trofeo-campeones-recibimiento-cordoba_0_7JTWLYDclv.html",
+     "source": "Olé — River",
+     "published": "2026-12-18T23:44:42+00:00",
+     "copete": "Cientos de fanáticos tiñeron de rojo y blanco las afueras del hotel del CARP para darle una gran bienvenida al plantel ganador del Clausura. Selfies, autógrafos, color y delirio total.",
+     "id": "badbc540e7e7"
+    },
+    {
+     "title": "La foto de Ponzio jugando en Cantilo a horas de la final",
+     "link": "https://www.ole.com.ar/futbol-primera/ponzio-river-jugando-cantilo-belgrano_0_10nAIwoFb6.html",
+     "source": "Olé — River",
+     "published": "2026-12-18T23:20:00+00:00",
+     "copete": "El entrenador de River volvió a sus tiempos de jugador para compartir un buen momento con sus dirigidos en la antesala al choque con Belgrano por el Trofeo de Campeones.",
+     "id": "9f1e1d697760"
+    },
+    {
+     "title": "Los Pumas por el mundo: quiénes son los argentinos que estarán en las canchas este fin de semana",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMnpPWWo0aGZ0ZW9NMnZ1cEVOUF85ZUlhc0ZpRlNudjZjSGo3QXJvREhsdGlkSnpYZDRoMXU0czMwTDlFakVIekRQRUliVEw3S3hnd2h5T3ZvSlJtNGt0ZWRQcTRjTXlzQU83bXlnM2ZGeFJCWDRCN0Y0a19XT1RLSHdaUU5mbnB1dXRrWnViZlpmY2VWM01GOWY4OElLYnBQSnliOWQzNE1RMXVJSjl3STVSbGVRVXZkRFZUNVRVWEtOMjk5ZUxtUGF3ZkJpaDZ6dVdXaEVpZlBodHVJWVE?oc=5",
+     "source": "Rugby Champagne",
+     "published": "2026-12-18T21:10:00+00:00",
+     "id": "9198329a1213"
+    },
+    {
+     "title": "Los Pumas 7’s, a revalidar el título en el Súper Seven de Mar del Plata: cuándo y qué equipos jugarán",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYlRqMzhIVUlJaVJDUV9JdFRFcU1oUmFhaVpjRmwtak53OEdLOGFZYXBla1FQLUZjcFBENWZYUnAyRnBxMDNrdEk2cWMtOXRZb0RJN3o2SDFJWi0taDlOMFN6ZjIwbHNacWtwYTJyN08wZnFJMnRXY2tqY3AzY3hNNFdLbkZDRDJNaDZUa1dNWHFXV3JJOUxaMXRyQmNrTzVicG5sdNIBqgFBVV95cUxQWHN0Z2RiSF9nRFZwalhDSHpUSldyOHRSRlVWbzA3d3c3Z0d4VjdkQ1g1MGxCbDJvNzM2ZUh5UVhBUVJlMjZETFFsRmdLN1YwQ0ZpNWlERzdnZldvb0JQYnM2VnB2OXlscHVJSlBDNThNR1hnbGxTU3VFdTlUVU5vT1FXc2ktZWs2RkQybGt2Y3ktbjhPZU9NSjY2UUtXNUc5em1DUWk2VDdHQQ?oc=5",
+     "source": "Olé",
+     "published": "2026-12-18T20:20:23+00:00",
+     "id": "0d63f4a93be7"
     },
     {
      "title": "Fue parte de los Pumas de Bronce y ahora asumirá como presidente de la URBA",
@@ -152,66 +174,20 @@
      "id": "041e35bb8609"
     },
     {
-     "title": "La imagen que publicó Cóccaro para despedirse de Newell's",
-     "link": "https://www.ole.com.ar/newells-old-boys/matiascoccaro-newells-uruguay-instagram-eduardoberizzo_0_aj4YnGUXkE.html",
-     "source": "Olé — Primera",
-     "published": "2026-12-18T19:41:48+00:00",
-     "copete": "El atacante uruguayo difundió una story con valijas y luego la prensa local confirmó que no continuará en la Lepra. Hay candidatos para reemplazarlo.",
-     "id": "04f893c5e87b"
+     "title": "Nuevas designaciones internacionales para Damián Schneider y Gonzalo de Achaval",
+     "link": "https://uar.com.ar/nuevas-designaciones-internacionales-para-damian-schneider-y-gonzalo-de-achaval/",
+     "source": "UAR",
+     "published": "2026-12-17T11:48:56+00:00",
+     "copete": "Damián Schneider y Gonzalo de Achaval tendrán nuevos compromisos internacionales en el inicio de la temporada 2027. Schneider será asistente en el Seis Naciones y en la Bledisloe Cup, mientras que De Achaval será el referee principal en…",
+     "id": "a071da02f8ef"
     },
     {
-     "title": "Marcos Moneta, de Los Pumas 7s, corrió los 100 metros en 10,25: a cuánto quedó del récord",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQVE0QUtxOF9ETkpPUElScExmam9BSWJMVE1kSS1Rb1A3dUlyNWViQ2F0dWhEOG5hZHVQWUF3NXkxY0w5aWVOR19CQ3Jpa0prMWt4SnJBZ2EzVDNxd2JubllPYXUtaWRDUVNuMFN1bjl0cW1MeEplN090X0ZCZWdxdTNsTURKenNWaDZObUt3WUl3X2phRkNzTjJuOEJhRTNhcFhRQWlfNUFEUDl1WnlWQ1MzbUZqZjNUSnFJZA?oc=5",
-     "source": "La Gaceta",
-     "published": "2026-12-18T19:00:08+00:00",
-     "id": "e6f05486bb74"
-    },
-    {
-     "title": "¿Lluvia en el Kempes? Qué dice el pronóstico del clima para la final entre Belgrano y River por el Trofeo de Campeones",
-     "link": "https://www.ole.com.ar/futbol-primera/lluvia-kempes-belgrano-river-trofeo-campeones-clima-pronostico-meteorologico_0_4jDWjeG13M.html",
-     "source": "Olé — River",
-     "published": "2026-12-18T18:16:55+00:00",
-     "copete": "A las puertas de una nueva definición en el fútbol argentino, la inestabilidad climática podría pasar por agua al partido",
-     "id": "1c28d2ecfc9d"
-    },
-    {
-     "title": "Matías Zaracho, con Olé: del \"para cambiar la imagen hay que ganar de mínimo un título\" a \"Barros Schelotto es ganador\"",
-     "link": "https://www.ole.com.ar/racing/racing-zaracho_0_LvVKpC6vVD.html",
-     "source": "Olé — Primera",
-     "published": "2026-12-18T18:14:57+00:00",
-     "copete": "Tras un 2026 pésimo de la Academia, el volante contó todo lo que sufrió, subió la vara para 2027 y se mostró entusiasmado por la inminente llegada del Mellizo.",
-     "id": "f868274a32a2"
-    },
-    {
-     "title": "Los Pumas por el mundo: quiénes son los argentinos que estarán en las canchas este fin de semana",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMnpPWWo0aGZ0ZW9NMnZ1cEVOUF85ZUlhc0ZpRlNudjZjSGo3QXJvREhsdGlkSnpYZDRoMXU0czMwTDlFakVIekRQRUliVEw3S3hnd2h5T3ZvSlJtNGt0ZWRQcTRjTXlzQU83bXlnM2ZGeFJCWDRCN0Y0a19XT1RLSHdaUU5mbnB1dXRrWnViZlpmY2VWM01GOWY4OElLYnBQSnliOWQzNE1RMXVJSjl3STVSbGVRVXZkRFZUNVRVWEtOMjk5ZUxtUGF3ZkJpaDZ6dVdXaEVpZlBodHVJWVE?oc=5",
-     "source": "Rugby Champagne",
-     "published": "2026-12-18T17:54:20+00:00",
-     "id": "9198329a1213"
-    },
-    {
-     "title": "Gimnasia de Mendoza comienza a armarse: las dos figuras del Ascenso que arribaron al club",
-     "link": "https://www.ole.com.ar/gimnasia-de-mendoza/gimnasia-mendoza-refuerzos-incorporaciones-francosaccone-mirkobonfigli-lucamarcogiuseppe-pretemporada_0_bohZEwDfWO.html",
-     "source": "Olé — Primera",
-     "published": "2026-12-18T17:52:13+00:00",
-     "copete": "El Lobo mendocino ya empezó a moverse en el mercado de pases y cerró la llegada de dos futbolistas que vienen de tener una buena temporada en la Primera Nacional.",
-     "id": "af45168a8321"
-    },
-    {
-     "title": "El caso Medina: por qué es difícil que llegue a River, las propuestas del exterior y el pedido de Arruabarrena",
-     "link": "https://www.ole.com.ar/river-plate/cristian-medina-river-boca-mls-mercado-pases_0_hlqBxUGkc2.html",
-     "source": "Olé — River",
-     "published": "2026-12-18T17:06:42+00:00",
-     "copete": "Palmeiras y la MLS lo buscan tras su paso por el Fogão, mientras el Vasco ya le avisó a Riquelme que pretende repatriarlo para jerarquizar el mediocampo.",
-     "id": "472cd4014736"
-    },
-    {
-     "title": "River recordó Qatar y sacó chapa con sus campeones",
-     "link": "https://www.ole.com.ar/river-plate/river-plate-mundial-qatar_0_4A5F1emDSC.html",
-     "source": "Olé — River",
-     "published": "2026-12-18T16:53:54+00:00",
-     "copete": "A cuatro años de la consagración en Qatar, River recordó a los 11 campeones del mundo que tienen vínculo con el club.",
-     "id": "1a9132a8b509"
+     "title": "Los Pumitas ya conocen su camino en la Copa del Mundo",
+     "link": "https://uar.com.ar/los-pumitas-ya-conocen-su-camino-en-la-copa-del-mundo/",
+     "source": "UAR",
+     "published": "2026-12-16T11:00:05+00:00",
+     "copete": "World Rugby confirmó que el Junior World Championship volverá a disputarse en Georgia en 2027, con un nuevo formato de eliminación directa entre el 25 de junio y el 11 de julio. El viernes 25, Los Pumitas, quienes finalizaron en octavo…",
+     "id": "f80a07d3722d"
     }
    ]
   },
@@ -221,32 +197,56 @@
    "mode": "resumen",
    "items": [
     {
-     "title": "M 7.1 – East of Hokkaido, Japan",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+     "title": "Three bugs in Anthropic's verified Rattle parser",
+     "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
      "source": "Hacker News (100+ puntos)",
-     "published": "2026-12-18T18:48:12+00:00",
-     "id": "51ee449fa4ff"
+     "published": "2026-12-18T23:17:24+00:00",
+     "id": "3cb3ef82214d"
     },
     {
-     "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
-     "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+     "title": "Immich v4.0",
+     "link": "https://immich.app/blog/v4.0.0-release",
      "source": "Hacker News (100+ puntos)",
-     "published": "2026-12-18T18:20:59+00:00",
-     "id": "92642746f4c0"
+     "published": "2026-12-18T21:51:46+00:00",
+     "id": "0f49f6b62704"
     },
     {
-     "title": "Anna's Archive Torrent Swarm Triage",
-     "link": "https://project-elyx.github.io/ATor/",
+     "title": "GTA VI Now Playable at 30 FPS on Linux",
+     "link": "https://portwatch-vi.xyz/",
      "source": "Hacker News (100+ puntos)",
-     "published": "2026-12-18T18:06:01+00:00",
-     "id": "5b08f1191efa"
+     "published": "2026-12-18T21:47:17+00:00",
+     "id": "6add1454250a"
     },
     {
-     "title": "Gemini Helium",
-     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+     "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+     "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+     "source": "Simon Willison (IA)",
+     "published": "2026-12-18T21:31:00+00:00",
+     "copete": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table…",
+     "id": "5ed14987e24a"
+    },
+    {
+     "title": "Muse Glimmer 1.5",
+     "link": "https://dev.meta.ai/models/muse-glimmer",
      "source": "Hacker News (100+ puntos)",
-     "published": "2026-12-18T16:33:12+00:00",
-     "id": "30be574f6391"
+     "published": "2026-12-18T21:24:54+00:00",
+     "id": "c0c7f0abf1ca"
+    },
+    {
+     "title": "datasette-import-from-url 0.1a1",
+     "link": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+     "source": "Simon Willison (IA)",
+     "published": "2026-12-18T19:58:31+00:00",
+     "copete": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
+     "id": "7331f45a06e5"
+    },
+    {
+     "title": "datasette-open-data-search 0.1a0",
+     "link": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+     "source": "Simon Willison (IA)",
+     "published": "2026-12-18T19:54:46+00:00",
+     "copete": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette",
+     "id": "24330fc6bbb8"
     },
     {
      "title": "The Data Scientist Who Never Built a Model",
@@ -271,30 +271,6 @@
      "published": "2026-12-18T13:00:00+00:00",
      "copete": "The AI coding tool space has never been more crowded, and for data scientists, picking the wrong one costs real time. Here’s a direct comparison of the three leading contenders in 2026.",
      "id": "d476ff77b027"
-    },
-    {
-     "title": "Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge",
-     "link": "https://towardsdatascience.com/hybrid-text-to-sql-evaluation-high-accuracy-for-lower-cost-than-an-llm-judge/",
-     "source": "Towards Data Science",
-     "published": "2026-12-18T12:00:00+00:00",
-     "copete": "Table alignment, claim linking, and a decision model checklist improve judge reliability on multi-step text-to-SQL agent traces. The post Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge appeared first on…",
-     "id": "c68c00571e65"
-    },
-    {
-     "title": "Quoting Hang Xu",
-     "link": "https://simonwillison.net/2026/Dec/18/hang-xu/",
-     "source": "Simon Willison (IA)",
-     "published": "2026-12-18T08:03:51+00:00",
-     "copete": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build…",
-     "id": "d9b1f9b0879d"
-    },
-    {
-     "title": "llm-openai-via-codex 0.1a1",
-     "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-     "source": "Simon Willison (IA)",
-     "published": "2026-12-18T07:10:13+00:00",
-     "copete": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription…",
-     "id": "f85ea63c6775"
     }
    ]
   },
@@ -304,99 +280,100 @@
    "mode": "titulares",
    "items": [
     {
-     "title": "La irrazonable efectividad de los datos, y sus límites",
-     "link": "https://www.infobae.com/opinion/2026/12/18/la-irrazonable-efectividad-de-los-datos-y-sus-limites/",
+     "title": "Google eliminará la aplicación Nest el 25 de enero de 2027: esto es lo que debes hacer desde ahora",
+     "link": "https://www.infobae.com/tecno/2026/12/19/google-eliminara-la-aplicacion-nest-el-25-de-enero-de-2027-esto-es-lo-que-debes-hacer-desde-ahora/",
      "source": "Infobae",
-     "published": "2026-12-18T20:38:44+00:00",
-     "copete": "En 1960, Wigner se asombró ante la irrazonable efectividad de la matemática. En 2009, Google le respondió con la irrazonable efectividad de los datos, y desde entonces la inteligencia artificial no hizo más que darle la razón a Google. La…",
-     "id": "c50ca06044ba"
+     "published": "2026-12-19T01:22:46+00:00",
+     "copete": "Usuarios con una cuenta antigua de Nest sin vincular a una Cuenta de Google deben migrarla antes de la fecha de cierre. Sin vinculación, no podrán acceder a sus dispositivos",
+     "id": "703c6d9fd658"
     },
     {
-     "title": "Oriana Sabatini reveló por qué no irá al casamiento de Tini Stoessel",
-     "link": "https://www.infobae.com/teleshow/2026/12/18/oriana-sabatini-revelo-por-que-no-ira-al-casamiento-de-tini-stoessel/",
+     "title": "Párense de Manos IV en vivo: Vecchio ganó y desató la furia de Brian Sarmiento por los 17 kilos de diferencia",
+     "link": "https://www.infobae.com/teleshow/2026/12/18/parense-de-manos-iv-en-vivo-asi-comenzo-el-evento-que-reune-influencers-streamers-y-futbolistas-en-el-ring/",
      "source": "Infobae",
-     "published": "2026-12-18T20:36:32+00:00",
-     "copete": "La actriz que fue invitada a la boda de la cantante con Rodrigo de Paul, pero por cuestiones de agenda no podrá asistir",
-     "id": "026413a8d065"
+     "published": "2026-12-19T01:22:27+00:00",
+     "copete": "En una noche a puro ritmo en Vicente López, el triunfo de Vecchio por fallo dividido y el picante descargo de Sarmiento se roban todas las miradas tras las victorias de Beni Mármol y Santiago Bauletti y el sentido homenaje al “Roña” Castro",
+     "id": "86e9450d1800"
     },
     {
-     "title": "Milei hablará por cadena nacional el martes que viene y ya definió cuándo será la entrevista con Rosemblat",
-     "link": "https://www.infobae.com/politica/2026/12/18/milei-hablara-por-cadena-nacional-el-martes-que-viene-y-ya-definio-cuando-sera-la-entrevista-con-rosemblat/",
+     "title": "Confirman el procesamiento del juez cordobés Abel Sánchez Torres por presunto abuso de autoridad y lesiones graves",
+     "link": "https://www.infobae.com/judiciales/2026/12/17/confirman-el-procesamiento-del-juez-cordobes-abel-sanchez-torres-por-presunto-abuso-de-autoridad-y-lesiones-graves/",
      "source": "Infobae",
-     "published": "2026-12-18T20:36:23+00:00",
-     "copete": "El Presidente informó parte de su agenda de la semana que viene. Los detalles",
-     "id": "cd9df14a1d31"
+     "published": "2026-12-19T01:20:07+00:00",
+     "copete": "La Cámara Federal de Córdoba mantuvo la acusación contra el camarista investigado también en el Consejo de la Magistratura por irregularidades en un proceso y presunto hostigamiento a una secretaria",
+     "id": "faa1269bf091"
     },
     {
-     "title": "Aguinaldo del IPS: cuándo cobran los jubilados estatales y docentes de la provincia de Buenos Aires en diciembre 2026",
-     "link": "https://www.lanacion.com.ar/economia/aguinaldo-del-ips-cuando-cobran-los-jubilados-estatales-y-docentes-de-la-provincia-de-buenos-aires-nid15122026/",
+     "title": "Javier Milei y sus medidas, en vivo: “Defender la propiedad es terminar con la inflación”, dijo el Presidente",
+     "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-defender-la-propiedad-es-terminar-con-la-inflacion-dijo-el-nid18122026/",
      "source": "La Nación",
-     "published": "2026-12-18T20:36:13+00:00",
-     "copete": "El Instituto de Previsión Social informó las fechas para el cobro del Sueldo Anual Complementario; todo lo que tenés que saber",
-     "id": "356892e9dad3"
+     "published": "2026-12-19T01:20:00+00:00",
+     "copete": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
+     "id": "923a71216987"
     },
     {
-     "title": "Cuándo paga el aguinaldo la provincia de Santa Fe para trabajadores de la administración pública",
-     "link": "https://www.lanacion.com.ar/economia/cuando-paga-el-aguinaldo-la-provincia-de-santa-fe-para-trabajadores-de-la-administracion-publica-nid14122026/",
+     "title": "Elisa Carrió, exdiputada nacional: “Me parece bien que le saquen la tobillera a Cristina Kirchner”",
+     "link": "https://www.lanacion.com.ar/politica/elisa-carrio-exdiputada-nacional-me-parece-bien-que-le-saquen-la-tobillera-a-cristina-kirchner-nid18122026/",
      "source": "La Nación",
-     "published": "2026-12-18T20:36:00+00:00",
-     "copete": "Los empleados públicos cuentan con una fecha límite de acreditación; cómo se calcula el monto adicional proporcional",
-     "id": "0c2e66478c43"
+     "published": "2026-12-19T01:19:06+00:00",
+     "copete": "La fundadora de Coalición Cívica opinó sobre el fallo judicial que flexibilizó la prisión domiciliaria de la expresidenta y explicó: “Siempre quise justicia y que devuelvan el dinero”",
+     "id": "edc67f065d1e"
     },
     {
-     "title": "Comienza la segunda barata online de Eudeba, con libros entre $ 5000 y $ 12.000 para todo público",
-     "link": "https://www.lanacion.com.ar/cultura/comienza-la-segunda-barata-online-de-eudeba-con-libros-entre-5000-y-12000-para-todo-publico-nid18122026/",
-     "source": "La Nación",
-     "published": "2026-12-18T20:35:57+00:00",
-     "id": "f8ae2062a9e7"
-    },
-    {
-     "title": "Cuándo paga el aguinaldo la provincia de Córdoba para trabajadores de la administración pública",
-     "link": "https://www.lanacion.com.ar/economia/cuando-paga-el-aguinaldo-la-provincia-de-cordoba-para-trabajadores-de-la-administracion-publica-nid14122026/",
-     "source": "La Nación",
-     "published": "2026-12-18T20:35:52+00:00",
-     "copete": "Los empleados públicos verán acreditado este concepto unos días antes de la fecha prevista por ley; qué otros beneficios acompañan la medida",
-     "id": "32141abfb31a"
-    },
-    {
-     "title": "Cuándo cobran el aguinaldo los docentes en diciembre 2026",
-     "link": "https://www.lanacion.com.ar/economia/cuando-cobran-el-aguinaldo-los-docentes-en-diciembre-2026-nid14122026/",
-     "source": "La Nación",
-     "published": "2026-12-18T20:35:45+00:00",
-     "copete": "Se estima que las acreditaciones se realizarán antes de la Navidad; cuál es el motivo por el que no hay fecha confirmada",
-     "id": "f2ab728c5d38"
-    },
-    {
-     "title": "“Despedida de año con el maestro”: el encuentro de varios campeones del mundo del 86 con Carlos Salvador Bilardo",
-     "link": "https://www.infobae.com/deportes/2026/12/18/despedida-de-ano-con-el-maestro-el-encuentro-de-varios-campeones-del-mundo-del-86-con-carlos-salvador-bilardo/",
+     "title": "Emiliano Vecchio venció por fallo dividido a Brian Sarmiento en el combate de futbolistas del Párense de Manos IV",
+     "link": "https://www.infobae.com/deportes/2026/12/19/emiliano-vecchio-vencio-por-fallo-dividido-a-brian-sarmiento-en-el-combate-de-futbolistas-del-parense-de-manos-iv/",
      "source": "Infobae",
-     "published": "2026-12-18T20:33:05+00:00",
-     "copete": "Ruggeri, Giusti, Tapia y Burruchaga le dijeron adiós al 2026 junto a su mentor",
-     "id": "f1f018b922d2"
+     "published": "2026-12-19T01:17:15+00:00",
+     "copete": "El jugador surgido en Rosario Central se quedó con el duelo ante el ex Newell’s en el cuadrilátero",
+     "id": "02fa504a7963"
     },
     {
-     "title": "The Detectorist Guild ya tiene fecha de lanzamiento en PC y consolas",
-     "link": "https://www.infobae.com/malditos-nerds/2026/12/18/the-detectorist-guild-ya-tiene-fecha-de-lanzamiento-en-pc-y-consolas/",
+     "title": "La IA hace que las personas sean más rápidas, pero que los equipos sean más lentos",
+     "link": "https://www.infobae.com/harvard-business-review/2026/12/19/la-ia-hace-que-las-personas-sean-mas-rapidas-pero-que-los-equipos-sean-mas-lentos/",
      "source": "Infobae",
-     "published": "2026-12-18T20:30:00+00:00",
-     "copete": "La aventura de exploración y detección de metales presenta una propuesta relajada de investigación histórica, acertijos y restauración de reliquias",
-     "id": "05f73300532a"
+     "published": "2026-12-19T01:15:33+00:00",
+     "copete": "Harvard Business Review News and Ideas Spanish",
+     "id": "e618d6f7105f"
     },
     {
-     "title": "Los precios de los camiones usados en EE.UU. se disparan un 48,6 % en las subastas",
-     "link": "https://www.clarin.com/estados-unidos/los-precios-de-los-camiones-usados-en-ee-uu-se-disparan-un-48-6-en-las-subastas_0_V582icb30E.html",
+     "title": "El juez Lijo envió la causa contra Manuel Adorni a Penal Económico y ya no lo investigan por corrupción",
+     "link": "https://www.clarin.com/politica/juez-lijo-envio-causa-manuel-adorni-penal-economico-investigan-corrupcion_0_dNJimH4ztJ.html",
      "source": "Clarín",
-     "published": "2026-12-18T20:00:17+00:00",
-     "copete": "Los valores de camiones usados en subastas estadounidenses subieron un 48,6 % anual en noviembre, impulsados por la limitada capacidad de transporte. La demanda de cabezas tractoras jóvenes sigue alta, pese a más entregas de camiones…",
-     "id": "7af8414c4f5e"
+     "published": "2026-12-19T01:07:18+00:00",
+     "copete": "El magistrado federal aceptó el dictamen de Gerardo Pollicita tras descartar que el incremento patrimonial del exfuncionario se originara durante su paso por la gestión pública. El expediente continuará bajo la hipótesis de presunta…",
+     "id": "dabafb2f7682"
     },
     {
-     "title": "NABEP, la petrolera socia de EE.UU. en Venezuela, abrirá una sede en Houston (Texas)",
-     "link": "https://www.clarin.com/estados-unidos/nabep-la-petrolera-socia-de-ee-uu-en-venezuela-abrira-una-sede-en-houston-texas_0_l7MS8QO4at.html",
+     "title": "Horóscopo de hoy, sábado 19 de diciembre: las predicciones para la salud, el amor y el dinero",
+     "link": "https://www.clarin.com/astrologia/horoscopo-hoy-sabado-19-diciembre-predicciones-salud-amor-dinero_0_xx0asEKwt1.html",
      "source": "Clarín",
-     "published": "2026-12-18T20:00:15+00:00",
-     "copete": "La energética NABEP, clave en el acuerdo entre Caracas y Washington, abrirá sede en Houston para explotar campos venezolanos. Con una participación del 35% estadounidense, la empresa busca fortalecer vínculos con Texas, optimizando costos…",
-     "id": "9a0f41a4fd4a"
+     "published": "2026-12-19T01:05:13+00:00",
+     "copete": "Conocé qué dice el horóscopo hoy para los signos del zodiaco en este día de la semana.",
+     "id": "4004a4292216"
+    },
+    {
+     "title": "Horóscopo Piscis de hoy, 19 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
+     "link": "https://www.clarin.com/astrologia/horoscopo-piscis-hoy-19-diciembre-2026-predicciones-salud-amor-dinero_0_AYhsLMTilb.html",
+     "source": "Clarín",
+     "published": "2026-12-19T01:00:09+00:00",
+     "copete": "Enterate qué dice el horóscopo de hoy para los nacidos entre el 20 de febrero y el 20 de marzo en este día de la semana.",
+     "id": "83b76611aa86"
+    },
+    {
+     "title": "Rubio determina que los refugiados somalíes sin residencia permanente pueden ser deportados de EEUU",
+     "link": "https://www.clarin.com/estados-unidos/rubio-determina-que-los-refugiados-somalies-sin-residencia-permanente-pueden-ser-deportados-de-eeuu_0_2RH6zwNvzP.html",
+     "source": "Clarín",
+     "published": "2026-12-19T01:00:09+00:00",
+     "copete": "El jefe diplomático de EE.UU. considera que miles de refugiados somalíes podrían ser expulsados al no obtener residencia permanente. La medida busca mitigar riesgos de seguridad nacional, alegando que Somalia es un punto de partida para…",
+     "id": "7e6a920a82e5"
+    },
+    {
+     "title": "Horóscopo Acuario de hoy, 19 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
+     "link": "https://www.clarin.com/astrologia/horoscopo-acuario-hoy-19-diciembre-2026-predicciones-salud-amor-dinero_0_JHXGobEhBd.html",
+     "source": "Clarín",
+     "published": "2026-12-19T01:00:08+00:00",
+     "copete": "Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de enero y el 19 de febrero en este día de la semana.",
+     "id": "7c715f118dfe"
     }
    ]
   },
@@ -405,6 +382,62 @@
    "title": "Internacional",
    "mode": "titulares",
    "items": [
+    {
+     "title": "Condenan a prisión a 7 bomberos y funcionarios forestales por los incendios que dejaron más de 130 muertos en Chile en 2024",
+     "link": "https://www.bbc.com/mundo/articles/cxp808y98y8vo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Mundo",
+     "published": "2026-12-19T00:46:18+00:00",
+     "copete": "Las penas determinadas por la justicia chilena son de entre 20 y 38 años de prisión para cada uno de los condenados.",
+     "id": "c363a1d77c0f"
+    },
+    {
+     "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+     "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-19T00:33:50+00:00",
+     "copete": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+     "id": "9d3aae27a893"
+    },
+    {
+     "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+     "link": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-19T00:28:59+00:00",
+     "copete": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
+     "id": "5235b0ec7e22"
+    },
+    {
+     "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+     "link": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-19T00:16:22+00:00",
+     "copete": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+     "id": "3bdb2a355098"
+    },
+    {
+     "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+     "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-19T00:12:39+00:00",
+     "copete": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+     "id": "c063edf98118"
+    },
+    {
+     "title": "\"Un joven mimado y narcisista\": condenan a Luigi Mangione a más de 35 años de prisión por el asesinato del director de UnitedHealthcare",
+     "link": "https://www.bbc.com/mundo/articles/cwyvdv4m885po?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Mundo",
+     "published": "2026-12-18T22:39:19+00:00",
+     "copete": "Mangione fue condenado este viernes a más de 35 años de prisión por asesinar a tiros a Brian Thompson, director ejecutivo de UnitedHealthcare, la mayor aseguradora de salud de EE.UU.",
+     "id": "42c1413f0d21"
+    },
+    {
+     "title": "Trump dice que no tiene \"nada que ocultar\" después de que el Congreso anulara su veto a la nueva ley sobre los archivos Epstein",
+     "link": "https://www.bbc.com/mundo/articles/ck0533rq9zdyo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Mundo",
+     "published": "2026-12-18T20:57:40+00:00",
+     "copete": "El masivo rechazo a Trump se produjo horas después de que vetara el proyecto de ley, argumentando que ponía en riesgo la privacidad de las víctimas y exponía a los funcionarios a \"ataques\" legales.",
+     "id": "aa13c639fbac"
+    },
     {
      "title": "Qué logró en su carrera la niña que se ha vuelto viral por una entrevista con la BBC en 1971 en la que cuestionaba la desigualdad femenina",
      "link": "https://www.bbc.com/mundo/articles/cm4gng91zd5po?at_medium=RSS&at_campaign=rss",
@@ -422,68 +455,12 @@
      "id": "94a0a62cfd0b"
     },
     {
-     "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
-     "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-18T20:23:54+00:00",
-     "copete": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
-     "id": "9d3aae27a893"
-    },
-    {
-     "title": "Queda en libertad un hombre que estuvo al borde de la ejecución 9 veces en EE.UU.",
+     "title": "Queda en libertad en EE.UU. un hombre que pasó 30 años en el corredor de la muerte y estuvo al borde de la ejecución 9 veces",
      "link": "https://www.bbc.com/mundo/articles/cqly4yjvr8p6o?at_medium=RSS&at_campaign=rss",
      "source": "BBC Mundo",
      "published": "2026-12-18T20:01:24+00:00",
      "copete": "Richard Glossip fue declarado culpable de asesinato en 1997 y su lucha por demostrar su inocencia recibió el apoyo de varias celebridades.",
      "id": "9fd6381b4503"
-    },
-    {
-     "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-     "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-18T19:57:35+00:00",
-     "copete": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
-     "id": "52bd824d3c89"
-    },
-    {
-     "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-     "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-18T19:55:02+00:00",
-     "copete": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-     "id": "9b3776562e3e"
-    },
-    {
-     "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-     "link": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-18T19:09:26+00:00",
-     "copete": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
-     "id": "cdce1ee2cb7d"
-    },
-    {
-     "title": "Análisis de la BBC: la derrota de Trump por la publicación de más archivos de Epstein anticipa la guerra que le espera con el nuevo Congreso",
-     "link": "https://www.bbc.com/mundo/articles/cmq5vvyx304lo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Mundo",
-     "published": "2026-12-18T18:38:29+00:00",
-     "copete": "Puede que el presidente quiera dar por terminado el asunto de los archivos de Epstein, pero los archivos de Epstein no han terminado con él, escribe Anthony Zurcher de la BBC.",
-     "id": "a0147cbb02ca"
-    },
-    {
-     "title": "Quince muertos, siete de ellos menores, en el peor naufragio de migrantes del año en Lampedusa",
-     "link": "https://elpais.com/internacional/2026-12-18/mas-de-una-decena-de-muertos-seis-de-ellos-menores-en-el-peor-naufragio-de-migrantes-del-ano-en-lampedusa.html",
-     "source": "El País Internacional",
-     "published": "2026-12-18T17:47:32+00:00",
-     "copete": "Las ONG denuncian que en 2026 han fallecido 1.180 personas en el Mediterráneo, la tasa más alta de los últimos cinco años, en medio de una política de acoso del Gobierno italiano a las naves de rescate",
-     "id": "c5a1baa644e8"
-    },
-    {
-     "title": "Quiénes son Alexander Granko e Iván Hernández, los militares venezolanos acusados de crímenes de lesa humanidad durante el gobierno de Maduro",
-     "link": "https://www.bbc.com/mundo/articles/c6y8084x4p7xo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Mundo",
-     "published": "2026-12-18T17:38:08+00:00",
-     "copete": "Los uniformados formaron parte del círculo más cercano tanto del fallecido Hugo Chávez como de Nicolás Maduro.",
-     "id": "8985713a8e97"
     }
    ]
   }
@@ -491,13 +468,13 @@
  "_errors": [
   {
    "section": "cardiologia",
-   "feed": "Circulation (PubMed)",
-   "error": "HTTP Error 429: Too Many Requests"
+   "feed": "Cardiology Trials",
+   "error": "HTTP Error 403: Forbidden"
   },
   {
-   "section": "deportes",
-   "feed": "UAR",
-   "error": "<urlopen error timed out>"
+   "section": "cardiologia",
+   "feed": "Circulation (PubMed)",
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "section": "ciencia_datos",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:03:33Z",
+  "generated_at": "2026-12-19T22:04:53Z",
   "summaries": {
     "5ccad87022e4": {
       "resumen": "Artículo de opinión de Harlan Krumholz y colegas en JACC (Journal of the American College of Cardiology) que reflexiona sobre cómo conversar sobre prevención cardiovascular con un paciente de 30 años, cuando el riesgo a corto plazo es bajo pero las decisiones de estilo de vida pesan a largo plazo. Sirve para pensar la comunicación de riesgo con pacientes jóvenes, un desafío habitual en el consultorio.",
@@ -50,30 +50,6 @@
       "resumen": "KDnuggets argumenta que muchas preguntas de negocio se responden con SQL (el lenguaje de consulta de bases de datos), estadística descriptiva y métricas claras, sin necesidad de entrenar un modelo de aprendizaje automático (machine learning). Le sirve a un médico que aprende análisis de datos para no subestimar el valor de las herramientas más simples antes de saltar directo a modelos complejos.",
       "destacado": false
     },
-    "807c208d3c2f": {
-      "resumen": "Towards Data Science repasa cómo los atacantes pueden copiar modelos de inteligencia artificial por destilación o manipular datos, pesos y bases de conocimiento, y plantea tres principios de defensa: visibilidad, confianza limitada y gobernanza. Le sirve a un médico que aprende análisis de datos para entender los riesgos de seguridad al construir o usar modelos propios con datos sensibles.",
-      "destacado": false
-    },
-    "d476ff77b027": {
-      "resumen": "KDnuggets compara tres asistentes de programación con inteligencia artificial —Cursor, GitHub Copilot y Windsurf— para tareas de ciencia de datos, en un mercado cada vez más saturado de estas herramientas. Le sirve a un médico que aprende análisis de datos para elegir con criterio qué asistente de código conviene usar al escribir sus propios scripts de análisis.",
-      "destacado": false
-    },
-    "a123c3cfef34": {
-      "resumen": "Investigación de opendingo.com, difundida en Hacker News, que testeó sitios web y encontró que el 42% seguía cargando rastreadores (trackers) de seguimiento incluso después de que el usuario eligiera \"Rechazar todo\" en el banner de cookies. Le sirve a un médico que aprende análisis de datos porque muestra cuán poco confiable puede ser el consentimiento declarado en los datos que se recolectan online, un problema de calidad y ética de datos a tener en cuenta.",
-      "destacado": false
-    },
-    "550f5b152a1e": {
-      "resumen": "Hilo de preguntas y respuestas en Hacker News (Ask HN) donde la comunidad debate cómo una persona puede contribuir a mejorar los modelos de inteligencia artificial de código abierto (open models), por ejemplo aportando datos, evaluaciones o cómputo. Le sirve a un médico que aprende análisis de datos para conocer vías concretas de involucrarse con el desarrollo de IA abierta más allá de usarla como usuario final.",
-      "destacado": false
-    },
-    "1e81f7a864f1": {
-      "resumen": "Anthropic anunció una ampliación de sus salvaguardas (safeguards) para la investigación en inteligencia artificial, con medidas para reducir riesgos de uso indebido de sus modelos en tareas sensibles. Le sirve a un médico que aprende análisis de datos para entender cómo las empresas de IA regulan el acceso a capacidades de investigación, algo relevante si en el futuro usa estas herramientas para analizar datos clínicos sensibles.",
-      "destacado": true
-    },
-    "4cb2c144b712": {
-      "resumen": "Nota técnica, popular en Hacker News, sobre cómo el videojuego Cyberpunk 2077 corre a 70 cuadros por segundo (fps) en Linux sobre una MacBook con el chip M5 Max de Apple. No tiene relación directa con ciencia de datos o inteligencia artificial, pero aparece en esta sección por haber sido una de las notas más comentadas en esa comunidad tecnológica.",
-      "destacado": false
-    },
     "5ed14987e24a": {
       "resumen": "Simon Willison presenta dos plugins nuevos para Datasette (herramienta de código abierto para explorar y publicar datos) que permiten buscar en portales de datos abiertos e importar esos datos directamente a una tabla. Le sirve a un médico que aprende análisis de datos como ejemplo concreto de cómo automatizar la búsqueda e importación de conjuntos de datos públicos para analizarlos sin pasos manuales.",
       "destacado": false
@@ -86,17 +62,45 @@
       "resumen": "Lanzamiento del plugin datasette-open-data-search, que permite buscar directamente dentro de portales de datos abiertos desde Datasette. Le sirve a un médico que aprende análisis de datos como otra herramienta para descubrir más rápido qué conjuntos de datos públicos existen sobre un tema de interés antes de analizarlos.",
       "destacado": false
     },
-    "2676965d1d5c": {
-      "resumen": "La Unión de Rugby de Buenos Aires (URBA) rindió homenaje a Pochola Silva, con palabras de Hugo Porta para recordar a una leyenda de Los Pumas."
+    "2a661f566b2e": {
+      "resumen": "Repaso del ensayo AVERROES, que comparó apixaban (un anticoagulante oral directo inhibidor del factor Xa) contra aspirina en pacientes con fibrilación auricular que no eran candidatos a los antagonistas de la vitamina K, como la warfarina. Vale la pena mirarlo porque fue uno de los estudios que consolidó a los anticoagulantes orales directos como alternativa a la aspirina en la prevención de accidente cerebrovascular (ACV) por fibrilación auricular en ese subgrupo de pacientes.",
+      "destacado": false,
+      "analisis": "Diseño: Ensayo clínico aleatorizado (AVERROES, publicado en 2009-2011), reseñado acá en una nota de blog especializado en ensayos de cardiología.\nPoblación: Según el título y el copete, pacientes con fibrilación auricular no candidatos o no dispuestos a recibir antagonistas de la vitamina K.\nIntervención: Apixaban versus aspirina.\nResultados: No disponibles sin el abstract.\nLimitaciones: Análisis basado solo en el título y el copete de la reseña, sin acceso al artículo original ni a sus datos cuantitativos.\nMensaje: El estudio comparó dos estrategias antitrombóticas en un subgrupo de fibrilación auricular sin indicación de anticoagulación clásica; para dimensionar el beneficio real conviene remitirse al artículo original o a la reseña completa.\nNota: análisis sin acceso al abstract."
     },
-    "e3ff3a006205": {
-      "resumen": "Los Pumas afrontan la fecha 12 en Francia con el regreso de jugadores importantes y fuerte presencia de argentinos en el Top 14."
+    "0fc2d784926e": {
+      "resumen": "Repaso del ensayo RE-LY, que comparó dabigatrán (un anticoagulante oral directo inhibidor de la trombina) contra warfarina (un antagonista de la vitamina K) en pacientes con fibrilación auricular. Es un estudio para tener presente porque fue el ensayo pivotal que abrió la puerta a los anticoagulantes orales directos como alternativa a los antagonistas de la vitamina K en la prevención de ACV por fibrilación auricular.",
+      "destacado": false,
+      "analisis": "Diseño: Ensayo clínico aleatorizado (RE-LY, publicado en 2009), reseñado acá en una nota de blog especializado en ensayos de cardiología.\nPoblación: Según el título y el copete, pacientes con fibrilación auricular.\nIntervención: Dabigatrán versus warfarina.\nResultados: No disponibles sin el abstract.\nLimitaciones: Análisis basado solo en el título y el copete de la reseña, sin acceso al artículo original ni a sus datos cuantitativos.\nMensaje: El estudio comparó un anticoagulante oral directo contra el tratamiento estándar en fibrilación auricular; para conocer el beneficio y el perfil de seguridad real conviene remitirse al artículo original o a la reseña completa.\nNota: análisis sin acceso al abstract."
     },
-    "2e1a0dfd66dd": {
-      "resumen": "Diego Lamelas fue confirmado como entrenador de Peñarol para la próxima edición del Super Rugby Americas."
+    "d608a5b0482f": {
+      "resumen": "Repositorio de GitHub que propone 'Mitnc', una variante de la licencia MIT que excluye explícitamente a Anthropic del uso del código. Es un ejemplo de cómo la tensión entre las empresas de inteligencia artificial y la comunidad de software libre se está trasladando a las licencias mismas, algo útil para entender que el uso de código abierto por parte de las empresas de IA no es un tema cerrado ni neutral.",
+      "destacado": false
     },
-    "c720043ac72f": {
-      "resumen": "A 25 años de la crisis de 2001, una mirada sobre la transformación política del país y la deuda social que todavía persiste."
+    "cd8dcf1dd685": {
+      "resumen": "Nota de blog de Jeff Geerling sobre las dificultades y advertencias que impone YouTube a quienes intentan alojar sus propios servidores de medios (self-hosting) en lugar de depender de plataformas en la nube. Aporta una mirada práctica sobre las limitaciones de la infraestructura abierta frente a los servicios centralizados, algo útil para quien está empezando a manejar y almacenar sus propios datos.",
+      "destacado": false
+    },
+    "c8674f293dc3": {
+      "resumen": "Hilo de opinión en X (Twitter) que sostiene que Anthropic se está convirtiendo en una amenaza para la libertad científica. Es un ejemplo del debate público, cada vez más intenso, sobre el rol y el poder de las empresas de inteligencia artificial en la investigación; vale tenerlo presente como una voz crítica dentro de ese debate, más allá de ser una opinión individual sin verificación independiente en esta nota.",
+      "destacado": false
+    },
+    "4980d15ecb35": {
+      "resumen": "Nota de NPR en la que ex empleados de OpenAI y Anthropic afirman que ambas compañías priorizaron la carrera competitiva por liderar la inteligencia artificial por sobre las consideraciones de seguridad. Es relevante porque son dos de las empresas que desarrollan los modelos de lenguaje más usados en medicina y ciencia de datos, y estas denuncias alimentan el debate sobre qué tan confiables son sus procesos internos de control de riesgos.",
+      "destacado": false
+    },
+    "434d1d5a1d6b": {
+      "resumen": "Artículo de Towards Data Science que, con un experimento simulado, muestra que multiplicar por diez el volumen de datos de entrenamiento solo reduce el piso de 'alucinaciones' (respuestas incorrectas generadas con aparente seguridad) de los modelos de inteligencia artificial entre un 34% y un 54%, lejos de eliminarlas. Le sirve a quien estudia análisis de datos para entender que agregar más datos no resuelve por sí solo el problema de la confiabilidad de los modelos, algo clave si se piensan usar herramientas de inteligencia artificial en un contexto clínico.",
+      "destacado": true
+    },
+    "c52997909feb": {
+      "resumen": "Nota de KDnuggets que repasa diez complementos (plugins) para sacarle más provecho a ChatGPT más allá del chat básico. Es una guía práctica orientada a quien recién se inicia en el uso de inteligencia artificial para tareas de análisis, útil para incorporar estas herramientas al trabajo diario.",
+      "destacado": false
+    },
+    "5c5c10f5316d": {
+      "resumen": "El entrenador de Los Pumas hizo un balance del cierre de año en el Nations Championship y destacó el nivel de juego del equipo."
+    },
+    "d348e13aaf15": {
+      "resumen": "El capitán de Los Pumas repasó el año del equipo y habló de la ambición compartida de cara al Mundial de Australia 2027."
     }
   }
 }

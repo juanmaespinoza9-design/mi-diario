@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T14:22:33.080265+00:00",
+ "generated_at": "2026-12-19T18:39:37.378724+00:00",
  "sections": [
   {
    "id": "cardiologia",
@@ -33,6 +33,14 @@
      "source": "TCTMD",
      "published": "2026-12-17T16:17:40+00:00",
      "id": "499e8373801e"
+    },
+    {
+     "title": "Review of the AVERROES trial",
+     "link": "https://cardiologytrials.substack.com/p/review-of-the-averroes-trial",
+     "source": "Cardiology Trials",
+     "published": "2026-12-17T11:02:40+00:00",
+     "copete": "Apixaban versus aspirin in Patients with Atrial Fibrillation",
+     "id": "2a661f566b2e"
     },
     {
      "title": "Pharmacologic Management of Myocardial Infarction: 2026 ACC Scientific Statement: A Report of the American College of Cardiology",
@@ -74,6 +82,14 @@
      "id": "b13f8a88682f"
     },
     {
+     "title": "Review of the RE-LY trial",
+     "link": "https://cardiologytrials.substack.com/p/review-of-the-re-ly-trial",
+     "source": "Cardiology Trials",
+     "published": "2026-12-10T11:02:28+00:00",
+     "copete": "Dabigatran versus Warfarin in Patients with Atrial Fibrillation",
+     "id": "0fc2d784926e"
+    },
+    {
      "title": "Talking to a 30-Year-Old About Cardiovascular Prevention",
      "link": "https://pubmed.ncbi.nlm.nih.gov/43170773/",
      "source": "JACC",
@@ -89,12 +105,75 @@
    "mode": "titulares",
    "items": [
     {
-     "title": "A qué hora juega hoy River vs. Belgrano y por dónde se puede ver EN VIVO el Trofeo de Campeones",
+     "title": "Nico Paz apareció dentro del área y convirtió el gol del empate en Milan vs. Como",
+     "link": "https://www.espn.com.ar/futbol/italia/nota/_/id/17658369/milan-vs-como-nico-paz-video-gol-serie-a-italia",
+     "source": "ESPN Argentina",
+     "published": "2026-12-19T20:34:08+00:00",
+     "copete": "El argentino igualó el compromiso pasada la hora de juego.",
+     "id": "50c6877acaef"
+    },
+    {
+     "title": "Barcelona recibe a la Real Sociedad buscando estirar su gran momento en LaLiga",
+     "link": "https://www.espn.com.ar/futbol/espana/nota/_/id/17641100/barcelona-vs-real-sociedad-laliga-2026-27-equipo-fecha-hora-y-tv-en-vivo",
+     "source": "ESPN Argentina",
+     "published": "2026-12-19T20:21:02+00:00",
+     "copete": "El equipo blaugrana lidera el certamen y tendrá una dura prueba jugando como local ante el conjunto de San Sebastián.",
+     "id": "7fbdbddfa86c"
+    },
+    {
+     "title": "Roma quiere los puntos ante Juventus para pelear por la cima de la Serie A",
+     "link": "https://www.espn.com.ar/futbol/italia/nota/_/id/17644515/roma-vs-juventus-serie-a-equipo-fecha-hora-tv",
+     "source": "ESPN Argentina",
+     "published": "2026-12-19T20:20:43+00:00",
+     "copete": "Ambos equipos vienen de caer en la Serie A por lo que necesitan sumar las tres unidades para seguir en la zona alta de la tabla.",
+     "id": "b3008384a633"
+    },
+    {
+     "title": "Lucas Beltrán, sobre la posibilidad de jugar dos finales ante Boca: \"Es una motivación extra\"",
+     "link": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17656105/lucas-beltran-river-vs-belgrano-trofeo-de-campeones-finales-boca-es-una-motivacion-extra",
+     "source": "ESPN Argentina",
+     "published": "2026-12-19T19:16:20+00:00",
+     "copete": "El delantero de River palpitó el Trofeo de Campeones ante Belgrano, respaldó a Ponzio y destacó la posibilidad de sumar dos nuevos títulos frente al Xeneize.",
+     "id": "11af5142260a"
+    },
+    {
+     "title": "River vs. Belgrano, hoy EN VIVO por el Trofeo de Campeones: posibles formaciones, horario y por dónde ver",
      "link": "https://www.ole.com.ar/futbol-primera/river-vs-belgrano-final-trofeo-campeones-2026-vivo_0_aY36b8750I.html",
      "source": "Olé — River",
-     "published": "2026-12-19T14:05:15+00:00",
+     "published": "2026-12-19T18:14:00+00:00",
      "copete": "Después de festejar en el Clausura, el Millonario va por otro título ante el Pirata, un rival que ya lo amargó en una final en Córdoba durante este 2026. Seguilo en Olé",
      "id": "06640c741f1a"
+    },
+    {
+     "title": "Lodico fue contundente después de un año lamentable para Racing",
+     "link": "https://www.ole.com.ar/racing/racing-lodico-barros-schelotto_0_qVaNtRpt71.html",
+     "source": "Olé — Primera",
+     "published": "2026-12-19T17:31:45+00:00",
+     "copete": "Hincha de la Academia, el Gato fijó una exigencia importante para 2027 y exteriorizó entusiasmo por la próxima llegada de Guillermo Barros Schelotto a la Academia.",
+     "id": "c663210f51ef"
+    },
+    {
+     "title": "Entre egresados y nubes, cómo está el clima en Córdoba en la previa de River-Belgrano",
+     "link": "https://www.ole.com.ar/river-plate/river-belgrano-trofeodecampeones-kempes-cordoba-serviciometeorologiconacional_0_hMKgkTq7SM.html",
+     "source": "Olé — River",
+     "published": "2026-12-19T16:58:00+00:00",
+     "copete": "La Docta se prepara para el Trofeo de Campeones en el Kempes.",
+     "id": "6927f19564fc"
+    },
+    {
+     "title": "\"Nos merecíamos jugar así\": Isgró analizó el cierre de año de Los Pumas en el Nations Championship",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVlRpX3JZdy1LUWJRZFc2VnhvcWRtSDhkNi11ZzNwZ0ZfOHpqLUVoTHQ0aUw2aFk0Tm5WZmExRkpRcTM4a1ZOVm1CR3BsYUNrNUVyUlYyaXFxVTRnYkF0Wk9CQWd6NmJPUGN5MFpzVGdEM1R2X1Fucld6ZlQ0VDlOdnV1THg3eVBVMi1raG95UV8xbjMtcExHRF9QTmQ3dFd1YWdDa3BKVEIwMnZxMVRxVEtWeHRUZEdUclNDVWFaVUNxOExQaUFuRGd1czJpQU51M3NHMHhpYXY?oc=5",
+     "source": "ESPN Argentina",
+     "published": "2026-12-19T15:16:00+00:00",
+     "id": "5c5c10f5316d"
+    },
+    {
+     "title": "Galván, el motor invisible de River que va por su propia revancha ante Belgrano",
+     "link": "https://www.ole.com.ar/river-plate/river-plate-tomas-galvan-revancha-final-trofeo-campeones_0_TA8FFehgbr.html",
+     "source": "Olé — River",
+     "published": "2026-12-19T14:48:27+00:00",
+     "copete": "Participó en 13 goles en 2026, lidera en asistencias y en el Kempes buscará sacarse la espina de la final del Apertura.",
+     "id": "97469a78b83e"
     },
     {
      "title": "\"Todos tenemos la misma ambición\": Julián Montoya, el balance del 2026 de Los Pumas y el sueño mundialista para Australia 2027",
@@ -102,14 +181,6 @@
      "source": "ESPN Argentina",
      "published": "2026-12-19T12:56:00+00:00",
      "id": "d348e13aaf15"
-    },
-    {
-     "title": "Carlos Tevez en el Olé Test: el consejo de Bianchi, la diferencia entre Fuerte Apache y la Champions y más",
-     "link": "https://www.ole.com.ar/futbol-primera/carlos-tevez-boca-bianchi-seleccion-futbol-primera-ping-pong-ole-test_0_svelNDQJzX.html",
-     "source": "Olé — Primera",
-     "published": "2026-12-19T12:36:07+00:00",
-     "copete": "De las peleas secretas en Brasil al técnico argentino del que no aprendió nada: confesiones picantes del Apache con Olé a horas de su despedida.",
-     "id": "d72945c5be4b"
     },
     {
      "title": "Fue dos veces verdugo, River lo buscó más de una vez y ahora volverá a enfrentarlo",
@@ -128,42 +199,12 @@
      "id": "00e550e4dd26"
     },
     {
-     "title": "El 11 que prepara Zielinski para volver a dar el golpe ante River",
-     "link": "https://www.ole.com.ar/belgrano/belgrano-river-trofeo-campeones-equipo_0_xl9YngEKdR.html",
-     "source": "Olé — River",
-     "published": "2026-12-19T10:01:56+00:00",
-     "copete": "El Pirata se mide con el Millonario por el Trofeo de Campeones, en el Kempes, mismo escenario donde lo derrotó en la final del Apertura. El Ruso tiene una base definida, aunque todavía debe resolver algunas incógnitas en busca de otra…",
-     "id": "a1d5bbaa1ab6"
-    },
-    {
-     "title": "Diego Lamelas será el entrenador de Peñarol para el Super Rugby Americas",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWmxqNUNpQ016dFhsU3NDM1JYck41R3J1cHpPcEJzYW40Tkw4WGk5NUZqcUxPcFVkSmFHaWx6QXdnVW5jQmJGVENoTnBWcGhlNDBRZ2ZJZ0ZhcWFiLUU3SkNQQjFyUkJRN21yV2dIWXdiNEpzUy0wb0Jzb3Z4SThMbUswUnFwN3BaRGdUUDNQN1NCX3VTTWh0c25yU1ljX3FWVVNZdERzUk8tb0xCLUdhVC1PQl9TQTZMTHN2VDFEanhmbE8tMHZpdXhOM0tfQlNCTEhmNVJmTTdXSk0?oc=5",
-     "source": "Rugby Champagne",
-     "published": "2026-12-19T02:49:36+00:00",
-     "id": "2e1a0dfd66dd"
-    },
-    {
-     "title": "Santiago Chocobares: cómo lo benefició no jugar el Rugby Championship con Los Pumas y el clásico que viene para Toulouse",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSUZCNTNQelRueDFYM0FaNnVkWEZBOThPVnQ1c1plaFVSUG9ISGRLSFNZNzRpOGVSVjVoLWNzWmF6MWdNLWtyaVhNXzdIV2NBcER2RWFNOUhzaEJMVy1Ed04wb1EzX3A0c2FDQ3ZOQmxfX2RBQ2NLNWE4Z3RieDNza3d3U0R1ekwtbWJtUWtTaVo5TWRFOUtXaEU5U1VjVkRlODBKUUtwbmRmb3M3c0x4cVlQX1ZIRzJlMmFIZlNWY1dfdWZualFRaHhzNmFwZw?oc=5",
-     "source": "espn.com.pe",
-     "published": "2026-12-19T01:52:36+00:00",
-     "id": "e8e5d12d573c"
-    },
-    {
-     "title": "River y Belgrano, cara a cara otra vez: definen al campeón de campeones",
-     "link": "https://www.ole.com.ar/futbol-primera/river-belgrano-trofeo-campeones-dia-hora-claves-ponzio-zielinski_0_Idq1TBmJki.html",
-     "source": "Olé — River",
-     "published": "2026-12-19T01:48:35+00:00",
-     "copete": "Este sábado desde las 19.30, el Mario Kempes vuelve a ser sede de una fiesta de fútbol. El ganador del Apertura y el del Clausura, frente a frente para decidir al dueño de un trofeo que además será puente a dos finales con Boca.",
-     "id": "88ca089fe689"
-    },
-    {
-     "title": "Nuevas designaciones internacionales para Damián Schneider y Gonzalo de Achaval",
-     "link": "https://uar.com.ar/nuevas-designaciones-internacionales-para-damian-schneider-y-gonzalo-de-achaval/",
-     "source": "UAR",
-     "published": "2026-12-17T11:48:56+00:00",
-     "copete": "Damián Schneider y Gonzalo de Achaval tendrán nuevos compromisos internacionales en el inicio de la temporada 2027. Schneider será asistente en el Seis Naciones y en la Bledisloe Cup, mientras que De Achaval será el referee principal en…",
-     "id": "a071da02f8ef"
+     "title": "Fin Smith joins Pollock at Eddie Hearn's talent agency",
+     "link": "https://www.espn.co.uk/rugby/story/_/id/50808500/fin-smith-eddie-hearn-boxing-rugby",
+     "source": "ESPN Rugby",
+     "published": "2026-12-18T00:34:27+00:00",
+     "copete": "England fly-half Fin Smith has signed with Eddie Hearn's Matchroom Talent Agency, it was announced Thursday.",
+     "id": "32066a62a22c"
     }
    ]
   },
@@ -172,6 +213,34 @@
    "title": "Ciencia de datos e IA",
    "mode": "resumen",
    "items": [
+    {
+     "title": "Mitnc – MIT for everyone except Anthropic license",
+     "link": "https://github.com/the-shop/mitnc",
+     "source": "Hacker News (100+ puntos)",
+     "published": "2026-12-19T16:14:51+00:00",
+     "id": "d608a5b0482f"
+    },
+    {
+     "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+     "link": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+     "source": "Hacker News (100+ puntos)",
+     "published": "2026-12-19T15:58:33+00:00",
+     "id": "cd8dcf1dd685"
+    },
+    {
+     "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+     "link": "https://twitter.com/mark_k/status/2134189805395120497",
+     "source": "Hacker News (100+ puntos)",
+     "published": "2026-12-19T14:06:24+00:00",
+     "id": "c8674f293dc3"
+    },
+    {
+     "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+     "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+     "source": "Hacker News (100+ puntos)",
+     "published": "2026-12-19T13:39:22+00:00",
+     "id": "4980d15ecb35"
+    },
     {
      "title": "10x More Data Cut a Simulated AI Hallucination Floor by Just 34% to 54%",
      "link": "https://towardsdatascience.com/10x-more-data-cut-a-simulated-ai-hallucination-floor-by-just-34-to-54/",
@@ -187,34 +256,6 @@
      "published": "2026-12-19T13:00:00+00:00",
      "copete": "Discover 10 ChatGPT plugins for creating visuals and diagrams, accessing the latest documentation, researching, personalizing writing, scraping websites, analyzing data, managing notes, building apps, and generating videos.",
      "id": "c52997909feb"
-    },
-    {
-     "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-     "link": "https://news.ycombinator.com/item?id=50962809",
-     "source": "Hacker News (100+ puntos)",
-     "published": "2026-12-19T08:04:59+00:00",
-     "id": "1dfcfc69a695"
-    },
-    {
-     "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
-     "link": "https://opendingo.com/research/2026-11-popular-websites",
-     "source": "Hacker News (100+ puntos)",
-     "published": "2026-12-19T05:17:10+00:00",
-     "id": "a123c3cfef34"
-    },
-    {
-     "title": "Gitlab.com now supports post-quantum SSH keys",
-     "link": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
-     "source": "Hacker News (100+ puntos)",
-     "published": "2026-12-19T03:32:27+00:00",
-     "id": "77b29d4cb375"
-    },
-    {
-     "title": "Ask HN: How can one help improve open models?",
-     "link": "https://news.ycombinator.com/item?id=50960937",
-     "source": "Hacker News (100+ puntos)",
-     "published": "2026-12-19T03:07:18+00:00",
-     "id": "550f5b152a1e"
     },
     {
      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
@@ -256,100 +297,100 @@
    "mode": "titulares",
    "items": [
     {
-     "title": "El sube y baja de Bitcoin: cuál es su valor este 19 de diciembre",
-     "link": "https://www.infobae.com/tecno/2026/12/19/el-sube-y-baja-de-bitcoin-cual-es-su-valor-este-19-de-diciembre/",
+     "title": "Pescado, pollo o carne roja: qué revela la ciencia sobre su vínculo con la salud mental",
+     "link": "https://www.infobae.com/salud/ciencia/2026/12/19/pescado-pollo-o-carne-roja-que-revela-la-ciencia-sobre-su-vinculo-con-la-salud-mental/",
      "source": "Infobae",
-     "published": "2026-12-19T14:16:33+00:00",
-     "copete": "El bitcoin fue creado por Satoshi Nakamoto en el 2008 y arrancó sus operaciones oficialmente el 3 de enero de 2009 con “el bloque de génesis” de 50 monedas",
-     "id": "bad107e4f42c"
+     "published": "2026-12-19T18:37:27+00:00",
+     "copete": "Los ácidos grasos omega-3 aparecen entre las razones que podrían explicar la relación positiva observada entre los productos marinos y determinados parámetros de bienestar psicológico",
+     "id": "81530f9d84ec"
     },
     {
-     "title": "Mercado de criptomonedas: cuál es el valor de ethereum",
-     "link": "https://www.infobae.com/tecno/2026/12/19/mercado-de-criptomonedas-cual-es-el-valor-de-ethereum/",
+     "title": "Fue la piloto más joven de la Fórmula 1 Academy, pero decidió abandonar el automovilismo a los 16 años para estudiar astronomía",
+     "link": "https://www.infobae.com/deportes/2026/12/19/fue-la-piloto-mas-joven-de-la-formula-1-academy-pero-decidio-abandonar-el-automovilismo-a-los-16-anos-para-estudiar-astronomia/",
      "source": "Infobae",
-     "published": "2026-12-19T14:16:14+00:00",
-     "copete": "Ethereum fue creada en 2015 por el programador Vitalik Buterin, con la intención de impulsar una herramienta para aplicaciones descentralizadas y colaborativas",
-     "id": "e4a9c4685c70"
+     "published": "2026-12-19T18:34:40+00:00",
+     "copete": "La piloto estadounidense Kaylee Countryman, que corría en la esfera de Haas, anunció que dejará la competencia tras su temporada debut. “Me apasionaban otras cosas en la vida y no quería perderme la oportunidad de conocerlas”, advirtió",
+     "id": "a8305662da47"
     },
     {
-     "title": "Benjamín Vicuña rompió el silencio y habló del embarazo de la China Suárez con Mauro Icardi",
-     "link": "https://www.lanacion.com.ar/espectaculos/benjamin-vicuna-rompio-el-silencio-y-hablo-del-embarazo-de-la-china-suarez-con-mauro-icardi-nid17122026/",
-     "source": "La Nación",
-     "published": "2026-12-19T14:15:26+00:00",
-     "copete": "El actor chileno reaccionó a la noticia sobre el embarazo de la madre de sus dos hijos menores; se suma a la ola de famosos que hablaron al respecto",
-     "id": "26bc3db0e2e4"
-    },
-    {
-     "title": "La reflexión del filósofo Diógenes de Sinope: “La educación es para los jóvenes templanza, para los ancianos consuelo, para los pobres riqueza y para los ricos adorno”",
-     "link": "https://www.lanacion.com.ar/lifestyle/la-reflexion-del-filosofo-diogenes-de-sinope-la-educacion-es-para-los-jovenes-templanza-para-los-nid18122026/",
-     "source": "La Nación",
-     "published": "2026-12-19T14:15:09+00:00",
-     "copete": "Figura central de la escuela cínica, el pensador del siglo IV a. C. dejó una máxima que trasciende el aula y plantea al conocimiento como un recurso vital para la libertad y el carácter",
-     "id": "9762ff3eab39"
-    },
-    {
-     "title": "Quiénes son los hijos de Rodrigo De Paul y cuántos años tienen",
-     "link": "https://www.lanacion.com.ar/espectaculos/quienes-son-los-hijos-de-rodrigo-de-paul-y-cuantos-anos-tienen-nid18122026/",
-     "source": "La Nación",
-     "published": "2026-12-19T14:14:45+00:00",
-     "copete": "El futbolista tuvo una relación previa con Camila Homs, de quien se separó en 2021",
-     "id": "2862c541a61f"
-    },
-    {
-     "title": "Qué veo en Netflix: las mejores series y películas para disfrutar este fin de semana del 19 y 20 de diciembre",
-     "link": "https://www.lanacion.com.ar/espectaculos/que-veo-en-netflix-las-mejores-series-y-peliculas-para-disfrutar-este-fin-de-semana-del-19-y-20-de-nid18122026/",
-     "source": "La Nación",
-     "published": "2026-12-19T14:13:34+00:00",
-     "copete": "La plataforma de streaming ya preparó su top ten de las producciones más vistas en el país para que puedas disfrutarlas en las próximas 48 horas",
-     "id": "5e908ddc09a4"
-    },
-    {
-     "title": "La escasez de pollo en Barahona y el peso que carga la cena de Nochebuena de las familias dominicanas",
-     "link": "https://www.infobae.com/republica-dominicana/2026/12/19/la-escasez-de-pollo-en-barahona-y-el-peso-que-carga-la-cena-de-nochebuena-de-las-familias-dominicanas/",
+     "title": "Jorge Macri celebró el 10° aniversario de la Policía porteña: \"¿Es mano dura haber logrado bajar todos los delitos?\"",
+     "link": "https://www.infobae.com/politica/2026/12/19/jorge-macri-celebro-el-10-aniversario-de-la-policia-portena-es-mano-dura-haber-logrado-bajar-todos-los-delitos/",
      "source": "Infobae",
-     "published": "2026-12-19T14:12:43+00:00",
-     "copete": "El encarecimiento del producto en la región, que supera los 95 pesos la libra en algunos puntos de venta, pone en evidencia las tensiones del abastecimiento en uno de los períodos de mayor demanda del año",
-     "id": "810ecf6cb8ea"
+     "published": "2026-12-19T18:30:34+00:00",
+     "copete": "El gobierno porteño realizó un desfile para conmemorar la fecha en el Parque Tres de Febrero, Palermo. El alcalde resaltó la reducción de la criminalidad",
+     "id": "67888799ca0f"
     },
     {
-     "title": "Abelardo Pinto deja el Ministerio de Desarrollo Social en medio de versiones sobre una candidatura presidencial por Somos Dignidad",
-     "link": "https://www.infobae.com/guatemala/2026/12/19/abelardo-pinto-deja-el-ministerio-de-desarrollo-social-en-medio-de-versiones-sobre-una-candidatura-presidencial-por-somos-dignidad/",
-     "source": "Infobae",
-     "published": "2026-12-19T14:12:21+00:00",
-     "copete": "La organización Somos Dignidad Guatemala reporta más de 31 mil afiliados ante el Tribunal Supremo Electoral. El comité en formación, vinculado en reportes con sectores cercanos al oficialismo, figura entre 29 agrupaciones que buscan…",
-     "id": "30958db5993b"
-    },
-    {
-     "title": "Costa Rica estrena una ruta aérea directa entre Washington y Guanacaste con vuelos diarios durante la temporada alta",
-     "link": "https://www.infobae.com/costa-rica/2026/12/19/costa-rica-estrena-una-ruta-aerea-directa-entre-washington-y-guanacaste-con-vuelos-diarios-durante-la-temporada-alta/",
-     "source": "Infobae",
-     "published": "2026-12-19T14:12:17+00:00",
-     "copete": "La nueva conexión de United Airlines amplía las posibilidades de viaje desde la costa este de Estados Unidos y busca impulsar el turismo y la actividad económica en el Pacífico costarricense.",
-     "id": "7f7024268b77"
-    },
-    {
-     "title": "Casamiento de Tini y Rodrigo De Paul: a qué hora empieza, invitados y dónde verlo",
-     "link": "https://www.lanacion.com.ar/espectaculos/casamiento-de-tini-y-rodrigo-de-paul-a-que-hora-empieza-invitados-y-donde-verlo-nid18122026/",
+     "title": "El casamiento de Tini y Rodrigo De Paul, EN VIVO: invitados, las mejores fotos y las perlitas de la boda, minuto a minuto",
+     "link": "https://www.lanacion.com.ar/espectaculos/el-casamiento-de-tini-y-rodrigo-de-paul-en-vivo-invitados-las-mejores-fotos-y-las-perlitas-de-la-nid19122026/",
      "source": "La Nación",
-     "published": "2026-12-19T14:11:37+00:00",
-     "copete": "La boda del año tendrá lugar este sábado; Messi será la gran figura que acompañará a su amigo; todos los detalles de una noche que será única",
-     "id": "da8195c94a57"
+     "published": "2026-12-19T18:29:37+00:00",
+     "copete": "Este sábado la cantante y el futbolista tendrán su boda de ensueño en el Dok Haras de Exaltación de la Cruz frente a sus familiares y amigos",
+     "id": "3334e531758d"
     },
     {
-     "title": "Adiós a los plumeros tradicionales: la alternativa que atrapa mejor el polvo y promete ser tendencia en 2027",
-     "link": "https://www.clarin.com/informacion-general/adios-plumeros-tradicionales-alternativa-atrapa-mejor-polvo-promete-tendencia-2027_0_RqB4hw8yAM.html",
+     "title": "La emotiva despedida de las nietas de Luis Landriscina tras su muerte a los 91 años: “Sos eterno”",
+     "link": "https://www.lanacion.com.ar/espectaculos/murio-luis-landriscina-los-sentidos-mensajes-de-sus-nietas-y-la-foto-que-eligieron-para-despedirlo-nid19122026/",
+     "source": "La Nación",
+     "published": "2026-12-19T18:26:27+00:00",
+     "copete": "Las jóvenes compartieron el comunicado con el que su familia confirmó la noticia y expresaron su admiración por el reconocido artista chaqueño",
+     "id": "ba516826d30d"
+    },
+    {
+     "title": "Deportivo Madryn y Colón de Santa Fe definen el segundo ascenso a la primera división",
+     "link": "https://www.lanacion.com.ar/deportes/futbol/deportivo-madryn-y-colon-de-santa-fe-definen-el-segundo-ascenso-a-la-primera-division-nid19122026/",
+     "source": "La Nación",
+     "published": "2026-12-19T18:23:54+00:00",
+     "copete": "Juegan a las 17.30 en Puerto Madryn; en la ida igualaron 1-1; los hinchas locales se defienden de quienes sostienen que su club es favorecido por los arbitrajes por la cercanía con Chiqui Tapia",
+     "id": "46b88d462ef7"
+    },
+    {
+     "title": "Protestas masivas en distintas ciudades de Francia en un nuevo desafío a Macron",
+     "link": "https://www.lanacion.com.ar/el-mundo/protestas-masivas-en-distintas-ciudades-de-francia-en-un-nuevo-desafio-a-macron-nid19122026/",
+     "source": "La Nación",
+     "published": "2026-12-19T18:21:51+00:00",
+     "copete": "El gobierno desplegó este sábado a 70.000 policías por miedo a actos violentos en los centros urbanos durante las manifestaciones",
+     "id": "929b47870a4d"
+    },
+    {
+     "title": "El sentido mensaje del gobernador de Chaco por la muerte de Luis Landriscina: “Nos hiciste sentir el orgullo de pertenecer a esta tierra”",
+     "link": "https://www.lanacion.com.ar/politica/la-emotiva-despedida-del-gobernador-de-chaco-a-luis-landriscina-nos-hiciste-sentir-el-orgullo-de-nid19122026/",
+     "source": "La Nación",
+     "published": "2026-12-19T18:21:34+00:00",
+     "copete": "“Nos representaste como nadie”, valoró Zdero sobre el fallecido artista; agradeció haberlo conocido y sus “consejos”",
+     "id": "8a2ed284b3ad"
+    },
+    {
+     "title": "La Cámara de Exportadores repasó la agenda logística de puertos, trenes y rutas para 2027",
+     "link": "https://www.infobae.com/movant/2026/12/18/la-camara-de-exportadores-repaso-la-agenda-logistica-de-puertos-trenes-y-rutas-para-2027/",
+     "source": "Infobae",
+     "published": "2026-12-19T18:20:16+00:00",
+     "copete": "La entidad analizó el estado de las obras y licitaciones en marcha, con foco en la hidrovía, el puerto de Buenos Aires, el ferrocarril de cargas, el régimen de cabotaje y los pasos de frontera",
+     "id": "d70f25899ee3"
+    },
+    {
+     "title": "Cinco ejercicios para entrenar todo el cuerpo en casa con poco tiempo",
+     "link": "https://www.infobae.com/salud/2026/12/19/cinco-ejercicios-para-entrenar-todo-el-cuerpo-en-casa-con-poco-tiempo/",
+     "source": "Infobae",
+     "published": "2026-12-19T18:18:22+00:00",
+     "copete": "Una rutina de media hora combina movimientos que activan piernas, espalda, brazos, abdomen y cadera, con alternativas para principiantes o personas que buscan elevar la intensidad",
+     "id": "2c81231022ba"
+    },
+    {
+     "title": "Costa Rica extradita a EEUU a empresario chino acusado de narcotráfico",
+     "link": "https://www.clarin.com/estados-unidos/costa-rica-extradita-a-eeuu-a-empresario-chino-acusado-de-narcotrafico_0_OptaK4pKch.html",
      "source": "Clarín",
-     "published": "2026-12-19T13:01:57+00:00",
-     "copete": "Las plumas solo mueven la suciedad de un mueble a otro en lugar de retenerla. Otra opción, lavable y reutilizable, gana lugar en las casas de cara al año próximo.",
-     "id": "cbc2f76b7fe3"
+     "published": "2026-12-19T17:50:11+00:00",
+     "copete": "Costa Rica extraditó a Guobin Tam Zhang a EE.UU., acusado de liderar una red de narcotráfico con vínculos en Colombia y México. El empresario, relacionado con cárteles, será juzgado en Florida. La extradición refleja la política de mano…",
+     "id": "6c271de328b5"
     },
     {
-     "title": "Barrio Norte: hay 17 heridos por un violento choque entre un colectivo y un camión",
-     "link": "https://www.clarin.com/sociedad/barrio-norte-17-heridos-violento-choque-colectivo-camion_0_eidXb9gJMO.html",
+     "title": "A 25 años del corralito: las películas y series que llevaron la crisis argentina a la pantalla",
+     "link": "https://www.clarin.com/espectaculos/25-anos-corralito-peliculas-series-llevaron-crisis-argentina-pantalla_0_7c35wGrnnY.html",
      "source": "Clarín",
-     "published": "2026-12-19T12:47:32+00:00",
-     "copete": "El accidente ocurrió sobre la esquina de Avenida Santa Fe y la calle Paraná. Del total de lesionados, 15 personas debieron ser trasladadas por móviles del SAME.",
-     "id": "08ca3a34a6a8"
+     "published": "2026-12-19T17:39:07+00:00",
+     "copete": "A través de la ficción y el documental, cinco producciones argentinas reconstruyeron una época marcada por la incertidumbre, los ahorros perdidos y una sociedad que salió a golpear las cacerolas.",
+     "id": "2cba8c488d8f"
     }
    ]
   },
@@ -358,6 +399,38 @@
    "title": "Internacional",
    "mode": "titulares",
    "items": [
+    {
+     "title": "Un inusual encuentro con Vadim Novinski, el oligarca más buscado por Ucrania",
+     "link": "https://elpais.com/internacional/2026-12-19/un-inusual-encuentro-con-vadim-novinski-el-oligarca-mas-buscado-por-ucrania.html",
+     "source": "El País Internacional",
+     "published": "2026-12-19T18:31:36+00:00",
+     "copete": "El multimillonario, acusado de traición por Kiev, inicia una campaña de relaciones públicas para dar su versión de los hechos",
+     "id": "1eb681878aa7"
+    },
+    {
+     "title": "Alemania, frente al dilema de frenar a la extrema derecha de AfD, que ya está en el poder",
+     "link": "https://elpais.com/internacional/2026-12-19/alemania-frente-al-dilema-de-frenar-a-la-extrema-derecha-de-afd-ya-en-el-poder.html",
+     "source": "El País Internacional",
+     "published": "2026-12-19T17:36:47+00:00",
+     "copete": "El cordón sanitario al partido ultra, que ya lidera un gobierno regional, ha fracasado. Ahora se intenta declararlo inconstitucional",
+     "id": "89a4564fa560"
+    },
+    {
+     "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+     "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-19T17:22:40+00:00",
+     "copete": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+     "id": "19d5fb45d90c"
+    },
+    {
+     "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+     "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-19T15:59:59+00:00",
+     "copete": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+     "id": "099878422194"
+    },
     {
      "title": "\"A los 12 años atrapé con mis manos una boa y ahora gente de todo Puerto Rico me pide ayuda para cazar serpientes\"",
      "link": "https://www.bbc.com/mundo/articles/cr742w1zjyw8o?at_medium=RSS&at_campaign=rss",
@@ -383,7 +456,7 @@
      "id": "060af2479c81"
     },
     {
-     "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+     "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
      "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "published": "2026-12-19T12:37:58+00:00",
@@ -395,7 +468,7 @@
      "link": "https://www.bbc.com/mundo/articles/c6d0199jpnldo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Mundo",
      "published": "2026-12-19T12:08:00+00:00",
-     "copete": "Hema'ny Molina descubrió que el abuelo que hablaba con los árboles era un niño shelknam arrancado de su tierra, y dedicó décadas a demostrarle a Chile que su pueblo seguía vivo.",
+     "copete": "Hema'ny Molina descubrió que el abuelo que hablaba con los árboles era un niño shelknam arrancado de su tierra y dedicó décadas a demostrarle a Chile que su pueblo seguía vivo.",
      "id": "143b88d93b5c"
     },
     {
@@ -405,38 +478,6 @@
      "published": "2026-12-19T11:45:36+00:00",
      "copete": "Los barcos, con bandera de Panamá, Togo y Chipre, habían zarpado de Turquía y se dirigían a puertos ucranios y rumanos",
      "id": "8309becf8891"
-    },
-    {
-     "title": "Una \"Cenicienta de la vida real\": la chica pobre de Gales que se convirtió en una princesa nórdica",
-     "link": "https://www.bbc.com/mundo/articles/c6wy9053g2wyo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Mundo",
-     "published": "2026-12-19T10:59:08+00:00",
-     "copete": "En Suecia, la recuerdan con cariño como la abuela de la nación. En su tierra natal, pocos han oído hablar de ella. ¿Cómo pasó de ser vivir en la pobreza a un palacio real?",
-     "id": "6929bf1229a5"
-    },
-    {
-     "title": "Un juez de EE UU reconoce la inmunidad de Delcy Rodríguez y desestima una demanda por torturas",
-     "link": "https://elpais.com/internacional/2026-12-19/un-juez-de-ee-uu-reconoce-la-inmunidad-de-delcy-rodriguez-y-desestima-una-demanda-por-torturas.html",
-     "source": "El País Internacional",
-     "published": "2026-12-19T10:12:12+00:00",
-     "copete": "La decisión se produce un día después de que el exmandatario Nicolás Maduro solicitara esta misma condición para no ser juzgado en Nueva York",
-     "id": "1d0560ae86ad"
-    },
-    {
-     "title": "\"Es casi como una obsesión\": julmust, el refresco navideño sueco que rivaliza con Coca-Cola",
-     "link": "https://www.bbc.com/mundo/articles/c6lyw041y30zo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Mundo",
-     "published": "2026-12-19T10:04:50+00:00",
-     "copete": "Solo tres personas conocen su receta secreta, pero casi toda la nación la consume. ¿Qué hace del julmust un elemento indispensable de la Navidad sueca?",
-     "id": "551619f34356"
-    },
-    {
-     "title": "Trump afirma que prevé reunirse con el líder norcoreano “el año que viene en algún momento”",
-     "link": "https://elpais.com/internacional/2026-12-19/trump-afirma-que-preve-reunirse-con-el-lider-norcoreano-el-ano-que-viene-en-algun-momento.html",
-     "source": "El País Internacional",
-     "published": "2026-12-19T08:53:42+00:00",
-     "copete": "El mandatario estadounidense también presionó de nuevo a su homólogo surcoreano para que aumente su gasto en Defensa o retirará sus tropas",
-     "id": "0e913d568489"
     }
    ]
   }
@@ -444,18 +485,13 @@
  "_errors": [
   {
    "section": "cardiologia",
-   "feed": "Cardiology Trials",
-   "error": "HTTP Error 403: Forbidden"
-  },
-  {
-   "section": "cardiologia",
    "feed": "Circulation (PubMed)",
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
-   "section": "cardiologia",
-   "feed": "NEJM Cardiología (PubMed)",
-   "error": "HTTP Error 429: Too Many Requests"
+   "section": "deportes",
+   "feed": "UAR",
+   "error": "<urlopen error timed out>"
   },
   {
    "section": "ciencia_datos",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:05:23Z",
+  "generated_at": "2026-12-19T10:03:33Z",
   "summaries": {
     "5ccad87022e4": {
       "resumen": "Artículo de opinión de Harlan Krumholz y colegas en JACC (Journal of the American College of Cardiology) que reflexiona sobre cómo conversar sobre prevención cardiovascular con un paciente de 30 años, cuando el riesgo a corto plazo es bajo pero las decisiones de estilo de vida pesan a largo plazo. Sirve para pensar la comunicación de riesgo con pacientes jóvenes, un desafío habitual en el consultorio.",
@@ -36,14 +36,6 @@
       "resumen": "Nuevas pautas estadounidenses endurecen los estándares para el manejo agudo de la hemorragia intracerebral (sangrado dentro del tejido cerebral), según reporta TCTMD. Vale la pena mirarlas porque actualizan los criterios de atención inicial —como el control estricto de la presión arterial— en un cuadro con alta mortalidad, donde protocolos más rigurosos pueden impactar en el pronóstico.",
       "destacado": false
     },
-    "d9b1f9b0879d": {
-      "resumen": "Simon Willison cita a Hang Xu sobre cómo las herramientas de diseño con inteligencia artificial suelen arrancar generando algo amplio y complejo, al revés de la lógica clásica de un producto mínimo viable (MVP) que se va ampliando de a poco: acá el diseñador tiene que simplificar lo que la IA ya generó. Le sirve a un médico que aprende análisis de datos para entender cómo cambia el flujo de trabajo al prototipar con inteligencia artificial generativa en vez de construir gradualmente.",
-      "destacado": false
-    },
-    "f85ea63c6775": {
-      "resumen": "Simon Willison actualizó el plugin llm-openai-via-codex, que permite usar la sesión ya activa de OpenAI Codex o ChatGPT para acceder a sus modelos desde la herramienta de línea de comandos LLM, facturando todo a la suscripción que ya se paga. Le sirve a un médico que aprende análisis de datos porque muestra cómo aprovechar una suscripción contratada para experimentar con modelos de lenguaje desde la terminal, sin pagar la API por separado.",
-      "destacado": false
-    },
     "564176de4c94": {
       "resumen": "Nota de TCTMD que plantea que, antes de indicar inhibidores del cotransportador sodio-glucosa tipo 2 (SGLT2) para prevenir la insuficiencia cardíaca, conviene mirar el riesgo cardiovascular global del paciente y no solo el beneficio puntual de la droga. Vale la pena mirarlo porque ayuda a priorizar a quién conviene indicarle esta clase de fármacos, cada vez más usada también fuera de la diabetes.",
       "destacado": false,
@@ -53,32 +45,6 @@
       "resumen": "Cobertura de TCTMD sobre un análisis que muestra que el peso relativo de los factores de riesgo cardiovascular (hipertensión arterial, diabetes, tabaquismo, dislipemia, entre otros) varía según qué enfermedad cardiovascular se esté considerando, y no actúa igual en todas. Vale la pena mirarlo porque cuestiona la idea de aplicar el mismo puntaje de riesgo para distintas patologías cardiovasculares.",
       "destacado": false,
       "analisis": "Diseño: Según el título de TCTMD, se trataría de un análisis (probablemente de cohortes o de bases de datos poblacionales) que compara el peso de distintos factores de riesgo entre varias enfermedades cardiovasculares; no se cuenta con el abstract para precisar el tipo de estudio, el número de pacientes ni los centros participantes.\nPoblación: Probablemente cohortes poblacionales con seguimiento cardiovascular; no hay datos precisos de inclusión y exclusión por no contar con el abstract.\nIntervención: No aplica una intervención activa: se compararía la contribución relativa de cada factor de riesgo (hipertensión arterial, diabetes, tabaquismo, dislipemia) sobre distintos desenlaces cardiovasculares.\nResultados: No disponibles por no contar con el abstract ni el artículo original.\nLimitaciones: Sin el artículo completo no se puede juzgar el ajuste estadístico entre factores, el riesgo de factores de confusión ni la generalización a otras poblaciones.\nMensaje: Sugiere que los puntajes de riesgo cardiovascular podrían beneficiarse de ponderar los factores de riesgo de forma distinta según la enfermedad específica que se quiera predecir, en vez de usar un único puntaje genérico.\nNota: análisis sin acceso al abstract."
-    },
-    "2a661f566b2e": {
-      "resumen": "Reseña del blog Cardiology Trials sobre el ensayo AVERROES, que comparó apixaban (un anticoagulante oral directo) contra aspirina en pacientes con fibrilación auricular no aptos o reacios a recibir warfarina. Vale la pena mirarlo porque fue uno de los estudios que consolidó a los anticoagulantes orales directos como alternativa a la aspirina en la prevención del accidente cerebrovascular en fibrilación auricular.",
-      "destacado": false,
-      "analisis": "Diseño: Reseña del blog Cardiology Trials sobre el ensayo AVERROES, un ensayo clínico aleatorizado, doble ciego y multicéntrico; no se cuenta con el abstract original para precisar el número exacto de centros o de pacientes.\nPoblación: Pacientes con fibrilación auricular no valvular y al menos un factor de riesgo adicional de accidente cerebrovascular, considerados no aptos para tratamiento con warfarina o que la rechazaban.\nIntervención: Apixaban (anticoagulante oral directo) comparado contra aspirina (antiagregante plaquetario) para la prevención de accidente cerebrovascular y embolia sistémica.\nResultados: No se incluyen cifras puntuales por no contar con el abstract original; el estudio es ampliamente conocido por haberse detenido de forma anticipada al mostrar beneficio de apixaban, pero no se arriesga aquí ningún dato que no esté confirmado en la fuente.\nLimitaciones: Al tratarse de una reseña de blog y no del artículo original, no se puede verificar aquí el detalle metodológico completo ni los análisis de subgrupos.\nMensaje: Reforzó el rol de los anticoagulantes orales directos como alternativa superior a la aspirina en pacientes con fibrilación auricular que no podían o no querían usar warfarina.\nNota: análisis sin acceso al abstract."
-    },
-    "0fc2d784926e": {
-      "resumen": "Reseña del blog Cardiology Trials sobre el ensayo RE-LY, que comparó dabigatrán (un anticoagulante oral directo) contra warfarina en pacientes con fibrilación auricular. Vale la pena mirarlo porque fue el estudio pivotal que abrió la puerta a los anticoagulantes orales directos como alternativa a los antagonistas de la vitamina K como la warfarina.",
-      "destacado": false,
-      "analisis": "Diseño: Reseña del blog Cardiology Trials sobre el ensayo RE-LY, un ensayo clínico aleatorizado, multicéntrico y abierto (sin ciego) que comparó dosis de dabigatrán contra warfarina ajustada por INR (razón internacional normalizada); no se cuenta con el abstract original para precisar el número exacto de centros o de pacientes.\nPoblación: Pacientes con fibrilación auricular y al menos un factor de riesgo adicional de accidente cerebrovascular.\nIntervención: Dabigatrán (anticoagulante oral directo inhibidor de la trombina) en dos dosis, comparado contra warfarina con control del INR dentro de rango terapéutico.\nResultados: No se incluyen cifras puntuales por no contar con el abstract original; el estudio es ampliamente conocido por haber mostrado no inferioridad y superioridad de dabigatrán según la dosis frente a warfarina en la prevención de accidente cerebrovascular, pero no se arriesga aquí ningún dato que no esté confirmado en la fuente.\nLimitaciones: Al tratarse de una reseña de blog y no del artículo original, no se puede verificar aquí el detalle metodológico completo, el control del tiempo en rango terapéutico de warfarina ni los análisis de subgrupos.\nMensaje: Fue el ensayo que posicionó a los anticoagulantes orales directos como alternativa viable a la warfarina en fibrilación auricular, cambiando la práctica clínica en los años siguientes.\nNota: análisis sin acceso al abstract."
-    },
-    "51ee449fa4ff": {
-      "resumen": "Reporte del Servicio Geológico de Estados Unidos (USGS) sobre un sismo de magnitud 7,1 al este de Hokkaido, Japón, que llegó a los primeros puestos de Hacker News por su magnitud e interés general. No tiene relación directa con ciencia de datos o inteligencia artificial, pero aparece en esta sección por ser una noticia viral en esa comunidad tecnológica.",
-      "destacado": false
-    },
-    "92642746f4c0": {
-      "resumen": "La agencia tributaria británica (HMRC) sufrió un robo de datos que afectó a 8,5 millones de personas y nunca se lo informó a las víctimas, según reporta The Record. Le sirve a un médico que aprende análisis de datos para dimensionar el riesgo de trabajar con bases de datos sensibles y la importancia de la transparencia y la gobernanza de datos ante una filtración.",
-      "destacado": false
-    },
-    "5b08f1191efa": {
-      "resumen": "Proyecto técnico que analiza y prioriza la salud de la red de torrents (sistema de descarga distribuida entre pares) de Anna's Archive, una biblioteca digital en la sombra que replica libros y papers. Le sirve a un médico que aprende análisis de datos como ejemplo de triage de datos a gran escala: cómo decidir qué partes de un conjunto masivo de archivos conviene preservar o redistribuir primero.",
-      "destacado": false
-    },
-    "30be574f6391": {
-      "resumen": "Google presentó Gemini Helium, una nueva versión de su familia de modelos de inteligencia artificial Gemini. Le sirve a un médico que aprende análisis de datos porque estos modelos son una herramienta cada vez más usada para analizar datos, generar código y resumir literatura médica, y conviene seguir de cerca sus mejoras.",
-      "destacado": true
     },
     "916e2c3ba0ab": {
       "resumen": "KDnuggets argumenta que muchas preguntas de negocio se responden con SQL (el lenguaje de consulta de bases de datos), estadística descriptiva y métricas claras, sin necesidad de entrenar un modelo de aprendizaje automático (machine learning). Le sirve a un médico que aprende análisis de datos para no subestimar el valor de las herramientas más simples antes de saltar directo a modelos complejos.",
@@ -92,21 +58,45 @@
       "resumen": "KDnuggets compara tres asistentes de programación con inteligencia artificial —Cursor, GitHub Copilot y Windsurf— para tareas de ciencia de datos, en un mercado cada vez más saturado de estas herramientas. Le sirve a un médico que aprende análisis de datos para elegir con criterio qué asistente de código conviene usar al escribir sus propios scripts de análisis.",
       "destacado": false
     },
-    "c68c00571e65": {
-      "resumen": "Towards Data Science propone un método híbrido para evaluar sistemas que traducen lenguaje natural a SQL (el lenguaje de consulta de bases de datos), combinando alineación de tablas y verificación de afirmaciones para lograr alta precisión a menor costo que usar un modelo de lenguaje como juez. Le sirve a un médico que aprende análisis de datos para confiar mejor en las herramientas que generan consultas SQL automáticamente a partir de preguntas en lenguaje natural.",
+    "a123c3cfef34": {
+      "resumen": "Investigación de opendingo.com, difundida en Hacker News, que testeó sitios web y encontró que el 42% seguía cargando rastreadores (trackers) de seguimiento incluso después de que el usuario eligiera \"Rechazar todo\" en el banner de cookies. Le sirve a un médico que aprende análisis de datos porque muestra cuán poco confiable puede ser el consentimiento declarado en los datos que se recolectan online, un problema de calidad y ética de datos a tener en cuenta.",
       "destacado": false
     },
-    "9198329a1213": {
-      "resumen": "Un repaso por los jugadores argentinos de Los Pumas que este fin de semana tendrán acción en distintas canchas del mundo."
+    "550f5b152a1e": {
+      "resumen": "Hilo de preguntas y respuestas en Hacker News (Ask HN) donde la comunidad debate cómo una persona puede contribuir a mejorar los modelos de inteligencia artificial de código abierto (open models), por ejemplo aportando datos, evaluaciones o cómputo. Le sirve a un médico que aprende análisis de datos para conocer vías concretas de involucrarse con el desarrollo de IA abierta más allá de usarla como usuario final.",
+      "destacado": false
     },
-    "e6f05486bb74": {
-      "resumen": "Marcos Moneta, de Los Pumas 7s, corrió los 100 metros en 10,25 segundos, y en la nota repasan a cuánto quedó del récord."
+    "1e81f7a864f1": {
+      "resumen": "Anthropic anunció una ampliación de sus salvaguardas (safeguards) para la investigación en inteligencia artificial, con medidas para reducir riesgos de uso indebido de sus modelos en tareas sensibles. Le sirve a un médico que aprende análisis de datos para entender cómo las empresas de IA regulan el acceso a capacidades de investigación, algo relevante si en el futuro usa estas herramientas para analizar datos clínicos sensibles.",
+      "destacado": true
     },
-    "f8ae2062a9e7": {
-      "resumen": "La editorial universitaria Eudeba lanza una segunda liquidación online con libros de entre $5.000 y $12.000 para todo público."
+    "4cb2c144b712": {
+      "resumen": "Nota técnica, popular en Hacker News, sobre cómo el videojuego Cyberpunk 2077 corre a 70 cuadros por segundo (fps) en Linux sobre una MacBook con el chip M5 Max de Apple. No tiene relación directa con ciencia de datos o inteligencia artificial, pero aparece en esta sección por haber sido una de las notas más comentadas en esa comunidad tecnológica.",
+      "destacado": false
     },
-    "041e35bb8609": {
-      "resumen": "Un exjugador de Los Pumas de Bronce (el plantel que ganó el bronce mundial) asumirá como nuevo presidente de la Unión de Rugby de Buenos Aires (URBA)."
+    "5ed14987e24a": {
+      "resumen": "Simon Willison presenta dos plugins nuevos para Datasette (herramienta de código abierto para explorar y publicar datos) que permiten buscar en portales de datos abiertos e importar esos datos directamente a una tabla. Le sirve a un médico que aprende análisis de datos como ejemplo concreto de cómo automatizar la búsqueda e importación de conjuntos de datos públicos para analizarlos sin pasos manuales.",
+      "destacado": false
+    },
+    "7331f45a06e5": {
+      "resumen": "Lanzamiento del plugin datasette-import-from-url para Datasette, que agrega una interfaz para pegar una URL de un archivo CSV, TSV o JSON y cargarlo directamente como tabla. Le sirve a un médico que aprende análisis de datos porque simplifica el paso inicial —muchas veces tedioso— de importar datos públicos a una herramienta de análisis.",
+      "destacado": false
+    },
+    "24330fc6bbb8": {
+      "resumen": "Lanzamiento del plugin datasette-open-data-search, que permite buscar directamente dentro de portales de datos abiertos desde Datasette. Le sirve a un médico que aprende análisis de datos como otra herramienta para descubrir más rápido qué conjuntos de datos públicos existen sobre un tema de interés antes de analizarlos.",
+      "destacado": false
+    },
+    "2676965d1d5c": {
+      "resumen": "La Unión de Rugby de Buenos Aires (URBA) rindió homenaje a Pochola Silva, con palabras de Hugo Porta para recordar a una leyenda de Los Pumas."
+    },
+    "e3ff3a006205": {
+      "resumen": "Los Pumas afrontan la fecha 12 en Francia con el regreso de jugadores importantes y fuerte presencia de argentinos en el Top 14."
+    },
+    "2e1a0dfd66dd": {
+      "resumen": "Diego Lamelas fue confirmado como entrenador de Peñarol para la próxima edición del Super Rugby Americas."
+    },
+    "c720043ac72f": {
+      "resumen": "A 25 años de la crisis de 2001, una mirada sobre la transformación política del país y la deuda social que todavía persiste."
     }
   }
 }

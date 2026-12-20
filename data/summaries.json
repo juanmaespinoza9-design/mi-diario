@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T10:04:28Z",
+  "generated_at": "2026-12-20T22:04:46Z",
   "summaries": {
     "5ccad87022e4": {
       "resumen": "Artículo de opinión de Harlan Krumholz y colegas en JACC (Journal of the American College of Cardiology) que reflexiona sobre cómo conversar sobre prevención cardiovascular con un paciente de 30 años, cuando el riesgo a corto plazo es bajo pero las decisiones de estilo de vida pesan a largo plazo. Sirve para pensar la comunicación de riesgo con pacientes jóvenes, un desafío habitual en el consultorio.",
@@ -46,10 +46,6 @@
       "destacado": false,
       "analisis": "Diseño: Según el título de TCTMD, se trataría de un análisis (probablemente de cohortes o de bases de datos poblacionales) que compara el peso de distintos factores de riesgo entre varias enfermedades cardiovasculares; no se cuenta con el abstract para precisar el tipo de estudio, el número de pacientes ni los centros participantes.\nPoblación: Probablemente cohortes poblacionales con seguimiento cardiovascular; no hay datos precisos de inclusión y exclusión por no contar con el abstract.\nIntervención: No aplica una intervención activa: se compararía la contribución relativa de cada factor de riesgo (hipertensión arterial, diabetes, tabaquismo, dislipemia) sobre distintos desenlaces cardiovasculares.\nResultados: No disponibles por no contar con el abstract ni el artículo original.\nLimitaciones: Sin el artículo completo no se puede juzgar el ajuste estadístico entre factores, el riesgo de factores de confusión ni la generalización a otras poblaciones.\nMensaje: Sugiere que los puntajes de riesgo cardiovascular podrían beneficiarse de ponderar los factores de riesgo de forma distinta según la enfermedad específica que se quiera predecir, en vez de usar un único puntaje genérico.\nNota: análisis sin acceso al abstract."
     },
-    "916e2c3ba0ab": {
-      "resumen": "KDnuggets argumenta que muchas preguntas de negocio se responden con SQL (el lenguaje de consulta de bases de datos), estadística descriptiva y métricas claras, sin necesidad de entrenar un modelo de aprendizaje automático (machine learning). Le sirve a un médico que aprende análisis de datos para no subestimar el valor de las herramientas más simples antes de saltar directo a modelos complejos.",
-      "destacado": false
-    },
     "5ed14987e24a": {
       "resumen": "Simon Willison presenta dos plugins nuevos para Datasette (herramienta de código abierto para explorar y publicar datos) que permiten buscar en portales de datos abiertos e importar esos datos directamente a una tabla. Le sirve a un médico que aprende análisis de datos como ejemplo concreto de cómo automatizar la búsqueda e importación de conjuntos de datos públicos para analizarlos sin pasos manuales.",
       "destacado": false
@@ -62,30 +58,8 @@
       "resumen": "Nota de KDnuggets que repasa diez complementos (plugins) para sacarle más provecho a ChatGPT más allá del chat básico. Es una guía práctica orientada a quien recién se inicia en el uso de inteligencia artificial para tareas de análisis, útil para incorporar estas herramientas al trabajo diario.",
       "destacado": false
     },
-    "5c5c10f5316d": {
-      "resumen": "El entrenador de Los Pumas hizo un balance del cierre de año en el Nations Championship y destacó el nivel de juego del equipo."
-    },
-    "d348e13aaf15": {
-      "resumen": "El capitán de Los Pumas repasó el año del equipo y habló de la ambición compartida de cara al Mundial de Australia 2027."
-    },
-    "63cf05c9cb3f": {
-      "resumen": "Un posteo en Hacker News sobre un proveedor que ofrece el modelo de lenguaje de gran escala (LLM, por sus siglas en inglés) DeepSeek v4.1 sin filtros de contenido, a muy bajo costo y altísima velocidad (812 tokens por segundo). Aporta una muestra de cómo la competencia entre proveedores está abaratando el uso de IA generativa, algo útil a la hora de elegir qué herramienta usar para procesar texto o datos sin gastar de más.",
-      "destacado": false
-    },
-    "8c7e53a88b51": {
-      "resumen": "Proyecto humorístico publicado en Hacker News: un chatbot que, a diferencia de los asistentes de IA habituales, rechaza cualquier pedido que se le haga. Es una sátira sobre el exceso de restricciones de seguridad (guardrails) en los modelos de lenguaje actuales. Le sirve a quien está aprendiendo IA para pensar el equilibrio entre seguridad y utilidad real de estas herramientas.",
-      "destacado": false
-    },
-    "53b2031ed341": {
-      "resumen": "Un trabajo que aborda la conjetura del rango de Birch y Swinnerton-Dyer, uno de los problemas matemáticos del milenio, aplicada a curvas elípticas sobre los números racionales. Aunque es matemática pura, interesa a quien se inicia en ciencia de datos porque las curvas elípticas son la base de buena parte de la criptografía moderna que protege cualquier sistema de datos.",
-      "destacado": false
-    },
     "0aef20c228a3": {
       "resumen": "Simon Willison cuenta, en el día 19 de su calendario de adviento sobre Datasette, cómo está construido datasette.io: el propio sitio corre sobre Datasette, la herramienta de código abierto para explorar y publicar bases de datos que él mismo desarrolla. Aporta un caso concreto de cómo armar herramientas simples y reproducibles para publicar datos, útil para quien recién empieza a manejar bases de datos propias.",
-      "destacado": false
-    },
-    "7bbd39d1de25": {
-      "resumen": "Un posteo técnico en Hacker News con trucos para no pagar las tarifas completas de la interfaz de programación de aplicaciones (API, por sus siglas en inglés) de Claude al usarla en proyectos propios. Le aporta a un médico que arranca en análisis de datos consejos concretos para abaratar costos cuando empieza a programar contra modelos de lenguaje de gran escala (LLM).",
       "destacado": false
     },
     "bbc5bb7a87e2": {
@@ -95,8 +69,41 @@
     "4d2510764933": {
       "resumen": "Julián Montoya, capitán de Los Pumas, sostiene que el equipo todavía necesita madurar para llegar en forma al próximo Mundial."
     },
-    "bc897d806f81": {
-      "resumen": "Una nota sobre la identidad y la historia de un club aurinegro del fútbol argentino, contada desde adentro por sus propios protagonistas."
+    "2a661f566b2e": {
+      "resumen": "El ensayo AVERROES comparó apixabán (un anticoagulante oral directo inhibidor del factor Xa) contra aspirina en pacientes con fibrilación auricular que no eran candidatos a tratamiento con antagonistas de la vitamina K, como la warfarina. Vale la pena mirarlo porque fue uno de los estudios que estableció que los anticoagulantes orales directos superan a la aspirina para prevenir el accidente cerebrovascular en estos pacientes, sin un aumento relevante del sangrado.",
+      "destacado": false,
+      "analisis": "Diseño: Ensayo clínico aleatorizado, doble ciego, multicéntrico e internacional (AVERROES), según el nombre del estudio y la fuente de la reseña; no se cuenta con el abstract en esta corrida para precisar el número exacto de centros o de pacientes.\nPoblación: Pacientes con fibrilación auricular considerados no aptos o no candidatos a tratamiento con antagonistas de la vitamina K (warfarina), por ejemplo por dificultad para mantener estable el control del INR (razón internacional normalizada) o por rechazo del paciente a ese tratamiento.\nIntervención: Apixabán (anticoagulante oral directo inhibidor del factor Xa) comparado contra aspirina (antiagregante plaquetario) para la prevención de accidente cerebrovascular y embolia sistémica.\nResultados: No disponibles con precisión por no contar con el abstract en esta corrida; no se citan aquí cifras para evitar inventarlas.\nLimitaciones: Sin el abstract no se puede verificar el tamaño de la muestra, el tiempo de seguimiento ni si el estudio se detuvo de forma anticipada por razones de eficacia o seguridad.\nMensaje: Es uno de los estudios que sustentó el uso de anticoagulantes orales directos como alternativa a la aspirina en pacientes con fibrilación auricular no candidatos a warfarina.\nNota: análisis sin acceso al abstract."
+    },
+    "0fc2d784926e": {
+      "resumen": "El ensayo RE-LY comparó dabigatrán (un anticoagulante oral directo inhibidor directo de la trombina) contra warfarina (un antagonista de la vitamina K) para la prevención del accidente cerebrovascular en pacientes con fibrilación auricular. Vale la pena mirarlo porque fue el estudio fundacional que abrió la era de los anticoagulantes orales directos como alternativa a la warfarina en la práctica clínica habitual.",
+      "destacado": false,
+      "analisis": "Diseño: Ensayo clínico aleatorizado, de diseño PROBE (evaluación prospectiva, aleatorizada, abierta, con desenlaces evaluados en forma ciega), multicéntrico e internacional (RE-LY), según el nombre del estudio y la fuente de la reseña; no se cuenta con el abstract en esta corrida para precisar el número exacto de centros o de pacientes.\nPoblación: Pacientes con fibrilación auricular y al menos un factor de riesgo adicional de accidente cerebrovascular, candidatos a anticoagulación crónica.\nIntervención: Dos dosis de dabigatrán (anticoagulante oral directo inhibidor directo de la trombina) administradas en forma ciega, comparadas contra warfarina (antagonista de la vitamina K) de manejo abierto y ajustada por INR (razón internacional normalizada).\nResultados: No disponibles con precisión por no contar con el abstract en esta corrida; no se citan aquí cifras para evitar inventarlas.\nLimitaciones: Sin el abstract no se puede verificar el tiempo en rango terapéutico alcanzado con warfarina, el número exacto de pacientes ni los eventos de sangrado por grupo.\nMensaje: Es el ensayo fundacional que abrió la puerta al uso de anticoagulantes orales directos como alternativa a la warfarina en fibrilación auricular, cambiando de forma duradera la práctica clínica habitual.\nNota: análisis sin acceso al abstract."
+    },
+    "9cd9f5edad64": {
+      "resumen": "Publicación en el blog personal de George Hotz (geohot), desarrollador conocido por tinygrad y comma.ai, que llegó a los primeros puestos de Hacker News bajo el título \"Ya es demasiado tarde\". Sin acceso al texto completo no se pueden precisar los argumentos puntuales, pero por el perfil del autor probablemente reflexione sobre el ritmo de avance de la inteligencia artificial. Le sirve a quien se inicia en ciencia de datos para tomar el pulso al debate actual sobre hacia dónde va el campo.",
+      "destacado": false
+    },
+    "b33435a4b078": {
+      "resumen": "Artículo de Towards Data Science sobre identificabilidad en problemas inversos: explica una prueba basada en el determinante de la matriz Hessiana para saber si una solución es localmente identificable, y lo ilustra con un modelo de juguete de dos parámetros donde el ángulo de intersección entre curvas determina qué tan bien condicionado está el problema de optimización. Le sirve a quien aprende análisis de datos para entender por qué a veces un modelo no logra ajustar bien sus parámetros aunque el algoritmo de optimización funcione correctamente.",
+      "destacado": false
+    },
+    "293a93e68933": {
+      "resumen": "Repositorio de GitHub que ofrece una herramienta para bloquear en sitios web el tráfico de rastreadores (crawlers) de Anthropic, la empresa detrás de Claude. Le sirve a quien aprende análisis de datos como ejemplo concreto de las tensiones entre quienes scrapean la web para entrenar modelos de inteligencia artificial y quienes buscan proteger sus propios sitios de ese rastreo.",
+      "destacado": false
+    },
+    "fb54b814ab50": {
+      "resumen": "Publicación en Hacker News, con una imagen como evidencia, sobre casos de Cloudflare bloqueando a usuarios que intentan evitar ser identificados mediante huella digital del navegador (fingerprinting). Le sirve a quien aprende análisis de datos para dimensionar hasta qué punto las plataformas usan técnicas de identificación de usuarios, algo relevante tanto para quien recolecta datos web como para quien protege su propia privacidad.",
+      "destacado": false
+    },
+    "446ec20471af": {
+      "resumen": "Investigación de Associated Press que reporta el hallazgo de \"químicos eternos\" (PFAS, sustancias sintéticas muy persistentes) y residuos de lodos cloacales en leche y carne vacuna en Estados Unidos, y cómo las autoridades habrían minimizado el riesgo sanitario de esos hallazgos. Le sirve a quien está en transición hacia farmacovigilancia porque es un ejemplo de cómo el análisis de datos ambientales y de salud pública puede destapar riesgos que la comunicación oficial subestima.",
+      "destacado": false
+    },
+    "e40f9e5f639b": {
+      "resumen": "El expilar de Los Pumas Juan Martín Scelzo fue lo más destacado en una fecha del Top 14 francés con buena presencia de jugadores argentinos."
+    },
+    "51f17f3234ab": {
+      "resumen": "El capitán de Los Pumas, Julián Montoya, se mostró confiado de cara al Mundial y aseguró que el equipo llegará en gran forma."
     }
   }
 }

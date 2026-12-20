@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T22:04:53Z",
+  "generated_at": "2026-12-20T10:04:28Z",
   "summaries": {
     "5ccad87022e4": {
       "resumen": "Artículo de opinión de Harlan Krumholz y colegas en JACC (Journal of the American College of Cardiology) que reflexiona sobre cómo conversar sobre prevención cardiovascular con un paciente de 30 años, cuando el riesgo a corto plazo es bajo pero las decisiones de estilo de vida pesan a largo plazo. Sirve para pensar la comunicación de riesgo con pacientes jóvenes, un desafío habitual en el consultorio.",
@@ -54,40 +54,6 @@
       "resumen": "Simon Willison presenta dos plugins nuevos para Datasette (herramienta de código abierto para explorar y publicar datos) que permiten buscar en portales de datos abiertos e importar esos datos directamente a una tabla. Le sirve a un médico que aprende análisis de datos como ejemplo concreto de cómo automatizar la búsqueda e importación de conjuntos de datos públicos para analizarlos sin pasos manuales.",
       "destacado": false
     },
-    "7331f45a06e5": {
-      "resumen": "Lanzamiento del plugin datasette-import-from-url para Datasette, que agrega una interfaz para pegar una URL de un archivo CSV, TSV o JSON y cargarlo directamente como tabla. Le sirve a un médico que aprende análisis de datos porque simplifica el paso inicial —muchas veces tedioso— de importar datos públicos a una herramienta de análisis.",
-      "destacado": false
-    },
-    "24330fc6bbb8": {
-      "resumen": "Lanzamiento del plugin datasette-open-data-search, que permite buscar directamente dentro de portales de datos abiertos desde Datasette. Le sirve a un médico que aprende análisis de datos como otra herramienta para descubrir más rápido qué conjuntos de datos públicos existen sobre un tema de interés antes de analizarlos.",
-      "destacado": false
-    },
-    "2a661f566b2e": {
-      "resumen": "Repaso del ensayo AVERROES, que comparó apixaban (un anticoagulante oral directo inhibidor del factor Xa) contra aspirina en pacientes con fibrilación auricular que no eran candidatos a los antagonistas de la vitamina K, como la warfarina. Vale la pena mirarlo porque fue uno de los estudios que consolidó a los anticoagulantes orales directos como alternativa a la aspirina en la prevención de accidente cerebrovascular (ACV) por fibrilación auricular en ese subgrupo de pacientes.",
-      "destacado": false,
-      "analisis": "Diseño: Ensayo clínico aleatorizado (AVERROES, publicado en 2009-2011), reseñado acá en una nota de blog especializado en ensayos de cardiología.\nPoblación: Según el título y el copete, pacientes con fibrilación auricular no candidatos o no dispuestos a recibir antagonistas de la vitamina K.\nIntervención: Apixaban versus aspirina.\nResultados: No disponibles sin el abstract.\nLimitaciones: Análisis basado solo en el título y el copete de la reseña, sin acceso al artículo original ni a sus datos cuantitativos.\nMensaje: El estudio comparó dos estrategias antitrombóticas en un subgrupo de fibrilación auricular sin indicación de anticoagulación clásica; para dimensionar el beneficio real conviene remitirse al artículo original o a la reseña completa.\nNota: análisis sin acceso al abstract."
-    },
-    "0fc2d784926e": {
-      "resumen": "Repaso del ensayo RE-LY, que comparó dabigatrán (un anticoagulante oral directo inhibidor de la trombina) contra warfarina (un antagonista de la vitamina K) en pacientes con fibrilación auricular. Es un estudio para tener presente porque fue el ensayo pivotal que abrió la puerta a los anticoagulantes orales directos como alternativa a los antagonistas de la vitamina K en la prevención de ACV por fibrilación auricular.",
-      "destacado": false,
-      "analisis": "Diseño: Ensayo clínico aleatorizado (RE-LY, publicado en 2009), reseñado acá en una nota de blog especializado en ensayos de cardiología.\nPoblación: Según el título y el copete, pacientes con fibrilación auricular.\nIntervención: Dabigatrán versus warfarina.\nResultados: No disponibles sin el abstract.\nLimitaciones: Análisis basado solo en el título y el copete de la reseña, sin acceso al artículo original ni a sus datos cuantitativos.\nMensaje: El estudio comparó un anticoagulante oral directo contra el tratamiento estándar en fibrilación auricular; para conocer el beneficio y el perfil de seguridad real conviene remitirse al artículo original o a la reseña completa.\nNota: análisis sin acceso al abstract."
-    },
-    "d608a5b0482f": {
-      "resumen": "Repositorio de GitHub que propone 'Mitnc', una variante de la licencia MIT que excluye explícitamente a Anthropic del uso del código. Es un ejemplo de cómo la tensión entre las empresas de inteligencia artificial y la comunidad de software libre se está trasladando a las licencias mismas, algo útil para entender que el uso de código abierto por parte de las empresas de IA no es un tema cerrado ni neutral.",
-      "destacado": false
-    },
-    "cd8dcf1dd685": {
-      "resumen": "Nota de blog de Jeff Geerling sobre las dificultades y advertencias que impone YouTube a quienes intentan alojar sus propios servidores de medios (self-hosting) en lugar de depender de plataformas en la nube. Aporta una mirada práctica sobre las limitaciones de la infraestructura abierta frente a los servicios centralizados, algo útil para quien está empezando a manejar y almacenar sus propios datos.",
-      "destacado": false
-    },
-    "c8674f293dc3": {
-      "resumen": "Hilo de opinión en X (Twitter) que sostiene que Anthropic se está convirtiendo en una amenaza para la libertad científica. Es un ejemplo del debate público, cada vez más intenso, sobre el rol y el poder de las empresas de inteligencia artificial en la investigación; vale tenerlo presente como una voz crítica dentro de ese debate, más allá de ser una opinión individual sin verificación independiente en esta nota.",
-      "destacado": false
-    },
-    "4980d15ecb35": {
-      "resumen": "Nota de NPR en la que ex empleados de OpenAI y Anthropic afirman que ambas compañías priorizaron la carrera competitiva por liderar la inteligencia artificial por sobre las consideraciones de seguridad. Es relevante porque son dos de las empresas que desarrollan los modelos de lenguaje más usados en medicina y ciencia de datos, y estas denuncias alimentan el debate sobre qué tan confiables son sus procesos internos de control de riesgos.",
-      "destacado": false
-    },
     "434d1d5a1d6b": {
       "resumen": "Artículo de Towards Data Science que, con un experimento simulado, muestra que multiplicar por diez el volumen de datos de entrenamiento solo reduce el piso de 'alucinaciones' (respuestas incorrectas generadas con aparente seguridad) de los modelos de inteligencia artificial entre un 34% y un 54%, lejos de eliminarlas. Le sirve a quien estudia análisis de datos para entender que agregar más datos no resuelve por sí solo el problema de la confiabilidad de los modelos, algo clave si se piensan usar herramientas de inteligencia artificial en un contexto clínico.",
       "destacado": true
@@ -101,6 +67,36 @@
     },
     "d348e13aaf15": {
       "resumen": "El capitán de Los Pumas repasó el año del equipo y habló de la ambición compartida de cara al Mundial de Australia 2027."
+    },
+    "63cf05c9cb3f": {
+      "resumen": "Un posteo en Hacker News sobre un proveedor que ofrece el modelo de lenguaje de gran escala (LLM, por sus siglas en inglés) DeepSeek v4.1 sin filtros de contenido, a muy bajo costo y altísima velocidad (812 tokens por segundo). Aporta una muestra de cómo la competencia entre proveedores está abaratando el uso de IA generativa, algo útil a la hora de elegir qué herramienta usar para procesar texto o datos sin gastar de más.",
+      "destacado": false
+    },
+    "8c7e53a88b51": {
+      "resumen": "Proyecto humorístico publicado en Hacker News: un chatbot que, a diferencia de los asistentes de IA habituales, rechaza cualquier pedido que se le haga. Es una sátira sobre el exceso de restricciones de seguridad (guardrails) en los modelos de lenguaje actuales. Le sirve a quien está aprendiendo IA para pensar el equilibrio entre seguridad y utilidad real de estas herramientas.",
+      "destacado": false
+    },
+    "53b2031ed341": {
+      "resumen": "Un trabajo que aborda la conjetura del rango de Birch y Swinnerton-Dyer, uno de los problemas matemáticos del milenio, aplicada a curvas elípticas sobre los números racionales. Aunque es matemática pura, interesa a quien se inicia en ciencia de datos porque las curvas elípticas son la base de buena parte de la criptografía moderna que protege cualquier sistema de datos.",
+      "destacado": false
+    },
+    "0aef20c228a3": {
+      "resumen": "Simon Willison cuenta, en el día 19 de su calendario de adviento sobre Datasette, cómo está construido datasette.io: el propio sitio corre sobre Datasette, la herramienta de código abierto para explorar y publicar bases de datos que él mismo desarrolla. Aporta un caso concreto de cómo armar herramientas simples y reproducibles para publicar datos, útil para quien recién empieza a manejar bases de datos propias.",
+      "destacado": false
+    },
+    "7bbd39d1de25": {
+      "resumen": "Un posteo técnico en Hacker News con trucos para no pagar las tarifas completas de la interfaz de programación de aplicaciones (API, por sus siglas en inglés) de Claude al usarla en proyectos propios. Le aporta a un médico que arranca en análisis de datos consejos concretos para abaratar costos cuando empieza a programar contra modelos de lenguaje de gran escala (LLM).",
+      "destacado": false
+    },
+    "bbc5bb7a87e2": {
+      "resumen": "Simon Willison cita a Maciej Cegłowski, programador y ensayista, sobre una brecha marcada: quienes usaron asistentes de inteligencia artificial (IA) para programar o procesar datos quedaron convencidos de su utilidad, mientras que quienes solo chatearon con ellos sin aplicarlos a tareas concretas quedaron mucho menos impresionados. Es un argumento a favor de probar la IA directamente sobre código y datos propios, no solo como chat, algo central para quien se está metiendo en análisis de datos.",
+      "destacado": false
+    },
+    "4d2510764933": {
+      "resumen": "Julián Montoya, capitán de Los Pumas, sostiene que el equipo todavía necesita madurar para llegar en forma al próximo Mundial."
+    },
+    "bc897d806f81": {
+      "resumen": "Una nota sobre la identidad y la historia de un club aurinegro del fútbol argentino, contada desde adentro por sus propios protagonistas."
     }
   }
 }

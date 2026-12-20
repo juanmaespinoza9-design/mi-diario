@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T05:20:59.318057+00:00",
+ "generated_at": "2026-12-20T12:39:50.651952+00:00",
  "sections": [
   {
    "id": "cardiologia",
@@ -7,32 +7,12 @@
    "mode": "resumen",
    "items": [
     {
-     "title": "Thinking About SGLT2 Inhibitors for HF Prevention? Consider Overall Risk",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMWxNWkhwUGNpLVc2V1lqN3RGQ0h0SDRVV3h3TDMwaE9IdzlMVjhBOFFkM0Z2dms5M19fSFBxVkdaWWxhZHpmX3F1b0hVYW82ejY4R1drYXBpbldyS3NjdlQtUGROc1pmMWxnTUVFeG42eEtTbXZHWDBYQl93ekUtS2o1alE0T2taU0xOSGR2RnJiWFBDSlExMnVB?oc=5",
-     "source": "TCTMD",
-     "published": "2026-12-18T19:46:46+00:00",
-     "id": "564176de4c94"
-    },
-    {
-     "title": "Varied Risk-Factor Architecture in Play Across CV Diseases",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVXN0anRVdFQwcmtlR1IzMk5yWUo0SXN1RXVrS2NsR1lDME41U0dHRmQ5dHV0R2M5Y0ZLVjlfbGZJclEzbWZpVDA0SGlpUVdJMlRFdGVuVS1xd3RQclRyNW91emU0OVJiTXpjWjk0T0dyeHA4clYyMTV6ckh5bTR5TmVZNHdDdjUzbUE?oc=5",
-     "source": "TCTMD",
-     "published": "2026-12-18T17:30:26+00:00",
-     "id": "5410169de318"
-    },
-    {
-     "title": "US Guidelines Tighten Intracerebral Hemorrhage Standards",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSFBHenFtWWhPX0FhSEhwYURaeVpSRGJicXRRdXBKTVZ4OTY4N201REpDZmIyRm1hcFRScW9KSzNTbXh0ZHZWVklJMzRhN2djdXRQaUNPMUhYMEZCbmRQQXZXZ0prR2JfS2hTQ2x6Z2V4cWxmcUxNWktRYXQ0NjgwSGJOLXdOeWp0YWxj?oc=5",
-     "source": "TCTMD",
-     "published": "2026-12-17T19:52:45+00:00",
-     "id": "d1351bc713d3"
-    },
-    {
-     "title": "AF Burden Tied to Underlying Genetic Risk: LOOP Trial Analysis",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTEc3dkx2NlBJbDcxQnFPek43ZEpjR3UxaDc1aWhqRnhvYnJhZU1ISGROcGFmLVg1MURndEdDYjRYNUs0UTRXUllNVjFvYXM2Wm1HaTNERk5yUHhCaUJiMzJnUUU5aUxiQ3dUSGI1dzdqUFkwRkJTNlI5THRncU9GaEdzLS1Lb1NCRU5OV05n?oc=5",
-     "source": "TCTMD",
-     "published": "2026-12-17T16:17:40+00:00",
-     "id": "499e8373801e"
+     "title": "Review of the AVERROES trial",
+     "link": "https://cardiologytrials.substack.com/p/review-of-the-averroes-trial",
+     "source": "Cardiology Trials",
+     "published": "2026-12-17T11:02:40+00:00",
+     "copete": "Apixaban versus aspirin in Patients with Atrial Fibrillation",
+     "id": "2a661f566b2e"
     },
     {
      "title": "Pharmacologic Management of Myocardial Infarction: 2026 ACC Scientific Statement: A Report of the American College of Cardiology",
@@ -41,13 +21,6 @@
      "published": "2026-12-17T00:00:00+00:00",
      "copete": "Kontos MC et al. · Journal of the American College of Cardiology",
      "id": "73d1e9b982b9"
-    },
-    {
-     "title": "OCEANIC STROKE Trial",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jOTloTjlvUzhhUzBNQWJIck5XdzZadVBPTjZVWldVU0JEM0FUbDg0eTZXR3VFOGNNZDBBcVUyRUZxRFpXcVNHanRwZHdhdm13WU5fYWV3Y0N0N0tt?oc=5",
-     "source": "TCTMD",
-     "published": "2026-12-16T20:59:13+00:00",
-     "id": "0f164abaf101"
     },
     {
      "title": "2026 ACC Advanced Training Statement on Cardio-Oncology: A Report of the ACC Competency Management Committee",
@@ -74,12 +47,27 @@
      "id": "b13f8a88682f"
     },
     {
+     "title": "Review of the RE-LY trial",
+     "link": "https://cardiologytrials.substack.com/p/review-of-the-re-ly-trial",
+     "source": "Cardiology Trials",
+     "published": "2026-12-10T11:02:28+00:00",
+     "copete": "Dabigatran versus Warfarin in Patients with Atrial Fibrillation",
+     "id": "0fc2d784926e"
+    },
+    {
      "title": "Talking to a 30-Year-Old About Cardiovascular Prevention",
      "link": "https://pubmed.ncbi.nlm.nih.gov/43170773/",
      "source": "JACC",
      "published": "2026-12-10T00:00:00+00:00",
      "copete": "Krumholz HM et al. · Journal of the American College of Cardiology",
      "id": "5ccad87022e4"
+    },
+    {
+     "title": "Summary and Discussion of BAFTA",
+     "link": "https://cardiologytrials.substack.com/p/summary-and-discussion-of-bafta",
+     "source": "Cardiology Trials",
+     "published": "2026-12-08T11:01:50+00:00",
+     "id": "ec23ee68ab62"
     }
    ]
   },
@@ -88,6 +76,62 @@
    "title": "Deportes",
    "mode": "titulares",
    "items": [
+    {
+     "title": "¡EN VIVO! Fiorentina juega ante Bologna un partido clave por la Serie A",
+     "link": "https://www.espn.com.ar/futbol/italia/nota/_/id/17651522/fiorentina-vs-bologna-en-vivo-serie-a",
+     "source": "ESPN Argentina",
+     "published": "2026-12-20T14:04:56+00:00",
+     "copete": "El Viola necesita una victoria para alejarse del fondo de la tabla.",
+     "id": "9447981d3313"
+    },
+    {
+     "title": "Gol de Pellegrino para la victoria parcial de Fiorentina ante Bologna",
+     "link": "https://www.espn.com.ar/futbol/italia/nota/_/id/17661035/mateo-pellegrino-gol-fiorentina-vs-bologna-serie-a",
+     "source": "ESPN Argentina",
+     "published": "2026-12-20T14:04:56+00:00",
+     "copete": "El argentino vuelve a convertir y aleja al Viola del fondo de la tabla.",
+     "id": "e33f057a47b6"
+    },
+    {
+     "title": "Atlético de Madrid visita a Celta, en busca de cortar la racha en LaLiga",
+     "link": "https://www.espn.com.ar/futbol/espana/nota/_/id/17645715/celta-vs-atletico-de-madrid-laliga-fecha-equipo-hora-tv-en-vivo",
+     "source": "ESPN Argentina",
+     "published": "2026-12-20T13:41:06+00:00",
+     "copete": "El equipo de Simeone marcha tercero y suma tres partidos sin triunfos en el torneo español.",
+     "id": "efe46d72ae93"
+    },
+    {
+     "title": "Real Madrid visita al Deportivo con la necesidad de ganar en LaLiga",
+     "link": "https://www.espn.com.ar/futbol/espana/nota/_/id/17641187/deportivo-vs-real-madrid-laliga-2026-27-equipo-fecha-hora-y-tv-en-vivo",
+     "source": "ESPN Argentina",
+     "published": "2026-12-20T13:41:06+00:00",
+     "copete": "El conjunto Merengue buscará una victoria en Riazor para no perder pisada en la lucha por el título.",
+     "id": "7dd05964b8e0"
+    },
+    {
+     "title": "El palo de Uvita Fernández al Ruso Zielinski: \"El técnico se equivocó bastante\"",
+     "link": "https://www.ole.com.ar/belgrano/uvitafernandez-palo-rusozielinski-belgrano-river-trofeodecampeones-tecnico-equivoco_0_3WntNJUAp9.html",
+     "source": "Olé — Primera",
+     "published": "2026-12-20T11:37:06+00:00",
+     "copete": "El delantero lamentó la derrota de Belgrano ante River y, en su análisis, consideró que el DT no planteó de la forma correcta la final del Trofeo de Campeones.",
+     "id": "c6813f0f05e7"
+    },
+    {
+     "title": "El nuevo partidazo de Espíndola: sus tremendos números en sólo seis partidos y los elogios de todo River",
+     "link": "https://www.ole.com.ar/river-plate/river-plate-santiago-espindola-partidos-titulos-numeros-elogios-campeon-trofeo-campeones_0_O200aFm5O5.html",
+     "source": "Olé — River",
+     "published": "2026-12-20T11:00:11+00:00",
+     "copete": "El pibe de 18 años volvió a romperla en Córdoba: se destacó con su despliegue, inició la jugada del gol de Thiago Almada y sigue recibiendo mimos de todo el plantel.",
+     "id": "30a4048ee873"
+    },
+    {
+     "title": "De la salida del vestuario al avión: la fiesta de River campeón fue interminable",
+     "link": "https://www.ole.com.ar/river-plate/river-plate-trofeo-campeones-belgrano-kempes-cordoba-jugadores-fiesta-vestuario-avion_0_emvTFvkegp.html",
+     "source": "Olé — River",
+     "published": "2026-12-20T10:00:11+00:00",
+     "copete": "Pasada la medianoche, los jugadores dejaron el Kempes para dirigirse al micro. Incluso en el aeropuerto y ya arriba del avión hubo festejos.",
+     "id": "0fab04e6f9ae"
+    },
     {
      "title": "La tremenda pregunta de Lucas Beltrán a Santi Beltrán",
      "link": "https://www.ole.com.ar/river-plate/santiago-lucas-beltran-river-trofeo-campeones-belgrano_0_2C5ysORFBv.html",
@@ -113,41 +157,12 @@
      "id": "880dd98d9370"
     },
     {
-     "title": "Borré: del golpe en el ojo que le dio Martínez Quarta al \"de River tienen que echarte\"",
-     "link": "https://www.ole.com.ar/futbol-primera/borre-golpe-ojo-martinez-quarta-river-echarte_0_4j1NEGSw6P.html",
-     "source": "Olé — River",
-     "published": "2026-12-20T01:42:44+00:00",
-     "copete": "El colombiano, que tenía un ojo morado, explicó que el culpable fue su compañero, quien le pegó sin querer en un entrenamiento.",
-     "id": "186956e186e5"
-    },
-    {
-     "title": "Los cantitos de River contra Boca en los festejos: \"Un minuto de silencio\" y \"cada vez nos falta menos para volvernos a ver\"",
-     "link": "https://www.ole.com.ar/river-plate/river-boca-finales-cantitos-canticos-minuto-silencio-trofeo-campeones-belgrano_0_ihVH2IRilq.html",
-     "source": "Olé — River",
-     "published": "2026-12-20T01:31:55+00:00",
-     "copete": "El plantel del CARP celebró la obtención del Trofeo de Campeones acordándose del clásico rival tanto en la vuelta olímpica como arriba del micro.",
-     "id": "bf9d4d5f82c9"
-    },
-    {
-     "title": "El capitán de Los Pumas, Julián Montoya cree que el equipo 'debe madurar' para llegar el Mundial",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX0U2TC1FTFNXWEk2eTlERlZ0NUIxUUlpMmRNbEpzT2VtbTR0TERlOFAwWWR1cG0wajI1QXZIb0NFUnRRSHpGMXdqQUtRX2Z5LVJLNXRLeV9oc3ViVEE2M01ZZkZvSXFieDhCdElRdF9WMFV6aU9QT0N3SVlQM2RzcmdPc1d2N1ozRGs0OW12eUJDY0VaQnlDS0p6LTF0TG8wSVQtRw?oc=5",
-     "source": "DeporTV",
-     "published": "2026-12-19T18:00:00+00:00",
-     "id": "4d2510764933"
-    },
-    {
-     "title": "\"Nos merecíamos jugar así\": Isgró analizó el cierre de año de Los Pumas en el Nations Championship",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVlRpX3JZdy1LUWJRZFc2VnhvcWRtSDhkNi11ZzNwZ0ZfOHpqLUVoTHQ0aUw2aFk0Tm5WZmExRkpRcTM4a1ZOVm1CR3BsYUNrNUVyUlYyaXFxVTRnYkF0Wk9CQWd6NmJPUGN5MFpzVGdEM1R2X1Fucld6ZlQ0VDlOdnV1THg3eVBVMi1raG95UV8xbjMtcExHRF9QTmQ3dFd1YWdDa3BKVEIwMnZxMVRxVEtWeHRUZEdUclNDVWFaVUNxOExQaUFuRGd1czJpQU51M3NHMHhpYXY?oc=5",
-     "source": "ESPN Argentina",
-     "published": "2026-12-19T15:16:00+00:00",
-     "id": "5c5c10f5316d"
-    },
-    {
-     "title": "\"Todos tenemos la misma ambición\": Julián Montoya, el balance del 2026 de Los Pumas y el sueño mundialista para Australia 2027",
-     "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNdlkzd0Q0WjctZlBrbC13V2QwWnVKeWZqNVlnd1lhMWlRUkl5TU14WG1XYnVDWUV2ZWJydkkzWmZlMlJueUZNQURJbjlIcC1fbXBPNjV3T1NLaUs1eENPVDZBZ2wxNW5ua01qZGlUdUZDYjk2ZkRCeXkwaDNTQTZXWU1aWmcwUk93X0EzWTN6ejgzTDZVTkxrRDRCWE1oMzM4UUtsRC1oZGhxV0VpLXJuV29YUVlKWV9FRzRNWG5XeEIzb0drbDQ0dk1oR2N4cGNNWEphdmllREJsQUdaTjRpVWM2RXpycGtNYnhDaHJoUnV3aDc1MkNvOUNsOEpidk5PcEVBSkZQOGNKeF9TMDVZNlBoYXE?oc=5",
-     "source": "ESPN Argentina",
-     "published": "2026-12-19T12:56:00+00:00",
-     "id": "d348e13aaf15"
+     "title": "Fin Smith joins Pollock at Eddie Hearn's talent agency",
+     "link": "https://www.espn.co.uk/rugby/story/_/id/50808500/fin-smith-eddie-hearn-boxing-rugby",
+     "source": "ESPN Rugby",
+     "published": "2026-12-18T00:34:27+00:00",
+     "copete": "England fly-half Fin Smith has signed with Eddie Hearn's Matchroom Talent Agency, it was announced Thursday.",
+     "id": "32066a62a22c"
     }
    ]
   },
@@ -157,11 +172,25 @@
    "mode": "resumen",
    "items": [
     {
-     "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-     "link": "https://compute.cheap/models/deepseek-v4-1-flash",
+     "title": "Show HN: A web browser for going down rabbit holes",
+     "link": "https://news.ycombinator.com/item?id=50975131",
      "source": "Hacker News (100+ puntos)",
-     "published": "2026-12-20T02:44:21+00:00",
-     "id": "63cf05c9cb3f"
+     "published": "2026-12-20T09:50:06+00:00",
+     "id": "d8bb5bc31996"
+    },
+    {
+     "title": "TypeScript's new Content Mapper API is a big deal",
+     "link": "https://colinhacks.com/essays/typescript-content-mappers",
+     "source": "Hacker News (100+ puntos)",
+     "published": "2026-12-20T07:48:49+00:00",
+     "id": "6d89e8592c1d"
+    },
+    {
+     "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+     "link": "https://github.com/gianklug/esp-dect",
+     "source": "Hacker News (100+ puntos)",
+     "published": "2026-12-20T02:43:03+00:00",
+     "id": "a9a8f0b66970"
     },
     {
      "title": "Claudnt: A chatbot that refuses every request",
@@ -171,26 +200,12 @@
      "id": "8c7e53a88b51"
     },
     {
-     "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-     "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-     "source": "Hacker News (100+ puntos)",
-     "published": "2026-12-20T00:59:15+00:00",
-     "id": "53b2031ed341"
-    },
-    {
      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
      "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
      "source": "Simon Willison (IA)",
      "published": "2026-12-19T23:56:01+00:00",
      "copete": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages…",
      "id": "0aef20c228a3"
-    },
-    {
-     "title": "Don't pay Claude API rates",
-     "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-     "source": "Hacker News (100+ puntos)",
-     "published": "2026-12-19T22:47:07+00:00",
-     "id": "7bbd39d1de25"
     },
     {
      "title": "Quoting Maciej Cegłowski",
@@ -240,98 +255,100 @@
    "mode": "titulares",
    "items": [
     {
-     "title": "Luis Machín y el miedo a que un día el cuerpo no lo deje actuar: “Me aterra”",
-     "link": "https://www.infobae.com/reportajes/2026/12/20/luis-machin-y-el-miedo-a-que-un-dia-el-cuerpo-no-lo-deje-actuar-me-aterra/",
-     "source": "Infobae",
-     "published": "2026-12-20T05:14:39+00:00",
-     "copete": "Todavía hay días en que siente que está frente a una cámara por primera vez, pero se pregunta qué haría si el cuerpo no acompañara al deseo. Una conversación sobre el padre que perdió a los 16, la edad en que lo alcanzó, la herencia…",
-     "id": "c71f43277337"
-    },
-    {
-     "title": "Mica Suárez: “Yo no quería que me gustaran las chicas, la batalla más dura es con uno mismo”",
-     "link": "https://www.infobae.com/reportajes/2026/12/20/mica-suarez-yo-no-queria-que-me-gustaran-las-chicas-la-batalla-mas-dura-es-con-uno-mismo/",
-     "source": "Infobae",
-     "published": "2026-12-20T05:14:22+00:00",
-     "copete": "Siempre defendió a la comunidad gay, pero cuando le pasó lo vivió como algo malo. Nunca faltó un plato de comida en su casa, pero en su infancia no hubo regalos de Navidad ni del día del Niño. Romper el círculo: a los 24 años, con su…",
-     "id": "53637beb6f15"
-    },
-    {
-     "title": "Carmen Barbieri: diez años sin sexo, la búsqueda de un hombre más joven y el deseo de aprovechar cada minuto",
-     "link": "https://www.infobae.com/reportajes/2026/12/20/carmen-barbieri-diez-anos-sin-sexo-la-busqueda-de-un-hombre-mas-joven-y-el-deseo-de-aprovechar-cada-minuto/",
-     "source": "Infobae",
-     "published": "2026-12-20T05:13:58+00:00",
-     "copete": "En una charla sin filtros con Infobae, la famosa actriz y conductora reveló sus romances secretos con figuras del espectáculo y el deporte, recordó las cartitas con las que conquistó a Santiago Bal y contó qué necesita hoy para volver a…",
-     "id": "6cae15a49a9b"
-    },
-    {
-     "title": "Círculo rojo: gestiones reservadas para CFK, récord de pliegos y conexiones detrás de la política judicial",
-     "link": "https://www.infobae.com/politica/2026/12/20/circulo-rojo-gestiones-reservadas-para-cfk-record-de-pliegos-y-conexiones-detras-de-la-politica-judicial/",
-     "source": "Infobae",
-     "published": "2026-12-20T05:13:18+00:00",
-     "copete": "La ex presidenta cambió su estrategia y habilitó conversaciones de dirigentes que derivaron en el cambio en sus restricciones de prisión domiciliaria. El silencio del Gobierno y los 300 pliegos del Senado. Relaciones cruzadas…",
-     "id": "b0c088fb14db"
-    },
-    {
-     "title": "La mejor noticia que podríamos recibir sobre la IA es una mala noticia",
-     "link": "https://www.infobae.com/opinion/2026/12/20/la-mejor-noticia-que-podriamos-recibir-sobre-la-ia-es-una-mala-noticia/",
-     "source": "Infobae",
-     "published": "2026-12-20T05:12:51+00:00",
-     "copete": "Cuando los que más saben piden frenar y nadie los escucha, solo queda esperar que el primer incidente serio llegue antes de que ocurra algo irreparable. Eso, paradójicamente, sería una buena señal",
-     "id": "6ca489e0f69b"
-    },
-    {
-     "title": "Aurinegros: nuestra casa, nuestra historia",
-     "link": "https://www.lanacion.com.ar/deportes/futbol/aurinegros-nuestra-casa-nuestra-historia-nid20122026/",
+     "title": "El casamiento de Tini y Rodrigo De Paul, EN VIVO: invitados, las mejores fotos y las perlitas de la boda, minuto a minuto",
+     "link": "https://www.lanacion.com.ar/espectaculos/el-casamiento-de-tini-y-rodrigo-de-paul-en-vivo-invitados-las-mejores-fotos-y-las-perlitas-de-la-nid19122026/",
      "source": "La Nación",
-     "published": "2026-12-20T05:12:04+00:00",
-     "id": "bc897d806f81"
+     "published": "2026-12-20T12:32:34+00:00",
+     "copete": "Este sábado la cantante y el futbolista tuvieron su boda de ensueño en el Dok Haras de Exaltación de la Cruz frente a sus familiares y amigos",
+     "id": "3334e531758d"
     },
     {
-     "title": "Bernardo Stamateas y una reflexión para gestionar mejor las emociones: “Cuando luchamos, ellas recrudecen”",
-     "link": "https://www.lanacion.com.ar/sociedad/bernardo-stamateas-y-una-reflexion-para-gestionar-mejor-las-emociones-cuando-luchamos-ellas-nid20122026/",
+     "title": "Es oficial: estos son los feriados por Navidad 2026, según la ley",
+     "link": "https://www.lanacion.com.ar/feriados/es-oficial-estos-son-los-feriados-por-navidad-2026-segun-la-ley-nid18122026/",
      "source": "La Nación",
-     "published": "2026-12-20T05:00:00+00:00",
-     "copete": "En una entrevista exclusiva con Cristina Pérez para LN+, el especialista sostuvo que la sanación reside en interrumpir los mandatos recibidos",
-     "id": "95f05f6fe408"
+     "published": "2026-12-20T12:32:29+00:00",
+     "copete": "La Ley 27.399 fija como feriados inamovibles el 25 de Diciembre y el 1° de enero, que este año caen viernes; Nochebuena y la víspera de Año Nuevo no figuran en la norma",
+     "id": "1577e3f4e5bb"
     },
     {
-     "title": "Gabriel Rolón explicó por qué nuestros deseos y miedos cambian con el paso del tiempo",
-     "link": "https://www.lanacion.com.ar/sociedad/gabriel-rolon-explico-por-que-nuestros-deseos-y-miedos-cambian-con-el-paso-del-tiempo-nid20122026/",
+     "title": "Dónde colocar la estrella federal para atraer prosperidad en la Navidad 2026",
+     "link": "https://www.lanacion.com.ar/lifestyle/donde-colocar-la-estrella-federal-para-atraer-prosperidad-en-la-navidad-2026-nid19122026/",
      "source": "La Nación",
-     "published": "2026-12-20T05:00:00+00:00",
-     "copete": "El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad",
-     "id": "c72e1d7fbacb"
+     "published": "2026-12-20T12:32:21+00:00",
+     "copete": "Las guías de esta tradición china la ubican en el sector sudeste de la casa, que asocian con la riqueza; qué cuidados necesita la planta y por qué conviene alejarla de perros y gatos",
+     "id": "9c8ae20cb8ec"
     },
     {
-     "title": "Tini Stoessel y Rodrigo De Paul dieron el “sí” en una ceremonia simbólica",
-     "link": "https://www.lanacion.com.ar/espectaculos/personajes/tini-stoessel-y-rodrigo-de-paul-dan-el-si-quiero-nid19122026/",
+     "title": "Jason Momoa reveló cómo sufrió un desgarro en el tendón de la corva durante el rodaje de “Dune 3”, en medio de una escena de combate",
+     "link": "https://www.infobae.com/entretenimiento/2026/12/20/jason-momoa-revelo-como-sufrio-un-desgarro-en-el-tendon-de-la-corva-durante-el-rodaje-de-dune-3-en-medio-de-una-escena-de-combate/",
+     "source": "Infobae",
+     "published": "2026-12-20T12:31:38+00:00",
+     "copete": "En una para el podcast “Good Hang”, el actor hawaiano repasó sus experiencias en grandes producciones, la pasión por la música y los proyectos cinematográficos que prepara junto a otros artistas",
+     "id": "feae921d1c2f"
+    },
+    {
+     "title": "A tres décadas de su matrimonio, Céline Dion publica una foto con sus tres hijos en memoria de René Angélil",
+     "link": "https://www.infobae.com/entretenimiento/2026/12/20/a-tres-decadas-de-su-matrimonio-celine-dion-publica-una-foto-con-sus-tres-hijos-en-memoria-de-rene-angelil/",
+     "source": "Infobae",
+     "published": "2026-12-20T12:29:44+00:00",
+     "copete": "La artista canadiense compartió en redes sociales una imagen junto a René-Charles y los mellizos Nelson y Eddy",
+     "id": "fe83b9aacec4"
+    },
+    {
+     "title": "Villa Soldati: le robaron el celular a un adolescente, pidió ayuda en un tótem de seguridad y el ladrón fue detenido",
+     "link": "https://www.infobae.com/sociedad/policiales/2026/12/20/villa-soldati-le-robaron-el-celular-a-un-adolescente-pidio-ayuda-en-un-totem-de-seguridad-y-el-ladron-fue-detenido/",
+     "source": "Infobae",
+     "published": "2026-12-20T12:27:13+00:00",
+     "copete": "Un chico de 13 años se contactó con las fuerzas de seguridad mediante un Punto Seguro tras ser amenazado en la calle para entregar su teléfono. Las cámaras del Centro de Monitoreo Urbano permitieron localizar al sospechoso, de 44 años, que…",
+     "id": "11e1c565fb38"
+    },
+    {
+     "title": "Una increíble maniobra de Franco Colapinto fue elegida como la mejor del año para la Fórmula 1",
+     "link": "https://www.infobae.com/deportes/2026/12/20/una-increible-maniobra-de-franco-colapinto-fue-elegida-como-la-mejor-del-ano-para-la-formula-1/",
+     "source": "Infobae",
+     "published": "2026-12-20T12:27:06+00:00",
+     "copete": "En un video que la categoría subió a sus redes, el piloto argentino se destacó por dos acciones al volante que lo salvaron de sufrir graves daños en su Alpine",
+     "id": "c22106cf5385"
+    },
+    {
+     "title": "Un jubilado quiso señalizar un bache para evitar accidentes, pero un motociclista lo atropelló y huyó",
+     "link": "https://www.lanacion.com.ar/seguridad/un-jubilado-quiso-senalizar-un-bache-para-evitar-accidentes-pero-un-motociclista-lo-atropello-y-huyo-nid20122026/",
      "source": "La Nación",
-     "published": "2026-12-20T03:59:27+00:00",
-     "copete": "Si bien los novios y sus familiares intentan evitar que se filtre demasiada información sobre el gran día, ya comenzó la gran fiesta en el Dok Haras",
-     "id": "50cf04230291"
+     "published": "2026-12-20T12:25:51+00:00",
+     "copete": "Carlos Juárez, de 83 años, sufrió fisuras en el pómulo y una costilla, además de hematomas en la cabeza; permaneció tres días internado en terapia intensiva: ocurrió en Río Cuarto, Córdoba",
+     "id": "142c11970e20"
     },
     {
-     "title": "Ida y vuelta",
-     "link": "https://www.lanacion.com.ar/lifestyle/ida-y-vuelta-nid20122026/",
+     "title": "Propagación vegetativa: 3 técnicas para renovar el jardín",
+     "link": "https://www.infobae.com/tendencias/2026/12/20/propagacion-vegetativa-3-tecnicas-para-renovar-el-jardin/",
+     "source": "Infobae",
+     "published": "2026-12-20T12:20:14+00:00",
+     "copete": "Recomendaciones de instituciones especializadas para trabajar con material sano, cuidar la humedad y favorecer el enraizamiento",
+     "id": "7327fc70d959"
+    },
+    {
+     "title": "Escándalo en el casamiento de Tini Stoessel y Rodrigo De Paul: “Mucha plata, mucha fama, poca empatía”",
+     "link": "https://www.lanacion.com.ar/espectaculos/escandalo-en-el-casamiento-de-tini-stoessel-y-rodrigo-de-paul-mucha-plata-mucha-fama-poca-empatia-nid20122026/",
      "source": "La Nación",
-     "published": "2026-12-20T03:55:00+00:00",
-     "id": "65dc47d67c27"
+     "published": "2026-12-20T12:17:44+00:00",
+     "copete": "Desde la tarde del sábado los cronistas que se instalaron en el perímetro permitido para cubrir la llegada de los invitados al Dok Haras, pero hubo un fuerte descargo sobre el trato para con ellos",
+     "id": "460fbfedd5fd"
     },
     {
-     "title": "EE.UU. mata a cuatro personas en un nuevo ataque a una lancha en el Caribe",
-     "link": "https://www.clarin.com/estados-unidos/ee-uu-mata-a-cuatro-personas-en-un-nuevo-ataque-a-una-lancha-en-el-caribe_0_8iFGO3lrrZ.html",
+     "title": "Helen Lindes, modelo y presentadora española de 45 años, recuerda a su mascota fallecida: \"Me parte el corazón ver cómo Bella aún espera a su hermanito\"",
+     "link": "https://www.clarin.com/internacional/helen-lindes-modelo-presentadora-espanola-45-anos-recuerda-mascota-fallecida-parte-corazon-ver-bella-espera-hermanito_0_vco5YQXSCh.html",
      "source": "Clarín",
-     "published": "2026-12-20T03:40:05+00:00",
-     "copete": "Militares de EE.UU. neutralizan a cuatro en un ataque a lancha en el Caribe, vinculada al tráfico de drogas, según el Comando Sur. En otro operativo reciente, fuerzas estadounidenses atacaron una embarcación en el Pacífico, sin víctimas…",
-     "id": "eac7c7a556cb"
+     "published": "2026-12-20T11:24:12+00:00",
+     "copete": "La modelo compartió un álbum de fotos de Denver, el perro que murió en septiembre después de 11 años junto a su familia. También contó cómo viven la ausencia sus otras mascotas y recordó que estas serán las primeras fiestas de Navidad sin…",
+     "id": "2f53041cbe44"
     },
     {
-     "title": "Zar de la frontera de EE.UU. advierte que intensificarán las deportaciones en 2027",
-     "link": "https://www.clarin.com/estados-unidos/zar-de-la-frontera-de-ee-uu-advierte-que-intensificaran-las-deportaciones-en-2027_0_EWvOHmd5SS.html",
+     "title": "Ezekiel Emanuel, médico experto en longevidad recomienda comer helado: \"Es un buen producto lácteo porque tiene proteínas y sus grasas saturadas están encapsuladas\"",
+     "link": "https://www.clarin.com/estados-unidos/ezekiel-emanuel-medico-experto-longevidad-recomienda-comer-helado-buen-producto-lacteo-proteinas-grasas-saturadas-encapsuladas_0_oO8d1TmkEn.html",
      "source": "Clarín",
-     "published": "2026-12-20T03:30:07+00:00",
-     "copete": "El responsable fronterizo de EE.UU. anuncia que se intensificarán las expulsiones en 2027, pese a críticas y resultados electorales adversos. Las políticas migratorias seguirán firmes, con récords de detenciones y deportaciones, reflejando…",
-     "id": "66b5468a0880"
+     "published": "2026-12-20T11:12:12+00:00",
+     "copete": "Por qué el especialista relaciona el consumo de este plato con felicidad. Sus recomendaciones sobre el consumo de alcohol y la importancia de cultivar las relaciones sociales.",
+     "id": "4b398b380196"
     }
    ]
   },
@@ -341,84 +358,84 @@
    "mode": "titulares",
    "items": [
     {
+     "title": "Cómo la desaparición de Agatha Christie se volvió el mayor misterio de la escritora británica",
+     "link": "https://www.bbc.com/mundo/articles/cqzjrxn73nw1o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Mundo",
+     "published": "2026-12-20T12:00:03+00:00",
+     "copete": "Hace un siglo, la autora de novelas de misterio desapareció durante 11 días, y hasta el día de hoy, nadie sabe muy bien qué pasó.",
+     "id": "1997f2e9aada"
+    },
+    {
+     "title": "Jordan executes three men over deadly church shooting",
+     "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-20T11:32:25+00:00",
+     "copete": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
+     "id": "c6f2289b9040"
+    },
+    {
+     "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+     "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-20T11:14:22+00:00",
+     "copete": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+     "id": "e50a62df7837"
+    },
+    {
+     "title": "\"Nunca había visto nada igual en mis 25 años informando sobre ciberseguridad\": qué es Artex, la herramienta de IA que está potenciando hackeos masivos",
+     "link": "https://www.bbc.com/mundo/articles/cm0rkkr7wvvwo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Mundo",
+     "published": "2026-12-20T11:00:13+00:00",
+     "copete": "En los últimos dos meses se ha producido una explosión de ciberataques que ha afectado tanto a servicios como a grandes marcas.",
+     "id": "7231fefc41b0"
+    },
+    {
+     "title": "\"El secreto de los sobrevivientes\": el periodista que investigó el accidente de avión del Chapecoense en el que 6 personas se salvaron y 71 murieron",
+     "link": "https://www.bbc.com/mundo/articles/crlyej0v1w8lo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Mundo",
+     "published": "2026-12-20T09:57:03+00:00",
+     "copete": "Un periodista argentino pasó diez años investigando la caída del avión que transportaba al Chapecoense y las circunstancias que hicieron posible que seis personas sobrevivieran.",
+     "id": "d193d4327f54"
+    },
+    {
+     "title": "Violencia y decenas de heridos en protestas contra el nuevo gobierno en Israel convocadas por Netanyahu",
+     "link": "https://www.bbc.com/mundo/articles/ck1ll542jv61o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Mundo",
+     "published": "2026-12-20T09:51:40+00:00",
+     "copete": "Las protestas han sido lideradas por el ex primer ministro Benjamin Netanyahu, quien pide el fin de la actual coalición.",
+     "id": "dabde783912d"
+    },
+    {
+     "title": "Iran bans sale of GTA 6 over violence and nudity",
+     "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-20T09:37:08+00:00",
+     "copete": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+     "id": "4c839b131579"
+    },
+    {
+     "title": "Jordania ejecuta a los tres autores del ataque mortal contra una iglesia el pasado octubre",
+     "link": "https://elpais.com/internacional/2026-12-20/jordania-ejecuta-a-los-tres-autores-del-ataque-mortal-contra-una-iglesia-el-pasado-octubre.html",
+     "source": "El País Internacional",
+     "published": "2026-12-20T09:27:30+00:00",
+     "copete": "El país ha aplicado la pena de muerte en la horca contra nueve convictos este domingo, algo sin precedentes desde 2017",
+     "id": "8fecd69c4aa2"
+    },
+    {
+     "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+     "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-20T05:26:43+00:00",
+     "copete": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+     "id": "aa4576b9b719"
+    },
+    {
      "title": "Las adolescentes vulnerables captadas por Rusia para envenenar a soldados en Ucrania",
      "link": "https://www.bbc.com/mundo/articles/crjwjjzg9479o?at_medium=RSS&at_campaign=rss",
      "source": "BBC Mundo",
      "published": "2026-12-20T04:54:48+00:00",
      "copete": "Unos 60 soldados ucranianos han sido víctimas de esta táctica y varias de las sospechosas eran menores de edad, según la policía.",
      "id": "ab089a6da577"
-    },
-    {
-     "title": "Una ONU debilitada en un mundo que la necesita más que nunca",
-     "link": "https://elpais.com/internacional/2026-12-20/una-onu-debilitada-en-un-mundo-que-la-necesita-mas-que-nunca.html",
-     "source": "El País Internacional",
-     "published": "2026-12-20T04:30:01+00:00",
-     "copete": "La crisis por el liderazgo de Naciones Unidas ahonda los problemas del único foro del mundo que sienta en la misma mesa a enemigos irreconciliables",
-     "id": "39d86df9bc3a"
-    },
-    {
-     "title": "“No sabemos hacia dónde vamos”: la crisis de la ONU sume al organismo en el desconcierto",
-     "link": "https://elpais.com/internacional/2026-12-20/no-sabemos-hacia-donde-vamos-la-crisis-de-la-onu-sume-al-organismo-en-el-desconcierto.html",
-     "source": "El País Internacional",
-     "published": "2026-12-20T04:30:01+00:00",
-     "copete": "La incapacidad de las grandes potencias para ponerse de acuerdo en el nombre del próximo líder empuja a Naciones Unidas a territorio desconocido",
-     "id": "cc6710f865e7"
-    },
-    {
-     "title": "Los palestinos cristianos viven su Navidad más amarga",
-     "link": "https://elpais.com/internacional/2026-12-20/los-palestinos-cristianos-viven-su-navidad-mas-amarga.html",
-     "source": "El País Internacional",
-     "published": "2026-12-20T04:30:01+00:00",
-     "copete": "El ataque de colonos israelíes radicales contra dos iglesias y un monasterio de Cisjordania genera inquietud entre la minoría, después de tres años difíciles en los que decenas de familias han migrado a otros países",
-     "id": "7ac4574debd1"
-    },
-    {
-     "title": "Los rohinyás ganan en La Haya, pero siguen perdiendo en su tierra natal: “No se puede devolver a las víctimas de un genocidio a sus perpretadores”",
-     "link": "https://elpais.com/internacional/2026-12-20/los-rohinyas-ganan-en-la-haya-pero-siguen-perdiendo-en-su-tierra-natal-no-se-puede-devolver-a-las-victimas-de-un-genocidio-a-sus-perpretadores.html",
-     "source": "El País Internacional",
-     "published": "2026-12-20T04:30:01+00:00",
-     "copete": "La histórica sentencia apenas ha alterado la situación de una minoría que sigue sufriendo persecución tanto del Ejército birmano como de la guerrilla que ahora controla buena parte de su territorio",
-     "id": "dc9e2df21bdb"
-    },
-    {
-     "title": "Serbia seeks international help to investigate factory explosion",
-     "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-20T02:00:53+00:00",
-     "copete": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
-     "id": "bf4e51de5e42"
-    },
-    {
-     "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
-     "link": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-20T01:15:27+00:00",
-     "copete": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
-     "id": "dfbfb3c84998"
-    },
-    {
-     "title": "This family share a home with young offenders - and say it's tougher than regular prison",
-     "link": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-20T00:49:44+00:00",
-     "copete": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
-     "id": "dd7c89ed4ab2"
-    },
-    {
-     "title": "\"Un enjambre de horrores cotidianos\": esta pulsera con IA escuchó mis conversaciones privadas durante semanas",
-     "link": "https://www.bbc.com/mundo/articles/cwg7l7k9x73mo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Mundo",
-     "published": "2026-12-20T00:42:12+00:00",
-     "copete": "Mira a tu alrededor. ¿Alguien lleva puesto un Apple Watch? Podrían estar grabándote. Los dispositivos con inteligencia artificial que siempre están escuchando se están extendiendo, y no estamos preparados para las consecuencias.",
-     "id": "768a93637507"
-    },
-    {
-     "title": "Police officers injured as Israel anti-government protests turn violent",
-     "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-20T00:05:23+00:00",
-     "copete": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-     "id": "e50a62df7837"
     }
    ]
   }
@@ -426,8 +443,8 @@
  "_errors": [
   {
    "section": "cardiologia",
-   "feed": "Cardiology Trials",
-   "error": "HTTP Error 403: Forbidden"
+   "feed": "TCTMD",
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "section": "cardiologia",
@@ -441,8 +458,8 @@
   },
   {
    "section": "deportes",
-   "feed": "UAR",
-   "error": "<urlopen error timed out>"
+   "feed": "Los Pumas (Google News)",
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "section": "ciencia_datos",

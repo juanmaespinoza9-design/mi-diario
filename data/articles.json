@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T05:55:36.322660+00:00",
+ "generated_at": "2026-12-21T15:49:52.070288+00:00",
  "sections": [
   {
    "id": "cardiologia",
@@ -35,12 +35,12 @@
      "id": "499e8373801e"
     },
     {
-     "title": "Pharmacologic Management of Myocardial Infarction: 2026 ACC Scientific Statement: A Report of the American College of Cardiology",
-     "link": "https://pubmed.ncbi.nlm.nih.gov/43203162/",
-     "source": "JACC",
+     "title": "New Guidelines Usher in the Era of \"Code ICH\"",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/43202359/",
+     "source": "Circulation",
      "published": "2026-12-17T00:00:00+00:00",
-     "copete": "Kontos MC et al. · Journal of the American College of Cardiology",
-     "id": "73d1e9b982b9"
+     "copete": "Ko NU et al. · Circulation",
+     "id": "febefdf8b541"
     },
     {
      "title": "OCEANIC STROKE Trial",
@@ -48,14 +48,6 @@
      "source": "TCTMD",
      "published": "2026-12-16T20:59:13+00:00",
      "id": "0f164abaf101"
-    },
-    {
-     "title": "2026 ACC Advanced Training Statement on Cardio-Oncology: A Report of the ACC Competency Management Committee",
-     "link": "https://pubmed.ncbi.nlm.nih.gov/43196876/",
-     "source": "JACC",
-     "published": "2026-12-16T00:00:00+00:00",
-     "copete": "Sadler DB et al. · Journal of the American College of Cardiology",
-     "id": "bae6f99563b6"
     },
     {
      "title": "Ischaemic heart disease: mechanisms of coronary atherosclerosis, role of intravascular imaging, and novel therapeutic approaches",
@@ -66,36 +58,44 @@
      "id": "09eccb51adf3"
     },
     {
-     "title": "2026 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines",
-     "link": "https://pubmed.ncbi.nlm.nih.gov/43191139/",
+     "title": "Epicardial Adipose Tissue Expansion and Myocardial Infiltration in Human Heart Failure",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/43190330/",
+     "source": "Circulation",
+     "published": "2026-12-15T00:00:00+00:00",
+     "copete": "Viveiros A et al. · Circulation",
+     "id": "da591cb58dcc"
+    },
+    {
+     "title": "Midcavity Variant Stress Cardiomyopathy After Cranioplasty",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/43186067/",
+     "source": "Circulation",
+     "published": "2026-12-15T00:00:00+00:00",
+     "copete": "Alamri AK et al. · Circulation",
+     "id": "402c3a145d32"
+    },
+    {
+     "title": "Outpatient Diuretic Intensification as an End Point in Heart Failure Trials",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/43186066/",
+     "source": "Circulation",
+     "published": "2026-12-15T00:00:00+00:00",
+     "copete": "Butler J et al. · Circulation",
+     "id": "1331c778cff1"
+    },
+    {
+     "title": "Harmonisation of native cardiac T1 mapping across MRI scanners: a reference-based approach for multi-centre cardiovascular trials",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/43219058/",
      "source": "JACC",
-     "published": "2026-12-14T00:00:00+00:00",
-     "copete": "Ommen SR et al. · Journal of the American College of Cardiology",
-     "id": "b13f8a88682f"
+     "published": "2026-12-08T00:00:00+00:00",
+     "copete": "Hales P et al. · Journal of the American College of Cardiology",
+     "id": "5655bade027c"
     },
     {
-     "title": "Talking to a 30-Year-Old About Cardiovascular Prevention",
-     "link": "https://pubmed.ncbi.nlm.nih.gov/43170773/",
+     "title": "Safety and Dose Exploration of Autologous Mitochondrial Transplantation for No-option Critical Limb Ischaemia: A Randomized Early-Phase Trial",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/43219057/",
      "source": "JACC",
-     "published": "2026-12-10T00:00:00+00:00",
-     "copete": "Krumholz HM et al. · Journal of the American College of Cardiology",
-     "id": "5ccad87022e4"
-    },
-    {
-     "title": "Functional Coronary Angiography in STEMI. Reply",
-     "link": "https://pubmed.ncbi.nlm.nih.gov/43159665/",
-     "source": "NEJM Cardiología",
-     "published": "2026-12-10T00:00:00+00:00",
-     "copete": "Biscaglia S et al. · The New England journal of medicine",
-     "id": "706bb939563b"
-    },
-    {
-     "title": "Functional Coronary Angiography in STEMI",
-     "link": "https://pubmed.ncbi.nlm.nih.gov/43159664/",
-     "source": "NEJM Cardiología",
-     "published": "2026-12-10T00:00:00+00:00",
-     "copete": "Skalidis I et al. · The New England journal of medicine",
-     "id": "0867e15df50d"
+     "published": "2026-12-08T00:00:00+00:00",
+     "copete": "Gao X et al. · Journal of the American College of Cardiology",
+     "id": "2f764e0d1092"
     }
    ]
   },
@@ -105,74 +105,81 @@
    "mode": "titulares",
    "items": [
     {
-     "title": "La inversión millonaria que confirmó un rival de Los Pumas en el Mundial 2027",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYS1TTFF0ZEd2WnhHaWtFdDNGU0RxRlFVclNPaEUwVHFjT0FIOTNIYWVGb01rZ3d1b3NTSFFPMllXWmNxQ3kweW1XMHh2RllBWGdJQWdOeU4yc2ZrLVJqYl9JcVp3MDJSa1Q4UUlRN1g1blpxQXVVc1RpQUtMdlRtZ2VfSkxMcWdXUGozX2hkZm1WeUlISzhmSFZGV2NzSkdxN3k2eWZwQmpXY0V6MzFaU3NVRElqWUdiblZ6dlpn?oc=5",
-     "source": "ESPN Guatemala",
-     "published": "2026-12-21T01:48:52+00:00",
-     "id": "6612fd690387"
-    },
-    {
-     "title": "Los diez Superclásicos que podrían darse en 2027",
-     "link": "https://www.ole.com.ar/futbol-primera/river-boca-superclasicos-trofeodecampeones-leonardoponzio-rodolfoarruabarrena_0_favC1DSTB7.html",
+     "title": "El consejo de un histórico de River a los más pibes y la respuesta de uno de ellos",
+     "link": "https://www.ole.com.ar/river-plate/river-trofeo-campeones-leonardo-astrada-consejo-pibes-jovenes-andrada-respuesta_0_Lk1Bhz1415.html",
      "source": "Olé — River",
-     "published": "2026-12-20T23:11:19+00:00",
-     "copete": "Con el título de River ante Belgrano, tendremos dos duelos más entre el Millonario y Boca el año que viene. Mirá dónde más se pueden cruzar.",
-     "id": "f379dec083c9"
+     "published": "2026-12-21T15:37:22+00:00",
+     "copete": "En la celebración del Trofeo de Campeones, hubo un momento especial entre un ganador de Libertadores y varios de los más jóvenes del plantel.",
+     "id": "3293a0994310"
     },
     {
-     "title": "Olave chicaneó a un hincha de River con el descenso: \"No te dio...\"",
-     "link": "https://www.ole.com.ar/river-plate/river-plate-juan-carlos-olave_0_Sw9as4N6cN.html",
-     "source": "Olé — River",
-     "published": "2026-12-20T22:04:47+00:00",
-     "copete": "El ex arquero de Belgrano recogió el guante ante la chicana de un hincha de River y le recordó la Promoción de 2011.",
-     "id": "f76f39d62e24"
-    },
-    {
-     "title": "Gustavo Álvarez: el hincha de Independiente que le ganó la pulseada a Holan para ser el primer técnico de la era Nakis",
-     "link": "https://www.ole.com.ar/independiente/gustavo-alvarez-independiente-nakis-holan_0_W8hW4HsoII.html",
+     "title": "Mostaza Merlo, ídolo de Racing: \"No tengo dudas de que los Mellizos Barros Schelotto van a andar bien\"",
+     "link": "https://www.ole.com.ar/racing/racing-mostaza-merlo-milito_0_fK5TcyvFil.html",
      "source": "Olé — Primera",
-     "published": "2026-12-20T22:01:59+00:00",
-     "copete": "Declara nunca haber sufrido por un resultado negativo a diferencia de su padre, que lo llevaba a la Doble Visera de chico. Hoy, a sus 54 años, es elegido por la flamante dirigencia del club por sobre el último DT campeón.",
-     "id": "06103a0301ac"
+     "published": "2026-12-21T15:17:13+00:00",
+     "copete": "El hombre de la estatua le mandó un mensaje de optimismo a la Academia y también respaldó fuertemente a Diego Milito, muy cuestionad por sus hinchas en 2026.",
+     "id": "30071cd286a7"
     },
     {
-     "title": "El backstage del quiebre Otamendi-Tapia",
-     "link": "https://www.ole.com.ar/river-plate/river-otamendi-afa-chiqui-tapia-di-carlo-trofeo-campeones_0_nicXr3Gw8b.html",
-     "source": "Olé — River",
-     "published": "2026-12-20T21:37:12+00:00",
-     "copete": "En la entrega del Trofeo de Campeones otra vez no hubo saludo entre el defensor y el presidente de la AFA. La historia detrás de una relación que hoy parece sin retorno.",
-     "id": "55a34c4e1f57"
-    },
-    {
-     "title": "La dura historia de Thiago Martínez, el juvenil de San Lorenzo que sufrió las graves inundaciones en Chaco",
-     "link": "https://www.ole.com.ar/san-lorenzo/san-lorenzo-juvenil-delantero-septima-division-thiago-martinez-inundaciones-chaco-super-nino_0_5Vd5sogfDs.html",
+     "title": "Talleres va por otro regreso: Kudelka, el principal candidato para reemplazar a De Felippe",
+     "link": "https://www.ole.com.ar/futbol-primera/talleres-otro-regreso-kudelka-principal-candidato-reemplazar-de-felippe_0_SydsBLksqn.html",
      "source": "Olé — Primera",
-     "published": "2026-12-20T20:47:03+00:00",
-     "copete": "El hogar del atacante de Séptima quedó tapado por el agua en el Norte argentino y vía redes sociales se está buscando darle una mano.",
-     "id": "14647e25cb81"
+     "published": "2026-12-21T14:48:51+00:00",
+     "copete": "La T puso en marcha la búsqueda de un nuevo entrenador y hay un viejo conocido que pica en punta: Frank Darío Kudelka, quien viene de desvincularse de Newell's y podría iniciar su segundo ciclo en Córdoba.",
+     "id": "c171f7787336"
     },
     {
-     "title": "Por qué estará Messi en el festejo de River en el Monumental",
-     "link": "https://www.ole.com.ar/river-plate/river-plate-lionel-messi-inter-miami-amistoso-river_0_sQsUxlHvis.html",
+     "title": "El uno por uno de las particulares pretemporadas de los 30 equipos de la Liga Profesional",
+     "link": "https://www.ole.com.ar/futbol-primera/pretemporada-2027-liga-profesional_0_TOOFnL1Uck.html",
      "source": "Olé — River",
-     "published": "2026-12-20T20:27:52+00:00",
-     "copete": "River recibirá al Inter Miami el 19 de enero en el Monumental y allí celebrará ante su gente los títulos del Clausura y el Trofeo de Campeones.",
-     "id": "d0c0574278c8"
+     "published": "2026-12-21T14:47:43+00:00",
+     "copete": "Desde River y Boca a los ascendidos Godoy Cruz y Deportivo Madryn, así es y será la preparación de cara al 2027.",
+     "id": "49e9cc53ece0"
     },
     {
-     "title": "El particular guiño millonario de Teo Gutiérrez en su despedida",
-     "link": "https://www.ole.com.ar/river-plate/teofilo-gutierrez-junior-barranquilla-river-millonario-campeon-desdedida-guino_0_AiuCv0wcQK.html",
+     "title": "Las finales contra Boca que se vienen y el as bajo la manga de River: cómo influye la experiencia de Ponzio",
+     "link": "https://www.ole.com.ar/river-plate/river-leonardo-ponzio-finales-boca-entrenador-plantel-supercopa-argentina-internacional_0_Npe6xBDIMI.html",
      "source": "Olé — River",
-     "published": "2026-12-20T19:55:50+00:00",
-     "copete": "El delantero colombiano colgó los botines en Barranquilla y se acordó de River de una manera muy especial.",
-     "id": "58d164d02e90"
+     "published": "2026-12-21T14:35:43+00:00",
+     "copete": "¿Que habrá superclásicos por estrellas en el 2027? Si alguien sabe de este estilo de cruces, ese es el DT. Y ya avisó: \"Las finales se ganan\".",
+     "id": "6431fa925965"
     },
     {
-     "title": "Top 14 de Francia: Juan Martín Scelzo fue lo más destacado en una jornada llena de Pumas",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVG9TZmZ6V1dZdEVlajRURkJ3VkptYTRwbXhzbl9GVm0ySExaS1Vpc0gxUDl1TWdtRmlHOFBTdDN5NDlacmh0VVhVNmo4dnA2S1FaMVk2V1k5M19lNDVhcEFObTRsWWpxWlhfVDZJSW1TMHlxSUxjcXdvdDBqbFNENDNYZVpxcmNVVVdxalFNSFhtZk9KX29xSzBvS3lMM2xOaW95OVdZcUZNZTBWM2l6MWtJcXNhalZPMF9JZEoySmFFbW8?oc=5",
-     "source": "ESPN Deportes",
-     "published": "2026-12-19T22:14:00+00:00",
-     "id": "e40f9e5f639b"
+     "title": "Hizo historia en los Pumas, es referente de Pucará y será el nuevo presidente de la URBA",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMXhwM0ZFYnF1SUxKcHl4UEdpTnFSVlJaYmFYYkxlN044bXVTMV9ydXhGalR0V2d3WXZYaW5LeDhaUzFnVjU5VjJ4Sk9sWmtoNy1HTmRSdmFQRDJIS1h5U01hU1pEV3ZNeWJBT0Joc2dkanROSTFlVzVaNjNqQkYxMXliRWM4c3lvdGFoOHdlNHFLU1dzUV92YkNEYjdNNlc0MjBSWGtHazRFaWNOeU92b21RWGZVTmVsWmFiV0tsNXJobXhLYWtkT1RzUE5jQUhDaE1Z?oc=5",
+     "source": "TyC Sports",
+     "published": "2026-12-21T14:27:50+00:00",
+     "id": "7c6b941689b4"
+    },
+    {
+     "title": "La Topadora Lucho González y su mejor conquista en Dubai",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd2Q0S20wMGtreWYtVVd2V3FFbGN6LWN5OC1YVG5GNlZQYVEtNmxqTTFndjFQeURGM0xNNU15N1ZkRjNmN0VCZ0pMV2J3QWMySUtpbGZwZUNGd0dBbzE0NXVSUmhjbzZrY0hOQjFvMVRuVlRUbDhNUEJaS2d4bF80dWxUREdKOXpCQzF4ZlBwd28xbkNkVkNhZkgtYjhDRXRUMXc1cV9n?oc=5",
+     "source": "Rugby Champagne",
+     "published": "2026-12-21T14:07:00+00:00",
+     "id": "bf50bdf57822"
+    },
+    {
+     "title": "Post título, hubo cumbre Ponzio-Di Carlo: balance del 2026 y lo que se viene",
+     "link": "https://www.ole.com.ar/river-plate/river-leonardo-ponzio-stefano-di-carlo-reunion-cumbre-futuro-refuerzos-mercado-2027_0_Fy7sSZVy0e.html",
+     "source": "Olé — River",
+     "published": "2026-12-21T13:21:10+00:00",
+     "copete": "Este domingo, un día después de la consagración en el Trofeo de Campeones, se reunieron el presidente y el DT. No será el único meeting.",
+     "id": "001e7fc5a83c"
+    },
+    {
+     "title": "Se sortea la Liga Profesional 2027: el abc del nuevo torneo",
+     "link": "https://www.ole.com.ar/futbol-primera/sorteo-liga-profesional-2027-claves-nuevo-formato_0_ASwvPiTQHz.html",
+     "source": "Olé — River",
+     "published": "2026-12-21T12:56:20+00:00",
+     "copete": "Este martes, los 30 equipos de Primera División conocerán el fixture y contra quiénes jugarán en el Apertura y Clausura.",
+     "id": "ebf42bcfab7f"
+    },
+    {
+     "title": "Canadá confirmó una inversión millonaria antes del Mundial 2027, donde enfrentará a Los Pumas",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd3JFM3JHNVZtUUl1NUhSNndxb1cxS1kwWkdXQi1kU185a2FrcDN4SVh3UW81R2FLZzlVQ3c3TmtYVV8wVjN5dkpHNE9neDdBcDZmdWN2NlhUT3hCSThfc2tGNUtkOURvLU9wMTkwaTRTRkJ1UHFvLVJROTNlaVpIR0RKbXR1YVRmVHhoN0NSN25mR3czcUVPbHcyN2JjblhSOE5DYmhkN3oxY1ZmNlMyZENxOWlLY3JXQWc?oc=5",
+     "source": "Cordoba XV",
+     "published": "2026-12-21T12:53:27+00:00",
+     "id": "566673381b99"
     }
    ]
   },
@@ -182,32 +189,64 @@
    "mode": "resumen",
    "items": [
     {
-     "title": "Anthropic designed Rattle to prevent ML research",
-     "link": "https://twitter.com/macintogdev/status/2134722652149358923",
-     "source": "Hacker News (100+ puntos)",
-     "published": "2026-12-21T03:09:08+00:00",
-     "id": "56d175c4996f"
+     "title": "AI and Quantum Computing Are Threatening Modern Encryption: Are We Ready?",
+     "link": "https://www.kdnuggets.com/ai-and-quantum-computing-are-threatening-modern-encryption-are-we-ready",
+     "source": "KDnuggets",
+     "published": "2026-12-21T15:00:00+00:00",
+     "copete": "Recent advances in AI and quantum computing are challenging modern encryption, from online banking to Bitcoin. Here's why the threat is real and why we need cryptographically agile systems that can evolve as new threats emerge.",
+     "id": "c55b805afa57"
     },
     {
-     "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
-     "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-     "source": "Hacker News (100+ puntos)",
-     "published": "2026-12-21T01:58:31+00:00",
-     "id": "afd572105817"
+     "title": "Turn the SDLC Into a Loop for Agents That Build and Become Software",
+     "link": "https://towardsdatascience.com/turn-the-sdlc-into-a-loop-for-agents-that-build-and-become-software/",
+     "source": "Towards Data Science",
+     "published": "2026-12-21T14:00:00+00:00",
+     "copete": "Engineers set policy, operational agents triage and propose fixes, and only deterministic checks, lineage, and real outcomes count as verification. The post Turn the SDLC Into a Loop for Agents That Build and Become Software appeared first…",
+     "id": "53855cc8aff7"
     },
     {
-     "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-     "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+     "title": "OpenAI Voyager announced",
+     "link": "https://openai.com/index/voyager/",
      "source": "Hacker News (100+ puntos)",
-     "published": "2026-12-21T01:45:19+00:00",
-     "id": "ff6305513465"
+     "published": "2026-12-21T13:58:01+00:00",
+     "id": "e337acc79ce4"
     },
     {
-     "title": "Anthropic to block Claude from being used to pretrain new AI models",
-     "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+     "title": "The State of Agentic AI in 2027: Where We’re Headed and What’s Overhyped",
+     "link": "https://www.kdnuggets.com/the-state-of-agentic-ai-in-2027-where-were-headed-and-whats-overhyped",
+     "source": "KDnuggets",
+     "published": "2026-12-21T13:00:00+00:00",
+     "copete": "Gartner predicts 40% of agentic AI projects will be canceled by 2027. Here's what's working, what isn't, and what data scientists need to know.",
+     "id": "88cf6f34dbb2"
+    },
+    {
+     "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+     "link": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
      "source": "Hacker News (100+ puntos)",
-     "published": "2026-12-21T01:30:52+00:00",
-     "id": "eeec5d9c8556"
+     "published": "2026-12-21T12:54:46+00:00",
+     "id": "bd1888c24de1"
+    },
+    {
+     "title": "Meta Spies on Muse Conversations",
+     "link": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+     "source": "Hacker News (100+ puntos)",
+     "published": "2026-12-21T12:23:01+00:00",
+     "id": "27448f7f45e7"
+    },
+    {
+     "title": "OLS vs. Bottom-Up Forecast Reconciliation: Weights Decide Who Wins",
+     "link": "https://towardsdatascience.com/ols-vs-bottom-up-forecast-reconciliation-weights-decide-who-wins/",
+     "source": "Towards Data Science",
+     "published": "2026-12-21T12:00:00+00:00",
+     "copete": "In a 10,000-run simulation, plain OLS wins when all models are equally good, while backtest-based weights beat bottom-up on all eight series. The post OLS vs. Bottom-Up Forecast Reconciliation: Weights Decide Who Wins appeared first on…",
+     "id": "01616033ada1"
+    },
+    {
+     "title": "Working on Servo and improving the web platform for everyone",
+     "link": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+     "source": "Hacker News (100+ puntos)",
+     "published": "2026-12-21T09:47:28+00:00",
+     "id": "905d2dcd5cb5"
     },
     {
      "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
@@ -224,38 +263,6 @@
      "published": "2026-12-20T13:00:00+00:00",
      "copete": "A Hessian determinant test for local identifiability, plus a two-parameter toy model where the intersection angle sets loss conditioning. The post Inverse Problem Identifiability, Explained Through Constraint Sets appeared first on Towards…",
      "id": "b33435a4b078"
-    },
-    {
-     "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-     "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
-     "source": "Simon Willison (IA)",
-     "published": "2026-12-19T23:56:01+00:00",
-     "copete": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages…",
-     "id": "0aef20c228a3"
-    },
-    {
-     "title": "Quoting Maciej Cegłowski",
-     "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-     "source": "Simon Willison (IA)",
-     "published": "2026-12-19T21:53:24+00:00",
-     "copete": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a…",
-     "id": "bbc5bb7a87e2"
-    },
-    {
-     "title": "10x More Data Cut a Simulated AI Hallucination Floor by Just 34% to 54%",
-     "link": "https://towardsdatascience.com/10x-more-data-cut-a-simulated-ai-hallucination-floor-by-just-34-to-54/",
-     "source": "Towards Data Science",
-     "published": "2026-12-19T13:00:00+00:00",
-     "copete": "On a simulated birthday-recall test, standard 0/1 grading scored both near 90%, while a -1 penalty for wrong answers ranked the abstaining model first. The post 10x More Data Cut a Simulated AI Hallucination Floor by Just 34% to 54%…",
-     "id": "434d1d5a1d6b"
-    },
-    {
-     "title": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing",
-     "link": "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing",
-     "source": "KDnuggets",
-     "published": "2026-12-19T13:00:00+00:00",
-     "copete": "Discover 10 ChatGPT plugins for creating visuals and diagrams, accessing the latest documentation, researching, personalizing writing, scraping websites, analyzing data, managing notes, building apps, and generating videos.",
-     "id": "c52997909feb"
     }
    ]
   },
@@ -265,99 +272,100 @@
    "mode": "titulares",
    "items": [
     {
-     "title": "Rescataron a un joven que cayó a un pozo de seis metros cerca de un río en Córdoba",
-     "link": "https://www.infobae.com/sociedad/2026/12/21/rescataron-a-un-joven-que-cayo-a-un-pozo-de-seis-metros-cerca-de-un-rio-en-cordoba/",
+     "title": "El Salvador renueva el portal para concentrar promociones turísticas dirigidas a la diáspora y visitantes",
+     "link": "https://www.infobae.com/el-salvador/2026/12/21/el-salvador-renueva-el-portal-para-concentrar-promociones-turisticas-dirigidas-a-la-diaspora-y-visitantes/",
      "source": "Infobae",
-     "published": "2026-12-21T05:48:30+00:00",
-     "copete": "La víctima sufrió escoriaciones cuando cedió la cobertura de una cavidad situada sobre calle Ejército Argentino del barrio San José de la localidad de Cura Brochero",
-     "id": "4c0006697149"
+     "published": "2026-12-21T15:47:41+00:00",
+     "copete": "La herramienta digital, presentada por la Cancillería y el Ministerio de Turismo, permite planificar estadías, consultar descuentos en hoteles y restaurantes y canjear beneficios mediante códigos QR en comercios participantes",
+     "id": "53f7e385e9bd"
+    },
+    {
+     "title": "Ocho personas capturadas en Honduras, entre los detenidos figura un miembro de la Policía Militar",
+     "link": "https://www.infobae.com/honduras/2026/12/21/ocho-personas-capturadas-en-honduras-entre-los-detenidos-figura-un-miembro-de-la-policia-militar/",
+     "source": "Infobae",
+     "published": "2026-12-21T15:47:17+00:00",
+     "copete": "Los allanamientos realizados en varios puntos de Honduras incluyeron a un integrante activo de la Policía Militar, asignado al Noveno Batallón de San Pedro Sula, según confirmó el portavoz Edgardo Barahona.",
+     "id": "0cde32d70e96"
+    },
+    {
+     "title": "El presidente Arévalo advierte sobre el uso electoral de los fondos de desarrollo en 2027 y anuncia estudio del Banco Mundial",
+     "link": "https://www.infobae.com/guatemala/2026/12/21/el-presidente-arevalo-advierte-sobre-el-uso-electoral-de-los-fondos-de-desarrollo-en-2027-y-anuncia-estudio-del-banco-mundial/",
+     "source": "Infobae",
+     "published": "2026-12-21T15:47:10+00:00",
+     "copete": "El Banco Mundial preparará una evaluación independiente de las obras de los Codede para marzo de 2027. El estudio externo incluirá un diagnóstico y recomendaciones para reducir la corrupción y mejorar la eficiencia de la inversión pública…",
+     "id": "df031785d28f"
+    },
+    {
+     "title": "Honduras analiza cancelar de por vida la licencia a conductores reincidentes por manejar ebrios",
+     "link": "https://www.infobae.com/honduras/2026/12/21/honduras-analiza-cancelar-de-por-vida-la-licencia-a-conductores-reincidentes-por-manejar-ebrios/",
+     "source": "Infobae",
+     "published": "2026-12-21T15:46:15+00:00",
+     "copete": "El Congreso Nacional de Honduras estudia endurecer las sanciones contra los conductores que manejen bajo los efectos del alcohol, incluida la cancelación definitiva de la licencia de conducir para quienes reincidan en esta conducta.",
+     "id": "ed3f7674f7d4"
+    },
+    {
+     "title": "Clima: las temperaturas que predominarán este 21 de diciembre en Encarnación",
+     "link": "https://www.infobae.com/noticias/2026/12/21/clima-las-temperaturas-que-predominaran-este-21-de-diciembre-en-encarnacion/",
+     "source": "Infobae",
+     "published": "2026-12-21T15:46:02+00:00",
+     "copete": "Durante el verano en Paraguay el termómetro puede llegar a subir hasta los 40 grados, siendo el récord histórico de 45 grados",
+     "id": "63009463e741"
     },
     {
      "title": "Javier Milei y sus medidas, en vivo: “Hay que tener una personalidad de titanio para hacer las cosas que corresponden”, dijo el Presidente",
      "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-hay-que-tener-una-personalidad-de-titanio-para-hacer-las-cosas-nid21122026/",
      "source": "La Nación",
-     "published": "2026-12-21T05:41:26+00:00",
+     "published": "2026-12-21T15:42:56+00:00",
      "copete": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
      "id": "cf328e7107a1"
     },
     {
-     "title": "Persiguió a un colectivo, se subió a la unidad y acusó al chofer de chocarlo: “Bajate y arreglá las cosas”",
-     "link": "https://www.infobae.com/sociedad/2026/12/21/persiguio-a-un-colectivo-se-subio-a-la-unidad-y-acuso-al-chofer-de-chocarlo-bajate-y-arregla-las-cosas/",
-     "source": "Infobae",
-     "published": "2026-12-21T05:40:28+00:00",
-     "copete": "El episodio ocurrió en Mar del Plata y fue filmado por pasajeros. El hombre reclamaba los datos del seguro por un presunto impacto, pero el trabajador negó haberlo provocado",
-     "id": "734f181fa0b9"
-    },
-    {
-     "title": "El Gobierno oficializó la ley sobre la prevención de ludopatía, regularización de juegos de azar y apuestas en línea",
-     "link": "https://www.lanacion.com.ar/politica/el-gobierno-oficializo-la-ley-sobre-la-prevencion-de-ludopatia-regularizacion-de-juegos-de-azar-y-nid21122026/",
+     "title": "Vuela en Chicago: la soja empezó la semana con importantes subas",
+     "link": "https://www.lanacion.com.ar/economia/campo/vuela-en-chicago-la-soja-empezo-la-semana-con-importantes-subas-nid21122026/",
      "source": "La Nación",
-     "published": "2026-12-21T05:34:10+00:00",
-     "copete": "El Poder Ejecutivo promulgó la Ley 27.834 aprobada por el Congreso, que establece la prohibición de los menores a las apuestas, restringe la publicidad y endurece las penas a quienes realizan esta actividad de forma ilegal",
-     "id": "b601a528773b"
+     "published": "2026-12-21T15:41:21+00:00",
+     "copete": "Problemas climáticos en Brasil y un adelanto de exportaciones de Estados Unidos presionan sobre el mercado internacional, que gana casi 9 dólares por tonelada",
+     "id": "94ae2ce884ce"
     },
     {
-     "title": "Asesinaron a un hincha de un club de fútbol de Salta en un tiroteo y analizan una posible disputa de la barra",
-     "link": "https://www.infobae.com/sociedad/policiales/2026/12/21/asesinaron-a-un-hincha-de-un-club-de-futbol-de-salta-en-un-tiroteo-y-analizan-una-posible-disputa-de-la-barra/",
-     "source": "Infobae",
-     "published": "2026-12-21T05:33:32+00:00",
-     "copete": "Santiago Bazán murió tras ser baleado cerca del estadio Delmi. Tres hombres fueron detenidos y la investigación busca determinar si el ataque estuvo ligado a una interna",
-     "id": "6bf66ff7ea55"
-    },
-    {
-     "title": "El Gobierno otorgó asueto al personal estatal para Navidad y Año Nuevo",
-     "link": "https://www.lanacion.com.ar/politica/el-gobierno-otorgo-asueto-al-personal-estatal-para-navidad-y-ano-nuevo-nid21122026/",
+     "title": "Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alcanza con mostrarle que existe una alternativa mejor”",
+     "link": "https://www.lanacion.com.ar/salud/gustavo-saposnik-neurologopara-que-una-persona-modifique-una-conducta-no-alcanza-con-mostrarle-que-nid16122026/",
      "source": "La Nación",
-     "published": "2026-12-21T05:23:30+00:00",
-     "copete": "La medida, que ya había sido implementada, fue oficializada en el Boletín Oficial; el Poder Ejecutivo justificó que “beneficiará al turismo”",
-     "id": "0f6a7115c102"
+     "published": "2026-12-21T15:38:28+00:00",
+     "copete": "La neurociencia permite comprender los mecanismos que intervienen cuando elegimos; por qué postergamos decisiones que pueden mejorar nuestra salud, cómo influye la incertidumbre y qué desafíos plantea la inteligencia artificial",
+     "id": "31da3e4c105b"
     },
     {
-     "title": "Rigen alertas por tormentas en el AMBA y otras nueve provincias: cómo estará el tiempo esta semana y qué sucederá en Navidad",
-     "link": "https://www.infobae.com/sociedad/2026/12/21/rigen-alertas-por-tormentas-en-el-amba-y-otras-nueve-provincias-como-estara-el-tiempo-esta-semana-y-que-sucedera-en-navidad/",
-     "source": "Infobae",
-     "published": "2026-12-21T05:22:14+00:00",
-     "copete": "Un frente estacionario sobre el sur del Litoral condicionará la primera mitad de la semana en el área metropolitana, con chubascos distribuidos entre el lunes y el miércoles y temperaturas que oscilarán entre los 29°C y los 33°C",
-     "id": "b9192bee628c"
+     "title": "Una niña de 13 años desafió al régimen iraní y se metió en una cancha de fútbol sin usar hiyab",
+     "link": "https://www.lanacion.com.ar/el-mundo/una-nina-de-13-anos-desafio-al-regimen-irani-y-se-metio-en-una-cancha-de-futbol-sin-usar-hiyab-nid21122026/",
+     "source": "La Nación",
+     "published": "2026-12-21T15:36:42+00:00",
+     "copete": "El episodio ocurrió durante un partido del equipo local Esteghlal; las mujeres que se encontraban en el lugar la aplaudieron y pidieron que no fuera detenida",
+     "id": "5748baba5846"
     },
     {
-     "title": "Promulgaron la ley contra la ludopatía: prohíbe la publicidad y establece nuevas restricciones a las apuestas online",
-     "link": "https://www.clarin.com/politica/promulgaron-ley-ludopatia-prohibe-publicidad-establece-nuevas-restricciones-apuestas-online_0_pgx5FoFqjB.html",
+     "title": "Detuvieron a un ladrón de 71 años acusado de robarles a pacientes en salas de espera de consultorios médicos",
+     "link": "https://www.lanacion.com.ar/seguridad/detuvieron-a-un-ladron-de-71-anos-acusado-de-robarles-a-pacientes-en-salas-de-espera-de-consultorios-nid21122026/",
+     "source": "La Nación",
+     "published": "2026-12-21T15:31:55+00:00",
+     "copete": "El delincuente, de nacionalidad peruana, fue atrapado en un hotel de Constitución, menos de 24 horas después de que una paciente denunciara la sustracción de un maletín",
+     "id": "3197b39242d5"
+    },
+    {
+     "title": "Arsenal ascendió a la Primera Nacional y Julio Ricardo Grondona dejó una picante frase por el triunfo ante Camioneros: \"Le ganamos a la mayoría del poder\"",
+     "link": "https://www.clarin.com/deportes/arsenal-ascendio-primera-nacional-julio-ricardo-grondona-dejo-picante-frase-triunfo-camioneros-ganamos-mayoria-poder_0_7lgyOVD0gG.html",
      "source": "Clarín",
-     "published": "2026-12-21T05:06:30+00:00",
-     "copete": "La medida fue publicada este lunes en el Boletín Oficial y comenzará a regir el martes 22 de diciembre. La norma había sido sancionada por unanimidad en el Senado el pasado 26 de noviembre, con 72 votos a favor.",
-     "id": "36e77b14d3d9"
+     "published": "2026-12-21T15:27:25+00:00",
+     "copete": "Luego de 442 días, los del Viaducto sellaron su regreso a Segunda División al imponerse 4-2 por penales. En medio de los festejos, el hijo del fallecido expresidente de la AFA remarcó que el logro se consiguió exclusivamente por méritos…",
+     "id": "c66961f65955"
     },
     {
-     "title": "Aceptar lo que sentimos cuando algo duele: la enseñanza de Pilar Sordo para atravesar el malestar emocional",
-     "link": "https://www.lanacion.com.ar/sociedad/aceptar-lo-que-sentimos-cuando-algo-duele-la-ensenanza-de-pilar-sordo-para-atravesar-el-malestar-nid18122026/",
-     "source": "La Nación",
-     "published": "2026-12-21T05:00:00+00:00",
-     "copete": "En una entrevista con LA NACION, la psicóloga chilena analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno",
-     "id": "9c79ddf7ce0f"
-    },
-    {
-     "title": "Cómo preparar matambre arrollado en las fiestas: el secreto para que quede tierno y los errores que conviene evitar",
-     "link": "https://www.infobae.com/tendencias/2026/12/21/como-preparar-matambre-arrollado-en-las-fiestas-el-secreto-para-que-quede-tierno-y-los-errores-que-conviene-evitar/",
-     "source": "Infobae",
-     "published": "2026-12-21T05:00:00+00:00",
-     "copete": "Este clásico infaltable de fin de año se resuelve con anticipación para la cena. La técnica exacta de atado, las horas necesarias en la olla y el método de prensado en frío para lograr rodajas parejas que no se desarmen al momento de servir",
-     "id": "14ab9f5afa4b"
-    },
-    {
-     "title": "Así podrías envejecer de acuerdo a tus hábitos",
-     "link": "https://www.lanacion.com.ar/salud/asi-podrias-envejecer-de-acuerdo-a-tus-habitos-nid21122026/",
-     "source": "La Nación",
-     "published": "2026-12-21T04:56:06+00:00",
-     "id": "f755e7735c9c"
-    },
-    {
-     "title": "Manuela Carmena, jurista y exalcaldesa de Madrid, recuerda la Navidad durante su infancia: \"Mi madre desempolvaba la vajilla buena y preparaba entremeses adornados con huevo hilado\"",
-     "link": "https://www.clarin.com/internacional/manuela-carmena-jurista-exalcaldesa-madrid-recuerda-navidad-infancia-madre-desempolvaba-vajilla-buena-preparaba-entremeses-adornados-huevo-hilado_0_VfvdVlsFuv.html",
+     "title": "Quiniela de Santa Fe: resultado del sorteo de la Primera de hoy, lunes 21 de diciembre",
+     "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-santa-fe-resultado-sorteo-primera-hoy-lunes-21-diciembre_0_MSI5zCmpKk.html",
      "source": "Clarín",
-     "published": "2026-12-21T04:40:20+00:00",
-     "copete": "La exalcaldesa española conserva un cuaderno en el que su madre dejó por escrito cómo eran aquellas celebraciones familiares. Con el paso de los años, incorporó nuevas tradiciones a las reuniones con sus seres queridos.",
-     "id": "358106699669"
+     "published": "2026-12-21T15:23:01+00:00",
+     "copete": "Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.",
+     "id": "762b6f64e7e2"
     }
    ]
   },
@@ -367,84 +375,84 @@
    "mode": "titulares",
    "items": [
     {
-     "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
-     "link": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+     "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
+     "link": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
-     "published": "2026-12-21T04:56:57+00:00",
-     "copete": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
-     "id": "02133ddefbb7"
+     "published": "2026-12-21T15:23:05+00:00",
+     "copete": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
+     "id": "cbcdf3a0f5dd"
     },
     {
-     "title": "Por qué los influencers recomiendan viajar a Burkina Faso, uno de los países más pobres y peligrosos de África (y qué es lo que no cuentan)",
-     "link": "https://www.bbc.com/mundo/articles/cwzr5remp11ko?at_medium=RSS&at_campaign=rss",
+     "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+     "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-21T14:53:39+00:00",
+     "copete": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+     "id": "1d5a3701ea47"
+    },
+    {
+     "title": "China vows measures against US laws to restrict AI chip exports",
+     "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-21T14:30:59+00:00",
+     "copete": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+     "id": "28a1b3b04d77"
+    },
+    {
+     "title": "Four Seasons singer Frankie Valli dies aged 92",
+     "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-21T13:26:08+00:00",
+     "copete": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+     "id": "d8d183613099"
+    },
+    {
+     "title": "Construyeron un imperio de fianzas para migrantes valorado en US$200 millones y ahora enfrentan graves acusaciones de abuso sexual",
+     "link": "https://www.bbc.com/mundo/articles/cmkgkeg37v9eo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Mundo",
-     "published": "2026-12-21T04:47:53+00:00",
-     "copete": "A pesar de las advertencias sobre los riesgos de viajar a Burkina Faso, el país ha despertado el interés de creadores de contenido de todo el mundo.",
-     "id": "61c3c6c857b9"
+     "published": "2026-12-21T12:59:37+00:00",
+     "copete": "Cinco jóvenes han denunciado haber sufrido agresiones sexuales por parte de los antiguos propietarios de una importante empresa de servicios migratorios de EE.UU.",
+     "id": "078cccc929ed"
     },
     {
-     "title": "La ‘madrasización’ de Afganistán: cómo los talibanes adoctrinan a la infancia en su ideología radical",
-     "link": "https://elpais.com/internacional/2026-12-21/la-madrasizacion-de-afganistan-como-los-talibanes-adoctrinan-a-la-infancia-en-su-ideologia-radical.html",
-     "source": "El País Internacional",
-     "published": "2026-12-21T04:30:01+00:00",
-     "copete": "Los fundamentalistas han decidido unificar el programa educativo de las escuelas primarias públicas y las coránicas, cuyo número se ha practicamente quintuplicado",
-     "id": "c814805d1f4a"
-    },
-    {
-     "title": "Irán se busca las vueltas para burlar el bloqueo económico estadounidense",
-     "link": "https://elpais.com/internacional/2026-12-21/iran-se-busca-las-vueltas-para-burlar-el-bloqueo-economico-estadounidense.html",
-     "source": "El País Internacional",
-     "published": "2026-12-21T04:30:01+00:00",
-     "copete": "Pese a la sequía de sus petroleros en Ormuz, la República Islámica ha encontrado pequeñas vías de escape para sus combustibles y compensa la merma con peajes",
-     "id": "127261e138f2"
-    },
-    {
-     "title": "Kaliningrado, el enclave desde el que Rusia siembra incertidumbre y presiona a la OTAN",
-     "link": "https://elpais.com/internacional/2026-12-21/kaliningrado-el-enclave-desde-el-que-rusia-siembra-incertidumbre-y-presiona-a-la-otan.html",
-     "source": "El País Internacional",
-     "published": "2026-12-21T04:30:01+00:00",
-     "copete": "El Kremlin combina un aumento de vuelos militares, planes de traslado de tropas y amenazas nucleares para intimidar a los aliados",
-     "id": "848874224b6f"
-    },
-    {
-     "title": "Tras la pista del vuelo MH370, el persistente enigma de la aviación civil",
-     "link": "https://elpais.com/internacional/2026-12-21/tras-la-pista-del-vuelo-mh370-el-persistente-enigma-de-la-aviacion-civil.html",
-     "source": "El País Internacional",
-     "published": "2026-12-21T04:30:01+00:00",
-     "copete": "El avión de Malaysian Airlines desapareció en 2014 con 239 personas a bordo. Una nueva misión busca respuestas. Otra vez",
-     "id": "4c347fe280df"
-    },
-    {
-     "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-     "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-21T03:20:39+00:00",
-     "copete": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-     "id": "0f99f101285d"
-    },
-    {
-     "title": "Stanford student charged with rape is back in class - many on campus want to know why",
-     "link": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-21T02:48:47+00:00",
-     "copete": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
-     "id": "ddca3d90a04e"
-    },
-    {
-     "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
-     "link": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-21T02:10:32+00:00",
-     "copete": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
-     "id": "133f4f7fe269"
-    },
-    {
-     "title": "JP Morgan, el magnate que encerró toda una noche a los banqueros más poderosos de Nueva York para salvar a Wall Street",
-     "link": "https://www.bbc.com/mundo/articles/c99d475nmvko?at_medium=RSS&at_campaign=rss",
+     "title": "14 de las mejores imágenes de 2026",
+     "link": "https://www.bbc.com/mundo/articles/cw8dvdj3vld1o?at_medium=RSS&at_campaign=rss",
      "source": "BBC Mundo",
-     "published": "2026-12-20T14:04:08+00:00",
-     "copete": "La crisis financiera de 1907, principal antecedente de lo que ocurriría luego en 1929, cambió para siempre el mundo de las finanzas de EE.UU.",
-     "id": "0c84dce5ec5e"
+     "published": "2026-12-21T12:23:37+00:00",
+     "copete": "Desde Gaza hasta la Luna, este 2026 ha sido un año intenso que también nos ha dejado imagenes inovidables.",
+     "id": "a54309d52aef"
+    },
+    {
+     "title": "Serbia pide ayuda a la UE para investigar la autoría de la explosión de la fábrica de Baric",
+     "link": "https://elpais.com/internacional/2026-12-21/un-equipo-de-investigadores-europeos-se-suma-a-las-pesquisas-de-la-explosion-mortal-de-la-fabrica-de-municion-en-serbia.html",
+     "source": "El País Internacional",
+     "published": "2026-12-21T11:49:30+00:00",
+     "copete": "La inteligencia estadounidense ve la mano de Rusia detrás del incidente, que ha provocado la muerte de 17 personas",
+     "id": "a0c02918810a"
+    },
+    {
+     "title": "La familia que lleva usando el mismo árbol Navidad por 116 años",
+     "link": "https://www.bbc.com/mundo/articles/ckge3ex970dpo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Mundo",
+     "published": "2026-12-21T11:15:53+00:00",
+     "copete": "Un árbol, que con pequeñas reparaciones, ha sobrevivido más de un siglo en la misma familia.",
+     "id": "53e8e83535e1"
+    },
+    {
+     "title": "Cómo una funcionaria de servicios sociales consiguió revelar el asesinato de una mujer y encontrar al culpable",
+     "link": "https://www.bbc.com/mundo/articles/c84gnndy6v5qo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Mundo",
+     "published": "2026-12-21T10:26:30+00:00",
+     "copete": "El asesino George Gordon fue descubierto haciéndose pasar por un asistente social de Delia McInerney, su víctima",
+     "id": "6e6efb2fe600"
+    },
+    {
+     "title": "Polonia revela un intento frustrado de sabotaje de los servicios secretos rusos en Gdansk",
+     "link": "https://elpais.com/internacional/2026-12-21/polonia-revela-un-intento-frustrado-de-sabotaje-de-los-servicios-secretos-rusos-en-gdansk.html",
+     "source": "El País Internacional",
+     "published": "2026-12-21T10:12:55+00:00",
+     "copete": "Los servicios de seguridad detienen a cuatro ciudadanos polacos acusados de planear un incendio en un almacén de suministros destinados a Ucrania a las órdenes del GRU",
+     "id": "d5cf2ee61cc2"
     }
    ]
   }
@@ -457,7 +465,7 @@
   },
   {
    "section": "cardiologia",
-   "feed": "Circulation (PubMed)",
+   "feed": "NEJM Cardiología (PubMed)",
    "error": "HTTP Error 429: Too Many Requests"
   },
   {

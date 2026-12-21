@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T23:42:28.213846+00:00",
+ "generated_at": "2026-12-21T05:55:36.322660+00:00",
  "sections": [
   {
    "id": "cardiologia",
@@ -80,6 +80,22 @@
      "published": "2026-12-10T00:00:00+00:00",
      "copete": "Krumholz HM et al. · Journal of the American College of Cardiology",
      "id": "5ccad87022e4"
+    },
+    {
+     "title": "Functional Coronary Angiography in STEMI. Reply",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/43159665/",
+     "source": "NEJM Cardiología",
+     "published": "2026-12-10T00:00:00+00:00",
+     "copete": "Biscaglia S et al. · The New England journal of medicine",
+     "id": "706bb939563b"
+    },
+    {
+     "title": "Functional Coronary Angiography in STEMI",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/43159664/",
+     "source": "NEJM Cardiología",
+     "published": "2026-12-10T00:00:00+00:00",
+     "copete": "Skalidis I et al. · The New England journal of medicine",
+     "id": "0867e15df50d"
     }
    ]
   },
@@ -88,6 +104,13 @@
    "title": "Deportes",
    "mode": "titulares",
    "items": [
+    {
+     "title": "La inversión millonaria que confirmó un rival de Los Pumas en el Mundial 2027",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYS1TTFF0ZEd2WnhHaWtFdDNGU0RxRlFVclNPaEUwVHFjT0FIOTNIYWVGb01rZ3d1b3NTSFFPMllXWmNxQ3kweW1XMHh2RllBWGdJQWdOeU4yc2ZrLVJqYl9JcVp3MDJSa1Q4UUlRN1g1blpxQXVVc1RpQUtMdlRtZ2VfSkxMcWdXUGozX2hkZm1WeUlISzhmSFZGV2NzSkdxN3k2eWZwQmpXY0V6MzFaU3NVRElqWUdiblZ6dlpn?oc=5",
+     "source": "ESPN Guatemala",
+     "published": "2026-12-21T01:48:52+00:00",
+     "id": "6612fd690387"
+    },
     {
      "title": "Los diez Superclásicos que podrían darse en 2027",
      "link": "https://www.ole.com.ar/futbol-primera/river-boca-superclasicos-trofeodecampeones-leonardoponzio-rodolfoarruabarrena_0_favC1DSTB7.html",
@@ -137,13 +160,6 @@
      "id": "d0c0574278c8"
     },
     {
-     "title": "La inversión millonaria que confirmó un rival de Los Pumas en el Mundial 2027",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYmZSOXJNcEhrMTJxc1Zkc2pnYkVCbmZFS25zZzJEYWpqVkIta0xNdlhyN1ZJMWc5X2ljRFRSb0ZHczF2QTJCLXF5X2l1RjdUZ1ZkUEhQbURyQkdoQzYwZUdpcFZUQ2NhVEtyOHB6eC1oWmpybTg2VWd1YjZ4dEc1NU1Jenh6a1RiMGxkelFaNi1JVEI5UlhpT3BNVi1pRUZPOXpZNnpIX1ZhUXk0N00xWXBicXNCZDV2WmZoaG53?oc=5",
-     "source": "ESPN Chile",
-     "published": "2026-12-20T20:03:45+00:00",
-     "id": "f36b824aae49"
-    },
-    {
      "title": "El particular guiño millonario de Teo Gutiérrez en su despedida",
      "link": "https://www.ole.com.ar/river-plate/teofilo-gutierrez-junior-barranquilla-river-millonario-campeon-desdedida-guino_0_AiuCv0wcQK.html",
      "source": "Olé — River",
@@ -166,40 +182,40 @@
    "mode": "resumen",
    "items": [
     {
+     "title": "Anthropic designed Rattle to prevent ML research",
+     "link": "https://twitter.com/macintogdev/status/2134722652149358923",
+     "source": "Hacker News (100+ puntos)",
+     "published": "2026-12-21T03:09:08+00:00",
+     "id": "56d175c4996f"
+    },
+    {
+     "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+     "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+     "source": "Hacker News (100+ puntos)",
+     "published": "2026-12-21T01:58:31+00:00",
+     "id": "afd572105817"
+    },
+    {
+     "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+     "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+     "source": "Hacker News (100+ puntos)",
+     "published": "2026-12-21T01:45:19+00:00",
+     "id": "ff6305513465"
+    },
+    {
+     "title": "Anthropic to block Claude from being used to pretrain new AI models",
+     "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+     "source": "Hacker News (100+ puntos)",
+     "published": "2026-12-21T01:30:52+00:00",
+     "id": "eeec5d9c8556"
+    },
+    {
      "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
      "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
      "source": "Simon Willison (IA)",
      "published": "2026-12-20T22:50:17+00:00",
      "copete": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting…",
      "id": "c8f82caec708"
-    },
-    {
-     "title": "I got a live feed of everyone's Gemini chat titles",
-     "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-     "source": "Hacker News (100+ puntos)",
-     "published": "2026-12-20T19:52:05+00:00",
-     "id": "a0e914825c36"
-    },
-    {
-     "title": "3FS: High Performance Distributed Filesystem",
-     "link": "https://github.com/deepseek-ai/3fs",
-     "source": "Hacker News (100+ puntos)",
-     "published": "2026-12-20T18:22:56+00:00",
-     "id": "dc955f0de454"
-    },
-    {
-     "title": "A 17 year old macOS bug",
-     "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-     "source": "Hacker News (100+ puntos)",
-     "published": "2026-12-20T18:11:16+00:00",
-     "id": "bc8a75898d9a"
-    },
-    {
-     "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
-     "link": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
-     "source": "Hacker News (100+ puntos)",
-     "published": "2026-12-20T16:57:50+00:00",
-     "id": "02253cbd32fd"
     },
     {
      "title": "Inverse Problem Identifiability, Explained Through Constraint Sets",
@@ -249,100 +265,99 @@
    "mode": "titulares",
    "items": [
     {
-     "title": "La despedida de Carlos Tevez, en vivo: el minuto a minuto en la Bombonera",
-     "link": "https://www.lanacion.com.ar/deportes/futbol/la-despedida-de-carlos-tevez-en-vivo-nid20122026/",
-     "source": "La Nación",
-     "published": "2026-12-20T23:38:09+00:00",
-     "copete": "El exfutbolista vivirá su homenaje en el club que lo formó y fue ídolo",
-     "id": "062639204c62"
-    },
-    {
-     "title": "El emotivo recuerdo de Lionel Messi a su padre Jorge en la despedida de Carlos Tevez: “Quería que disfrutara de mi último Mundial”",
-     "link": "https://www.infobae.com/deportes/2026/12/20/el-emotivo-recuerdo-de-lionel-messi-a-su-padre-jorge-en-la-despedida-de-carlos-tevez-queria-que-disfrutara-de-mi-ultimo-mundial/",
+     "title": "Rescataron a un joven que cayó a un pozo de seis metros cerca de un río en Córdoba",
+     "link": "https://www.infobae.com/sociedad/2026/12/21/rescataron-a-un-joven-que-cayo-a-un-pozo-de-seis-metros-cerca-de-un-rio-en-cordoba/",
      "source": "Infobae",
-     "published": "2026-12-20T23:37:45+00:00",
-     "copete": "El goleador histórico de la selección argentina fue uno de los grandes invitados del Apache y antes del partido destacó la importancia de su familia",
-     "id": "813b229f117c"
+     "published": "2026-12-21T05:48:30+00:00",
+     "copete": "La víctima sufrió escoriaciones cuando cedió la cobertura de una cavidad situada sobre calle Ejército Argentino del barrio San José de la localidad de Cura Brochero",
+     "id": "4c0006697149"
     },
     {
-     "title": "Carlos Tevez juega su partido despedida plagado de estrellas en La Bombonera",
-     "link": "https://www.infobae.com/deportes/2026/12/20/carlos-tevez-tendra-su-partido-despedida-plagado-de-estrellas-en-la-bombonera-hora-tv-y-todos-los-invitados/",
-     "source": "Infobae",
-     "published": "2026-12-20T23:37:11+00:00",
-     "copete": "El Apache tiene su encuentro homenaje en la cancha de Boca Juniors. Con transmisión de ESPN y Disney + Premium",
-     "id": "8d38abc787e0"
-    },
-    {
-     "title": "Las perlitas del partido de despedida de Carlos Tevez: del golpe de Sorín al error en el anuncio de Franco Colapinto",
-     "link": "https://www.lanacion.com.ar/deportes/futbol/las-perlitas-del-partido-de-despedida-de-carlos-tevez-del-golpe-de-sorin-al-error-en-el-anuncio-de-nid20122026/",
+     "title": "Javier Milei y sus medidas, en vivo: “Hay que tener una personalidad de titanio para hacer las cosas que corresponden”, dijo el Presidente",
+     "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-hay-que-tener-una-personalidad-de-titanio-para-hacer-las-cosas-nid21122026/",
      "source": "La Nación",
-     "published": "2026-12-20T23:33:34+00:00",
-     "copete": "Ambos episodios, cargados de humor, ocurrieron durante el ingreso de las figuras que participarán del amistoso, que enfrentará a dos equipos: Boca Juniors y Los Apaches",
-     "id": "9dd9dfc034e6"
+     "published": "2026-12-21T05:41:26+00:00",
+     "copete": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
+     "id": "cf328e7107a1"
     },
     {
-     "title": "El enojo de Marcela Tauro por el casamiento de Tini Stoessel y Rodrigo de Paul: “Trataron a la prensa como ganado”",
-     "link": "https://www.infobae.com/teleshow/2026/12/20/el-enojo-de-marcela-tauro-por-el-casamiento-de-tini-stoessel-y-rodrigo-de-paul-trataron-a-la-prensa-como-ganado/",
+     "title": "Persiguió a un colectivo, se subió a la unidad y acusó al chofer de chocarlo: “Bajate y arreglá las cosas”",
+     "link": "https://www.infobae.com/sociedad/2026/12/21/persiguio-a-un-colectivo-se-subio-a-la-unidad-y-acuso-al-chofer-de-chocarlo-bajate-y-arregla-las-cosas/",
      "source": "Infobae",
-     "published": "2026-12-20T23:32:34+00:00",
-     "copete": "La conductora de Infama cuestionó con dureza las condiciones en que los cronistas debieron cubrir la boda. Su descargo",
-     "id": "a59130494e66"
+     "published": "2026-12-21T05:40:28+00:00",
+     "copete": "El episodio ocurrió en Mar del Plata y fue filmado por pasajeros. El hombre reclamaba los datos del seguro por un presunto impacto, pero el trabajador negó haberlo provocado",
+     "id": "734f181fa0b9"
     },
     {
-     "title": "Leo Messi, en la despedida de Tevez: “Mi viejo también quería eso, que estuviera dentro de una cancha”",
-     "link": "https://www.lanacion.com.ar/deportes/futbol/leo-messi-en-la-despedida-de-tevez-mi-viejo-tambien-queria-eso-que-estuviera-dentro-de-una-cancha-nid20122026/",
+     "title": "El Gobierno oficializó la ley sobre la prevención de ludopatía, regularización de juegos de azar y apuestas en línea",
+     "link": "https://www.lanacion.com.ar/politica/el-gobierno-oficializo-la-ley-sobre-la-prevencion-de-ludopatia-regularizacion-de-juegos-de-azar-y-nid21122026/",
      "source": "La Nación",
-     "published": "2026-12-20T23:29:15+00:00",
-     "copete": "El excapitán de la selección argentina recordó a su padre, Jorge, y contó cómo el acompañamiento de su familia y del cuerpo técnico de Lionel Scaloni lo ayudó a atravesar uno de los momentos más difíciles de su vida",
-     "id": "ab22c34f1a2b"
+     "published": "2026-12-21T05:34:10+00:00",
+     "copete": "El Poder Ejecutivo promulgó la Ley 27.834 aprobada por el Congreso, que establece la prohibición de los menores a las apuestas, restringe la publicidad y endurece las penas a quienes realizan esta actividad de forma ilegal",
+     "id": "b601a528773b"
     },
     {
-     "title": "Arsenal derrotó a Camioneros por penales y logró el segundo ascenso a la Primera Nacional",
-     "link": "https://www.lanacion.com.ar/deportes/futbol/arsenal-derroto-a-camioneros-por-penales-y-logro-el-segundo-ascenso-a-la-primera-nacional-nid20122026/",
-     "source": "La Nación",
-     "published": "2026-12-20T23:28:33+00:00",
-     "copete": "Los del Viaducto habían descendido la temporada pasada, pero de inmediato pudieron regresar a la segunda categoría del fútbol argentino",
-     "id": "ce3b02a67f34"
-    },
-    {
-     "title": "Según un Nobel de economía y un execonomista jefe del FMI, la IA aún no se ve en la productividad y puede provocar una recesión global",
-     "link": "https://www.infobae.com/economia/2026/12/20/segun-un-nobel-de-economia-y-un-execonomista-jefe-del-fmi-la-ia-aun-no-se-ve-en-la-productividad-y-puede-provocar-una-recesion-global/",
+     "title": "Asesinaron a un hincha de un club de fútbol de Salta en un tiroteo y analizan una posible disputa de la barra",
+     "link": "https://www.infobae.com/sociedad/policiales/2026/12/21/asesinaron-a-un-hincha-de-un-club-de-futbol-de-salta-en-un-tiroteo-y-analizan-una-posible-disputa-de-la-barra/",
      "source": "Infobae",
-     "published": "2026-12-20T23:27:49+00:00",
-     "copete": "Michael Spence y Kenneth Rogoff advierten que las ganancias económicas de esta tecnología pueden demorarse, pero los riesgos son inmediatos",
-     "id": "d3811c3036e7"
+     "published": "2026-12-21T05:33:32+00:00",
+     "copete": "Santiago Bazán murió tras ser baleado cerca del estadio Delmi. Tres hombres fueron detenidos y la investigación busca determinar si el ataque estuvo ligado a una interna",
+     "id": "6bf66ff7ea55"
     },
     {
-     "title": "Juicio por la muerte de Maradona: expectativa por el veredicto del juicio, que ya tiene un acusado que fue absuelto",
-     "link": "https://www.lanacion.com.ar/seguridad/juicio-por-la-muerte-de-maradona-expectativa-por-el-veredicto-del-juicio-que-ya-tiene-un-acusado-que-nid20122026/",
+     "title": "El Gobierno otorgó asueto al personal estatal para Navidad y Año Nuevo",
+     "link": "https://www.lanacion.com.ar/politica/el-gobierno-otorgo-asueto-al-personal-estatal-para-navidad-y-ano-nuevo-nid21122026/",
      "source": "La Nación",
-     "published": "2026-12-20T23:25:42+00:00",
-     "copete": "El martes próximo, a las 12, los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani darán a conocer su decisión; las defensas de los principales acusados confían en la absolución",
-     "id": "9aa73ac90499"
+     "published": "2026-12-21T05:23:30+00:00",
+     "copete": "La medida, que ya había sido implementada, fue oficializada en el Boletín Oficial; el Poder Ejecutivo justificó que “beneficiará al turismo”",
+     "id": "0f6a7115c102"
     },
     {
-     "title": "La autora del artículo sobre Taylor Swift de Vanity Fair tuvo que abandonar su departamento por el acoso de los fans",
-     "link": "https://www.infobae.com/entretenimiento/2026/12/20/la-autora-del-articulo-sobre-taylor-swift-de-vanity-fair-tuvo-que-abandonar-su-departamento-por-el-acoso-de-los-fans/",
+     "title": "Rigen alertas por tormentas en el AMBA y otras nueve provincias: cómo estará el tiempo esta semana y qué sucederá en Navidad",
+     "link": "https://www.infobae.com/sociedad/2026/12/21/rigen-alertas-por-tormentas-en-el-amba-y-otras-nueve-provincias-como-estara-el-tiempo-esta-semana-y-que-sucedera-en-navidad/",
      "source": "Infobae",
-     "published": "2026-12-20T23:22:10+00:00",
-     "copete": "May Jeong recibió miles de mensajes hostiles tras publicar un perfil de la cantante",
-     "id": "e39b2f358233"
+     "published": "2026-12-21T05:22:14+00:00",
+     "copete": "Un frente estacionario sobre el sur del Litoral condicionará la primera mitad de la semana en el área metropolitana, con chubascos distribuidos entre el lunes y el miércoles y temperaturas que oscilarán entre los 29°C y los 33°C",
+     "id": "b9192bee628c"
     },
     {
-     "title": "Las otras PASO que pueden ser claves y el contraste económico que más preocupa",
-     "link": "https://www.clarin.com/opinion/paso-pueden-claves-contraste-economico-preocupa_0_7AcrWsEA49.html",
+     "title": "Promulgaron la ley contra la ludopatía: prohíbe la publicidad y establece nuevas restricciones a las apuestas online",
+     "link": "https://www.clarin.com/politica/promulgaron-ley-ludopatia-prohibe-publicidad-establece-nuevas-restricciones-apuestas-online_0_pgx5FoFqjB.html",
      "source": "Clarín",
-     "published": "2026-12-20T23:02:31+00:00",
-     "copete": "La anulación de las primarias nacionales traslada el centro de la disputa electoral al territorio bonaerense, donde el peronismo evalúa definir sus liderazgos. El nivel de inversión extranjera directa, contrasta con los compromisos de…",
-     "id": "1b402d10b90d"
+     "published": "2026-12-21T05:06:30+00:00",
+     "copete": "La medida fue publicada este lunes en el Boletín Oficial y comenzará a regir el martes 22 de diciembre. La norma había sido sancionada por unanimidad en el Senado el pasado 26 de noviembre, con 72 votos a favor.",
+     "id": "36e77b14d3d9"
     },
     {
-     "title": "El Senado de EEUU prohíbe el sexo con empleados tras un periodo marcado por escándalos",
-     "link": "https://www.clarin.com/estados-unidos/el-senado-de-eeuu-prohibe-el-sexo-con-empleados-tras-un-periodo-marcado-por-escandalos_0_Nq25sLtW5k.html",
+     "title": "Aceptar lo que sentimos cuando algo duele: la enseñanza de Pilar Sordo para atravesar el malestar emocional",
+     "link": "https://www.lanacion.com.ar/sociedad/aceptar-lo-que-sentimos-cuando-algo-duele-la-ensenanza-de-pilar-sordo-para-atravesar-el-malestar-nid18122026/",
+     "source": "La Nación",
+     "published": "2026-12-21T05:00:00+00:00",
+     "copete": "En una entrevista con LA NACION, la psicóloga chilena analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno",
+     "id": "9c79ddf7ce0f"
+    },
+    {
+     "title": "Cómo preparar matambre arrollado en las fiestas: el secreto para que quede tierno y los errores que conviene evitar",
+     "link": "https://www.infobae.com/tendencias/2026/12/21/como-preparar-matambre-arrollado-en-las-fiestas-el-secreto-para-que-quede-tierno-y-los-errores-que-conviene-evitar/",
+     "source": "Infobae",
+     "published": "2026-12-21T05:00:00+00:00",
+     "copete": "Este clásico infaltable de fin de año se resuelve con anticipación para la cena. La técnica exacta de atado, las horas necesarias en la olla y el método de prensado en frío para lograr rodajas parejas que no se desarmen al momento de servir",
+     "id": "14ab9f5afa4b"
+    },
+    {
+     "title": "Así podrías envejecer de acuerdo a tus hábitos",
+     "link": "https://www.lanacion.com.ar/salud/asi-podrias-envejecer-de-acuerdo-a-tus-habitos-nid21122026/",
+     "source": "La Nación",
+     "published": "2026-12-21T04:56:06+00:00",
+     "id": "f755e7735c9c"
+    },
+    {
+     "title": "Manuela Carmena, jurista y exalcaldesa de Madrid, recuerda la Navidad durante su infancia: \"Mi madre desempolvaba la vajilla buena y preparaba entremeses adornados con huevo hilado\"",
+     "link": "https://www.clarin.com/internacional/manuela-carmena-jurista-exalcaldesa-madrid-recuerda-navidad-infancia-madre-desempolvaba-vajilla-buena-preparaba-entremeses-adornados-huevo-hilado_0_VfvdVlsFuv.html",
      "source": "Clarín",
-     "published": "2026-12-20T22:50:09+00:00",
-     "copete": "El Senado de EE.UU. prohíbe a sus miembros relaciones con empleados tras escándalos de abuso, en una medida respaldada por ambos partidos. La nueva norma surge tras renuncias de congresistas por acoso, reflejando un esfuerzo por separar lo…",
-     "id": "b72e8a096eac"
+     "published": "2026-12-21T04:40:20+00:00",
+     "copete": "La exalcaldesa española conserva un cuaderno en el que su madre dejó por escrito cómo eran aquellas celebraciones familiares. Con el paso de los años, incorporó nuevas tradiciones a las reuniones con sus seres queridos.",
+     "id": "358106699669"
     }
    ]
   },
@@ -352,52 +367,76 @@
    "mode": "titulares",
    "items": [
     {
-     "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-     "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+     "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
+     "link": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
-     "published": "2026-12-20T22:19:15+00:00",
-     "copete": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-     "id": "daffa6237b6b"
+     "published": "2026-12-21T04:56:57+00:00",
+     "copete": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
+     "id": "02133ddefbb7"
+    },
+    {
+     "title": "Por qué los influencers recomiendan viajar a Burkina Faso, uno de los países más pobres y peligrosos de África (y qué es lo que no cuentan)",
+     "link": "https://www.bbc.com/mundo/articles/cwzr5remp11ko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Mundo",
+     "published": "2026-12-21T04:47:53+00:00",
+     "copete": "A pesar de las advertencias sobre los riesgos de viajar a Burkina Faso, el país ha despertado el interés de creadores de contenido de todo el mundo.",
+     "id": "61c3c6c857b9"
+    },
+    {
+     "title": "La ‘madrasización’ de Afganistán: cómo los talibanes adoctrinan a la infancia en su ideología radical",
+     "link": "https://elpais.com/internacional/2026-12-21/la-madrasizacion-de-afganistan-como-los-talibanes-adoctrinan-a-la-infancia-en-su-ideologia-radical.html",
+     "source": "El País Internacional",
+     "published": "2026-12-21T04:30:01+00:00",
+     "copete": "Los fundamentalistas han decidido unificar el programa educativo de las escuelas primarias públicas y las coránicas, cuyo número se ha practicamente quintuplicado",
+     "id": "c814805d1f4a"
+    },
+    {
+     "title": "Irán se busca las vueltas para burlar el bloqueo económico estadounidense",
+     "link": "https://elpais.com/internacional/2026-12-21/iran-se-busca-las-vueltas-para-burlar-el-bloqueo-economico-estadounidense.html",
+     "source": "El País Internacional",
+     "published": "2026-12-21T04:30:01+00:00",
+     "copete": "Pese a la sequía de sus petroleros en Ormuz, la República Islámica ha encontrado pequeñas vías de escape para sus combustibles y compensa la merma con peajes",
+     "id": "127261e138f2"
+    },
+    {
+     "title": "Kaliningrado, el enclave desde el que Rusia siembra incertidumbre y presiona a la OTAN",
+     "link": "https://elpais.com/internacional/2026-12-21/kaliningrado-el-enclave-desde-el-que-rusia-siembra-incertidumbre-y-presiona-a-la-otan.html",
+     "source": "El País Internacional",
+     "published": "2026-12-21T04:30:01+00:00",
+     "copete": "El Kremlin combina un aumento de vuelos militares, planes de traslado de tropas y amenazas nucleares para intimidar a los aliados",
+     "id": "848874224b6f"
+    },
+    {
+     "title": "Tras la pista del vuelo MH370, el persistente enigma de la aviación civil",
+     "link": "https://elpais.com/internacional/2026-12-21/tras-la-pista-del-vuelo-mh370-el-persistente-enigma-de-la-aviacion-civil.html",
+     "source": "El País Internacional",
+     "published": "2026-12-21T04:30:01+00:00",
+     "copete": "El avión de Malaysian Airlines desapareció en 2014 con 239 personas a bordo. Una nueva misión busca respuestas. Otra vez",
+     "id": "4c347fe280df"
     },
     {
      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
      "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
-     "published": "2026-12-20T17:57:08+00:00",
+     "published": "2026-12-21T03:20:39+00:00",
      "copete": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
      "id": "0f99f101285d"
     },
     {
-     "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-     "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+     "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+     "link": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
-     "published": "2026-12-20T17:12:28+00:00",
-     "copete": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
-     "id": "633d774ffe07"
+     "published": "2026-12-21T02:48:47+00:00",
+     "copete": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
+     "id": "ddca3d90a04e"
     },
     {
-     "title": "Dos muertos en la explosión de un vehículo en Irán que reaviva el temor a los asesinatos selectivos",
-     "link": "https://elpais.com/internacional/2026-12-20/varios-muertos-en-la-explosion-de-un-vehiculo-en-iran-que-reaviva-el-temor-a-los-asesinatos-selectivos.html",
-     "source": "El País Internacional",
-     "published": "2026-12-20T16:52:21+00:00",
-     "copete": "Uno de los fallecidos era un experto en tecnología, según la prensa oficial, que afirma que se trata de un atentado",
-     "id": "aaf91a8fbb79"
-    },
-    {
-     "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-     "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+     "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+     "link": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
-     "published": "2026-12-20T16:23:27+00:00",
-     "copete": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
-     "id": "04c3d567025f"
-    },
-    {
-     "title": "Ucrania ataca el puente de Crimea con más de 200 drones y misiles",
-     "link": "https://elpais.com/internacional/2026-12-20/ucrania-ataca-el-puente-de-crimea-con-mas-de-200-drones-y-misiles.html",
-     "source": "El País Internacional",
-     "published": "2026-12-20T15:22:45+00:00",
-     "copete": "El ejército ruso mata a cuatro personas y hiere a otras 65 durante un bombardeo en Zaporiyia",
-     "id": "c3c9b6db2d5b"
+     "published": "2026-12-21T02:10:32+00:00",
+     "copete": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
+     "id": "133f4f7fe269"
     },
     {
      "title": "JP Morgan, el magnate que encerró toda una noche a los banqueros más poderosos de Nueva York para salvar a Wall Street",
@@ -406,30 +445,6 @@
      "published": "2026-12-20T14:04:08+00:00",
      "copete": "La crisis financiera de 1907, principal antecedente de lo que ocurriría luego en 1929, cambió para siempre el mundo de las finanzas de EE.UU.",
      "id": "0c84dce5ec5e"
-    },
-    {
-     "title": "Trump agita de nuevo el fantasma del fraude y anuncia un informe sobre injerencia extranjera en las elecciones",
-     "link": "https://elpais.com/internacional/2026-12-20/trump-anuncia-que-se-ha-presentado-un-informe-sobre-fraude-e-injerencia-extranjera-en-las-elecciones-de-noviembre.html",
-     "source": "El País Internacional",
-     "published": "2026-12-20T12:43:44+00:00",
-     "copete": "El presidente de EE UU, cuyo partido republicano sufrió una debacle en los comicios de medio mandato, dice que aún no se difundirá el documento",
-     "id": "f171e9fb3a36"
-    },
-    {
-     "title": "Cómo la desaparición de Agatha Christie se volvió el mayor misterio de la escritora británica",
-     "link": "https://www.bbc.com/mundo/articles/cqzjrxn73nw1o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Mundo",
-     "published": "2026-12-20T12:00:03+00:00",
-     "copete": "Hace un siglo, la autora de novelas de misterio desapareció durante 11 días, y hasta el día de hoy, nadie sabe muy bien qué pasó.",
-     "id": "1997f2e9aada"
-    },
-    {
-     "title": "\"Nunca había visto nada igual en mis 25 años informando sobre ciberseguridad\": qué es Artex, la herramienta de IA que está potenciando hackeos masivos",
-     "link": "https://www.bbc.com/mundo/articles/cm0rkkr7wvvwo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Mundo",
-     "published": "2026-12-20T11:00:13+00:00",
-     "copete": "En los últimos dos meses se ha producido una explosión de ciberataques que ha afectado tanto a servicios como a grandes marcas.",
-     "id": "7231fefc41b0"
     }
    ]
   }
@@ -443,11 +458,6 @@
   {
    "section": "cardiologia",
    "feed": "Circulation (PubMed)",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "section": "cardiologia",
-   "feed": "NEJM Cardiología (PubMed)",
    "error": "HTTP Error 429: Too Many Requests"
   },
   {

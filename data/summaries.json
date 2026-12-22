@@ -1,11 +1,6 @@
 {
-  "generated_at": "2026-12-22T10:04:47Z",
+  "generated_at": "2026-12-22T22:04:23Z",
   "summaries": {
-    "564176de4c94": {
-      "resumen": "Nota de TCTMD que plantea que, antes de indicar inhibidores del cotransportador sodio-glucosa tipo 2 (SGLT2) para prevenir la insuficiencia cardíaca, conviene mirar el riesgo cardiovascular global del paciente y no solo el beneficio puntual de la droga. Vale la pena mirarlo porque ayuda a priorizar a quién conviene indicarle esta clase de fármacos, cada vez más usada también fuera de la diabetes.",
-      "destacado": false,
-      "analisis": "Diseño: Nota de TCTMD que, a juzgar por el título, discute un enfoque de estratificación de riesgo para decidir el uso de inhibidores del cotransportador sodio-glucosa tipo 2 (SGLT2) en prevención de insuficiencia cardíaca; no queda claro si reporta un estudio original o es un comentario basado en evidencia previa, y no se cuenta con el abstract.\nPoblación: Pacientes en riesgo de insuficiencia cardíaca, probablemente con diabetes tipo 2, enfermedad renal crónica o factores de riesgo cardiovascular, candidatos a prevención primaria.\nIntervención: Uso de inhibidores del cotransportador sodio-glucosa tipo 2 (SGLT2) orientado por una evaluación del riesgo cardiovascular global, en comparación con indicarlos de forma uniforme a toda la población de riesgo.\nResultados: No disponibles por no contar con el abstract ni el artículo original.\nLimitaciones: Sin el texto completo no se puede saber si se trata de un análisis de datos de ensayos previos, un modelo de riesgo o una opinión editorial, ni evaluar su metodología.\nMensaje: Refuerza la idea de individualizar la indicación de los inhibidores SGLT2 según el riesgo global del paciente, en vez de indicarlos de manera homogénea a toda la población elegible.\nNota: análisis sin acceso al abstract."
-    },
     "5655bade027c": {
       "resumen": "Estudio multicéntrico publicado en JACC que propone un método de referencia para armonizar los valores de T1 mapping nativo (una técnica de resonancia magnética cardíaca que detecta fibrosis difusa e infiltración miocárdica) entre distintos equipos de resonancia. Interesa porque hoy esos valores varían según la marca y el protocolo del resonador, lo que dificulta comparar estudios entre centros.",
       "destacado": false,
@@ -15,18 +10,6 @@
       "resumen": "Ensayo clínico temprano publicado en JACC que evalúa la seguridad y explora la dosis del trasplante autólogo de mitocondrias (obtenidas del propio paciente) en personas con isquemia crítica de miembros inferiores sin otras opciones de revascularización. Es una terapia experimental poco difundida que busca mejorar la perfusión tisular cuando ya se agotaron las alternativas quirúrgicas o endovasculares.",
       "destacado": false,
       "analisis": "Diseño: Ensayo clínico de fase temprana (estudio de seguridad y exploración de dosis), probablemente abierto y con un número reducido de pacientes dado el carácter experimental de la terapia; sin el abstract no puede precisarse el número de centros ni de pacientes incluidos.\nPoblación: Pacientes con isquemia crítica de miembros inferiores \"sin opción\" (no-option), es decir, sin posibilidad de revascularización quirúrgica ni endovascular.\nIntervención: Trasplante autólogo de mitocondrias (extraídas de tejido del propio paciente e inyectadas en el miembro isquémico), explorando distintas dosis; no queda claro desde el título si hubo grupo comparador con placebo o cuidado estándar.\nResultados: No disponibles sin el abstract.\nLimitaciones: Los ensayos de fase temprana suelen tener pocos pacientes, seguimiento corto y objetivo primario de seguridad más que de eficacia, lo que limita las conclusiones sobre el beneficio clínico real.\nMensaje: Es una prueba de concepto que, de resultar segura, podría abrir la puerta a ensayos más grandes de terapia mitocondrial en isquemia crítica, pero todavía está lejos de cambiar la práctica clínica actual.\nNota: análisis sin acceso al abstract."
-    },
-    "c55b805afa57": {
-      "resumen": "Nota de KDnuggets sobre cómo la combinación de inteligencia artificial y computación cuántica podría debilitar los esquemas de encriptación que hoy protegen datos sensibles, incluida la información médica. Le sirve a quien maneja datos de pacientes porque anticipa cambios en los estándares de seguridad que probablemente lleguen también a los sistemas de historia clínica electrónica.",
-      "destacado": false
-    },
-    "53855cc8aff7": {
-      "resumen": "Artículo de Towards Data Science que propone repensar el ciclo de vida de desarrollo de software (SDLC, por sus siglas en inglés) como un bucle continuo donde agentes de inteligencia artificial escriben, prueban y corrigen código de forma iterativa. Sirve para entender hacia dónde va la programación asistida por IA, una herramienta cada vez más relevante para automatizar análisis de datos en medicina.",
-      "destacado": false
-    },
-    "88cf6f34dbb2": {
-      "resumen": "Nota de KDnuggets que hace un balance de la inteligencia artificial agéntica (sistemas de IA que planifican y ejecutan tareas de forma autónoma) en 2027: qué aplicaciones ya muestran resultados concretos y cuáles todavía están sobrevendidas. Da un panorama útil para decidir qué herramientas de IA agéntica vale la pena probar en el trabajo diario de análisis de datos.",
-      "destacado": false
     },
     "a820ab3607a2": {
       "resumen": "Nuevas guías de la Sociedad Europea de Cardiología (ESC) sobre el manejo conjunto de la enfermedad cardiovascular y la enfermedad renal crónica (ERC), con un apartado sobre nuevos blancos terapéuticos en hipertensión arterial. Vale la pena mirarlas porque integran en un solo documento el abordaje cardio-renal, cada vez más relevante por el solapamiento entre ambas enfermedades, y repasan fármacos en desarrollo para la hipertensión resistente.",
@@ -62,48 +45,58 @@
       "resumen": "Editorial del editor en jefe del European Heart Journal (EHJ) que repasa la historia y la evolución de la revista desde su fundación. Es más una pieza institucional y de aniversario que un artículo con hallazgos propios, pero sirve para dimensionar el lugar que ocupa esta publicación entre las referencias en cardiología.",
       "destacado": false
     },
-    "beabcd4d735e": {
-      "resumen": "Hilo de Hacker News que discute cómo las medidas de seguridad (safeguards) de Claude Opus 5.6 bloquearon a un usuario que intentaba investigar el árbol genealógico de su propia familia. Le sirve a quien usa estos modelos para trabajar con datos personales o de pacientes porque muestra que los filtros de seguridad de la inteligencia artificial a veces son demasiado restrictivos y pueden entorpecer tareas legítimas.",
-      "destacado": false
-    },
-    "139e0500aea2": {
-      "resumen": "Nota de blog, discutida en Hacker News, que especula que la presión de precios de DeepSeek (un modelo de inteligencia artificial chino más económico) estaría llevando a Anthropic a impulsar regulaciones gubernamentales más estrictas sobre inteligencia artificial. Le sirve a quien sigue este ecosistema para entender las tensiones comerciales y regulatorias detrás de las noticias técnicas, más allá de los modelos en sí.",
-      "destacado": false
-    },
-    "05b5b6349a62": {
-      "resumen": "Anuncio del lanzamiento de Kimi K3.2 Flash, una versión más rápida y liviana del modelo de lenguaje Kimi, de la empresa Moonshot AI. Le sirve a quien aprende análisis de datos porque amplía el abanico de modelos de inteligencia artificial económicos y veloces disponibles para tareas de procesamiento de texto o código.",
-      "destacado": false
-    },
-    "433a2deb9b90": {
-      "resumen": "Presentación en Hacker News de una versión destilada del modelo de texto a voz (TTS, por sus siglas en inglés) KokoroTTS, que ocupa apenas 0,7 MB y genera audio entre 600 y 1200 veces más rápido que en tiempo real. Le sirve a quien aprende análisis de datos como ejemplo de cómo la destilación de modelos permite llevar inteligencia artificial a dispositivos con pocos recursos.",
-      "destacado": false
-    },
     "c051e19295ca": {
       "resumen": "Simon Willison cita un informe de la consultora Artificial Analysis que ubica a Claude Opus 5.6 en el primer puesto de su índice de inteligencia, con menos de la mitad del costo por tarea de su predecesor. Le sirve a quien evalúa qué modelo de inteligencia artificial conviene usar para análisis de datos, porque son de las pocas mediciones independientes que comparan capacidad y costo entre modelos.",
-      "destacado": false
-    },
-    "8afd950883a7": {
-      "resumen": "Simon Willison repasa el lanzamiento de Claude Sonnet 5.6 y Claude Opus 5.6, con el mismo precio que sus predecesores pero con mejoras importantes en sus capacidades. Le sirve a quien usa estos modelos para análisis de datos porque resume qué cambia en la práctica entre versiones, más allá del anuncio oficial de la empresa.",
       "destacado": true
-    },
-    "71cca59d6958": {
-      "resumen": "Día 21 del calendario de adviento de Datasette, donde Simon Willison presenta \"datasette-files\", un complemento que agrega almacenamiento y gestión de archivos a esta herramienta de código abierto para explorar y publicar datos. Le sirve a quien aprende análisis de datos porque Datasette es una forma simple de publicar bases de datos SQLite como sitios web consultables.",
-      "destacado": false
-    },
-    "9df83e2f60fb": {
-      "resumen": "Un repaso de la temporada del club de rugby Los Molinos, con los hechos más destacados del año."
-    },
-    "12f93942f142": {
-      "resumen": "Crónica del festejo de SITAS tras vencer a Los Molinos y asegurar su ascenso a la Primera \"B\"."
     },
     "1ea974119291": {
       "resumen": "Pablo Lemoine confirmó en RCH Federal los primeros detalles de la gira de Los Cóndores por Europa, prevista para febrero de 2027."
     },
-    "6794f3339176": {
-      "resumen": "El primer campeón histórico de River Plate estaría cerca de desvincularse del club."
+    "400ba327cdac": {
+      "resumen": "Balance de fin de año de TCTMD sobre las nuevas guías de prevención cardiovascular publicadas y los desafíos para llevarlas de la evidencia a la práctica clínica diaria. Vale la pena mirarlo porque resume en un solo lugar los cambios más relevantes en prevención primaria y secundaria del año, y los obstáculos típicos para implementarlos en el consultorio.",
+      "destacado": false
     },
-    "f841443ead8a": {
-      "resumen": "Se presentó un libro sobre los prófugos de la justicia en Argentina, que señala cifras contradictorias y recoge el reclamo de familiares de víctimas que siguen esperando respuestas."
+    "4016960f435f": {
+      "resumen": "Cobertura en vivo de Space.com, replicada en Hacker News, sobre un vuelo del cohete Starship de SpaceX con un intento doble de aterrizaje. No es ciencia de datos en sentido estricto, pero interesa como ejemplo de sistemas de ingeniería complejos que generan enormes volúmenes de datos de telemetría en tiempo real, del tipo que luego se analiza con herramientas de ciencia de datos.",
+      "destacado": false
+    },
+    "03c8bc360696": {
+      "resumen": "Artículo de KDnuggets que explica cómo construir y operar una empresa apoyándose en agentes de inteligencia artificial, con herramientas concretas y ejemplos reales de automatización de procesos de negocio. Le sirve a quien aprende análisis de datos porque muestra aplicaciones prácticas de los agentes de inteligencia artificial más allá del análisis puntual, en la gestión integral de procesos.",
+      "destacado": false
+    },
+    "a3020c32e904": {
+      "resumen": "Hilo de preguntas de Hacker News donde la comunidad debate si piensa dejar de usar Claude, el asistente de inteligencia artificial de Anthropic, en el trabajo. Le sirve a quien usa estas herramientas para análisis de datos porque refleja el clima de opinión y las dudas de usuarios técnicos sobre su adopción laboral.",
+      "destacado": false
+    },
+    "7b480c91428f": {
+      "resumen": "Nota discutida en Hacker News que plantea que Anthropic está atravesando muy rápido los problemas de confianza (seguridad, privacidad, previsibilidad) que enfrentan las empresas de inteligencia artificial. Le sirve a quien evalúa qué herramientas de inteligencia artificial usar para análisis de datos, porque pone el foco en cuánto se puede confiar en estos sistemas antes de incorporarlos al trabajo diario.",
+      "destacado": false
+    },
+    "817f3317d116": {
+      "resumen": "Changelog oficial de Anthropic que informa que Claude Opus 5.6 retiene datos por defecto, a diferencia de versiones anteriores. Le interesa a quien maneja información médica o de pacientes con estas herramientas, porque cambia las condiciones de privacidad a tener en cuenta antes de usarlas con datos sensibles.",
+      "destacado": false
+    },
+    "ea57ce37ede4": {
+      "resumen": "Comparativa de KDnuggets entre Guardio y Bitdefender, dos soluciones de seguridad informática: una enfocada en la protección del navegador y la otra en una suite completa de seguridad. Le sirve a quien maneja datos sensibles para elegir qué tipo de protección conviene según el uso que le dé a la computadora.",
+      "destacado": false
+    },
+    "34e32e294fea": {
+      "resumen": "Tutorial de KDnuggets sobre cómo acelerar código Python con tareas limitadas por entrada/salida (I/O), pasando de bucles secuenciales a soluciones con asyncio listas para producción. Le sirve a quien aprende análisis de datos porque enseña a optimizar scripts que hacen muchas consultas, por ejemplo a bases de datos o APIs, sin bloquear la ejecución.",
+      "destacado": false
+    },
+    "0c6f10a1d20b": {
+      "resumen": "Artículo de Towards Data Science que repasa cinco funciones nuevas de Apache Spark 4.3, un motor de procesamiento de datos a gran escala, entre ellas el ASOF JOIN (una unión de tablas por el valor más cercano en el tiempo) y la lectura directa de archivos ZIP. Le sirve a quien aprende análisis de datos porque son mejoras concretas para trabajar con grandes volúmenes de datos, incluidos los de series temporales.",
+      "destacado": false
+    },
+    "8d58843d5310": {
+      "resumen": "Tutorial de Towards Data Science sobre cómo pausar un agente construido con LangGraph, un framework para orquestar agentes de inteligencia artificial, para pedir aprobación humana, y cómo reanudarlo incluso después de un apagado del sistema. Le sirve a quien aprende análisis de datos porque muestra cómo incorporar supervisión humana en flujos automatizados con inteligencia artificial, algo clave en contextos sensibles como el médico.",
+      "destacado": false
+    },
+    "c7a6a7f2ebc8": {
+      "resumen": "Un medio internacional destacó a Tomás Albornoz como pieza clave de Los Pumas de cara al Mundial 2027."
+    },
+    "5c727783b156": {
+      "resumen": "El Círculo de Periodistas Deportivos distinguió a Mateo Carreras con el Olimpia de Plata."
     }
   }
 }

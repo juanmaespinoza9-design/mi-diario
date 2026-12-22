@@ -1,60 +1,10 @@
 {
-  "generated_at": "2026-12-21T22:05:06Z",
+  "generated_at": "2026-12-22T10:04:47Z",
   "summaries": {
-    "0f164abaf101": {
-      "resumen": "OCEANIC-STROKE es un ensayo clínico de fase 3 que evaluó asundexián (un inhibidor oral del factor XIa) sumado al tratamiento antiplaquetario estándar para la prevención secundaria del accidente cerebrovascular isquémico no cardioembólico. Vale la pena mirarlo porque los inhibidores del factor XIa buscan separar el efecto antitrombótico del riesgo de sangrado frente a los anticoagulantes clásicos, y este estudio puso a prueba esa estrategia en pacientes con alto riesgo de recurrencia.",
-      "destacado": true,
-      "analisis": "Diseño: Ensayo clínico aleatorizado de fase 3, presentado como \"late-breaking\" según la cobertura de TCTMD; no se dispone de información sobre cegamiento, número de centros o de pacientes por no contar con el abstract.\nPoblación: Pacientes con accidente cerebrovascular isquémico no cardioembólico reciente, bajo tratamiento antiplaquetario estándar.\nIntervención: Agregado de asundexián (inhibidor oral del factor XIa) o placebo al tratamiento antiplaquetario de base.\nResultados: No disponibles por no contar con el abstract ni el artículo original.\nLimitaciones: Sin el artículo completo no se puede evaluar el riesgo de sesgo, el poder estadístico ni si el estudio llegó a su desenlace primario según lo planeado.\nMensaje: Los inhibidores del factor XIa son una clase en desarrollo activo para la prevención secundaria del accidente cerebrovascular; conviene esperar la publicación completa antes de sacar conclusiones para la práctica.\nNota: análisis sin acceso al abstract."
-    },
-    "c8f82caec708": {
-      "resumen": "En el día 20 de su calendario de adviento sobre Datasette, Simon Willison presenta <datasette-lite>, un componente web que permite incrustar Datasette (herramienta de código abierto para explorar y publicar datos) directamente en cualquier página, corriendo por completo en el navegador gracias a Pyodide y WebAssembly. Le sirve a quien aprende análisis de datos como ejemplo concreto de cómo distribuir herramientas de exploración de datos sin necesidad de instalar ni configurar un servidor.",
-      "destacado": false
-    },
-    "d1351bc713d3": {
-      "resumen": "Nuevas pautas estadounidenses endurecen los estándares para el manejo agudo de la hemorragia intracerebral (sangrado dentro del tejido cerebral), según reporta TCTMD. Vale la pena mirarlas porque actualizan los criterios de atención inicial —como el control estricto de la presión arterial— en un cuadro con alta mortalidad, donde protocolos más rigurosos pueden impactar en el pronóstico.",
-      "destacado": false
-    },
-    "499e8373801e": {
-      "resumen": "Un análisis secundario del ensayo LOOP (monitoreo continuo con registrador de bucle implantable, implantable loop recorder, para detectar fibrilación auricular en personas mayores con factores de riesgo) evaluó si la carga de fibrilación auricular detectada se relaciona con el riesgo genético subyacente del paciente. Vale la pena mirarlo porque ayuda a pensar si el perfil genético podría usarse para decidir a quién conviene monitorear más de cerca.",
-      "destacado": false,
-      "analisis": "Diseño: Análisis secundario (sub-análisis) del ensayo LOOP, un estudio aleatorizado que evaluó el monitoreo continuo con registrador de bucle implantable (implantable loop recorder) para la detección de fibrilación auricular; según el título de TCTMD, este análisis cruza la carga de fibrilación auricular detectada con el riesgo genético subyacente, probablemente mediante un puntaje de riesgo poligénico, sin que se disponga de datos sobre el número de pacientes incluidos en este sub-análisis puntual.\nPoblación: Subgrupo de participantes del ensayo LOOP, personas mayores con factores de riesgo cardiovascular pero sin diagnóstico previo de fibrilación auricular, en quienes se dispone de datos genéticos.\nIntervención: No hay una intervención activa nueva en este análisis: se compara la carga de fibrilación auricular (tiempo en arritmia) detectada por el monitoreo continuo según el riesgo genético estimado de cada paciente.\nResultados: No disponibles por no contar con el abstract ni el artículo original.\nLimitaciones: Al tratarse de un análisis secundario, tiene menor poder estadístico que el ensayo principal y riesgo de hallazgos por azar; tampoco se sabe si el riesgo genético se ajustó por otros factores de riesgo clínico conocidos.\nMensaje: Si se confirma la asociación entre riesgo genético y carga de fibrilación auricular, podría ayudar a priorizar a qué pacientes conviene monitorear de forma más intensiva, pero por ahora es un hallazgo exploratorio que no cambia la práctica.\nNota: análisis sin acceso al abstract."
-    },
     "564176de4c94": {
       "resumen": "Nota de TCTMD que plantea que, antes de indicar inhibidores del cotransportador sodio-glucosa tipo 2 (SGLT2) para prevenir la insuficiencia cardíaca, conviene mirar el riesgo cardiovascular global del paciente y no solo el beneficio puntual de la droga. Vale la pena mirarlo porque ayuda a priorizar a quién conviene indicarle esta clase de fármacos, cada vez más usada también fuera de la diabetes.",
       "destacado": false,
       "analisis": "Diseño: Nota de TCTMD que, a juzgar por el título, discute un enfoque de estratificación de riesgo para decidir el uso de inhibidores del cotransportador sodio-glucosa tipo 2 (SGLT2) en prevención de insuficiencia cardíaca; no queda claro si reporta un estudio original o es un comentario basado en evidencia previa, y no se cuenta con el abstract.\nPoblación: Pacientes en riesgo de insuficiencia cardíaca, probablemente con diabetes tipo 2, enfermedad renal crónica o factores de riesgo cardiovascular, candidatos a prevención primaria.\nIntervención: Uso de inhibidores del cotransportador sodio-glucosa tipo 2 (SGLT2) orientado por una evaluación del riesgo cardiovascular global, en comparación con indicarlos de forma uniforme a toda la población de riesgo.\nResultados: No disponibles por no contar con el abstract ni el artículo original.\nLimitaciones: Sin el texto completo no se puede saber si se trata de un análisis de datos de ensayos previos, un modelo de riesgo o una opinión editorial, ni evaluar su metodología.\nMensaje: Refuerza la idea de individualizar la indicación de los inhibidores SGLT2 según el riesgo global del paciente, en vez de indicarlos de manera homogénea a toda la población elegible.\nNota: análisis sin acceso al abstract."
-    },
-    "b33435a4b078": {
-      "resumen": "Artículo de Towards Data Science sobre identificabilidad en problemas inversos: explica una prueba basada en el determinante de la matriz Hessiana para saber si una solución es localmente identificable, y lo ilustra con un modelo de juguete de dos parámetros donde el ángulo de intersección entre curvas determina qué tan bien condicionado está el problema de optimización. Le sirve a quien aprende análisis de datos para entender por qué a veces un modelo no logra ajustar bien sus parámetros aunque el algoritmo de optimización funcione correctamente.",
-      "destacado": false
-    },
-    "09eccb51adf3": {
-      "resumen": "Revisión en el European Heart Journal (EHJ) que repasa los mecanismos de la aterosclerosis coronaria, el rol de la imagen intravascular (como el ultrasonido intracoronario o la tomografía de coherencia óptica) para caracterizar la placa, y las nuevas estrategias terapéuticas en estudio para la cardiopatía isquémica. Vale la pena mirarlo porque condensa en un solo artículo el estado actual del diagnóstico por imágenes y el tratamiento de la enfermedad coronaria, aunque es una revisión narrativa y no un estudio con resultados propios.",
-      "destacado": false
-    },
-    "5410169de318": {
-      "resumen": "Cobertura de TCTMD sobre un análisis que muestra que el peso relativo de los factores de riesgo cardiovascular (hipertensión arterial, diabetes, tabaquismo, dislipemia, entre otros) varía según qué enfermedad cardiovascular se esté considerando, y no actúa igual en todas. Vale la pena mirarlo porque cuestiona la idea de aplicar el mismo puntaje de riesgo para distintas patologías cardiovasculares.",
-      "destacado": false,
-      "analisis": "Diseño: Según el título de TCTMD, se trataría de un análisis (probablemente de cohortes o de bases de datos poblacionales) que compara el peso de distintos factores de riesgo entre varias enfermedades cardiovasculares; no se cuenta con el abstract para precisar el tipo de estudio, el número de pacientes ni los centros participantes.\nPoblación: Probablemente cohortes poblacionales con seguimiento cardiovascular; no hay datos precisos de inclusión y exclusión por no contar con el abstract.\nIntervención: No aplica una intervención activa: se compararía la contribución relativa de cada factor de riesgo (hipertensión arterial, diabetes, tabaquismo, dislipemia) sobre distintos desenlaces cardiovasculares.\nResultados: No disponibles por no contar con el abstract ni el artículo original.\nLimitaciones: Sin el artículo completo no se puede juzgar el ajuste estadístico entre factores, el riesgo de factores de confusión ni la generalización a otras poblaciones.\nMensaje: Sugiere que los puntajes de riesgo cardiovascular podrían beneficiarse de ponderar los factores de riesgo de forma distinta según la enfermedad específica que se quiera predecir, en vez de usar un único puntaje genérico.\nNota: análisis sin acceso al abstract."
-    },
-    "febefdf8b541": {
-      "resumen": "Editorial de Circulation que acompaña las nuevas guías de hemorragia intracerebral (ICH, por sus siglas en inglés) y plantea el concepto de \"Code ICH\": un protocolo de respuesta rápida y protocolizada, similar al \"Code Stroke\", para achicar los tiempos hasta el control de la presión arterial y la reversión de la anticoagulación. Vale la pena mirarlo porque acompaña el endurecimiento de estándares que reportó TCTMD esta semana.",
-      "destacado": false
-    },
-    "da591cb58dcc": {
-      "resumen": "Estudio publicado en Circulation que analiza la expansión del tejido adiposo epicárdico (la grasa que rodea al corazón) y su infiltración hacia el miocardio en pacientes con insuficiencia cardíaca. Profundiza en un mecanismo fisiopatológico cada vez más discutido —la obesidad visceral cardíaca y la inflamación miocárdica— que podría abrir nuevos blancos terapéuticos.",
-      "destacado": false,
-      "analisis": "Diseño: Estudio observacional en humanos (probablemente de tipo cohorte o caso-control con muestras de tejido o imagen); sin el abstract no puede precisarse aleatorización, cegamiento ni número de centros o pacientes.\nPoblación: No especificada en el título; aparentemente pacientes con insuficiencia cardíaca en quienes se evaluó el tejido adiposo epicárdico y su infiltración miocárdica.\nIntervención: No aplica una intervención terapéutica; es un estudio de caracterización mecanística/de imagen, no un ensayo con comparador.\nResultados: No disponibles sin el abstract.\nLimitaciones: Sin el abstract no pueden precisarse el tamaño muestral, los controles ni los métodos de imagen o histología usados.\nMensaje: Si se confirma la asociación entre expansión de grasa epicárdica e infiltración miocárdica, reforzaría el rol de la obesidad visceral cardíaca como blanco terapéutico en insuficiencia cardíaca, aunque esto debe tomarse como hipótesis hasta leer el trabajo completo.\nNota: análisis sin acceso al abstract."
-    },
-    "402c3a145d32": {
-      "resumen": "Reporte de caso en Circulation sobre una variante infrecuente de miocardiopatía por estrés (con compromiso de la región media del ventrículo, o \"midcavity\") que se presentó tras una cranioplastia. Es un recordatorio de que el síndrome de Takotsubo puede aparecer en el postoperatorio de cirugías no cardíacas y adoptar patrones ventriculares atípicos.",
-      "destacado": false,
-      "analisis": "Diseño: Reporte de caso clínico (no es un ensayo, registro ni cohorte), por lo que no aplican aleatorización, cegamiento ni múltiples centros.\nPoblación: Un único paciente que presentó miocardiopatía por estrés con patrón \"midcavity\" (acinesia de la porción media del ventrículo) luego de una cirugía de cranioplastia.\nIntervención: No aplica; se describe el cuadro clínico y su evolución, no una intervención terapéutica comparada contra otra.\nResultados: No aplica un resultado numérico comparativo; al tratarse de un caso, el valor está en la descripción fisiopatológica y el diagnóstico diferencial, no disponibles sin el abstract.\nLimitaciones: Al ser un único caso, no permite extraer conclusiones generalizables ni establecer causalidad entre la cirugía y el cuadro.\nMensaje: Sirve como alerta diagnóstica: ante disfunción ventricular aguda en el postoperatorio de una cirugía no cardíaca (incluida la neuroquirúrgica), conviene pensar en miocardiopatía por estrés, incluso en sus variantes atípicas.\nNota: análisis sin acceso al abstract."
-    },
-    "1331c778cff1": {
-      "resumen": "Artículo en Circulation que discute si la intensificación ambulatoria del tratamiento diurético (aumentar la dosis o agregar otro diurético sin necesidad de internación) sirve como criterio de valoración (end point) en los ensayos de insuficiencia cardíaca. Si se valida, podría usarse como marcador más sensible y menos costoso que las internaciones para medir el beneficio de un tratamiento.",
-      "destacado": false,
-      "analisis": "Diseño: Parecería un análisis metodológico o una validación de un criterio de valoración a partir de datos de ensayos previos de insuficiencia cardíaca, más que un ensayo clínico nuevo; sin el abstract no puede precisarse si incluye datos propios, aleatorización ni número de pacientes.\nPoblación: Probablemente pacientes con insuficiencia cardíaca incluidos en ensayos clínicos que registraron eventos de intensificación diurética ambulatoria.\nIntervención: No hay una intervención en el sentido clásico: el trabajo evalúa un criterio de valoración (la intensificación diurética ambulatoria) frente a los end points habituales (internación por insuficiencia cardíaca, muerte cardiovascular).\nResultados: No disponibles sin el abstract.\nLimitaciones: Un criterio de valoración basado en decisiones clínicas puede estar sujeto a variabilidad entre médicos y centros, y sin el abstract no se puede evaluar cómo se controló ese sesgo.\nMensaje: Si el criterio resulta válido y reproducible, podría achicar el tamaño muestral necesario en futuros ensayos de insuficiencia cardíaca al captar eventos clínicamente relevantes antes de que lleguen a la internación.\nNota: análisis sin acceso al abstract."
     },
     "5655bade027c": {
       "resumen": "Estudio multicéntrico publicado en JACC que propone un método de referencia para armonizar los valores de T1 mapping nativo (una técnica de resonancia magnética cardíaca que detecta fibrosis difusa e infiltración miocárdica) entre distintos equipos de resonancia. Interesa porque hoy esos valores varían según la marca y el protocolo del resonador, lo que dificulta comparar estudios entre centros.",
@@ -74,38 +24,86 @@
       "resumen": "Artículo de Towards Data Science que propone repensar el ciclo de vida de desarrollo de software (SDLC, por sus siglas en inglés) como un bucle continuo donde agentes de inteligencia artificial escriben, prueban y corrigen código de forma iterativa. Sirve para entender hacia dónde va la programación asistida por IA, una herramienta cada vez más relevante para automatizar análisis de datos en medicina.",
       "destacado": false
     },
-    "e337acc79ce4": {
-      "resumen": "Anuncio oficial de OpenAI sobre un nuevo proyecto o herramienta llamado \"Voyager\", publicado en el blog de la compañía. Vale la pena seguirlo porque OpenAI marca tendencia en el ecosistema de IA aplicada, aunque conviene leer el anuncio completo para saber de qué se trata exactamente antes de sacar conclusiones.",
-      "destacado": false
-    },
     "88cf6f34dbb2": {
       "resumen": "Nota de KDnuggets que hace un balance de la inteligencia artificial agéntica (sistemas de IA que planifican y ejecutan tareas de forma autónoma) en 2027: qué aplicaciones ya muestran resultados concretos y cuáles todavía están sobrevendidas. Da un panorama útil para decidir qué herramientas de IA agéntica vale la pena probar en el trabajo diario de análisis de datos.",
       "destacado": false
     },
-    "bd1888c24de1": {
-      "resumen": "Estudio de la Universidad de Cambridge que encontró que el cerebro se adapta casi instantáneamente al uso de un \"tercer pulgar\" robótico, un dispositivo protésico que agrega un dedo extra controlado por el usuario. Interesa por su cruce con la neurociencia computacional y el diseño de interfaces humano-máquina, un área cada vez más ligada al análisis de datos biométricos.",
+    "a820ab3607a2": {
+      "resumen": "Nuevas guías de la Sociedad Europea de Cardiología (ESC) sobre el manejo conjunto de la enfermedad cardiovascular y la enfermedad renal crónica (ERC), con un apartado sobre nuevos blancos terapéuticos en hipertensión arterial. Vale la pena mirarlas porque integran en un solo documento el abordaje cardio-renal, cada vez más relevante por el solapamiento entre ambas enfermedades, y repasan fármacos en desarrollo para la hipertensión resistente.",
       "destacado": false
     },
-    "27448f7f45e7": {
-      "resumen": "Entrada del blog de seguridad informática de Bruce Schneier que denuncia que Meta recolectaría y analizaría las conversaciones de los usuarios de \"Muse\", una de sus aplicaciones de inteligencia artificial. Es un recordatorio de los riesgos de privacidad al usar herramientas de IA conversacional, algo para tener presente si en algún momento se usan para trabajar con datos clínicos.",
+    "793a42c8b83b": {
+      "resumen": "Nota de TCTMD sobre CathWorks, un sistema que calcula la reserva de flujo fraccional (FFR, por sus siglas en inglés) a partir de la angiografía coronaria, sin necesidad de pasar una guía de presión intracoronaria. Vale la pena mirarlo porque promete simplificar la evaluación funcional de las lesiones coronarias limítrofes directamente en la sala de hemodinamia.",
       "destacado": false
     },
-    "905d2dcd5cb5": {
-      "resumen": "Nota técnica de un desarrollador de Igalia sobre su trabajo en Servo, un motor de navegador web de código abierto escrito en Rust, y sobre mejoras generales a la plataforma web. Es de interés más bien para quienes programan herramientas propias (por ejemplo, paneles o dashboards web para visualizar datos), no tanto para el uso cotidiano de análisis de datos.",
+    "7a66f427583c": {
+      "resumen": "La Administración de Alimentos y Medicamentos de Estados Unidos (FDA) aprobó lorundrostat, un inhibidor de la aldosterona sintasa, para el tratamiento de la hipertensión arterial. Vale la pena mirarlo porque suma una nueva clase farmacológica, distinta de los antagonistas clásicos del receptor mineralocorticoide, pensada para pacientes con hipertensión no controlada o resistente al tratamiento habitual.",
       "destacado": false
     },
-    "01616033ada1": {
-      "resumen": "Artículo de Towards Data Science que compara dos métodos de reconciliación de pronósticos jerárquicos —mínimos cuadrados ordinarios (OLS, por sus siglas en inglés) versus el enfoque \"bottom-up\"— y muestra cómo la elección de los pesos estadísticos determina cuál funciona mejor. Es una lectura concreta para quien está aprendiendo series de tiempo y pronósticos, aplicable por ejemplo a proyectar demanda de camas o insumos en un servicio de cardiología.",
+    "7daf2a70d8af": {
+      "resumen": "Entrevista de la serie \"On Record\" de TCTMD sobre los desafíos del embarazo en la sala de hemodinamia, tanto para pacientes embarazadas que requieren un cateterismo como para el personal que trabaja expuesto a radiación. Vale la pena mirarla porque repasa protocolos de protección radiológica y decisiones clínicas poco discutidas en la formación habitual.",
+      "destacado": false
+    },
+    "cba5fa639dba": {
+      "resumen": "Balance de fin de año de TCTMD sobre los avances de la inteligencia artificial en cardiología, con foco en la evolución de los agentes autónomos y los grandes modelos de lenguaje (LLM, por sus siglas en inglés) aplicados a la especialidad. Vale la pena mirarlo porque resume en un solo lugar hacia dónde se mueve la adopción de IA en la práctica cardiológica.",
+      "destacado": false
+    },
+    "bc3f1823dcc5": {
+      "resumen": "Estudio publicado en JACC que encontró una alta prevalencia de inflamación coronaria, evaluada por imagen, en pacientes clínicamente estables después de un infarto de miocardio, a pesar de tener valores bajos de proteína C reactiva ultrasensible (hsCRP). Vale la pena mirarlo porque cuestiona si la hsCRP alcanza sola para descartar inflamación residual tras un evento coronario.",
+      "destacado": false,
+      "analisis": "Diseño: Estudio observacional (de cohorte), según el título, que evalúa inflamación coronaria por imagen en pacientes post-infarto; sin abstract no puede precisarse aleatorización, cegamiento, número de centros ni de pacientes.\nPoblación: Pacientes clínicamente estables luego de un infarto de miocardio, con valores bajos de proteína C reactiva ultrasensible (hsCRP).\nIntervención: No aplica una intervención terapéutica; se mide la prevalencia de inflamación coronaria (probablemente por imagen) y se compara contra el valor de hsCRP de cada paciente.\nResultados: No disponibles por no contar con el abstract.\nLimitaciones: Sin el abstract no se puede evaluar el método de imagen usado para medir inflamación, el tamaño muestral ni los factores de confusión considerados.\nMensaje: Si se confirma, sugeriría que la hsCRP sola puede subestimar la inflamación coronaria residual tras un infarto, con posibles implicancias para decidir quién se beneficia de terapias antiinflamatorias dirigidas.\nNota: análisis sin acceso al abstract."
+    },
+    "b3978cf8add2": {
+      "resumen": "Ensayo clínico aleatorizado pragmático (Heart Watch) publicado en JACC que comparó el uso de un Apple Watch frente a un dispositivo control en la calidad de vida relacionada con la salud de los pacientes. Vale la pena mirarlo porque aporta evidencia controlada sobre un dispositivo de consumo masivo que muchos pacientes ya usan por su cuenta, más allá de lo que reportan los propios fabricantes.",
+      "destacado": true,
+      "analisis": "Diseño: Ensayo clínico aleatorizado pragmático (Heart Watch), lo que implica que se realizó en condiciones cercanas a la práctica real; sin abstract no se puede precisar el cegamiento, el número de centros ni el tamaño de la muestra.\nPoblación: Pacientes en seguimiento cardiológico a quienes se les asignó usar un Apple Watch o un dispositivo control; no se cuenta con criterios de inclusión y exclusión precisos sin el abstract.\nIntervención: Uso de Apple Watch (dispositivo con funciones de monitoreo, como frecuencia cardíaca y detección de arritmias) frente a un dispositivo control, evaluando su efecto sobre la calidad de vida relacionada con la salud.\nResultados: No disponibles por no contar con el abstract.\nLimitaciones: Los estudios pragmáticos con dispositivos de consumo suelen tener dificultades para cegar la intervención y pueden verse afectados por el efecto placebo o la ansiedad asociada al automonitoreo; sin el abstract no se puede evaluar esto en detalle.\nMensaje: Aporta evidencia aleatorizada, y no solo observacional, sobre el impacto real de los relojes inteligentes en la calidad de vida de los pacientes cardiológicos, un tema relevante dado su uso creciente fuera del consultorio.\nNota: análisis sin acceso al abstract."
+    },
+    "bd0c6c6a6c18": {
+      "resumen": "Editorial del editor en jefe del European Heart Journal (EHJ) que repasa la historia y la evolución de la revista desde su fundación. Es más una pieza institucional y de aniversario que un artículo con hallazgos propios, pero sirve para dimensionar el lugar que ocupa esta publicación entre las referencias en cardiología.",
+      "destacado": false
+    },
+    "beabcd4d735e": {
+      "resumen": "Hilo de Hacker News que discute cómo las medidas de seguridad (safeguards) de Claude Opus 5.6 bloquearon a un usuario que intentaba investigar el árbol genealógico de su propia familia. Le sirve a quien usa estos modelos para trabajar con datos personales o de pacientes porque muestra que los filtros de seguridad de la inteligencia artificial a veces son demasiado restrictivos y pueden entorpecer tareas legítimas.",
+      "destacado": false
+    },
+    "139e0500aea2": {
+      "resumen": "Nota de blog, discutida en Hacker News, que especula que la presión de precios de DeepSeek (un modelo de inteligencia artificial chino más económico) estaría llevando a Anthropic a impulsar regulaciones gubernamentales más estrictas sobre inteligencia artificial. Le sirve a quien sigue este ecosistema para entender las tensiones comerciales y regulatorias detrás de las noticias técnicas, más allá de los modelos en sí.",
+      "destacado": false
+    },
+    "05b5b6349a62": {
+      "resumen": "Anuncio del lanzamiento de Kimi K3.2 Flash, una versión más rápida y liviana del modelo de lenguaje Kimi, de la empresa Moonshot AI. Le sirve a quien aprende análisis de datos porque amplía el abanico de modelos de inteligencia artificial económicos y veloces disponibles para tareas de procesamiento de texto o código.",
+      "destacado": false
+    },
+    "433a2deb9b90": {
+      "resumen": "Presentación en Hacker News de una versión destilada del modelo de texto a voz (TTS, por sus siglas en inglés) KokoroTTS, que ocupa apenas 0,7 MB y genera audio entre 600 y 1200 veces más rápido que en tiempo real. Le sirve a quien aprende análisis de datos como ejemplo de cómo la destilación de modelos permite llevar inteligencia artificial a dispositivos con pocos recursos.",
+      "destacado": false
+    },
+    "c051e19295ca": {
+      "resumen": "Simon Willison cita un informe de la consultora Artificial Analysis que ubica a Claude Opus 5.6 en el primer puesto de su índice de inteligencia, con menos de la mitad del costo por tarea de su predecesor. Le sirve a quien evalúa qué modelo de inteligencia artificial conviene usar para análisis de datos, porque son de las pocas mediciones independientes que comparan capacidad y costo entre modelos.",
+      "destacado": false
+    },
+    "8afd950883a7": {
+      "resumen": "Simon Willison repasa el lanzamiento de Claude Sonnet 5.6 y Claude Opus 5.6, con el mismo precio que sus predecesores pero con mejoras importantes en sus capacidades. Le sirve a quien usa estos modelos para análisis de datos porque resume qué cambia en la práctica entre versiones, más allá del anuncio oficial de la empresa.",
       "destacado": true
     },
-    "7c6b941689b4": {
-      "resumen": "Un histórico de Los Pumas y referente de Pucará asumirá como nuevo presidente de la Unión de Rugby de Buenos Aires (URBA)."
+    "71cca59d6958": {
+      "resumen": "Día 21 del calendario de adviento de Datasette, donde Simon Willison presenta \"datasette-files\", un complemento que agrega almacenamiento y gestión de archivos a esta herramienta de código abierto para explorar y publicar datos. Le sirve a quien aprende análisis de datos porque Datasette es una forma simple de publicar bases de datos SQLite como sitios web consultables.",
+      "destacado": false
     },
-    "bf50bdf57822": {
-      "resumen": "Los Pumas 7s (\"La Topadora\"), con Lucho González entre las figuras, consiguieron uno de sus mejores resultados en el torneo de Dubai del circuito mundial de seven."
+    "9df83e2f60fb": {
+      "resumen": "Un repaso de la temporada del club de rugby Los Molinos, con los hechos más destacados del año."
     },
-    "566673381b99": {
-      "resumen": "Canadá anunció una inversión millonaria de cara al Mundial de Rugby 2027, torneo en el que compartirá grupo con Los Pumas."
+    "12f93942f142": {
+      "resumen": "Crónica del festejo de SITAS tras vencer a Los Molinos y asegurar su ascenso a la Primera \"B\"."
+    },
+    "1ea974119291": {
+      "resumen": "Pablo Lemoine confirmó en RCH Federal los primeros detalles de la gira de Los Cóndores por Europa, prevista para febrero de 2027."
+    },
+    "6794f3339176": {
+      "resumen": "El primer campeón histórico de River Plate estaría cerca de desvincularse del club."
+    },
+    "f841443ead8a": {
+      "resumen": "Se presentó un libro sobre los prófugos de la justicia en Argentina, que señala cifras contradictorias y recoge el reclamo de familiares de víctimas que siguen esperando respuestas."
     }
   }
 }

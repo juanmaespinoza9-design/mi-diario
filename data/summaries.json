@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:04:23Z",
+  "generated_at": "2026-12-23T10:03:41Z",
   "summaries": {
     "5655bade027c": {
       "resumen": "Estudio multicéntrico publicado en JACC que propone un método de referencia para armonizar los valores de T1 mapping nativo (una técnica de resonancia magnética cardíaca que detecta fibrosis difusa e infiltración miocárdica) entre distintos equipos de resonancia. Interesa porque hoy esos valores varían según la marca y el protocolo del resonador, lo que dificulta comparar estudios entre centros.",
@@ -45,35 +45,12 @@
       "resumen": "Editorial del editor en jefe del European Heart Journal (EHJ) que repasa la historia y la evolución de la revista desde su fundación. Es más una pieza institucional y de aniversario que un artículo con hallazgos propios, pero sirve para dimensionar el lugar que ocupa esta publicación entre las referencias en cardiología.",
       "destacado": false
     },
-    "c051e19295ca": {
-      "resumen": "Simon Willison cita un informe de la consultora Artificial Analysis que ubica a Claude Opus 5.6 en el primer puesto de su índice de inteligencia, con menos de la mitad del costo por tarea de su predecesor. Le sirve a quien evalúa qué modelo de inteligencia artificial conviene usar para análisis de datos, porque son de las pocas mediciones independientes que comparan capacidad y costo entre modelos.",
-      "destacado": true
-    },
-    "1ea974119291": {
-      "resumen": "Pablo Lemoine confirmó en RCH Federal los primeros detalles de la gira de Los Cóndores por Europa, prevista para febrero de 2027."
-    },
     "400ba327cdac": {
       "resumen": "Balance de fin de año de TCTMD sobre las nuevas guías de prevención cardiovascular publicadas y los desafíos para llevarlas de la evidencia a la práctica clínica diaria. Vale la pena mirarlo porque resume en un solo lugar los cambios más relevantes en prevención primaria y secundaria del año, y los obstáculos típicos para implementarlos en el consultorio.",
       "destacado": false
     },
-    "4016960f435f": {
-      "resumen": "Cobertura en vivo de Space.com, replicada en Hacker News, sobre un vuelo del cohete Starship de SpaceX con un intento doble de aterrizaje. No es ciencia de datos en sentido estricto, pero interesa como ejemplo de sistemas de ingeniería complejos que generan enormes volúmenes de datos de telemetría en tiempo real, del tipo que luego se analiza con herramientas de ciencia de datos.",
-      "destacado": false
-    },
     "03c8bc360696": {
       "resumen": "Artículo de KDnuggets que explica cómo construir y operar una empresa apoyándose en agentes de inteligencia artificial, con herramientas concretas y ejemplos reales de automatización de procesos de negocio. Le sirve a quien aprende análisis de datos porque muestra aplicaciones prácticas de los agentes de inteligencia artificial más allá del análisis puntual, en la gestión integral de procesos.",
-      "destacado": false
-    },
-    "a3020c32e904": {
-      "resumen": "Hilo de preguntas de Hacker News donde la comunidad debate si piensa dejar de usar Claude, el asistente de inteligencia artificial de Anthropic, en el trabajo. Le sirve a quien usa estas herramientas para análisis de datos porque refleja el clima de opinión y las dudas de usuarios técnicos sobre su adopción laboral.",
-      "destacado": false
-    },
-    "7b480c91428f": {
-      "resumen": "Nota discutida en Hacker News que plantea que Anthropic está atravesando muy rápido los problemas de confianza (seguridad, privacidad, previsibilidad) que enfrentan las empresas de inteligencia artificial. Le sirve a quien evalúa qué herramientas de inteligencia artificial usar para análisis de datos, porque pone el foco en cuánto se puede confiar en estos sistemas antes de incorporarlos al trabajo diario.",
-      "destacado": false
-    },
-    "817f3317d116": {
-      "resumen": "Changelog oficial de Anthropic que informa que Claude Opus 5.6 retiene datos por defecto, a diferencia de versiones anteriores. Le interesa a quien maneja información médica o de pacientes con estas herramientas, porque cambia las condiciones de privacidad a tener en cuenta antes de usarlas con datos sensibles.",
       "destacado": false
     },
     "ea57ce37ede4": {
@@ -84,19 +61,42 @@
       "resumen": "Tutorial de KDnuggets sobre cómo acelerar código Python con tareas limitadas por entrada/salida (I/O), pasando de bucles secuenciales a soluciones con asyncio listas para producción. Le sirve a quien aprende análisis de datos porque enseña a optimizar scripts que hacen muchas consultas, por ejemplo a bases de datos o APIs, sin bloquear la ejecución.",
       "destacado": false
     },
-    "0c6f10a1d20b": {
-      "resumen": "Artículo de Towards Data Science que repasa cinco funciones nuevas de Apache Spark 4.3, un motor de procesamiento de datos a gran escala, entre ellas el ASOF JOIN (una unión de tablas por el valor más cercano en el tiempo) y la lectura directa de archivos ZIP. Le sirve a quien aprende análisis de datos porque son mejoras concretas para trabajar con grandes volúmenes de datos, incluidos los de series temporales.",
-      "destacado": false
-    },
-    "8d58843d5310": {
-      "resumen": "Tutorial de Towards Data Science sobre cómo pausar un agente construido con LangGraph, un framework para orquestar agentes de inteligencia artificial, para pedir aprobación humana, y cómo reanudarlo incluso después de un apagado del sistema. Le sirve a quien aprende análisis de datos porque muestra cómo incorporar supervisión humana en flujos automatizados con inteligencia artificial, algo clave en contextos sensibles como el médico.",
-      "destacado": false
-    },
     "c7a6a7f2ebc8": {
       "resumen": "Un medio internacional destacó a Tomás Albornoz como pieza clave de Los Pumas de cara al Mundial 2027."
     },
-    "5c727783b156": {
-      "resumen": "El Círculo de Periodistas Deportivos distinguió a Mateo Carreras con el Olimpia de Plata."
+    "ca51326d986c": {
+      "resumen": "Nota sobre la muerte de Clint Eastwood que llegó al tope de Hacker News, aunque no tiene relación directa con ciencia de datos ni inteligencia artificial. Se incluye porque fue uno de los temas más comentados del día en esa comunidad, pero no aporta nada específico para quien estudia análisis de datos.",
+      "destacado": false
+    },
+    "1f2a872a86ba": {
+      "resumen": "Discusión en Hacker News sobre un cambio silencioso en la página de IA responsable de Cloudflare, que dejó de afirmar que no entrena sus modelos de lenguaje de gran escala (LLM, por sus siglas en inglés) con los datos de sus clientes. Le sirve a quien evalúa qué herramientas de inteligencia artificial usar para análisis de datos, porque son justamente este tipo de letras chicas las que definen si los datos que uno sube quedan expuestos o no.",
+      "destacado": false
+    },
+    "d9564597a0cb": {
+      "resumen": "Video de la serie Datasette Advent donde Alex García usa OpenTelemetry (un estándar abierto para instrumentar y rastrear el comportamiento de un sistema) para detectar y corregir una consulta SQL lenta en Datasette, una herramienta para explorar bases de datos. Le sirve a quien aprende análisis de datos porque muestra, paso a paso, cómo diagnosticar cuellos de botella reales en consultas a bases de datos en vez de optimizar a ciegas.",
+      "destacado": true
+    },
+    "c68a595181fc": {
+      "resumen": "Nueva versión del plugin datasette-export-database que corrige una falla de seguridad: un nombre de archivo malicioso podía disparar ejecución de código al exportar una base de datos. El propio autor cuenta que el error lo detectó Claude Opus 5.6 mientras integraba el plugin en otro proyecto. Le sirve a quien aprende análisis de datos porque es un ejemplo concreto de revisión de código asistida por inteligencia artificial encontrando una vulnerabilidad real antes de que causara daño.",
+      "destacado": false
+    },
+    "113e52f7f09e": {
+      "resumen": "Nueva versión del plugin llm-anthropic, que conecta la herramienta de línea de comandos \"llm\" de Simon Willison con los modelos de Anthropic, sumando soporte para Claude Opus 5.6 y Claude Sonnet 5.6. Le sirve a quien aprende análisis de datos porque esa herramienta permite consultar modelos de lenguaje de gran escala (LLM) desde la terminal o dentro de scripts, sin depender de una interfaz web.",
+      "destacado": false
+    },
+    "a6e8715b5822": {
+      "resumen": "Mistral AI, una empresa francesa de inteligencia artificial, lanzó un nuevo plan de suscripción de mayor costo (\"Max-Tier\") que incluye unos 1.800 dólares de uso de su herramienta de generación de código asistida \"Vibe\". Le sirve a quien evalúa qué herramientas de inteligencia artificial conviene pagar para análisis de datos, como referencia de precios frente a otras opciones del mercado.",
+      "destacado": false
+    },
+    "c38f326ed670": {
+      "resumen": "Repositorio en GitHub de \"Blood\", un lenguaje de programación nuevo que llegó a los primeros puestos de Hacker News. Desde el título solo se puede decir que se trata de un proyecto de lenguaje de programación experimental; no hay información de qué problema busca resolver ni si tiene foco en datos.",
+      "destacado": false
+    },
+    "06844a12b405": {
+      "resumen": "Rugby Champagne Federal estrenó un nuevo programa con la primera entrega del resumen de la temporada."
+    },
+    "ef9a8713f89a": {
+      "resumen": "Jugadores de los seleccionados nacionales argentinos de rugby tendrán presencia en las franquicias que compiten en el Súper Rugby Américas."
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:03:07Z",
+  "generated_at": "2026-12-24T22:04:01Z",
   "summaries": {
     "5655bade027c": {
       "resumen": "Estudio multicéntrico publicado en JACC que propone un método de referencia para armonizar los valores de T1 mapping nativo (una técnica de resonancia magnética cardíaca que detecta fibrosis difusa e infiltración miocárdica) entre distintos equipos de resonancia. Interesa porque hoy esos valores varían según la marca y el protocolo del resonador, lo que dificulta comparar estudios entre centros.",
@@ -15,19 +15,10 @@
       "resumen": "Nuevas guías de la Sociedad Europea de Cardiología (ESC) sobre el manejo conjunto de la enfermedad cardiovascular y la enfermedad renal crónica (ERC), con un apartado sobre nuevos blancos terapéuticos en hipertensión arterial. Vale la pena mirarlas porque integran en un solo documento el abordaje cardio-renal, cada vez más relevante por el solapamiento entre ambas enfermedades, y repasan fármacos en desarrollo para la hipertensión resistente.",
       "destacado": false
     },
-    "793a42c8b83b": {
-      "resumen": "Nota de TCTMD sobre CathWorks, un sistema que calcula la reserva de flujo fraccional (FFR, por sus siglas en inglés) a partir de la angiografía coronaria, sin necesidad de pasar una guía de presión intracoronaria. Vale la pena mirarlo porque promete simplificar la evaluación funcional de las lesiones coronarias limítrofes directamente en la sala de hemodinamia.",
-      "destacado": false
-    },
     "bc3f1823dcc5": {
       "resumen": "Estudio publicado en JACC que encontró una alta prevalencia de inflamación coronaria, evaluada por imagen, en pacientes clínicamente estables después de un infarto de miocardio, a pesar de tener valores bajos de proteína C reactiva ultrasensible (hsCRP). Vale la pena mirarlo porque cuestiona si la hsCRP alcanza sola para descartar inflamación residual tras un evento coronario.",
-      "destacado": false,
-      "analisis": "Diseño: Estudio observacional (de cohorte), según el título, que evalúa inflamación coronaria por imagen en pacientes post-infarto; sin abstract no puede precisarse aleatorización, cegamiento, número de centros ni de pacientes.\nPoblación: Pacientes clínicamente estables luego de un infarto de miocardio, con valores bajos de proteína C reactiva ultrasensible (hsCRP).\nIntervención: No aplica una intervención terapéutica; se mide la prevalencia de inflamación coronaria (probablemente por imagen) y se compara contra el valor de hsCRP de cada paciente.\nResultados: No disponibles por no contar con el abstract.\nLimitaciones: Sin el abstract no se puede evaluar el método de imagen usado para medir inflamación, el tamaño muestral ni los factores de confusión considerados.\nMensaje: Si se confirma, sugeriría que la hsCRP sola puede subestimar la inflamación coronaria residual tras un infarto, con posibles implicancias para decidir quién se beneficia de terapias antiinflamatorias dirigidas.\nNota: análisis sin acceso al abstract."
-    },
-    "b3978cf8add2": {
-      "resumen": "Ensayo clínico aleatorizado pragmático (Heart Watch) publicado en JACC que comparó el uso de un Apple Watch frente a un dispositivo control en la calidad de vida relacionada con la salud de los pacientes. Vale la pena mirarlo porque aporta evidencia controlada sobre un dispositivo de consumo masivo que muchos pacientes ya usan por su cuenta, más allá de lo que reportan los propios fabricantes.",
       "destacado": true,
-      "analisis": "Diseño: Ensayo clínico aleatorizado pragmático (Heart Watch), lo que implica que se realizó en condiciones cercanas a la práctica real; sin abstract no se puede precisar el cegamiento, el número de centros ni el tamaño de la muestra.\nPoblación: Pacientes en seguimiento cardiológico a quienes se les asignó usar un Apple Watch o un dispositivo control; no se cuenta con criterios de inclusión y exclusión precisos sin el abstract.\nIntervención: Uso de Apple Watch (dispositivo con funciones de monitoreo, como frecuencia cardíaca y detección de arritmias) frente a un dispositivo control, evaluando su efecto sobre la calidad de vida relacionada con la salud.\nResultados: No disponibles por no contar con el abstract.\nLimitaciones: Los estudios pragmáticos con dispositivos de consumo suelen tener dificultades para cegar la intervención y pueden verse afectados por el efecto placebo o la ansiedad asociada al automonitoreo; sin el abstract no se puede evaluar esto en detalle.\nMensaje: Aporta evidencia aleatorizada, y no solo observacional, sobre el impacto real de los relojes inteligentes en la calidad de vida de los pacientes cardiológicos, un tema relevante dado su uso creciente fuera del consultorio.\nNota: análisis sin acceso al abstract."
+      "analisis": "Diseño: Estudio observacional (de cohorte), según el título, que evalúa inflamación coronaria por imagen en pacientes post-infarto; sin abstract no puede precisarse aleatorización, cegamiento, número de centros ni de pacientes.\nPoblación: Pacientes clínicamente estables luego de un infarto de miocardio, con valores bajos de proteína C reactiva ultrasensible (hsCRP).\nIntervención: No aplica una intervención terapéutica; se mide la prevalencia de inflamación coronaria (probablemente por imagen) y se compara contra el valor de hsCRP de cada paciente.\nResultados: No disponibles por no contar con el abstract.\nLimitaciones: Sin el abstract no se puede evaluar el método de imagen usado para medir inflamación, el tamaño muestral ni los factores de confusión considerados.\nMensaje: Si se confirma, sugeriría que la hsCRP sola puede subestimar la inflamación coronaria residual tras un infarto, con posibles implicancias para decidir quién se beneficia de terapias antiinflamatorias dirigidas.\nNota: análisis sin acceso al abstract."
     },
     "bd0c6c6a6c18": {
       "resumen": "Editorial del editor en jefe del European Heart Journal (EHJ) que repasa la historia y la evolución de la revista desde su fundación. Es más una pieza institucional y de aniversario que un artículo con hallazgos propios, pero sirve para dimensionar el lugar que ocupa esta publicación entre las referencias en cardiología.",
@@ -36,10 +27,6 @@
     "400ba327cdac": {
       "resumen": "Balance de fin de año de TCTMD sobre las nuevas guías de prevención cardiovascular publicadas y los desafíos para llevarlas de la evidencia a la práctica clínica diaria. Vale la pena mirarlo porque resume en un solo lugar los cambios más relevantes en prevención primaria y secundaria del año, y los obstáculos típicos para implementarlos en el consultorio.",
       "destacado": false
-    },
-    "d9564597a0cb": {
-      "resumen": "Video de la serie Datasette Advent donde Alex García usa OpenTelemetry (un estándar abierto para instrumentar y rastrear el comportamiento de un sistema) para detectar y corregir una consulta SQL lenta en Datasette, una herramienta para explorar bases de datos. Le sirve a quien aprende análisis de datos porque muestra, paso a paso, cómo diagnosticar cuellos de botella reales en consultas a bases de datos en vez de optimizar a ciegas.",
-      "destacado": true
     },
     "3e37c1634356": {
       "resumen": "Perfil o entrevista breve de TCTMD a Toluwalase Awoyemi, MD, DPhil, dentro de su cobertura habitual de voces en cardiología. El título no aporta más detalle sobre el contenido, pero vale la pena mirarlo para conocer la trayectoria o la mirada de esta persona dentro de la especialidad.",
@@ -53,18 +40,6 @@
       "resumen": "Balance de fin de año de TCTMD sobre cardiología estructural (intervenciones percutáneas sobre válvulas y otras estructuras del corazón), que según el título ya dejó atrás la etapa de \"novedad\" para consolidarse como tratamiento establecido. Vale la pena mirarlo porque sintetiza hacia dónde avanzó en el último año esta rama del intervencionismo y qué tan madura está hoy esa tecnología.",
       "destacado": false
     },
-    "448009e49bd6": {
-      "resumen": "Artículo de KDnuggets que compara seis bibliotecas de Python para obtener salidas estructuradas (objetos tipados, no texto libre) de modelos de lenguaje de gran escala (LLM), usando reintentos automáticos, decodificación restringida y validadores. Le sirve a quien aprende análisis de datos porque estas herramientas permiten integrar modelos de lenguaje en pipelines de datos de forma confiable, sin depender de parsear texto suelto.",
-      "destacado": false
-    },
-    "49851fd728a8": {
-      "resumen": "Artículo de Towards Data Science sobre siete pasos para dejar las tablas de producción listas para usarse con inteligencia artificial, desde el catálogo de datos hasta las evaluaciones (evals) de los modelos. Según una encuesta citada, solo el 8,4% de los equipos considera que sus datos están realmente listos para producción. Le sirve a quien aprende análisis de datos porque plantea una guía concreta de gobierno de datos antes de conectarlos a agentes de inteligencia artificial.",
-      "destacado": false
-    },
-    "1fee6f221105": {
-      "resumen": "Cita de Boris Cherny (creador de Claude Code) recogida por Simon Willison: cuenta que cuando Claude Code se lanzó, en febrero de 2025, escribía apenas un porcentaje mínimo del código que se integraba en Anthropic, y que quince meses después esa proporción superó el 80%, acercándose hoy casi al 100%. Le sirve a quien aprende análisis de datos para dimensionar qué tan rápido avanza la programación asistida por inteligencia artificial, incluso dentro de la propia empresa que la desarrolla.",
-      "destacado": false
-    },
     "ded2389b9b04": {
       "resumen": "Artículo de KDnuggets sobre Nod, un agente de inteligencia artificial de código abierto creado por el equipo de n8n (herramienta de automatización de flujos de trabajo), que opera con su propia computadora virtual y puede configurarse con el modelo GLM-5.4. Le sirve a quien aprende análisis de datos porque muestra cómo conectar aplicaciones propias y automatizar tareas cotidianas con un agente que puede manejar herramientas por su cuenta.",
       "destacado": false
@@ -73,26 +48,54 @@
       "resumen": "Artículo de Towards Data Science que explica cómo compartir paneles (dashboards) hechos con Claude aplicando seguridad a nivel de fila (row-level security) en Google Cloud, de forma que cada usuario vea solo sus propios datos. Le sirve a quien aprende análisis de datos porque combina un caso práctico de control de acceso a datos con el uso de Claude para generar reportes, algo clave al compartir informes con distintos públicos.",
       "destacado": false
     },
-    "d9a64ef70e38": {
-      "resumen": "Las franquicias argentinas del Súper Rugby Américas 2027 confirmaron incorporaciones, regresos y diez jugadores de Los Pumas en sus planteles."
-    },
     "0b782c4bb093": {
       "resumen": "Marcello Calandra, periodista de rugby, dejó un mensaje de cierre de año dirigido a toda la región."
-    },
-    "026dd487079b": {
-      "resumen": "Tomás Albornoz, jugador de Los Pumas, contó que atravesó momentos de frustración antes de encontrar su mejor nivel."
     },
     "61a9eafa0d27": {
       "resumen": "Datasette Edit es una nueva forma de usar Datasette, herramienta de código abierto para explorar bases de datos, pensada para crear, modificar y limpiar archivos de bases de datos SQLite (Structured Query Language, lenguaje de consulta estructurado) sin programar demasiado. Le sirve a un médico que se inicia en el análisis de datos porque permite editar y depurar tablas de forma visual antes de pasar a consultas más avanzadas.",
       "destacado": false
     },
-    "03c8bc360696": {
-      "resumen": "El artículo repasa cómo la inteligencia artificial (IA) está cambiando la gestión de procesos de negocio, con ejemplos de agentes de IA (programas autónomos que ejecutan tareas) y herramientas de automatización para administrar una empresa. Le sirve a un médico que empieza en análisis de datos como puerta de entrada a cómo estos agentes podrían automatizar tareas administrativas o de gestión clínica.",
+    "167a08901f68": {
+      "resumen": "Balance de fin de año de Medscape sobre política sanitaria y práctica clínica en Estados Unidos, con foco en cómo la inteligencia artificial (IA) empieza a asistir a los médicos y en el acceso de los pacientes a la atención. Vale la pena mirarlo como repaso panorámico de las tendencias regulatorias y tecnológicas que atravesaron el año en la especialidad.",
       "destacado": false
     },
-    "0c6f10a1d20b": {
-      "resumen": "Repasa cinco funciones nuevas de Spark 4.3, motor de procesamiento de datos a gran escala de Apache, desde el ASOF JOIN (unión por el valor más cercano en el tiempo) hasta la lectura directa de archivos ZIP, con código de ejemplo en PySpark (interfaz de Python para Spark) y pruebas de rendimiento. Le sirve a un médico que aprende análisis de datos porque muestra herramientas concretas para trabajar con grandes volúmenes de información clínica o de investigación.",
+    "59e03b42bc19": {
+      "resumen": "Expresión de preocupación (expression of concern) publicada sobre la guía conjunta 2026 de la American Heart Association (AHA), el American College of Cardiology (ACC) y otras sociedades para el manejo de la miocardiopatía hipertrófica. Vale la pena mirarla porque es un aviso editorial sobre posibles problemas en un documento que hoy orienta decisiones de diagnóstico y tratamiento en la práctica diaria.",
       "destacado": false
+    },
+    "9385db998b2e": {
+      "resumen": "Hilo de saludos navideños de la comunidad de Hacker News, sin contenido técnico específico de ciencia de datos o inteligencia artificial (IA). Se lo incluye solo por completitud del relevamiento de la sección.",
+      "destacado": false
+    },
+    "c820671ce05e": {
+      "resumen": "Nota del blog de Jeff Geerling sobre cómo armar un \"Hackintosh\" (instalar macOS en hardware que no es de Apple) usando una placa Thelio Astra con GPU de AMD. Es más hobbismo de hardware que ciencia de datos propiamente dicha, pero puede interesarle a quien arma o personaliza su propia compu para correr modelos o análisis.",
+      "destacado": false
+    },
+    "356f786cca4b": {
+      "resumen": "El autor evaluó 39 motores de reconocimiento óptico de caracteres (OCR, por sus siglas en inglés) en 6 tareas distintas para ver cuál conviene según el tipo de documento. Le sirve a un médico que aprende análisis de datos porque el OCR es la puerta de entrada para digitalizar historias clínicas e informes escaneados y convertirlos en datos analizables.",
+      "destacado": true
+    },
+    "4db8d3602c3a": {
+      "resumen": "Notas de la nueva versión 1.101.0 del lenguaje de programación Rust. Es una actualización técnica de un lenguaje de sistemas que no es el más usado en análisis de datos clínicos, pero aparece cada vez más detrás de herramientas de infraestructura de datos e inteligencia artificial (IA) por su velocidad.",
+      "destacado": false
+    },
+    "d7b04f0e5a16": {
+      "resumen": "Anuncio de \"Puli 1.5\", una actualización de producto de Loyal (empresa dedicada a investigación de salud y longevidad animal apoyada en inteligencia artificial). El título no detalla de qué se trata puntualmente la actualización, pero se incluye porque ejemplifica cómo la IA se aplica hoy también a la medicina veterinaria y la investigación biomédica.",
+      "destacado": false
+    },
+    "eec50c47bb4a": {
+      "resumen": "Artículo de KDnuggets con 5 proyectos entretenidos para armar durante las vacaciones usando Claude Code y modelos de inteligencia artificial (IA) locales, es decir, que corren en la propia computadora sin depender de la nube. Le sirve a un médico que aprende análisis de datos porque propone ejercicios prácticos y acotados para perder el miedo a programar con IA.",
+      "destacado": false
+    },
+    "4dc729063e96": {
+      "resumen": "El autor entrenó un robot simulado en MuJoCo (un motor de física para simulación de robots) y encontró que, al repetir el entrenamiento con cinco semillas aleatorias distintas, variar el tipo de piso durante el entrenamiento mejoró el desempeño un 30% frente a entrenar siempre en el mismo piso. Le sirve a un médico que aprende análisis de datos porque muestra, con un ejemplo concreto, por qué hay que repetir los experimentos con distintas semillas antes de confiar en un resultado de machine learning.",
+      "destacado": false
+    },
+    "58a9d9b4fe4a": {
+      "resumen": "Qué jugadores argentinos de rugby van a estar en cancha en los partidos de Boxing Day de la Premiership inglesa."
+    },
+    "5f303ad750e7": {
+      "resumen": "Un repaso al año de Tomás Albornoz, que terminó 2026 como el goleador de Los Pumas."
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:04:43Z",
+  "generated_at": "2026-12-24T10:03:07Z",
   "summaries": {
     "5655bade027c": {
       "resumen": "Estudio multicéntrico publicado en JACC que propone un método de referencia para armonizar los valores de T1 mapping nativo (una técnica de resonancia magnética cardíaca que detecta fibrosis difusa e infiltración miocárdica) entre distintos equipos de resonancia. Interesa porque hoy esos valores varían según la marca y el protocolo del resonador, lo que dificulta comparar estudios entre centros.",
@@ -53,18 +53,6 @@
       "resumen": "Balance de fin de año de TCTMD sobre cardiología estructural (intervenciones percutáneas sobre válvulas y otras estructuras del corazón), que según el título ya dejó atrás la etapa de \"novedad\" para consolidarse como tratamiento establecido. Vale la pena mirarlo porque sintetiza hacia dónde avanzó en el último año esta rama del intervencionismo y qué tan madura está hoy esa tecnología.",
       "destacado": false
     },
-    "0157219599a9": {
-      "resumen": "Proyecto que llegó a los primeros puestos de Hacker News: a juzgar por su nombre (que combina \"shell\", el entorno de línea de comandos, con \"Helvetica\", la tipografía), parecería tratarse de una forma de renderizar texto con esa tipografía dentro de una terminal. No aporta directamente a ciencia de datos, pero interesa como ejemplo del tipo de proyectos técnicos curiosos que la comunidad destaca.",
-      "destacado": false
-    },
-    "56452d72f11b": {
-      "resumen": "Entrada de blog técnico que muestra cómo una implementación en Rust (lenguaje de programación de sistemas) logra superar en rendimiento a código CUDA ya optimizado, el estándar de NVIDIA para programar GPU (unidades de procesamiento gráfico). Le sirve a quien aprende análisis de datos porque buena parte del cómputo pesado de inteligencia artificial corre sobre GPU, y este tipo de comparaciones ayuda a entender cuándo conviene bajar a un lenguaje de bajo nivel en vez de depender de frameworks especializados.",
-      "destacado": false
-    },
-    "d4896ba89d60": {
-      "resumen": "Discusión en Hacker News en torno a un planteo sobre el futuro del trabajo humano frente al avance de la inteligencia artificial de Anthropic (la empresa detrás de los modelos Claude): la idea central, según el título, es que a medida que la inteligencia artificial mejora, la dependencia de las empresas del trabajo humano iría disminuyendo. Le sirve a quien aprende análisis de datos para dimensionar el debate sobre el impacto de la automatización impulsada por inteligencia artificial en el mercado laboral.",
-      "destacado": false
-    },
     "448009e49bd6": {
       "resumen": "Artículo de KDnuggets que compara seis bibliotecas de Python para obtener salidas estructuradas (objetos tipados, no texto libre) de modelos de lenguaje de gran escala (LLM), usando reintentos automáticos, decodificación restringida y validadores. Le sirve a quien aprende análisis de datos porque estas herramientas permiten integrar modelos de lenguaje en pipelines de datos de forma confiable, sin depender de parsear texto suelto.",
       "destacado": false
@@ -85,18 +73,26 @@
       "resumen": "Artículo de Towards Data Science que explica cómo compartir paneles (dashboards) hechos con Claude aplicando seguridad a nivel de fila (row-level security) en Google Cloud, de forma que cada usuario vea solo sus propios datos. Le sirve a quien aprende análisis de datos porque combina un caso práctico de control de acceso a datos con el uso de Claude para generar reportes, algo clave al compartir informes con distintos públicos.",
       "destacado": false
     },
-    "4f9090b57bd9": {
-      "resumen": "Noticia sobre defensa aérea en Finlandia que llegó a los primeros puestos de Hacker News, sin relación directa con ciencia de datos ni inteligencia artificial. Se incluye porque fue uno de los temas más comentados del día en esa comunidad, pero no aporta nada específico para quien estudia análisis de datos.",
-      "destacado": false
-    },
     "d9a64ef70e38": {
       "resumen": "Las franquicias argentinas del Súper Rugby Américas 2027 confirmaron incorporaciones, regresos y diez jugadores de Los Pumas en sus planteles."
     },
-    "454c9e706fcf": {
-      "resumen": "Las franquicias argentinas ya definieron los planteles con los que jugarán el Súper Rugby Américas 2027."
+    "0b782c4bb093": {
+      "resumen": "Marcello Calandra, periodista de rugby, dejó un mensaje de cierre de año dirigido a toda la región."
     },
-    "06d396cfe250": {
-      "resumen": "Los equipos argentinos del Súper Rugby Américas 2027 sumaron caras nuevas y diez Pumas de cara al año del Mundial."
+    "026dd487079b": {
+      "resumen": "Tomás Albornoz, jugador de Los Pumas, contó que atravesó momentos de frustración antes de encontrar su mejor nivel."
+    },
+    "61a9eafa0d27": {
+      "resumen": "Datasette Edit es una nueva forma de usar Datasette, herramienta de código abierto para explorar bases de datos, pensada para crear, modificar y limpiar archivos de bases de datos SQLite (Structured Query Language, lenguaje de consulta estructurado) sin programar demasiado. Le sirve a un médico que se inicia en el análisis de datos porque permite editar y depurar tablas de forma visual antes de pasar a consultas más avanzadas.",
+      "destacado": false
+    },
+    "03c8bc360696": {
+      "resumen": "El artículo repasa cómo la inteligencia artificial (IA) está cambiando la gestión de procesos de negocio, con ejemplos de agentes de IA (programas autónomos que ejecutan tareas) y herramientas de automatización para administrar una empresa. Le sirve a un médico que empieza en análisis de datos como puerta de entrada a cómo estos agentes podrían automatizar tareas administrativas o de gestión clínica.",
+      "destacado": false
+    },
+    "0c6f10a1d20b": {
+      "resumen": "Repasa cinco funciones nuevas de Spark 4.3, motor de procesamiento de datos a gran escala de Apache, desde el ASOF JOIN (unión por el valor más cercano en el tiempo) hasta la lectura directa de archivos ZIP, con código de ejemplo en PySpark (interfaz de Python para Spark) y pruebas de rendimiento. Le sirve a un médico que aprende análisis de datos porque muestra herramientas concretas para trabajar con grandes volúmenes de información clínica o de investigación.",
+      "destacado": false
     }
   }
 }

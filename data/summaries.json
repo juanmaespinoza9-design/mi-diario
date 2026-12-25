@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:04:01Z",
+  "generated_at": "2026-12-25T10:03:21Z",
   "summaries": {
     "5655bade027c": {
       "resumen": "Estudio multicéntrico publicado en JACC que propone un método de referencia para armonizar los valores de T1 mapping nativo (una técnica de resonancia magnética cardíaca que detecta fibrosis difusa e infiltración miocárdica) entre distintos equipos de resonancia. Interesa porque hoy esos valores varían según la marca y el protocolo del resonador, lo que dificulta comparar estudios entre centros.",
@@ -19,10 +19,6 @@
       "resumen": "Estudio publicado en JACC que encontró una alta prevalencia de inflamación coronaria, evaluada por imagen, en pacientes clínicamente estables después de un infarto de miocardio, a pesar de tener valores bajos de proteína C reactiva ultrasensible (hsCRP). Vale la pena mirarlo porque cuestiona si la hsCRP alcanza sola para descartar inflamación residual tras un evento coronario.",
       "destacado": true,
       "analisis": "Diseño: Estudio observacional (de cohorte), según el título, que evalúa inflamación coronaria por imagen en pacientes post-infarto; sin abstract no puede precisarse aleatorización, cegamiento, número de centros ni de pacientes.\nPoblación: Pacientes clínicamente estables luego de un infarto de miocardio, con valores bajos de proteína C reactiva ultrasensible (hsCRP).\nIntervención: No aplica una intervención terapéutica; se mide la prevalencia de inflamación coronaria (probablemente por imagen) y se compara contra el valor de hsCRP de cada paciente.\nResultados: No disponibles por no contar con el abstract.\nLimitaciones: Sin el abstract no se puede evaluar el método de imagen usado para medir inflamación, el tamaño muestral ni los factores de confusión considerados.\nMensaje: Si se confirma, sugeriría que la hsCRP sola puede subestimar la inflamación coronaria residual tras un infarto, con posibles implicancias para decidir quién se beneficia de terapias antiinflamatorias dirigidas.\nNota: análisis sin acceso al abstract."
-    },
-    "bd0c6c6a6c18": {
-      "resumen": "Editorial del editor en jefe del European Heart Journal (EHJ) que repasa la historia y la evolución de la revista desde su fundación. Es más una pieza institucional y de aniversario que un artículo con hallazgos propios, pero sirve para dimensionar el lugar que ocupa esta publicación entre las referencias en cardiología.",
-      "destacado": false
     },
     "400ba327cdac": {
       "resumen": "Balance de fin de año de TCTMD sobre las nuevas guías de prevención cardiovascular publicadas y los desafíos para llevarlas de la evidencia a la práctica clínica diaria. Vale la pena mirarlo porque resume en un solo lugar los cambios más relevantes en prevención primaria y secundaria del año, y los obstáculos típicos para implementarlos en el consultorio.",
@@ -44,13 +40,6 @@
       "resumen": "Artículo de KDnuggets sobre Nod, un agente de inteligencia artificial de código abierto creado por el equipo de n8n (herramienta de automatización de flujos de trabajo), que opera con su propia computadora virtual y puede configurarse con el modelo GLM-5.4. Le sirve a quien aprende análisis de datos porque muestra cómo conectar aplicaciones propias y automatizar tareas cotidianas con un agente que puede manejar herramientas por su cuenta.",
       "destacado": false
     },
-    "1d1d88490450": {
-      "resumen": "Artículo de Towards Data Science que explica cómo compartir paneles (dashboards) hechos con Claude aplicando seguridad a nivel de fila (row-level security) en Google Cloud, de forma que cada usuario vea solo sus propios datos. Le sirve a quien aprende análisis de datos porque combina un caso práctico de control de acceso a datos con el uso de Claude para generar reportes, algo clave al compartir informes con distintos públicos.",
-      "destacado": false
-    },
-    "0b782c4bb093": {
-      "resumen": "Marcello Calandra, periodista de rugby, dejó un mensaje de cierre de año dirigido a toda la región."
-    },
     "61a9eafa0d27": {
       "resumen": "Datasette Edit es una nueva forma de usar Datasette, herramienta de código abierto para explorar bases de datos, pensada para crear, modificar y limpiar archivos de bases de datos SQLite (Structured Query Language, lenguaje de consulta estructurado) sin programar demasiado. Le sirve a un médico que se inicia en el análisis de datos porque permite editar y depurar tablas de forma visual antes de pasar a consultas más avanzadas.",
       "destacado": false
@@ -63,25 +52,9 @@
       "resumen": "Expresión de preocupación (expression of concern) publicada sobre la guía conjunta 2026 de la American Heart Association (AHA), el American College of Cardiology (ACC) y otras sociedades para el manejo de la miocardiopatía hipertrófica. Vale la pena mirarla porque es un aviso editorial sobre posibles problemas en un documento que hoy orienta decisiones de diagnóstico y tratamiento en la práctica diaria.",
       "destacado": false
     },
-    "9385db998b2e": {
-      "resumen": "Hilo de saludos navideños de la comunidad de Hacker News, sin contenido técnico específico de ciencia de datos o inteligencia artificial (IA). Se lo incluye solo por completitud del relevamiento de la sección.",
-      "destacado": false
-    },
-    "c820671ce05e": {
-      "resumen": "Nota del blog de Jeff Geerling sobre cómo armar un \"Hackintosh\" (instalar macOS en hardware que no es de Apple) usando una placa Thelio Astra con GPU de AMD. Es más hobbismo de hardware que ciencia de datos propiamente dicha, pero puede interesarle a quien arma o personaliza su propia compu para correr modelos o análisis.",
-      "destacado": false
-    },
     "356f786cca4b": {
       "resumen": "El autor evaluó 39 motores de reconocimiento óptico de caracteres (OCR, por sus siglas en inglés) en 6 tareas distintas para ver cuál conviene según el tipo de documento. Le sirve a un médico que aprende análisis de datos porque el OCR es la puerta de entrada para digitalizar historias clínicas e informes escaneados y convertirlos en datos analizables.",
       "destacado": true
-    },
-    "4db8d3602c3a": {
-      "resumen": "Notas de la nueva versión 1.101.0 del lenguaje de programación Rust. Es una actualización técnica de un lenguaje de sistemas que no es el más usado en análisis de datos clínicos, pero aparece cada vez más detrás de herramientas de infraestructura de datos e inteligencia artificial (IA) por su velocidad.",
-      "destacado": false
-    },
-    "d7b04f0e5a16": {
-      "resumen": "Anuncio de \"Puli 1.5\", una actualización de producto de Loyal (empresa dedicada a investigación de salud y longevidad animal apoyada en inteligencia artificial). El título no detalla de qué se trata puntualmente la actualización, pero se incluye porque ejemplifica cómo la IA se aplica hoy también a la medicina veterinaria y la investigación biomédica.",
-      "destacado": false
     },
     "eec50c47bb4a": {
       "resumen": "Artículo de KDnuggets con 5 proyectos entretenidos para armar durante las vacaciones usando Claude Code y modelos de inteligencia artificial (IA) locales, es decir, que corren en la propia computadora sin depender de la nube. Le sirve a un médico que aprende análisis de datos porque propone ejercicios prácticos y acotados para perder el miedo a programar con IA.",
@@ -91,11 +64,31 @@
       "resumen": "El autor entrenó un robot simulado en MuJoCo (un motor de física para simulación de robots) y encontró que, al repetir el entrenamiento con cinco semillas aleatorias distintas, variar el tipo de piso durante el entrenamiento mejoró el desempeño un 30% frente a entrenar siempre en el mismo piso. Le sirve a un médico que aprende análisis de datos porque muestra, con un ejemplo concreto, por qué hay que repetir los experimentos con distintas semillas antes de confiar en un resultado de machine learning.",
       "destacado": false
     },
-    "58a9d9b4fe4a": {
-      "resumen": "Qué jugadores argentinos de rugby van a estar en cancha en los partidos de Boxing Day de la Premiership inglesa."
+    "bc6e3fc9b9f6": {
+      "resumen": "Simon Willison repasa dbshare.town, el proyecto de Alex Garcia para publicar bases de datos SQLite (Structured Query Language, lenguaje de consulta estructurado; motor de base de datos liviano que no necesita servidor) usando AT Protocol, el protocolo descentralizado que también usa Bluesky. Le sirve a un médico que aprende análisis de datos porque muestra una forma simple de compartir datasets propios sin montar infraestructura pesada.",
+      "destacado": false
     },
-    "5f303ad750e7": {
-      "resumen": "Un repaso al año de Tomás Albornoz, que terminó 2026 como el goleador de Los Pumas."
+    "c617be984197": {
+      "resumen": "Nota de investigación sobre denuncias de que Amazon somete a sus trabajadoras embarazadas a tareas físicas exigentes (levantar, trasladar y forzar peso) en violación de las adaptaciones que deberían recibir. No tiene relación con ciencia de datos ni inteligencia artificial (IA); se lo incluye solo por completitud del relevamiento de la sección.",
+      "destacado": false
+    },
+    "a2c3e55d182c": {
+      "resumen": "Investigación de seguridad que describe una cadena de ataque completa sobre AirDrop, el protocolo de transferencia de archivos de Apple, explotable sin ninguna interacción de la víctima (\"0-click\") a partir de una falla en TLS (Transport Layer Security, el protocolo que cifra las conexiones). Le sirve a quien aprende análisis de datos porque es un recordatorio de que hasta los protocolos de transferencia más usados pueden tener fallas críticas de seguridad.",
+      "destacado": false
+    },
+    "e858143899b7": {
+      "resumen": "El autor cuenta por qué diseñó Roc, un lenguaje de programación funcional, siguiendo el patrón \"sans-io\" (que separa la lógica pura del manejo de entrada/salida, como leer archivos o hacer pedidos de red). Le sirve a quien aprende análisis de datos porque ese patrón facilita testear y reutilizar el código que procesa datos, separándolo de dónde vienen o adónde van esos datos.",
+      "destacado": false
+    },
+    "ed71a8a4f38b": {
+      "resumen": "Se detectó una puerta trasera (backdoor) oculta en el código upstream de anacron, una utilidad de Unix/Linux que ejecuta tareas programadas, presente desde diciembre de 2025. Le sirve a quien aprende análisis de datos porque es un caso concreto de ataque a la cadena de suministro de software (supply chain), algo a tener en cuenta al instalar herramientas y librerías para trabajar con datos.",
+      "destacado": false
+    },
+    "fd837fe83449": {
+      "resumen": "Repasamos qué jugadores argentinos de rugby van a tener minutos en los partidos de Boxing Day de la Premiership inglesa."
+    },
+    "af667f14295d": {
+      "resumen": "Un repaso de los jugadores de Los Pumas que ya llegaron a los 100 partidos con la camiseta y quiénes podrían sumarse a ese club en 2027."
     }
   }
 }

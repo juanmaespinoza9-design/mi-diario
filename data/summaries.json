@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T10:03:21Z",
+  "generated_at": "2026-12-25T22:04:18Z",
   "summaries": {
     "5655bade027c": {
       "resumen": "Estudio multicéntrico publicado en JACC que propone un método de referencia para armonizar los valores de T1 mapping nativo (una técnica de resonancia magnética cardíaca que detecta fibrosis difusa e infiltración miocárdica) entre distintos equipos de resonancia. Interesa porque hoy esos valores varían según la marca y el protocolo del resonador, lo que dificulta comparar estudios entre centros.",
@@ -20,10 +20,6 @@
       "destacado": true,
       "analisis": "Diseño: Estudio observacional (de cohorte), según el título, que evalúa inflamación coronaria por imagen en pacientes post-infarto; sin abstract no puede precisarse aleatorización, cegamiento, número de centros ni de pacientes.\nPoblación: Pacientes clínicamente estables luego de un infarto de miocardio, con valores bajos de proteína C reactiva ultrasensible (hsCRP).\nIntervención: No aplica una intervención terapéutica; se mide la prevalencia de inflamación coronaria (probablemente por imagen) y se compara contra el valor de hsCRP de cada paciente.\nResultados: No disponibles por no contar con el abstract.\nLimitaciones: Sin el abstract no se puede evaluar el método de imagen usado para medir inflamación, el tamaño muestral ni los factores de confusión considerados.\nMensaje: Si se confirma, sugeriría que la hsCRP sola puede subestimar la inflamación coronaria residual tras un infarto, con posibles implicancias para decidir quién se beneficia de terapias antiinflamatorias dirigidas.\nNota: análisis sin acceso al abstract."
     },
-    "400ba327cdac": {
-      "resumen": "Balance de fin de año de TCTMD sobre las nuevas guías de prevención cardiovascular publicadas y los desafíos para llevarlas de la evidencia a la práctica clínica diaria. Vale la pena mirarlo porque resume en un solo lugar los cambios más relevantes en prevención primaria y secundaria del año, y los obstáculos típicos para implementarlos en el consultorio.",
-      "destacado": false
-    },
     "3e37c1634356": {
       "resumen": "Perfil o entrevista breve de TCTMD a Toluwalase Awoyemi, MD, DPhil, dentro de su cobertura habitual de voces en cardiología. El título no aporta más detalle sobre el contenido, pero vale la pena mirarlo para conocer la trayectoria o la mirada de esta persona dentro de la especialidad.",
       "destacado": false
@@ -34,14 +30,6 @@
     },
     "fe29d51b7bdc": {
       "resumen": "Balance de fin de año de TCTMD sobre cardiología estructural (intervenciones percutáneas sobre válvulas y otras estructuras del corazón), que según el título ya dejó atrás la etapa de \"novedad\" para consolidarse como tratamiento establecido. Vale la pena mirarlo porque sintetiza hacia dónde avanzó en el último año esta rama del intervencionismo y qué tan madura está hoy esa tecnología.",
-      "destacado": false
-    },
-    "ded2389b9b04": {
-      "resumen": "Artículo de KDnuggets sobre Nod, un agente de inteligencia artificial de código abierto creado por el equipo de n8n (herramienta de automatización de flujos de trabajo), que opera con su propia computadora virtual y puede configurarse con el modelo GLM-5.4. Le sirve a quien aprende análisis de datos porque muestra cómo conectar aplicaciones propias y automatizar tareas cotidianas con un agente que puede manejar herramientas por su cuenta.",
-      "destacado": false
-    },
-    "61a9eafa0d27": {
-      "resumen": "Datasette Edit es una nueva forma de usar Datasette, herramienta de código abierto para explorar bases de datos, pensada para crear, modificar y limpiar archivos de bases de datos SQLite (Structured Query Language, lenguaje de consulta estructurado) sin programar demasiado. Le sirve a un médico que se inicia en el análisis de datos porque permite editar y depurar tablas de forma visual antes de pasar a consultas más avanzadas.",
       "destacado": false
     },
     "167a08901f68": {
@@ -60,35 +48,47 @@
       "resumen": "Artículo de KDnuggets con 5 proyectos entretenidos para armar durante las vacaciones usando Claude Code y modelos de inteligencia artificial (IA) locales, es decir, que corren en la propia computadora sin depender de la nube. Le sirve a un médico que aprende análisis de datos porque propone ejercicios prácticos y acotados para perder el miedo a programar con IA.",
       "destacado": false
     },
-    "4dc729063e96": {
-      "resumen": "El autor entrenó un robot simulado en MuJoCo (un motor de física para simulación de robots) y encontró que, al repetir el entrenamiento con cinco semillas aleatorias distintas, variar el tipo de piso durante el entrenamiento mejoró el desempeño un 30% frente a entrenar siempre en el mismo piso. Le sirve a un médico que aprende análisis de datos porque muestra, con un ejemplo concreto, por qué hay que repetir los experimentos con distintas semillas antes de confiar en un resultado de machine learning.",
-      "destacado": false
-    },
     "bc6e3fc9b9f6": {
       "resumen": "Simon Willison repasa dbshare.town, el proyecto de Alex Garcia para publicar bases de datos SQLite (Structured Query Language, lenguaje de consulta estructurado; motor de base de datos liviano que no necesita servidor) usando AT Protocol, el protocolo descentralizado que también usa Bluesky. Le sirve a un médico que aprende análisis de datos porque muestra una forma simple de compartir datasets propios sin montar infraestructura pesada.",
       "destacado": false
     },
-    "c617be984197": {
-      "resumen": "Nota de investigación sobre denuncias de que Amazon somete a sus trabajadoras embarazadas a tareas físicas exigentes (levantar, trasladar y forzar peso) en violación de las adaptaciones que deberían recibir. No tiene relación con ciencia de datos ni inteligencia artificial (IA); se lo incluye solo por completitud del relevamiento de la sección.",
+    "7f5462eec138": {
+      "resumen": "Balance de fin de año de TCTMD centrado en electrofisiología cardíaca, con tres protagonistas del año: el cierre percutáneo de la orejuela auricular izquierda (LAAO, por sus siglas en inglés, una técnica para prevenir ACV en pacientes con fibrilación auricular que no toleran anticoagulantes), la ablación por campo pulsado (PFA, pulsed-field ablation, una energía más nueva y selectiva que el calor o el frío tradicionales) y la estimulación del sistema de conducción cardíaco. Vale la pena mirarlo porque resume las tres líneas que más crecieron en arritmología este año y hacia dónde apuntan en 2027.",
       "destacado": false
     },
-    "a2c3e55d182c": {
-      "resumen": "Investigación de seguridad que describe una cadena de ataque completa sobre AirDrop, el protocolo de transferencia de archivos de Apple, explotable sin ninguna interacción de la víctima (\"0-click\") a partir de una falla en TLS (Transport Layer Security, el protocolo que cifra las conexiones). Le sirve a quien aprende análisis de datos porque es un recordatorio de que hasta los protocolos de transferencia más usados pueden tener fallas críticas de seguridad.",
+    "eb119aff021b": {
+      "resumen": "Hacker News destaca el lanzamiento de la versión 1.0 de Freenet, una red descentralizada pensada para alojar y compartir contenido de forma resistente a la censura, sin depender de servidores centrales. Le sirve a un médico que aprende análisis de datos porque es un ejemplo concreto de arquitectura \"peer-to-peer\" (de par a par) para almacenar y distribuir información sin un punto único de control.",
       "destacado": false
     },
-    "e858143899b7": {
-      "resumen": "El autor cuenta por qué diseñó Roc, un lenguaje de programación funcional, siguiendo el patrón \"sans-io\" (que separa la lógica pura del manejo de entrada/salida, como leer archivos o hacer pedidos de red). Le sirve a quien aprende análisis de datos porque ese patrón facilita testear y reutilizar el código que procesa datos, separándolo de dónde vienen o adónde van esos datos.",
+    "577c38c99564": {
+      "resumen": "Hilo abierto de preguntas en Hacker News para la edición navideña, donde la comunidad comparte qué proyectos, lecturas o herramientas los acompañan en estas fiestas. Le sirve a quien aprende análisis de datos como termómetro informal de qué temas y herramientas están circulando hoy entre quienes trabajan en tecnología.",
       "destacado": false
     },
-    "ed71a8a4f38b": {
-      "resumen": "Se detectó una puerta trasera (backdoor) oculta en el código upstream de anacron, una utilidad de Unix/Linux que ejecuta tareas programadas, presente desde diciembre de 2025. Le sirve a quien aprende análisis de datos porque es un caso concreto de ataque a la cadena de suministro de software (supply chain), algo a tener en cuenta al instalar herramientas y librerías para trabajar con datos.",
+    "b6e88a239882": {
+      "resumen": "Presentación de Inference Cooperative, un proyecto que propone compartir infraestructura de cómputo entre varios participantes para correr inferencia de modelos de inteligencia artificial (IA, es decir, hacerlos responder consultas ya entrenados) de forma cooperativa. Le sirve a quien aprende análisis de datos porque muestra una alternativa para acceder a cómputo de IA sin depender de un único proveedor en la nube.",
       "destacado": false
     },
-    "fd837fe83449": {
-      "resumen": "Repasamos qué jugadores argentinos de rugby van a tener minutos en los partidos de Boxing Day de la Premiership inglesa."
+    "d383c390fcb4": {
+      "resumen": "Simon Willison comparte un experimento navideño y lúdico en el que le pide a un modelo de inteligencia artificial (IA) que dibuje una banda de bronces de pelícanos tocando villancicos, siguiendo su broma habitual de usar pelícanos como prueba informal para comparar qué tan bien dibujan o razonan distintos modelos. Le sirve a quien aprende análisis de datos como forma entretenida de ver, con un mismo pedido, las diferencias de capacidad entre modelos de IA.",
+      "destacado": false
     },
-    "af667f14295d": {
-      "resumen": "Un repaso de los jugadores de Los Pumas que ya llegaron a los 100 partidos con la camiseta y quiénes podrían sumarse a ese club en 2027."
+    "4f2ac1f04158": {
+      "resumen": "Hilo de Hacker News donde los usuarios discuten si Anthropic usa las conversaciones de quienes se excluyeron (opt-out) del entrenamiento para construir entornos de entrenamiento por refuerzo (RL, reinforcement learning, una técnica donde el modelo aprende por prueba y error según una recompensa) de sus modelos Claude. Le sirve a un médico que aprende análisis de datos porque toca un tema central de la IA actual: qué pasa realmente con los datos que un usuario cree haber excluido del entrenamiento.",
+      "destacado": false
+    },
+    "b1fe2924be66": {
+      "resumen": "Artículo de Towards Data Science que repasa 4 decisiones de diseño detrás de un agente construido con Claude Code capaz de editar videos cortos de YouTube (YouTube Shorts) de forma automática. Le sirve a un médico que aprende análisis de datos porque muestra, con un caso concreto, cómo estructurar un agente de inteligencia artificial (IA) para resolver una tarea compleja de varios pasos.",
+      "destacado": false
+    },
+    "c8c84f9757f2": {
+      "resumen": "Simon Willison explica, como cierre de su calendario de adviento sobre Datasette (herramienta de código abierto para explorar bases de datos), su flujo de trabajo para construir y publicar plugins (extensiones) de Datasette. Le sirve a un médico que aprende análisis de datos porque describe paso a paso cómo extender una herramienta de datos con funcionalidades propias.",
+      "destacado": false
+    },
+    "1bf3589d7420": {
+      "resumen": "Se juega la fecha 8 del United Rugby Championship, el torneo que reúne franquicias de Irlanda, Escocia, Gales, Italia y Sudáfrica, con varios jugadores de Los Pumas en cancha."
+    },
+    "302fce60498b": {
+      "resumen": "Un repaso de las cuatro conquistas (tries) que anotó el tucumano Mateo Carreras con Los Pumas durante 2026, que lo consagraron como uno de los máximos anotadores del año."
     }
   }
 }

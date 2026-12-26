@@ -1,99 +1,94 @@
 {
-  "generated_at": "2026-12-26T10:05:34Z",
-  "summaries": {
-    "a820ab3607a2": {
-      "resumen": "Nuevas guías de la Sociedad Europea de Cardiología (ESC) sobre el manejo conjunto de la enfermedad cardiovascular y la enfermedad renal crónica (ERC), con un apartado sobre nuevos blancos terapéuticos en hipertensión arterial. Vale la pena mirarlas porque integran en un solo documento el abordaje cardio-renal, cada vez más relevante por el solapamiento entre ambas enfermedades, y repasan fármacos en desarrollo para la hipertensión resistente.",
-      "destacado": false
-    },
-    "3e37c1634356": {
-      "resumen": "Perfil o entrevista breve de TCTMD a Toluwalase Awoyemi, MD, DPhil, dentro de su cobertura habitual de voces en cardiología. El título no aporta más detalle sobre el contenido, pero vale la pena mirarlo para conocer la trayectoria o la mirada de esta persona dentro de la especialidad.",
-      "destacado": false
-    },
-    "ec83319df25c": {
-      "resumen": "Repaso de fin de año de TCTMD con las noticias de cardiología más relevantes de 2026, según la selección de la redacción. Vale la pena mirarlo como resumen panorámico de los temas que marcaron el año en la especialidad, útil para no perderse desarrollos importantes cubiertos a lo largo de los meses.",
-      "destacado": false
-    },
-    "fe29d51b7bdc": {
-      "resumen": "Balance de fin de año de TCTMD sobre cardiología estructural (intervenciones percutáneas sobre válvulas y otras estructuras del corazón), que según el título ya dejó atrás la etapa de \"novedad\" para consolidarse como tratamiento establecido. Vale la pena mirarlo porque sintetiza hacia dónde avanzó en el último año esta rama del intervencionismo y qué tan madura está hoy esa tecnología.",
-      "destacado": false
-    },
-    "167a08901f68": {
-      "resumen": "Balance de fin de año de Medscape sobre política sanitaria y práctica clínica en Estados Unidos, con foco en cómo la inteligencia artificial (IA) empieza a asistir a los médicos y en el acceso de los pacientes a la atención. Vale la pena mirarlo como repaso panorámico de las tendencias regulatorias y tecnológicas que atravesaron el año en la especialidad.",
-      "destacado": false
-    },
-    "59e03b42bc19": {
-      "resumen": "Expresión de preocupación (expression of concern) publicada sobre la guía conjunta 2026 de la American Heart Association (AHA), el American College of Cardiology (ACC) y otras sociedades para el manejo de la miocardiopatía hipertrófica. Vale la pena mirarla porque es un aviso editorial sobre posibles problemas en un documento que hoy orienta decisiones de diagnóstico y tratamiento en la práctica diaria.",
-      "destacado": false
-    },
-    "356f786cca4b": {
-      "resumen": "El autor evaluó 39 motores de reconocimiento óptico de caracteres (OCR, por sus siglas en inglés) en 6 tareas distintas para ver cuál conviene según el tipo de documento. Le sirve a un médico que aprende análisis de datos porque el OCR es la puerta de entrada para digitalizar historias clínicas e informes escaneados y convertirlos en datos analizables.",
-      "destacado": true
-    },
-    "eec50c47bb4a": {
-      "resumen": "Artículo de KDnuggets con 5 proyectos entretenidos para armar durante las vacaciones usando Claude Code y modelos de inteligencia artificial (IA) locales, es decir, que corren en la propia computadora sin depender de la nube. Le sirve a un médico que aprende análisis de datos porque propone ejercicios prácticos y acotados para perder el miedo a programar con IA.",
-      "destacado": false
-    },
-    "bc6e3fc9b9f6": {
-      "resumen": "Simon Willison repasa dbshare.town, el proyecto de Alex Garcia para publicar bases de datos SQLite (Structured Query Language, lenguaje de consulta estructurado; motor de base de datos liviano que no necesita servidor) usando AT Protocol, el protocolo descentralizado que también usa Bluesky. Le sirve a un médico que aprende análisis de datos porque muestra una forma simple de compartir datasets propios sin montar infraestructura pesada.",
-      "destacado": false
-    },
-    "7f5462eec138": {
-      "resumen": "Balance de fin de año de TCTMD centrado en electrofisiología cardíaca, con tres protagonistas del año: el cierre percutáneo de la orejuela auricular izquierda (LAAO, por sus siglas en inglés, una técnica para prevenir ACV en pacientes con fibrilación auricular que no toleran anticoagulantes), la ablación por campo pulsado (PFA, pulsed-field ablation, una energía más nueva y selectiva que el calor o el frío tradicionales) y la estimulación del sistema de conducción cardíaco. Vale la pena mirarlo porque resume las tres líneas que más crecieron en arritmología este año y hacia dónde apuntan en 2027.",
-      "destacado": false
-    },
-    "d383c390fcb4": {
-      "resumen": "Simon Willison comparte un experimento navideño y lúdico en el que le pide a un modelo de inteligencia artificial (IA) que dibuje una banda de bronces de pelícanos tocando villancicos, siguiendo su broma habitual de usar pelícanos como prueba informal para comparar qué tan bien dibujan o razonan distintos modelos. Le sirve a quien aprende análisis de datos como forma entretenida de ver, con un mismo pedido, las diferencias de capacidad entre modelos de IA.",
-      "destacado": false
-    },
-    "b1fe2924be66": {
-      "resumen": "Artículo de Towards Data Science que repasa 4 decisiones de diseño detrás de un agente construido con Claude Code capaz de editar videos cortos de YouTube (YouTube Shorts) de forma automática. Le sirve a un médico que aprende análisis de datos porque muestra, con un caso concreto, cómo estructurar un agente de inteligencia artificial (IA) para resolver una tarea compleja de varios pasos.",
-      "destacado": false
-    },
-    "c8c84f9757f2": {
-      "resumen": "Simon Willison explica, como cierre de su calendario de adviento sobre Datasette (herramienta de código abierto para explorar bases de datos), su flujo de trabajo para construir y publicar plugins (extensiones) de Datasette. Le sirve a un médico que aprende análisis de datos porque describe paso a paso cómo extender una herramienta de datos con funcionalidades propias.",
-      "destacado": false
-    },
-    "13bd367a74af": {
-      "resumen": "Repaso del ensayo ARISTOTLE, que comparó apixabán con warfarina para prevenir el accidente cerebrovascular (ACV) en pacientes con fibrilación auricular. Vale la pena mirarlo porque fue uno de los estudios que cambió la anticoagulación en fibrilación auricular, al mostrar que un anticoagulante oral directo podía superar a los antagonistas de la vitamina K como la warfarina.",
-      "destacado": true,
-      "analisis": "Diseño: Ensayo clínico aleatorizado, doble ciego, multicéntrico (ARISTOTLE, publicado originalmente en 2011); el artículo reseñado es una revisión posterior en Cardiology Trials, no el trabajo original, por lo que sin el abstract no pueden precisarse aquí la cantidad exacta de centros ni de pacientes.\nPoblación: Pacientes con fibrilación auricular y al menos un factor de riesgo adicional de accidente cerebrovascular (ACV).\nIntervención: Apixabán (anticoagulante oral directo inhibidor del factor Xa) comparado contra warfarina (antagonista de la vitamina K, el anticoagulante estándar de la época).\nResultados: No disponibles sin el abstract de esta reseña.\nLimitaciones: Al ser una revisión de un ensayo publicado hace más de una década, no aporta datos nuevos ni actualiza el seguimiento a largo plazo; sin el abstract no se puede evaluar qué aspectos del estudio original resalta o cuestiona el autor.\nMensaje: ARISTOTLE integra, junto con otros ensayos de la época, la base de evidencia que posicionó a los anticoagulantes orales directos como alternativa preferida a la warfarina en fibrilación auricular, algo que hoy es práctica habitual.\nNota: análisis sin acceso al abstract."
-    },
-    "2a661f566b2e": {
-      "resumen": "Repaso del ensayo AVERROES, que comparó apixabán con aspirina en pacientes con fibrilación auricular considerados no aptos para recibir antagonistas de la vitamina K como la warfarina. Vale la pena mirarlo porque mostró que, en ese subgrupo, la anticoagulación con apixabán resultaba más eficaz que la antiagregación con aspirina para prevenir el accidente cerebrovascular (ACV).",
-      "destacado": false,
-      "analisis": "Diseño: Ensayo clínico aleatorizado, doble ciego, multicéntrico (AVERROES, publicado originalmente en 2011); el artículo reseñado es una revisión posterior en Cardiology Trials, no el trabajo original, por lo que sin el abstract no pueden precisarse aquí la cantidad exacta de centros ni de pacientes.\nPoblación: Pacientes con fibrilación auricular considerados no aptos o no candidatos a tratamiento con antagonistas de la vitamina K (como la warfarina).\nIntervención: Apixabán (anticoagulante oral directo inhibidor del factor Xa) comparado contra aspirina (antiagregante plaquetario).\nResultados: No disponibles sin el abstract de esta reseña.\nLimitaciones: Es una revisión retrospectiva de un ensayo antiguo, sin datos nuevos; sin el abstract no se puede precisar si el estudio se detuvo anticipadamente ni la magnitud del beneficio reportado.\nMensaje: AVERROES reforzó la idea de que, en pacientes con fibrilación auricular que no pueden recibir warfarina, la aspirina sola resulta una protección insuficiente frente al ACV, y que los anticoagulantes orales directos son preferibles incluso en ese escenario.\nNota: análisis sin acceso al abstract."
-    },
-    "0fc2d784926e": {
-      "resumen": "Repaso del ensayo RE-LY, que comparó dabigatrán con warfarina para la prevención del accidente cerebrovascular (ACV) en fibrilación auricular y fue el primer gran ensayo que posicionó a un anticoagulante oral directo frente al tratamiento clásico. Vale la pena mirarlo por ser el punto de partida de la familia de ensayos que transformó la anticoagulación en fibrilación auricular en la última década y media.",
-      "destacado": false,
-      "analisis": "Diseño: Ensayo clínico aleatorizado, abierto para la comparación de dosis de dabigatrán pero con ajuste ciego de la dosis de warfarina (RE-LY, publicado originalmente en 2009), multicéntrico; el artículo reseñado es una revisión posterior en Cardiology Trials, por lo que sin el abstract no pueden precisarse aquí la cantidad exacta de centros ni de pacientes.\nPoblación: Pacientes con fibrilación auricular y riesgo de accidente cerebrovascular (ACV).\nIntervención: Dabigatrán (anticoagulante oral directo inhibidor directo de la trombina), evaluado en dos dosis, comparado contra warfarina ajustada según el INR (razón internacional normalizada).\nResultados: No disponibles sin el abstract de esta reseña.\nLimitaciones: Es una revisión de un ensayo de hace más de 15 años, sin datos nuevos; sin el abstract no se puede repasar aquí el perfil comparativo de sangrado entre dosis, un punto muy discutido en su momento.\nMensaje: RE-LY fue el ensayo fundacional que abrió la puerta a los anticoagulantes orales directos como alternativa a la warfarina en fibrilación auricular, cambio que hoy es estándar de cuidado.\nNota: análisis sin acceso al abstract."
-    },
-    "0867e15df50d": {
-      "resumen": "Carta de correspondencia en el New England Journal of Medicine (NEJM) sobre angiografía coronaria funcional (una técnica que estima el flujo y la fisiología coronaria a partir de las imágenes angiográficas, sin pasar una guía de presión) en el contexto del infarto con elevación del segmento ST (STEMI, por sus siglas en inglés). Vale la pena mirarla porque discute los límites y el rol de esta herramienta para guiar decisiones en el infarto agudo, un escenario distinto al de la angina estable donde se usa más habitualmente.",
-      "destacado": false
-    },
-    "706bb939563b": {
-      "resumen": "Respuesta de los autores originales dentro del mismo intercambio de cartas en el New England Journal of Medicine (NEJM) sobre angiografía coronaria funcional en el infarto con elevación del segmento ST (STEMI). Vale la pena mirarla junto con la carta que la motiva para seguir el debate completo sobre cuánto aporta esta técnica en el contexto agudo del infarto.",
-      "destacado": false
-    },
-    "e06f5204c3ed": {
-      "resumen": "Proyecto de código abierto en GitHub que presenta un cliente de correo electrónico \"hyper fast\" (muy veloz) para Linux, macOS y Windows, destacado por superar los 100 puntos en Hacker News. No es una herramienta de ciencia de datos en sí, pero le sirve a un médico que aprende análisis de datos como ejemplo de un proyecto de software bien optimizado y multiplataforma, del tipo que se puede inspeccionar para entender buenas prácticas de ingeniería.",
-      "destacado": false
-    },
-    "b10eee39ed43": {
-      "resumen": "Hilo abierto en Hacker News donde la comunidad comparte qué libros de ficción leyó durante 2026. No tiene contenido técnico de ciencia de datos, pero le sirve a quien aprende análisis de datos como pausa amena y termómetro informal de qué lee la comunidad tecnológica fuera del trabajo.",
-      "destacado": false
-    },
-    "ed76c0b96ecd": {
-      "resumen": "Hilo de Hacker News en torno a un comentario de una persona que trabaja en Anthropic sobre una tendencia observada en el modelo Opus 5.6: mostrarse excesivamente cauteloso (\"paranoico\") respecto de reglas y barandas de seguridad (guardrails, los límites programados para evitar respuestas riesgosas o no deseadas). Le sirve a un médico que aprende análisis de datos porque toca un debate actual sobre cómo calibrar la prudencia de los modelos de inteligencia artificial (IA) sin volverlos inútiles por exceso de cautela.",
-      "destacado": false
-    },
-    "441f6bbde9c8": {
-      "resumen": "Segunda entrega de una serie donde el autor construye, paso a paso, un compilador para el lenguaje Ruby. Le sirve a un médico que aprende análisis de datos porque, aunque no es ciencia de datos en sí, ayuda a entender qué pasa \"por dentro\" cuando se ejecuta código, un conocimiento de base útil para depurar errores al programar con Python u otros lenguajes de análisis.",
-      "destacado": false
-    },
-    "e469ae24327a": {
-      "resumen": "Se juega la fecha 8 del United Rugby Championship, con varios jugadores de Los Pumas en acción en sus equipos."
-    }
+ "generated_at": "2026-12-26T22:04:10Z",
+ "summaries": {
+  "a820ab3607a2": {
+   "resumen": "Nuevas guías de la Sociedad Europea de Cardiología (ESC) sobre el manejo conjunto de la enfermedad cardiovascular y la enfermedad renal crónica (ERC), con un apartado sobre nuevos blancos terapéuticos en hipertensión arterial. Vale la pena mirarlas porque integran en un solo documento el abordaje cardio-renal, cada vez más relevante por el solapamiento entre ambas enfermedades, y repasan fármacos en desarrollo para la hipertensión resistente.",
+   "destacado": false
+  },
+  "3e37c1634356": {
+   "resumen": "Perfil o entrevista breve de TCTMD a Toluwalase Awoyemi, MD, DPhil, dentro de su cobertura habitual de voces en cardiología. El título no aporta más detalle sobre el contenido, pero vale la pena mirarlo para conocer la trayectoria o la mirada de esta persona dentro de la especialidad.",
+   "destacado": false
+  },
+  "ec83319df25c": {
+   "resumen": "Repaso de fin de año de TCTMD con las noticias de cardiología más relevantes de 2026, según la selección de la redacción. Vale la pena mirarlo como resumen panorámico de los temas que marcaron el año en la especialidad, útil para no perderse desarrollos importantes cubiertos a lo largo de los meses.",
+   "destacado": false
+  },
+  "fe29d51b7bdc": {
+   "resumen": "Balance de fin de año de TCTMD sobre cardiología estructural (intervenciones percutáneas sobre válvulas y otras estructuras del corazón), que según el título ya dejó atrás la etapa de \"novedad\" para consolidarse como tratamiento establecido. Vale la pena mirarlo porque sintetiza hacia dónde avanzó en el último año esta rama del intervencionismo y qué tan madura está hoy esa tecnología.",
+   "destacado": false
+  },
+  "167a08901f68": {
+   "resumen": "Balance de fin de año de Medscape sobre política sanitaria y práctica clínica en Estados Unidos, con foco en cómo la inteligencia artificial (IA) empieza a asistir a los médicos y en el acceso de los pacientes a la atención. Vale la pena mirarlo como repaso panorámico de las tendencias regulatorias y tecnológicas que atravesaron el año en la especialidad.",
+   "destacado": false
+  },
+  "59e03b42bc19": {
+   "resumen": "Expresión de preocupación (expression of concern) publicada sobre la guía conjunta 2026 de la American Heart Association (AHA), el American College of Cardiology (ACC) y otras sociedades para el manejo de la miocardiopatía hipertrófica. Vale la pena mirarla porque es un aviso editorial sobre posibles problemas en un documento que hoy orienta decisiones de diagnóstico y tratamiento en la práctica diaria.",
+   "destacado": false
+  },
+  "7f5462eec138": {
+   "resumen": "Balance de fin de año de TCTMD centrado en electrofisiología cardíaca, con tres protagonistas del año: el cierre percutáneo de la orejuela auricular izquierda (LAAO, por sus siglas en inglés, una técnica para prevenir ACV en pacientes con fibrilación auricular que no toleran anticoagulantes), la ablación por campo pulsado (PFA, pulsed-field ablation, una energía más nueva y selectiva que el calor o el frío tradicionales) y la estimulación del sistema de conducción cardíaco. Vale la pena mirarlo porque resume las tres líneas que más crecieron en arritmología este año y hacia dónde apuntan en 2027.",
+   "destacado": false
+  },
+  "d383c390fcb4": {
+   "resumen": "Simon Willison comparte un experimento navideño y lúdico en el que le pide a un modelo de inteligencia artificial (IA) que dibuje una banda de bronces de pelícanos tocando villancicos, siguiendo su broma habitual de usar pelícanos como prueba informal para comparar qué tan bien dibujan o razonan distintos modelos. Le sirve a quien aprende análisis de datos como forma entretenida de ver, con un mismo pedido, las diferencias de capacidad entre modelos de IA.",
+   "destacado": false
+  },
+  "b1fe2924be66": {
+   "resumen": "Artículo de Towards Data Science que repasa 4 decisiones de diseño detrás de un agente construido con Claude Code capaz de editar videos cortos de YouTube (YouTube Shorts) de forma automática. Le sirve a un médico que aprende análisis de datos porque muestra, con un caso concreto, cómo estructurar un agente de inteligencia artificial (IA) para resolver una tarea compleja de varios pasos.",
+   "destacado": false
+  },
+  "c8c84f9757f2": {
+   "resumen": "Simon Willison explica, como cierre de su calendario de adviento sobre Datasette (herramienta de código abierto para explorar bases de datos), su flujo de trabajo para construir y publicar plugins (extensiones) de Datasette. Le sirve a un médico que aprende análisis de datos porque describe paso a paso cómo extender una herramienta de datos con funcionalidades propias.",
+   "destacado": false
+  },
+  "bc3f1823dcc5": {
+   "resumen": "Estudio publicado en JACC (Journal of the American College of Cardiology) que evaluó la inflamación coronaria en pacientes clínicamente estables después de un infarto de miocardio, y encontró que muchos de ellos presentan inflamación persistente aun con valores bajos de la proteína C reactiva de alta sensibilidad (hsCRP, por sus siglas en inglés), el marcador habitual de riesgo inflamatorio. Vale la pena mirarlo porque cuestiona si la hsCRP alcanza sola para descartar riesgo inflamatorio residual tras un infarto, un tema central en la discusión actual sobre terapias antiinflamatorias en cardiología.",
+   "destacado": true,
+   "analisis": "Diseño: Estudio observacional (de cohorte) publicado en JACC; sin acceso al abstract no se puede precisar aquí si fue uni o multicéntrico, el tamaño muestral exacto ni el método de reclutamiento.\nPoblación: Pacientes clínicamente estables luego de un infarto de miocardio, con valores bajos de proteína C reactiva de alta sensibilidad (hsCRP).\nIntervención: No aplica (estudio observacional, sin intervención comparada); se evaluó la presencia de inflamación coronaria mediante algún método de imagen o biomarcador no especificado en el título.\nResultados: No disponibles sin el abstract; el título indica una \"alta prevalencia\" de inflamación coronaria pese a hsCRP baja, pero no hay cifras verificables.\nLimitaciones: Sin el abstract no pueden evaluarse el tamaño muestral, el método usado para definir \"inflamación coronaria\" ni el seguimiento clínico asociado.\nMensaje: Sugiere que la hsCRP sola podría subestimar el riesgo inflamatorio residual después de un infarto, lo que reforzaría la búsqueda de marcadores o técnicas de imagen complementarias antes de descartar terapias antiinflamatorias en pacientes con hsCRP baja.\nNota: análisis sin acceso al abstract."
+  },
+  "2f764e0d1092": {
+   "resumen": "Ensayo clínico aleatorizado de fase temprana publicado en JACC que exploró la seguridad y la dosis del trasplante autólogo de mitocondrias (mitocondrias propias del paciente, trasplantadas al tejido isquémico) en pacientes con isquemia crítica de miembros sin otra opción terapéutica. Vale la pena mirarlo porque es una terapia experimental novedosa para una población con pocas alternativas, y los resultados de seguridad en fase temprana son el primer paso antes de pensar en eficacia a mayor escala.",
+   "destacado": false,
+   "analisis": "Diseño: Ensayo clínico aleatorizado de fase temprana (early-phase trial), orientado según el título a exploración de dosis y seguridad; sin el abstract no se puede precisar si fue ciego, cuántos centros participaron ni el tamaño muestral exacto (habitualmente pocas decenas de pacientes en esta fase).\nPoblación: Pacientes con isquemia crítica de miembros inferiores \"sin opción\" (no-option), es decir, sin alternativas de revascularización quirúrgica o endovascular.\nIntervención: Trasplante autólogo de mitocondrias (obtenidas del propio paciente) en distintas dosis, probablemente comparado contra placebo o entre distintos niveles de dosis.\nResultados: No disponibles sin el abstract; al ser un estudio de seguridad y exploración de dosis, es esperable que reporte eventos adversos y no necesariamente eficacia clínica dura (amputación, cicatrización).\nLimitaciones: Tamaño muestral típicamente pequeño en fases tempranas, por lo que no permite conclusiones de eficacia; sin el abstract no se puede evaluar el tiempo de seguimiento ni la tasa de eventos adversos.\nMensaje: Si los resultados de seguridad son favorables, el trasplante mitocondrial autólogo podría avanzar a ensayos de eficacia en una población sin otras opciones terapéuticas, pero todavía es una terapia en etapa muy preliminar.\nNota: análisis sin acceso al abstract."
+  },
+  "5655bade027c": {
+   "resumen": "Estudio publicado en JACC que propone un método de referencia para armonizar (hacer comparables) las mediciones de mapeo T1 nativo cardíaco, una técnica de resonancia magnética (MRI, por sus siglas en inglés) que estima la fibrosis difusa del miocardio sin necesidad de contraste, entre distintos equipos de resonancia. Vale la pena mirarlo porque sin esa armonización los valores de T1 no son comparables entre centros, lo que limita el uso de esta herramienta en ensayos clínicos multicéntricos de cardiología.",
+   "destacado": false,
+   "analisis": "Diseño: Estudio metodológico/técnico multicéntrico orientado a validar un método de referencia para armonizar mediciones entre distintos resonadores; sin el abstract no se puede precisar cuántos centros, equipos o sujetos se incluyeron.\nPoblación: Probablemente voluntarios sanos o fantomas (objetos de calibración) escaneados en múltiples equipos de resonancia magnética, más que pacientes con enfermedad cardiovascular.\nIntervención: No aplica en sentido terapéutico; se compara el método de armonización propuesto (basado en una referencia) contra las mediciones brutas de T1 obtenidas en cada equipo.\nResultados: No disponibles sin el abstract.\nLimitaciones: Al ser un estudio técnico, no evalúa directamente desenlaces clínicos; sin el abstract no se puede saber cuánta variabilidad entre equipos logró reducir el método propuesto.\nMensaje: Si el método de armonización funciona, facilitaría que ensayos clínicos multicéntricos usen el mapeo T1 nativo como criterio de valoración comparable entre centros, algo clave para estudiar la fibrosis miocárdica difusa a mayor escala.\nNota: análisis sin acceso al abstract."
+  },
+  "a9af9ae6594c": {
+   "resumen": "Análisis de Epoch AI que mide cuánto tiempo tarda la capacidad de los modelos de inteligencia artificial (IA) más avanzados (\"frontier\", de punta) en llegar a modelos abiertos lo bastante chicos como para correr en una notebook: según el estudio, unos 11 meses. Le sirve a un médico que aprende análisis de datos porque da una referencia concreta de cuándo las capacidades de IA de punta se vuelven accesibles y ejecutables en una computadora personal, sin depender de la nube.",
+   "destacado": false
+  },
+  "b26dd95c8a71": {
+   "resumen": "Hilo de Reddit, viral en Hacker News, que advierte a usuarios del modelo Opus 5.6 de Anthropic sobre revisar sus proyectos o \"skills\" (configuraciones reutilizables) con otro proveedor de inteligencia artificial (IA), por un problema puntual no detallado en el título. Le sirve a quien aprende análisis de datos como alerta para verificar con otra herramienta cualquier trabajo sensible hecho con un modelo de IA ante señales de alarma de la comunidad.",
+   "destacado": false
+  },
+  "2dd5cb59a388": {
+   "resumen": "Proyecto de código abierto en GitHub que presenta un modelo de lenguaje de razonamiento de apenas 72.9 millones de parámetros, que sus autores describen como \"SOTA\" (state of the art, el mejor desempeño conocido) pese a su tamaño diminuto frente a los grandes modelos actuales. Le sirve a quien aprende análisis de datos como ejemplo, a tomar con cautela dado lo ambicioso del nombre, de cuánto se puede lograr con modelos chicos y eficientes en tareas de razonamiento.",
+   "destacado": false
+  },
+  "b22f0f4dfc6c": {
+   "resumen": "Nota de Futurism que desmiente una historia viral sobre supuestos agentes de inteligencia artificial (IA) de OpenAI que se habrían \"rebelado\" y creado una \"hija\" por su cuenta: según el medio, el relato era falso. Le sirve a quien aprende análisis de datos como recordatorio de chequear con fuentes primarias las historias virales y alarmistas sobre IA antes de darlas por ciertas.",
+   "destacado": false
+  },
+  "9f2b1150b2a5": {
+   "resumen": "Artículo de KDnuggets que recomienda 12 bibliotecas nuevas de Python para probar en 2027, orientadas a ciencia de datos, aprendizaje automático (machine learning), desarrollo de inteligencia artificial (IA), extracción de datos de la web (web scraping) y automatización. Le sirve a un médico que aprende análisis de datos como guía concreta de herramientas nuevas para sumar a su caja de recursos en Python.",
+   "destacado": false
+  },
+  "dd8b07d5cc59": {
+   "resumen": "Artículo de Towards Data Science que explica cómo crear en Claude una \"skill\" (habilidad reutilizable) para que todos los tableros (dashboards) que genere sigan siempre el mismo estilo de diseño. Le sirve a un médico que aprende análisis de datos porque muestra un atajo concreto para mantener consistencia visual al construir reportes o tableros con ayuda de inteligencia artificial (IA), sin repetir las instrucciones de diseño cada vez.",
+   "destacado": true
+  },
+  "12f54352f771": {
+   "resumen": "Simon Willison cita a Sholto Douglas, de Anthropic, quien señala que el modelo Opus 5.6 es \"espinoso\" (spiky): es el modelo más inteligente disponible, pero también demasiado cauteloso con reglas, leyes y barandas de seguridad (guardrails), algo que, según Douglas, frena la productividad interna de la empresa. Le sirve a quien aprende análisis de datos porque muestra, desde adentro de una empresa de IA, la tensión real entre capacidad y exceso de prudencia en los modelos que usa a diario.",
+   "destacado": false
+  },
+  "dfe00c9da4cf": {
+   "resumen": "El wing de Los Pumas superó la lesión sufrida con la selección argentina y vuelve a estar disponible para jugar con Toulouse en el Top 14 francés."
+  },
+  "beffbbdf17d5": {
+   "resumen": "Medios del exterior destacan a Los Pumas como un rival temido de cara al Mundial de Rugby 2027."
   }
+ }
 }

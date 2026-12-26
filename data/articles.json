@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T21:23:06.184019+00:00",
+ "generated_at": "2026-12-26T02:26:27.620148+00:00",
  "sections": [
   {
    "id": "cardiologia",
@@ -50,6 +50,14 @@
      "id": "59e03b42bc19"
     },
     {
+     "title": "Review of the ARISTOTLE trial",
+     "link": "https://cardiologytrials.substack.com/p/review-of-the-aristotle-trial",
+     "source": "Cardiology Trials",
+     "published": "2026-12-22T11:00:31+00:00",
+     "copete": "Apixaban versus Warfarin in Patients with Atrial Fibrillation",
+     "id": "13bd367a74af"
+    },
+    {
      "title": "ESC Guidelines for the management of cardiovascular disease and chronic kidney disease and novel therapeutic targets in hypertension",
      "link": "https://academic.oup.com/eurheartj/article/47/48/7179/9264861?rss=1",
      "source": "European Heart Journal",
@@ -58,28 +66,36 @@
      "id": "a820ab3607a2"
     },
     {
-     "title": "Harmonisation of native cardiac T1 mapping across MRI scanners: a reference-based approach for multi-centre cardiovascular trials",
-     "link": "https://pubmed.ncbi.nlm.nih.gov/43219058/",
-     "source": "JACC",
-     "published": "2026-12-08T00:00:00+00:00",
-     "copete": "Hales P et al. · Journal of the American College of Cardiology",
-     "id": "5655bade027c"
+     "title": "Review of the AVERROES trial",
+     "link": "https://cardiologytrials.substack.com/p/review-of-the-averroes-trial",
+     "source": "Cardiology Trials",
+     "published": "2026-12-17T11:02:40+00:00",
+     "copete": "Apixaban versus aspirin in Patients with Atrial Fibrillation",
+     "id": "2a661f566b2e"
     },
     {
-     "title": "Safety and Dose Exploration of Autologous Mitochondrial Transplantation for No-option Critical Limb Ischaemia: A Randomized Early-Phase Trial",
-     "link": "https://pubmed.ncbi.nlm.nih.gov/43219057/",
-     "source": "JACC",
-     "published": "2026-12-08T00:00:00+00:00",
-     "copete": "Gao X et al. · Journal of the American College of Cardiology",
-     "id": "2f764e0d1092"
+     "title": "Review of the RE-LY trial",
+     "link": "https://cardiologytrials.substack.com/p/review-of-the-re-ly-trial",
+     "source": "Cardiology Trials",
+     "published": "2026-12-10T11:02:28+00:00",
+     "copete": "Dabigatran versus Warfarin in Patients with Atrial Fibrillation",
+     "id": "0fc2d784926e"
     },
     {
-     "title": "High Prevalence of Coronary Inflammation Despite Low hsCRP in Clinically Stable Post-Myocardial Infarction Patients",
-     "link": "https://pubmed.ncbi.nlm.nih.gov/43219056/",
-     "source": "JACC",
-     "published": "2026-12-08T00:00:00+00:00",
-     "copete": "Farina C et al. · Journal of the American College of Cardiology",
-     "id": "bc3f1823dcc5"
+     "title": "Functional Coronary Angiography in STEMI. Reply",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/43159665/",
+     "source": "NEJM Cardiología",
+     "published": "2026-12-10T00:00:00+00:00",
+     "copete": "Biscaglia S et al. · The New England journal of medicine",
+     "id": "706bb939563b"
+    },
+    {
+     "title": "Functional Coronary Angiography in STEMI",
+     "link": "https://pubmed.ncbi.nlm.nih.gov/43159664/",
+     "source": "NEJM Cardiología",
+     "published": "2026-12-10T00:00:00+00:00",
+     "copete": "Skalidis I et al. · The New England journal of medicine",
+     "id": "0867e15df50d"
     }
    ]
   },
@@ -88,6 +104,85 @@
    "title": "Deportes",
    "mode": "titulares",
    "items": [
+    {
+     "title": "¡EN VIVO! La jornada de Navidad de la NBA con 5 partidos",
+     "link": "https://www.espn.com.ar/basquetbol/nota/_/id/17675659/nba-jornada-navidad-en-vivo-5-partidos-knicks-spurs-heat-celtics-lakers-sixers-thunder-wolves-nuggets-warriors",
+     "source": "ESPN Argentina",
+     "published": "2026-12-26T03:45:28+00:00",
+     "copete": "Knicks vs. Spurs, Celtics vs. Heat, Lakers vs. Sixers, Timberwolves vs. Thunder y Warriors vs. Nuggets.",
+     "id": "58d97f05427a"
+    },
+    {
+     "title": "Histórico: LeBron James enfrentó a Bronny, su hijo, en el triunfo de los 76ers contra los Lakers",
+     "link": "https://www.espn.com.ar/basquetbol/nota/_/id/17676630/nba-los-angeles-lakers-vs-philadelphia-76ers-lebron-james-bronny-navidad",
+     "source": "ESPN Argentina",
+     "published": "2026-12-26T03:10:03+00:00",
+     "copete": "Nunca antes en la historia de la NBA padre e hijo se habían enfrentado en un partido.",
+     "id": "11a4039b366a"
+    },
+    {
+     "title": "Independiente no le renueva y Rodrigo Rey se va libre",
+     "link": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17668664/independiente-rodrigo-rey-se-va-mercado-de-pases",
+     "source": "ESPN Argentina",
+     "published": "2026-12-26T02:30:58+00:00",
+     "copete": "El arquero, referente del plantel, quedará con el pase en su poder el próximo 31 de diciembre.",
+     "id": "ac59a4d4f529"
+    },
+    {
+     "title": "De Madryn a Tucumán: Cuál de los cinco grandes recorrerá más kilómetros en la Liga argentina 2027",
+     "link": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17669080/liga-profesional-viajes-fixture-sorteo-torneo-apertura-clausura-visitante",
+     "source": "ESPN Argentina",
+     "published": "2026-12-26T02:29:35+00:00",
+     "copete": "Después del fixture, se conocieron las distancias que deberá recorrer cada club.",
+     "id": "fff4fd841b24"
+    },
+    {
+     "title": "Guillermo Barros Schelotto definirá si tendrá en cuenta a alguno de los jugadores que volverán a Racing de préstamos",
+     "link": "https://www.ole.com.ar/racing/racing-barros-schelotto-prestamos_0_gW60cCRSim.html",
+     "source": "Olé — Primera",
+     "published": "2026-12-26T00:31:10+00:00",
+     "copete": "El técnico asumirá este lunes y una de sus tareas será evaluar a varios de los jugadores que regresarán de cesiones. Repasamos la lista de esos nombres con futuro incierto.",
+     "id": "7c00d861fe41"
+    },
+    {
+     "title": "United Rugby Championship: con actividad para jugadores de Los Pumas, se disputa la fecha 8",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOGFHc0tka2d1Z2NkTE53RVdOUkx6VDAzdmdSRGZiWU94SDhXc0lQM3RSVEpCa3BpUHUtVVJrS0FtTWEydnl6YkI4Rk9sMUUzZ2h2MkRGZG50a0FPSnJHajlTTTduYTcxLV9sVDR1OVlRLTVyaUp4M0RpOXlmS3VXc0tHNmY3VldHWkRJT2VKaHBkNXBVTHRmNkRWVmx4NUNpR3otblFDUFRFNEpqNTlyeHpQdzh2WkNGX3AxWS1lQ05BN3l3NWVJV2xHTGlrRm50ZGN4bA?oc=5",
+     "source": "ESPN Uruguay",
+     "published": "2026-12-25T23:42:36+00:00",
+     "id": "e469ae24327a"
+    },
+    {
+     "title": "Llegó Papá Leonel: cómo Ponzio proyecta el 2027 de River",
+     "link": "https://www.ole.com.ar/river-plate/river-plate-leonardo-ponzio_0_icqaPwBp44.html",
+     "source": "Olé — River",
+     "published": "2026-12-25T22:48:03+00:00",
+     "copete": "En esta Navidad, Leo Ponzio puso en el arbolito de los hinchas de River dos regalitos que parecían muy difíciles. Cómo proyecta ahora el DT un 2027 en el que sueña con el gran objetivo de la Copa Libertadores.",
+     "id": "ded71f23f566"
+    },
+    {
+     "title": "Otro a la lista: ya son ocho los juveniles que River dejó libres",
+     "link": "https://www.ole.com.ar/river-plate/river-plate-juveniles-union-bautista-goitia_0_op5qq7Fs8h.html",
+     "source": "Olé — River",
+     "published": "2026-12-25T22:26:52+00:00",
+     "copete": "De cara a la próxima temporada, River se desprendió de ocho futbolistas de sus divisiones formativas.",
+     "id": "5be7bf9a3415"
+    },
+    {
+     "title": "El juvenil de River que seguirá jugando en Flamengo",
+     "link": "https://www.ole.com.ar/river-plate/river-plate-juan-sayago_0_7eyN6HGR1X.html",
+     "source": "Olé — River",
+     "published": "2026-12-25T21:56:09+00:00",
+     "copete": "Iba a volver a River en enero, pero se acordó extenderle el préstamo hasta fines de 2027, con una opción de compra de un millón de dólares por el 50% del pase.",
+     "id": "819750c5bc4c"
+    },
+    {
+     "title": "Más del Ascenso que de Primera: el Top 10 de los goleadores 2026 en todo el fútbol argentino y los dos asteriscos...",
+     "link": "https://www.ole.com.ar/futbol-primera/ranking-top-10-goleadores-futbolargentino-2026-asteriscos-martin-pino-tarragona-luis-silba-merentiel-alex-arce-modica-ronaldo-martinez-jordy-caicedo_0_26kARZ7qjE.html",
+     "source": "Olé — Primera",
+     "published": "2026-12-25T21:52:32+00:00",
+     "copete": "Repaso por los jugadores que más hicieron festejar a los hinchas en todo el año entre todas las categorías. Y por qué Miguel Merentiel y Álex Arce se quedaron afuera...",
+     "id": "fc0fc6f11e53"
+    },
     {
      "title": "Las claves del nuevo Independiente en su vuelta al trabajo",
      "link": "https://www.ole.com.ar/independiente/independiente-gustavoalvarez-pretemporada-lucianonakis_0_FG4rzZFGoJ.html",
@@ -105,14 +200,6 @@
      "id": "18d0c097e41c"
     },
     {
-     "title": "Alerta en Gimnasia por Miramón: el gigante mexicano que busca sacárselo al Lobo",
-     "link": "https://www.ole.com.ar/gimnasia-y-esgrima/gimnasia-miramon-ignacio-nacho-oferta-monterrey-lille_0_XKYp8tdxlj.html",
-     "source": "Olé — Primera",
-     "published": "2026-12-25T19:54:56+00:00",
-     "copete": "El Monterrey, conjunto de Matías Almeyda, busca adquirir el pase del mediocampista central.",
-     "id": "9af34082bc84"
-    },
-    {
      "title": "Los Manseros con Olé: por qué River festejó con Eterno Amor",
      "link": "https://www.ole.com.ar/river-plate/manseros-santiaguenos-river-boca-ponzio-tevez_0_xSqbFCxrZD.html",
      "source": "Olé — River",
@@ -127,44 +214,6 @@
      "published": "2026-12-25T19:01:35+00:00",
      "copete": "Uno de los delanteros recordados de aquel equipo de Marcelo Gallardo comenzará su camino como entrenador en Primera en Hughes, que jugará la Liga Deportiva del Sur en 2027.",
      "id": "84d497340d0a"
-    },
-    {
-     "title": "United Rugby Championship: con actividad para jugadores de Los Pumas, se disputa la fecha 8",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOck1MTEFkUE1EcGd2Qk5IYk5NTXo1NWxGRXhxamdCWlhhMWpvZW9kc0RtZi01cTNCR3hLT3R2aDZDLURoTXprZVJYYmZ3dGxKRXRHY0Z5Z3RYUklaanVNYTRkeXRJeW1QbUJrRWdlMFVWNHVIelpxSUY4WFBxTlZnTEZaTU5FSmJManphLXpCRGlPWm0ybTBBUWdLR0FqSUZMNDlSSGJPaEdnUXNWOV8tNmhWV2l5U1NLYnNCZVJpdWhWZWt4YlUyVlV1SVl3d1hONk5qbQ?oc=5",
-     "source": "ESPN Venezuela",
-     "published": "2026-12-25T18:17:08+00:00",
-     "id": "1bf3589d7420"
-    },
-    {
-     "title": "Entre pesca y fútbol infantil, así disfrutan de sus vacaciones dos pibes de River",
-     "link": "https://www.ole.com.ar/river-plate/river-vacaciones-pibes-juan-cruz-meza-santiago-espindola-corrientes-pesca_0_xffhqWIQ4w.html",
-     "source": "Olé — River",
-     "published": "2026-12-25T18:09:09+00:00",
-     "copete": "Luego de dar las últimas vueltas olímpicas, los jóvenes del equipo de Leo Ponzio descansan pensando en 2027.",
-     "id": "9fdab7d25a7c"
-    },
-    {
-     "title": "El premio que les dio Ponzio a los jugadores de River en el medio de las vacaciones",
-     "link": "https://www.ole.com.ar/river-plate/river-plantel-ponzio-pretemporada-inicio-descanso-cronograma-cantilo-premio-jugadores-vacaciones_0_hOTfasoWHs.html",
-     "source": "Olé — River",
-     "published": "2026-12-25T17:07:28+00:00",
-     "copete": "El DT, que descansa en Las Rosas, confirmó en las últimas horas cómo será el inicio de la pretemporada. Y hubo una buena noticia para el plantel.",
-     "id": "3d10dffd80dc"
-    },
-    {
-     "title": "Video: el emotivo gesto que tuvo River en Navidad con un grupo de hinchas",
-     "link": "https://www.ole.com.ar/river-plate/river-navidad-gesto-hinchas-monumental-nochebuena-comida-acompana_0_Q6dtUyO1to.html",
-     "source": "Olé — River",
-     "published": "2026-12-25T15:25:48+00:00",
-     "copete": "El club y una movida que es habitual para intentar que nadie espere la Nochebuena solo y sin un plato de comida.",
-     "id": "613d58b3c9cd"
-    },
-    {
-     "title": "Mateo Carreras, el tryman de Los Pumas en 2026: las cuatro conquistas del tucumano",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdDE0emxXdUVzNF9UVnJ1Mk4wcTBqemQ0UVRCNjhpcGcyWFdwZW1NZ241b1FocHFYQzhacURCakZ5bnN3WHB0Ym8tRXFqTGpZOFk5VWxxVW45dDRPb1VaZkMxZ3g1VU8tWDVjREpKV1RYTnZjZGEtS2hxdHFlT1VUUnZXWTBkRHRBNlhSdzg2bzc0Q0ZFakJWSHZ4SS1LcU10TDBUR1AzOGFQNFhadUJGWldUUEpnXy0zYWhQLQ?oc=5",
-     "source": "ESPN México",
-     "published": "2026-12-25T13:42:00+00:00",
-     "id": "302fce60498b"
     }
    ]
   },
@@ -174,25 +223,32 @@
    "mode": "resumen",
    "items": [
     {
-     "title": "Freenet 1.0",
-     "link": "https://freenet.org/about/news/freenet-1-0/",
+     "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+     "link": "https://github.com/daedlock/hyperbox",
      "source": "Hacker News (100+ puntos)",
-     "published": "2026-12-25T18:01:56+00:00",
-     "id": "eb119aff021b"
+     "published": "2026-12-25T20:26:59+00:00",
+     "id": "e06f5204c3ed"
     },
     {
-     "title": "Ask HN: Christmas HN Edition?",
-     "link": "https://news.ycombinator.com/item?id=51050983",
+     "title": "I Built a Ruby Compiler",
+     "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
      "source": "Hacker News (100+ puntos)",
-     "published": "2026-12-25T16:21:43+00:00",
-     "id": "577c38c99564"
+     "published": "2026-12-25T20:05:39+00:00",
+     "id": "441f6bbde9c8"
     },
     {
-     "title": "Inference Cooperative",
-     "link": "https://docs.inference.coop/",
+     "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+     "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
      "source": "Hacker News (100+ puntos)",
-     "published": "2026-12-25T15:49:54+00:00",
-     "id": "b6e88a239882"
+     "published": "2026-12-25T19:58:31+00:00",
+     "id": "ed76c0b96ecd"
+    },
+    {
+     "title": "Ask HN: What fiction books have you been reading in 2026?",
+     "link": "https://news.ycombinator.com/item?id=51053147",
+     "source": "Hacker News (100+ puntos)",
+     "published": "2026-12-25T19:53:20+00:00",
+     "id": "b10eee39ed43"
     },
     {
      "title": "Pelican brass band Christmas carols",
@@ -201,13 +257,6 @@
      "published": "2026-12-25T15:45:33+00:00",
      "copete": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back…",
      "id": "d383c390fcb4"
-    },
-    {
-     "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-     "link": "https://news.ycombinator.com/item?id=51050528",
-     "source": "Hacker News (100+ puntos)",
-     "published": "2026-12-25T15:34:21+00:00",
-     "id": "4f2ac1f04158"
     },
     {
      "title": "4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts",
@@ -238,7 +287,7 @@
      "link": "https://towardsdatascience.com/i-spent-2026-evaluating-39-ocr-engines-on-6-tasks/",
      "source": "Towards Data Science",
      "published": "2026-12-24T14:18:00+00:00",
-     "copete": "Comparing them on text extraction, markdown, tables, kv, schema, geometry, price, and latency The post I Spent 2026 Evaluating 39 Engines for OCR appeared first on Towards Data Science .",
+     "copete": "Comparing Claude, Mistral, Qwen, Textract and others on text, tables, schema, geometry, and price The post I Spent 2026 Evaluating 39 Engines for OCR appeared first on Towards Data Science .",
      "id": "356f786cca4b"
     },
     {
@@ -257,99 +306,100 @@
    "mode": "titulares",
    "items": [
     {
-     "title": "Euro hoy en Guatemala: cotización de cierre del 25 de diciembre",
-     "link": "https://www.infobae.com/noticias/2026/12/25/euro-hoy-en-guatemala-cotizacion-de-cierre-del-25-de-diciembre/",
+     "title": "Titanes en el Ring vuelve a la pantalla con una biopic de Martín Karadagian y una película animada",
+     "link": "https://www.infobae.com/teleshow/2026/12/26/titanes-en-el-ring-vuelve-a-la-pantalla-con-una-biopic-de-martin-karadagian-y-una-pelicula-animada/",
      "source": "Infobae",
-     "published": "2026-12-25T21:17:13+00:00",
-     "copete": "El euro registró un avance respecto a la jornada anterior",
-     "id": "8cd051e49d71"
+     "published": "2026-12-26T02:23:19+00:00",
+     "copete": "La vida del creador del mítico programa de lucha libre llegará a la ficción y sus personajes serán protagonistas de una película animada para toda la familia",
+     "id": "8a778b39604b"
     },
     {
-     "title": "Euro hoy en Canadá: cotización de cierre del 25 de diciembre",
-     "link": "https://www.infobae.com/noticias/2026/12/25/euro-hoy-en-canada-cotizacion-de-cierre-del-25-de-diciembre/",
-     "source": "Infobae",
-     "published": "2026-12-25T21:16:56+00:00",
-     "copete": "Este fue el comportamiento de la principal moneda europea durante los últimos minutos del viernes",
-     "id": "ca1401f91dc0"
-    },
-    {
-     "title": "Precio del dólar hoy en Guatemala: cotización de cierre del 25 de diciembre",
-     "link": "https://www.infobae.com/noticias/2026/12/25/precio-del-dolar-hoy-en-guatemala-cotizacion-de-cierre-del-25-de-diciembre/",
-     "source": "Infobae",
-     "published": "2026-12-25T21:16:40+00:00",
-     "copete": "El dólar registró un avance respecto a la jornada anterior",
-     "id": "cbe9ee594e21"
-    },
-    {
-     "title": "Dólar hoy en Canadá: cotización de cierre del 25 de diciembre",
-     "link": "https://www.infobae.com/noticias/2026/12/25/dolar-hoy-en-canada-cotizacion-de-cierre-del-25-de-diciembre/",
-     "source": "Infobae",
-     "published": "2026-12-25T21:16:23+00:00",
-     "copete": "Este fue el comportamiento de la divisa estadounidense durante los últimos minutos de la jornada",
-     "id": "5b035bc99c9a"
-    },
-    {
-     "title": "El emotivo homenaje en TN a Fernando Confessore y Javier Lozano: “Perdimos a dos grandes compañeros”",
-     "link": "https://www.infobae.com/teleshow/2026/12/25/el-emotivo-homenaje-en-tn-a-fernando-confessore-y-javier-lozano-perdimos-a-dos-grandes-companeros/",
-     "source": "Infobae",
-     "published": "2026-12-25T21:16:18+00:00",
-     "copete": "En Hablemos de esto, ciclo de la señal de noticias, recordaron al meteorólogo y el periodista fallecidos durante 2026 en la previa a Navidad. El aplauso que conmovió al estudio",
-     "id": "ab5990fbe276"
-    },
-    {
-     "title": "Oro rojo: el tesoro que una familia cultiva en una tierra de petróleo y minería",
-     "link": "https://www.lanacion.com.ar/economia/campo/oro-rojo-el-tesoro-que-una-familia-cultiva-en-una-tierra-de-petroleo-y-mineria-nid25122026/",
+     "title": "Gabriel Rolón, psicoanalista, sobre las pérdidas: “Siempre habrá una herida, una ausencia que se siente a tu lado y te emocione con un recuerdo”",
+     "link": "https://www.lanacion.com.ar/lnmas/gabriel-rolon-psicoanalista-sobre-las-perdidas-siempre-habra-una-herida-una-ausencia-que-se-siente-a-nid22122026/",
      "source": "La Nación",
-     "published": "2026-12-25T21:11:41+00:00",
-     "copete": "En Caleta Olivia, Santa Cruz, una familia logró adaptar el cultivo de azafrán a las condiciones climáticas de la región; en tres años pasó de 40 a 900 flores",
-     "id": "be9ca4b48a20"
+     "published": "2026-12-26T02:17:00+00:00",
+     "copete": "El psicoanalista hizo hincapié en la importancia de momentos vividos en el pasado y la resignificación que la persona puede darle en búsqueda de plenitud personal",
+     "id": "482b298cef6f"
     },
     {
-     "title": "Jake Paul, en la lona: el youtuber más famoso del boxeo terminó nocaut y hay dudas sobre su futuro",
-     "link": "https://www.lanacion.com.ar/deportes/boxeo/jake-paul-en-la-lona-el-youtuber-mas-famoso-del-boxeo-termino-nocaut-y-hay-dudas-sobre-su-futuro-nid25122026/",
+     "title": "Gabriel Rolón pone el foco en los mandatos inconscientes que pueden orientar nuestras decisiones",
+     "link": "https://www.lanacion.com.ar/sociedad/gabriel-rolon-pone-el-foco-en-los-mandatos-inconscientes-que-pueden-orientar-nuestras-decisiones-nid25122026/",
      "source": "La Nación",
-     "published": "2026-12-25T21:10:05+00:00",
-     "copete": "Luego de sufrir la fractura de mandíbula ante Joshua hace un año, volvió y sufrió otra debacle en plena Nochebuena.",
-     "id": "7eb0a02eefde"
+     "published": "2026-12-26T02:15:00+00:00",
+     "copete": "En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales",
+     "id": "45ca06513178"
     },
     {
-     "title": "Salomón Rondón desafía el DNI: hizo 23 goles en Pachuca, fue el  goleador del año y quiere ser el máximo artillero de la historia del club",
-     "link": "https://www.lanacion.com.ar/deportes/futbol/salomon-rondon-desafia-el-dni-hizo-23-goles-en-pachuca-fue-el-goleador-del-ano-y-quiere-ser-el-nid25122026/",
+     "title": "El buque de guerra estadounidense Hershel “Woody” Williams fue avistado con helicópteros frente a las costas de Cuba",
+     "link": "https://www.infobae.com/cuba/2026/12/26/el-buque-de-guerra-estadounidense-hershel-woody-williams-fue-avistado-con-helicopteros-frente-a-las-costas-de-cuba/",
+     "source": "Infobae",
+     "published": "2026-12-26T02:15:00+00:00",
+     "copete": "En medio de la tensión entre Washington y La Habana, un video grabado desde el crucero MS Volendam situó a la embarcación de la Armada estadounidense, con más de cinco helicópteros, a unos 12 kilómetros de Playa Covarrubias, ubicada en el…",
+     "id": "f6441d09ac49"
+    },
+    {
+     "title": "Ni su madre, ni su tierra: la mentira que cambió la historia de dos gemelas entre Panamá y Dominicana",
+     "link": "https://www.infobae.com/republica-dominicana/2026/12/26/ni-su-madre-ni-su-tierra-la-mentira-que-cambio-la-historia-de-dos-gemelas-entre-panama-y-dominicana/",
+     "source": "Infobae",
+     "published": "2026-12-26T02:11:23+00:00",
+     "copete": "La Junta Central Electoral presentó una querella contra Freya Miguelina Franco Pérez y el médico Alcibíades Cruz González por presunta falsificación y uso de documentos falsos en Santo Domingo Este",
+     "id": "059f38ce7c18"
+    },
+    {
+     "title": "Los Bomberos Voluntarios de Guatemala hallan un cadáver en descomposición en la antigua carretera a Chinautla",
+     "link": "https://www.infobae.com/guatemala/2026/12/26/los-bomberos-voluntarios-de-guatemala-hallan-un-cadaver-en-descomposicion-en-la-antigua-carretera-a-chinautla/",
+     "source": "Infobae",
+     "published": "2026-12-26T02:10:47+00:00",
+     "copete": "Las autoridades mantienen sin identificar a la víctima localizada en el kilómetro 8,5 de Chinautla. El deterioro de los restos impidió determinar el sexo, la edad y las circunstancias del fallecimiento, por lo que los peritajes técnicos…",
+     "id": "e758458bb5cd"
+    },
+    {
+     "title": "Panamá establece por ley la gratuidad de los medicamentos para pacientes con enfermedades raras",
+     "link": "https://www.infobae.com/panama/2026/12/26/panama-establece-por-ley-la-gratuidad-de-los-medicamentos-para-pacientes-con-enfermedades-raras/",
+     "source": "Infobae",
+     "published": "2026-12-26T02:08:51+00:00",
+     "copete": "La nueva legislación contempla mecanismos para agilizar la adquisición de tratamientos especializados, fortalecer el diagnóstico temprano y mejorar la atención integral de esta población.",
+     "id": "76a45a4b8de5"
+    },
+    {
+     "title": "Villa Gesell: una mujer discutió con su amiga y la agredió con una copa de vidrio en la cara durante Navidad",
+     "link": "https://www.lanacion.com.ar/sociedad/villa-gesell-una-mujer-discutio-con-su-amiga-y-la-agredio-con-una-copa-de-vidrio-en-la-cara-durante-nid25122026/",
      "source": "La Nación",
-     "published": "2026-12-25T20:55:49+00:00",
-     "copete": "Con 20 temporadas como profesional, el 9 venezolano tuvo los mejores registros de su carrera",
-     "id": "ec91520366e5"
+     "published": "2026-12-26T01:50:22+00:00",
+     "copete": "El episodio ocurrió durante el festejo del 25 de diciembre en la localidad balnearia; la causa fue caratulada como “lesiones graves”",
+     "id": "09b54124192e"
     },
     {
-     "title": "Ana Belén, 75 años, sobre su patrimonio y el de Víctor Manuel, de 79: \"Tenemos cuentas separadas. Él cobra derechos de autor de más de 600 canciones\"",
-     "link": "https://www.clarin.com/internacional/ana-belen-75-anos-patrimonio-victor-manuel-79-cuentas-separadas-cobra-derechos-autor-600-canciones_0_YlQ13yaQ8G.html",
+     "title": "El Gobierno, sus inconsistencias y su dificultad para alinear a los aliados",
+     "link": "https://www.clarin.com/economia/gobierno-inconsistencias-dificultad-alinear-aliados_0_RpaVkfnLpw.html",
      "source": "Clarín",
-     "published": "2026-12-25T20:32:27+00:00",
-     "copete": "La pareja de artistas contó que mantiene sus cuentas separadas y explicó por qué el compositor tiene una fuente de ingresos que su mujer no comparte: los derechos de autor de más de 600 canciones. También atravesaron una grave crisis…",
-     "id": "d542f3aef5a7"
+     "published": "2026-12-26T01:37:08+00:00",
+     "copete": "El fracaso para tratar en el Congreso el acuerdo con Estados Unidos mostró que el oficialismo fue abandonado por sus socios PRO y UCR. Y que vio resentida su capacidad de alinear gobernadores, que dudan de los efectos del nuevo tratado.",
+     "id": "29b4d911bc50"
     },
     {
-     "title": "Hantavirus: preocupa la circulación viral en la Patagonia, tras la confirmación de un infectado que está internado grave",
-     "link": "https://www.lanacion.com.ar/sociedad/hantavirus-preocupa-la-circulacion-viral-en-la-patagonia-tras-la-confirmacion-de-un-infectado-que-nid25122026/",
-     "source": "La Nación",
-     "published": "2026-12-25T20:30:00+00:00",
-     "copete": "Un joven de San Martín de los Andes fue trasladado en un operativo de emergencia a la capital de Neuquén; 3 conocidos suyos aislados y 15 profesionales de la salud en observación",
-     "id": "7cac8eb76b07"
-    },
-    {
-     "title": "Mis regalos a Javi, a Cris, al Colo... ¿Y a Kari?",
-     "link": "https://www.lanacion.com.ar/opinion/mis-regalos-a-javi-a-cris-al-colo-y-a-kari-nid25122026/",
-     "source": "La Nación",
-     "published": "2026-12-25T20:29:07+00:00",
-     "id": "a1d996a25892"
-    },
-    {
-     "title": "Susana Giménez celebró la Navidad en Punta del Este: el brindis familiar y las fotos de la intimidad del festejo",
-     "link": "https://www.clarin.com/fama/susana-gimenez-celebro-navidad-punta-brindis-familiar-fotos-intimidad-festejo_0_zuvYmma97A.html",
+     "title": "Rusia lanzó un ataque con misiles sobre Kiev tras la tregua de Navidad",
+     "link": "https://www.clarin.com/mundo/rusia-lanzo-ataque-misiles-kiev-tregua-navidad_0_f9c4WQ6lCL.html",
      "source": "Clarín",
-     "published": "2026-12-25T20:18:36+00:00",
-     "copete": "La diva recibió la Nochebuena junto a su hija Mecha Sarrabayrouse y sus hermanos. Patricio Giménez compartió un video con la cuenta regresiva y el momento en que levantaron las copas.",
-     "id": "a863c429ec2f"
+     "published": "2026-12-26T01:36:02+00:00",
+     "copete": "Las primeras explosiones se escucharon en la capital ucraniana cinco minutos después de la medianoche. Hubo una segunda ronda ofensiva de Moscú. Un edificio residencial de cinco pisos fue afectado.",
+     "id": "3af88b8d421a"
+    },
+    {
+     "title": "El plan de la nueva alcaldesa de Los Ángeles para ayudar a vendedores ambulantes inmigrantes vs. las redadas del ICE",
+     "link": "https://www.lanacion.com.ar/estados-unidos/el-plan-de-la-nueva-alcaldesa-de-los-angeles-para-ayudar-a-vendedores-ambulantes-inmigrantes-vs-las-nid24122026/",
+     "source": "La Nación",
+     "published": "2026-12-26T01:28:00+00:00",
+     "copete": "Qué propone Nithya Raman para los vendedores ambulantes de Los Ángeles: permisos más ágiles, créditos y servicios, y qué límites tiene frente al ICE.",
+     "id": "f9945ef1c201"
+    },
+    {
+     "title": "Plantó un jardín en el patio delantero de su casa como un hobby y terminó creando una comunidad",
+     "link": "https://www.clarin.com/estados-unidos/planto-jardin-patio-delantero-casa-hobby-termino-creando-comunidad_0_vX02690diS.html",
+     "source": "Clarín",
+     "published": "2026-12-26T01:18:29+00:00",
+     "copete": "Kristen Freeland quería disfrutar de más flores frente a su ventana. Las conversaciones con sus vecinos la llevaron a fundar una organización comunitaria en Grand Rapids, Michigan.",
+     "id": "1c7b8fd56679"
     }
    ]
   },
@@ -359,20 +409,52 @@
    "mode": "titulares",
    "items": [
     {
+     "title": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
+     "link": "https://www.bbc.com/mundo/articles/cqd00edzlkgdo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Mundo",
+     "published": "2026-12-26T02:22:33+00:00",
+     "copete": "Trump ha reconocido que la legislación \"probablemente provocaría una guerra comercial a gran escala, y algo peor\".",
+     "id": "4d0caebbd8cd"
+    },
+    {
+     "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-26T02:03:46+00:00",
+     "copete": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+     "id": "c89fbb4aa13f"
+    },
+    {
+     "title": "Cómo el Imperio romano logró convertir una fiesta pagana en la Navidad",
+     "link": "https://www.bbc.com/mundo/watch/cm1dd3evvpx4o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Mundo",
+     "published": "2026-12-26T00:01:10+00:00",
+     "copete": "Cada 25 de diciembre, millones de personas en todo el mundo celebran el nacimiento de Jesús, pero esta fecha ya tenía un significado religioso en la antigua Roma.",
+     "id": "9b3c1a6c4727"
+    },
+    {
+     "title": "La historia sobre un acto de bondad que se hizo viral la Navidad pasada (y cómo siguieron sus vidas)",
+     "link": "https://www.bbc.com/mundo/articles/cmy99qd3jznxo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Mundo",
+     "published": "2026-12-25T22:28:14+00:00",
+     "copete": "Rob y Dianne Parsons invitaron a un hombre a su casa y vivió con ellos durante 45 años.",
+     "id": "8839c2acdb65"
+    },
+    {
+     "title": "Finlandia afirma que el objeto que derribó el miércoles en su espacio aéreo era un misil ruso",
+     "link": "https://elpais.com/internacional/2026-12-25/finlandia-afirma-que-el-objeto-que-derribo-el-miercoles-en-su-espacio-aereo-era-un-misil-ruso.html",
+     "source": "El País Internacional",
+     "published": "2026-12-25T21:35:47+00:00",
+     "copete": "Helsinki convoca al embajador ruso para pedirle explicaciones por un suceso que cree no fue “un acto deliberado” contra su territorio",
+     "id": "70f5e2c538a3"
+    },
+    {
      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
      "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "published": "2026-12-25T21:15:05+00:00",
      "copete": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
      "id": "95a6ef938012"
-    },
-    {
-     "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-25T21:14:34+00:00",
-     "copete": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
-     "id": "c89fbb4aa13f"
     },
     {
      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
@@ -405,38 +487,6 @@
      "published": "2026-12-25T16:09:00+00:00",
      "copete": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
      "id": "cb09c09c5035"
-    },
-    {
-     "title": "Chester, el superpollo cuyo origen está rodeado de misterio y que conquistó la Navidad en Brasil",
-     "link": "https://www.bbc.com/mundo/articles/cqlymprzz1e9o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Mundo",
-     "published": "2026-12-25T13:59:15+00:00",
-     "copete": "Una empresa quiso competir con el pavo en Navidad y terminó creando un ave muy particular, rodeada de secretos que lleva décadas dando de qué hablar.",
-     "id": "7f2f79a8f6f5"
-    },
-    {
-     "title": "Finlandia afirma que el objeto que derribó el miércoles en su espacio aéreo era un misil ruso",
-     "link": "https://elpais.com/internacional/2026-12-25/finlandia-afirma-que-el-objeto-que-derribo-el-miercoles-en-su-espacio-aereo-era-un-misil-ruso.html",
-     "source": "El País Internacional",
-     "published": "2026-12-25T13:45:59+00:00",
-     "copete": "Helsinki convoca al embajador ruso para pedirle explicaciones por un suceso que cree no fue “un acto deliberado” contra su territorio",
-     "id": "70f5e2c538a3"
-    },
-    {
-     "title": "La verdadera historia de Nicolas Flamel y la piedra filosofal, una de las mayores leyendas de la química",
-     "link": "https://www.bbc.com/mundo/articles/c39wzq97grnjo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Mundo",
-     "published": "2026-12-25T12:31:34+00:00",
-     "copete": "El mito de Nicolás y Pernelle Flamel, parisinos medievales que supuestamente fabricaron oro con una «piedra filosofal», desató una obsesión que duró siglos.",
-     "id": "71f1c9c2afbf"
-    },
-    {
-     "title": "La niña de 8 años que hace más de un siglo logró que un diario de EE.UU. afirmara que Papá Noel existe",
-     "link": "https://www.bbc.com/mundo/articles/ck987z0m3ejeo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Mundo",
-     "published": "2026-12-25T12:03:36+00:00",
-     "copete": "En 1897 un periódico de Nueva York recibió una carta con una pregunta comprometedora. La respuesta que publicó fue mucho más allá de alimentar un mito: ofreció razones para seguir creyendo.",
-     "id": "38c930a6fda0"
     }
    ]
   }
@@ -444,17 +494,7 @@
  "_errors": [
   {
    "section": "cardiologia",
-   "feed": "Cardiology Trials",
-   "error": "HTTP Error 403: Forbidden"
-  },
-  {
-   "section": "cardiologia",
    "feed": "Circulation (PubMed)",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "section": "cardiologia",
-   "feed": "NEJM Cardiología (PubMed)",
    "error": "HTTP Error 429: Too Many Requests"
   },
   {

@@ -1,24 +1,9 @@
 {
-  "generated_at": "2026-12-25T22:04:18Z",
+  "generated_at": "2026-12-26T10:05:34Z",
   "summaries": {
-    "5655bade027c": {
-      "resumen": "Estudio multicéntrico publicado en JACC que propone un método de referencia para armonizar los valores de T1 mapping nativo (una técnica de resonancia magnética cardíaca que detecta fibrosis difusa e infiltración miocárdica) entre distintos equipos de resonancia. Interesa porque hoy esos valores varían según la marca y el protocolo del resonador, lo que dificulta comparar estudios entre centros.",
-      "destacado": false,
-      "analisis": "Diseño: Estudio multicéntrico de validación técnica/metodológica que compara mediciones de T1 mapping nativo entre distintos resonadores usando un enfoque basado en una referencia común; sin el abstract no se puede precisar la cantidad exacta de centros, equipos ni pacientes o voluntarios incluidos.\nPoblación: Probablemente voluntarios sanos y/o pacientes escaneados en múltiples centros con diferentes equipos de resonancia magnética cardíaca.\nIntervención: No hay intervención terapéutica; se compara el método de armonización propuesto contra las mediciones de T1 sin corregir entre equipos.\nResultados: No disponibles sin el abstract.\nLimitaciones: Los estudios de armonización técnica suelen depender del tipo de fantoma o referencia usada y pueden no generalizar a todos los protocolos de adquisición; sin el abstract no se puede evaluar la magnitud de la mejora lograda.\nMensaje: Si el método funciona, permitiría comparar valores de T1 mapping entre centros y a lo largo del tiempo con mayor confianza, algo clave para el seguimiento de fibrosis miocárdica en la práctica y en ensayos clínicos.\nNota: análisis sin acceso al abstract."
-    },
-    "2f764e0d1092": {
-      "resumen": "Ensayo clínico temprano publicado en JACC que evalúa la seguridad y explora la dosis del trasplante autólogo de mitocondrias (obtenidas del propio paciente) en personas con isquemia crítica de miembros inferiores sin otras opciones de revascularización. Es una terapia experimental poco difundida que busca mejorar la perfusión tisular cuando ya se agotaron las alternativas quirúrgicas o endovasculares.",
-      "destacado": false,
-      "analisis": "Diseño: Ensayo clínico de fase temprana (estudio de seguridad y exploración de dosis), probablemente abierto y con un número reducido de pacientes dado el carácter experimental de la terapia; sin el abstract no puede precisarse el número de centros ni de pacientes incluidos.\nPoblación: Pacientes con isquemia crítica de miembros inferiores \"sin opción\" (no-option), es decir, sin posibilidad de revascularización quirúrgica ni endovascular.\nIntervención: Trasplante autólogo de mitocondrias (extraídas de tejido del propio paciente e inyectadas en el miembro isquémico), explorando distintas dosis; no queda claro desde el título si hubo grupo comparador con placebo o cuidado estándar.\nResultados: No disponibles sin el abstract.\nLimitaciones: Los ensayos de fase temprana suelen tener pocos pacientes, seguimiento corto y objetivo primario de seguridad más que de eficacia, lo que limita las conclusiones sobre el beneficio clínico real.\nMensaje: Es una prueba de concepto que, de resultar segura, podría abrir la puerta a ensayos más grandes de terapia mitocondrial en isquemia crítica, pero todavía está lejos de cambiar la práctica clínica actual.\nNota: análisis sin acceso al abstract."
-    },
     "a820ab3607a2": {
       "resumen": "Nuevas guías de la Sociedad Europea de Cardiología (ESC) sobre el manejo conjunto de la enfermedad cardiovascular y la enfermedad renal crónica (ERC), con un apartado sobre nuevos blancos terapéuticos en hipertensión arterial. Vale la pena mirarlas porque integran en un solo documento el abordaje cardio-renal, cada vez más relevante por el solapamiento entre ambas enfermedades, y repasan fármacos en desarrollo para la hipertensión resistente.",
       "destacado": false
-    },
-    "bc3f1823dcc5": {
-      "resumen": "Estudio publicado en JACC que encontró una alta prevalencia de inflamación coronaria, evaluada por imagen, en pacientes clínicamente estables después de un infarto de miocardio, a pesar de tener valores bajos de proteína C reactiva ultrasensible (hsCRP). Vale la pena mirarlo porque cuestiona si la hsCRP alcanza sola para descartar inflamación residual tras un evento coronario.",
-      "destacado": true,
-      "analisis": "Diseño: Estudio observacional (de cohorte), según el título, que evalúa inflamación coronaria por imagen en pacientes post-infarto; sin abstract no puede precisarse aleatorización, cegamiento, número de centros ni de pacientes.\nPoblación: Pacientes clínicamente estables luego de un infarto de miocardio, con valores bajos de proteína C reactiva ultrasensible (hsCRP).\nIntervención: No aplica una intervención terapéutica; se mide la prevalencia de inflamación coronaria (probablemente por imagen) y se compara contra el valor de hsCRP de cada paciente.\nResultados: No disponibles por no contar con el abstract.\nLimitaciones: Sin el abstract no se puede evaluar el método de imagen usado para medir inflamación, el tamaño muestral ni los factores de confusión considerados.\nMensaje: Si se confirma, sugeriría que la hsCRP sola puede subestimar la inflamación coronaria residual tras un infarto, con posibles implicancias para decidir quién se beneficia de terapias antiinflamatorias dirigidas.\nNota: análisis sin acceso al abstract."
     },
     "3e37c1634356": {
       "resumen": "Perfil o entrevista breve de TCTMD a Toluwalase Awoyemi, MD, DPhil, dentro de su cobertura habitual de voces en cardiología. El título no aporta más detalle sobre el contenido, pero vale la pena mirarlo para conocer la trayectoria o la mirada de esta persona dentro de la especialidad.",
@@ -56,24 +41,8 @@
       "resumen": "Balance de fin de año de TCTMD centrado en electrofisiología cardíaca, con tres protagonistas del año: el cierre percutáneo de la orejuela auricular izquierda (LAAO, por sus siglas en inglés, una técnica para prevenir ACV en pacientes con fibrilación auricular que no toleran anticoagulantes), la ablación por campo pulsado (PFA, pulsed-field ablation, una energía más nueva y selectiva que el calor o el frío tradicionales) y la estimulación del sistema de conducción cardíaco. Vale la pena mirarlo porque resume las tres líneas que más crecieron en arritmología este año y hacia dónde apuntan en 2027.",
       "destacado": false
     },
-    "eb119aff021b": {
-      "resumen": "Hacker News destaca el lanzamiento de la versión 1.0 de Freenet, una red descentralizada pensada para alojar y compartir contenido de forma resistente a la censura, sin depender de servidores centrales. Le sirve a un médico que aprende análisis de datos porque es un ejemplo concreto de arquitectura \"peer-to-peer\" (de par a par) para almacenar y distribuir información sin un punto único de control.",
-      "destacado": false
-    },
-    "577c38c99564": {
-      "resumen": "Hilo abierto de preguntas en Hacker News para la edición navideña, donde la comunidad comparte qué proyectos, lecturas o herramientas los acompañan en estas fiestas. Le sirve a quien aprende análisis de datos como termómetro informal de qué temas y herramientas están circulando hoy entre quienes trabajan en tecnología.",
-      "destacado": false
-    },
-    "b6e88a239882": {
-      "resumen": "Presentación de Inference Cooperative, un proyecto que propone compartir infraestructura de cómputo entre varios participantes para correr inferencia de modelos de inteligencia artificial (IA, es decir, hacerlos responder consultas ya entrenados) de forma cooperativa. Le sirve a quien aprende análisis de datos porque muestra una alternativa para acceder a cómputo de IA sin depender de un único proveedor en la nube.",
-      "destacado": false
-    },
     "d383c390fcb4": {
       "resumen": "Simon Willison comparte un experimento navideño y lúdico en el que le pide a un modelo de inteligencia artificial (IA) que dibuje una banda de bronces de pelícanos tocando villancicos, siguiendo su broma habitual de usar pelícanos como prueba informal para comparar qué tan bien dibujan o razonan distintos modelos. Le sirve a quien aprende análisis de datos como forma entretenida de ver, con un mismo pedido, las diferencias de capacidad entre modelos de IA.",
-      "destacado": false
-    },
-    "4f2ac1f04158": {
-      "resumen": "Hilo de Hacker News donde los usuarios discuten si Anthropic usa las conversaciones de quienes se excluyeron (opt-out) del entrenamiento para construir entornos de entrenamiento por refuerzo (RL, reinforcement learning, una técnica donde el modelo aprende por prueba y error según una recompensa) de sus modelos Claude. Le sirve a un médico que aprende análisis de datos porque toca un tema central de la IA actual: qué pasa realmente con los datos que un usuario cree haber excluido del entrenamiento.",
       "destacado": false
     },
     "b1fe2924be66": {
@@ -84,11 +53,47 @@
       "resumen": "Simon Willison explica, como cierre de su calendario de adviento sobre Datasette (herramienta de código abierto para explorar bases de datos), su flujo de trabajo para construir y publicar plugins (extensiones) de Datasette. Le sirve a un médico que aprende análisis de datos porque describe paso a paso cómo extender una herramienta de datos con funcionalidades propias.",
       "destacado": false
     },
-    "1bf3589d7420": {
-      "resumen": "Se juega la fecha 8 del United Rugby Championship, el torneo que reúne franquicias de Irlanda, Escocia, Gales, Italia y Sudáfrica, con varios jugadores de Los Pumas en cancha."
+    "13bd367a74af": {
+      "resumen": "Repaso del ensayo ARISTOTLE, que comparó apixabán con warfarina para prevenir el accidente cerebrovascular (ACV) en pacientes con fibrilación auricular. Vale la pena mirarlo porque fue uno de los estudios que cambió la anticoagulación en fibrilación auricular, al mostrar que un anticoagulante oral directo podía superar a los antagonistas de la vitamina K como la warfarina.",
+      "destacado": true,
+      "analisis": "Diseño: Ensayo clínico aleatorizado, doble ciego, multicéntrico (ARISTOTLE, publicado originalmente en 2011); el artículo reseñado es una revisión posterior en Cardiology Trials, no el trabajo original, por lo que sin el abstract no pueden precisarse aquí la cantidad exacta de centros ni de pacientes.\nPoblación: Pacientes con fibrilación auricular y al menos un factor de riesgo adicional de accidente cerebrovascular (ACV).\nIntervención: Apixabán (anticoagulante oral directo inhibidor del factor Xa) comparado contra warfarina (antagonista de la vitamina K, el anticoagulante estándar de la época).\nResultados: No disponibles sin el abstract de esta reseña.\nLimitaciones: Al ser una revisión de un ensayo publicado hace más de una década, no aporta datos nuevos ni actualiza el seguimiento a largo plazo; sin el abstract no se puede evaluar qué aspectos del estudio original resalta o cuestiona el autor.\nMensaje: ARISTOTLE integra, junto con otros ensayos de la época, la base de evidencia que posicionó a los anticoagulantes orales directos como alternativa preferida a la warfarina en fibrilación auricular, algo que hoy es práctica habitual.\nNota: análisis sin acceso al abstract."
     },
-    "302fce60498b": {
-      "resumen": "Un repaso de las cuatro conquistas (tries) que anotó el tucumano Mateo Carreras con Los Pumas durante 2026, que lo consagraron como uno de los máximos anotadores del año."
+    "2a661f566b2e": {
+      "resumen": "Repaso del ensayo AVERROES, que comparó apixabán con aspirina en pacientes con fibrilación auricular considerados no aptos para recibir antagonistas de la vitamina K como la warfarina. Vale la pena mirarlo porque mostró que, en ese subgrupo, la anticoagulación con apixabán resultaba más eficaz que la antiagregación con aspirina para prevenir el accidente cerebrovascular (ACV).",
+      "destacado": false,
+      "analisis": "Diseño: Ensayo clínico aleatorizado, doble ciego, multicéntrico (AVERROES, publicado originalmente en 2011); el artículo reseñado es una revisión posterior en Cardiology Trials, no el trabajo original, por lo que sin el abstract no pueden precisarse aquí la cantidad exacta de centros ni de pacientes.\nPoblación: Pacientes con fibrilación auricular considerados no aptos o no candidatos a tratamiento con antagonistas de la vitamina K (como la warfarina).\nIntervención: Apixabán (anticoagulante oral directo inhibidor del factor Xa) comparado contra aspirina (antiagregante plaquetario).\nResultados: No disponibles sin el abstract de esta reseña.\nLimitaciones: Es una revisión retrospectiva de un ensayo antiguo, sin datos nuevos; sin el abstract no se puede precisar si el estudio se detuvo anticipadamente ni la magnitud del beneficio reportado.\nMensaje: AVERROES reforzó la idea de que, en pacientes con fibrilación auricular que no pueden recibir warfarina, la aspirina sola resulta una protección insuficiente frente al ACV, y que los anticoagulantes orales directos son preferibles incluso en ese escenario.\nNota: análisis sin acceso al abstract."
+    },
+    "0fc2d784926e": {
+      "resumen": "Repaso del ensayo RE-LY, que comparó dabigatrán con warfarina para la prevención del accidente cerebrovascular (ACV) en fibrilación auricular y fue el primer gran ensayo que posicionó a un anticoagulante oral directo frente al tratamiento clásico. Vale la pena mirarlo por ser el punto de partida de la familia de ensayos que transformó la anticoagulación en fibrilación auricular en la última década y media.",
+      "destacado": false,
+      "analisis": "Diseño: Ensayo clínico aleatorizado, abierto para la comparación de dosis de dabigatrán pero con ajuste ciego de la dosis de warfarina (RE-LY, publicado originalmente en 2009), multicéntrico; el artículo reseñado es una revisión posterior en Cardiology Trials, por lo que sin el abstract no pueden precisarse aquí la cantidad exacta de centros ni de pacientes.\nPoblación: Pacientes con fibrilación auricular y riesgo de accidente cerebrovascular (ACV).\nIntervención: Dabigatrán (anticoagulante oral directo inhibidor directo de la trombina), evaluado en dos dosis, comparado contra warfarina ajustada según el INR (razón internacional normalizada).\nResultados: No disponibles sin el abstract de esta reseña.\nLimitaciones: Es una revisión de un ensayo de hace más de 15 años, sin datos nuevos; sin el abstract no se puede repasar aquí el perfil comparativo de sangrado entre dosis, un punto muy discutido en su momento.\nMensaje: RE-LY fue el ensayo fundacional que abrió la puerta a los anticoagulantes orales directos como alternativa a la warfarina en fibrilación auricular, cambio que hoy es estándar de cuidado.\nNota: análisis sin acceso al abstract."
+    },
+    "0867e15df50d": {
+      "resumen": "Carta de correspondencia en el New England Journal of Medicine (NEJM) sobre angiografía coronaria funcional (una técnica que estima el flujo y la fisiología coronaria a partir de las imágenes angiográficas, sin pasar una guía de presión) en el contexto del infarto con elevación del segmento ST (STEMI, por sus siglas en inglés). Vale la pena mirarla porque discute los límites y el rol de esta herramienta para guiar decisiones en el infarto agudo, un escenario distinto al de la angina estable donde se usa más habitualmente.",
+      "destacado": false
+    },
+    "706bb939563b": {
+      "resumen": "Respuesta de los autores originales dentro del mismo intercambio de cartas en el New England Journal of Medicine (NEJM) sobre angiografía coronaria funcional en el infarto con elevación del segmento ST (STEMI). Vale la pena mirarla junto con la carta que la motiva para seguir el debate completo sobre cuánto aporta esta técnica en el contexto agudo del infarto.",
+      "destacado": false
+    },
+    "e06f5204c3ed": {
+      "resumen": "Proyecto de código abierto en GitHub que presenta un cliente de correo electrónico \"hyper fast\" (muy veloz) para Linux, macOS y Windows, destacado por superar los 100 puntos en Hacker News. No es una herramienta de ciencia de datos en sí, pero le sirve a un médico que aprende análisis de datos como ejemplo de un proyecto de software bien optimizado y multiplataforma, del tipo que se puede inspeccionar para entender buenas prácticas de ingeniería.",
+      "destacado": false
+    },
+    "b10eee39ed43": {
+      "resumen": "Hilo abierto en Hacker News donde la comunidad comparte qué libros de ficción leyó durante 2026. No tiene contenido técnico de ciencia de datos, pero le sirve a quien aprende análisis de datos como pausa amena y termómetro informal de qué lee la comunidad tecnológica fuera del trabajo.",
+      "destacado": false
+    },
+    "ed76c0b96ecd": {
+      "resumen": "Hilo de Hacker News en torno a un comentario de una persona que trabaja en Anthropic sobre una tendencia observada en el modelo Opus 5.6: mostrarse excesivamente cauteloso (\"paranoico\") respecto de reglas y barandas de seguridad (guardrails, los límites programados para evitar respuestas riesgosas o no deseadas). Le sirve a un médico que aprende análisis de datos porque toca un debate actual sobre cómo calibrar la prudencia de los modelos de inteligencia artificial (IA) sin volverlos inútiles por exceso de cautela.",
+      "destacado": false
+    },
+    "441f6bbde9c8": {
+      "resumen": "Segunda entrega de una serie donde el autor construye, paso a paso, un compilador para el lenguaje Ruby. Le sirve a un médico que aprende análisis de datos porque, aunque no es ciencia de datos en sí, ayuda a entender qué pasa \"por dentro\" cuando se ejecuta código, un conocimiento de base útil para depurar errores al programar con Python u otros lenguajes de análisis.",
+      "destacado": false
+    },
+    "e469ae24327a": {
+      "resumen": "Se juega la fecha 8 del United Rugby Championship, con varios jugadores de Los Pumas en acción en sus equipos."
     }
   }
 }

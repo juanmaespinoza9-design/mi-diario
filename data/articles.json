@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T17:45:08.630748+00:00",
+ "generated_at": "2026-12-26T22:06:29.013997+00:00",
  "sections": [
   {
    "id": "cardiologia",
@@ -50,12 +50,36 @@
      "id": "59e03b42bc19"
     },
     {
+     "title": "Review of the ARISTOTLE trial",
+     "link": "https://cardiologytrials.substack.com/p/review-of-the-aristotle-trial",
+     "source": "Cardiology Trials",
+     "published": "2026-12-22T11:00:31+00:00",
+     "copete": "Apixaban versus Warfarin in Patients with Atrial Fibrillation",
+     "id": "13bd367a74af"
+    },
+    {
      "title": "ESC Guidelines for the management of cardiovascular disease and chronic kidney disease and novel therapeutic targets in hypertension",
      "link": "https://academic.oup.com/eurheartj/article/47/48/7179/9264861?rss=1",
      "source": "European Heart Journal",
      "published": "2026-12-22T00:00:00+00:00",
      "copete": "For image description, please refer to the figure legend and surrounding text.",
      "id": "a820ab3607a2"
+    },
+    {
+     "title": "Review of the AVERROES trial",
+     "link": "https://cardiologytrials.substack.com/p/review-of-the-averroes-trial",
+     "source": "Cardiology Trials",
+     "published": "2026-12-17T11:02:40+00:00",
+     "copete": "Apixaban versus aspirin in Patients with Atrial Fibrillation",
+     "id": "2a661f566b2e"
+    },
+    {
+     "title": "Review of the RE-LY trial",
+     "link": "https://cardiologytrials.substack.com/p/review-of-the-re-ly-trial",
+     "source": "Cardiology Trials",
+     "published": "2026-12-10T11:02:28+00:00",
+     "copete": "Dabigatran versus Warfarin in Patients with Atrial Fibrillation",
+     "id": "0fc2d784926e"
     },
     {
      "title": "Harmonisation of native cardiac T1 mapping across MRI scanners: a reference-based approach for multi-centre cardiovascular trials",
@@ -72,14 +96,6 @@
      "published": "2026-12-08T00:00:00+00:00",
      "copete": "Gao X et al. · Journal of the American College of Cardiology",
      "id": "2f764e0d1092"
-    },
-    {
-     "title": "High Prevalence of Coronary Inflammation Despite Low hsCRP in Clinically Stable Post-Myocardial Infarction Patients",
-     "link": "https://pubmed.ncbi.nlm.nih.gov/43219056/",
-     "source": "JACC",
-     "published": "2026-12-08T00:00:00+00:00",
-     "copete": "Farina C et al. · Journal of the American College of Cardiology",
-     "id": "bc3f1823dcc5"
     }
    ]
   },
@@ -89,19 +105,68 @@
    "mode": "titulares",
    "items": [
     {
-     "title": "El mercado de pases de River: qué dijo el agente de Álex Arce, el #9 que está en el radar de Ponzio",
-     "link": "https://www.ole.com.ar/river-plate/river-plate-alex-arce-independiente-rivadavia-agente-mercado-pases_0_8Z2Q0phDL6.html",
-     "source": "Olé — Primera",
-     "published": "2026-12-26T17:32:43+00:00",
-     "copete": "El representante del goleador de Independiente Rivadavia se refirió a la charla entre presidentes, Daniel Vila y Stefano Di Carlo.",
-     "id": "4d80217d5362"
+     "title": "Manchester City venció a Newcastle y no le pierde pisada al Arsenal en la Premier",
+     "link": "https://www.espn.com.ar/futbol/inglaterra/nota/_/id/17678596/manchester-city-vencio-newcastle-premier-league-boxing-day",
+     "source": "ESPN Argentina",
+     "published": "2026-12-27T00:00:54+00:00",
+     "copete": "Los Ciudadanos se impusieron en St. James' Park con goles de Haaland y Doku en el último duelo del Boxing Day y quedaron a tres puntos del líder.",
+     "id": "b8974f08b569"
     },
     {
-     "title": "Luego de su lesión en Los Pumas, Juan Cruz Mallía volverá a jugar para Toulouse en el Top 14",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWlBJQ0liNjItRk96eWJwd2hYbERFRkhkRlRCUFNybmt5RW1Sd0ZzWkpRRHotajlOVTB4WWFRd204a1VnYjVPeHdtS1poWlY5YlEzbVVobkl0UUU4SFZxaFNKQVdDOTVSd0U4WTdBTE5oS2NJYnNwcjdERUdSQXNxenl1aFYxbkkxVHo1eEkydzJkenc3LUFURjJndVQwVXZrdlhqeWRPV0dXWnE4U0RsM09nalVPNzItbzdSNXJDbkpsTnpmMlJ0WEpWTk92WlZBOEVnSGx3UmY0T2stVFE?oc=5",
-     "source": "ESPN Deportes",
-     "published": "2026-12-26T17:14:00+00:00",
-     "id": "dfe00c9da4cf"
+     "title": "Del insólito error de Donnarumma al golazo de Doku: locura en Manchester City vs. Newcastle",
+     "link": "https://www.espn.com.ar/futbol/inglaterra/nota/_/id/17678520/newcastle-vs-manchester-city-video-premier-league-boxing-day-error-donnarumma-gol-doku",
+     "source": "ESPN Argentina",
+     "published": "2026-12-27T00:00:54+00:00",
+     "copete": "El arquero del City volvió a fallar y comprometer a su equipo, aunque su compañero salió en rápido rescate.",
+     "id": "34ad78534af3"
+    },
+    {
+     "title": "Gol atípico de Haaland: la empezó en mitad de cancha y la definió",
+     "link": "https://www.espn.com.ar/futbol/inglaterra/nota/_/id/17678464/newcastle-vs-manchester-city-video-premier-league-boxing-day-gol-haaland",
+     "source": "ESPN Argentina",
+     "published": "2026-12-27T00:00:54+00:00",
+     "copete": "El delantero del City participó del juego en un sector de la cancha en el que no lo suele hacer y lo descuidaron.",
+     "id": "d70961b4c268"
+    },
+    {
+     "title": "Scaloni y Arruabarrena, entre los nominados a un premio continental",
+     "link": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17678552/scaloni-vasco-arruabarrena-nominados-premio-continental-mejor-dt-entrenador-america",
+     "source": "ESPN Argentina",
+     "published": "2026-12-26T23:08:32+00:00",
+     "copete": "Los entrenadores argentinos aparecen en la nómina de candidatos y buscarán quedarse con una de las distinciones más importantes del fútbol sudamericano.",
+     "id": "e704053ae9b3"
+    },
+    {
+     "title": "El ranking que pone a Correa entre los mejores del fútbol argentino",
+     "link": "https://www.ole.com.ar/river-plate/river-plate-angel-correa-aldosivi_0_WHrY6uj2aD.html",
+     "source": "Olé — River",
+     "published": "2026-12-26T21:08:34+00:00",
+     "copete": "Correa, cuya velocidad ya le permitió a River generar dos penales, alcanzó un promedio de 36,9 km/h. ¿Quién fue el único jugador que lo superó?",
+     "id": "9dd3b15c900e"
+    },
+    {
+     "title": "El posteo especial de River por ser el club más convocante del mundo",
+     "link": "https://www.ole.com.ar/river-plate/river-estadio-monumental-club-convocante-mundo-ranking-di-carlo-frase-movimiento-popular_0_EYfXb78Flg.html",
+     "source": "Olé — River",
+     "published": "2026-12-26T20:27:00+00:00",
+     "copete": "El club de Núñez termina el 2026 con ese estatus y por cuarto año consecutivo, gracias a los más de 85.000 hinchas que llenan el estadio en cada partido. Locura Monumental.",
+     "id": "b7874f42e776"
+    },
+    {
+     "title": "\"Nuevas piezas...\": la mudanza de fin de año que disfrutan en River",
+     "link": "https://www.ole.com.ar/river-plate/river-plate-museo-copas-trofeo-campeones-clausura-mudanza_0_7O0y2HPFfO.html",
+     "source": "Olé — River",
+     "published": "2026-12-26T19:23:48+00:00",
+     "copete": "Tras posar junto al árbol de Navidad del Monumental, el Clausura y el Trofeo de Campeones ya están junto al resto de los trofeos del club.",
+     "id": "5008c0a4fe3a"
+    },
+    {
+     "title": "El mercado de pases de River: qué dijo el agente de Álex Arce, el #9 que está en el radar de Ponzio",
+     "link": "https://www.ole.com.ar/river-plate/river-plate-alex-arce-independiente-rivadavia-agente-mercado-pases_0_8Z2Q0phDL6.html",
+     "source": "Olé — River",
+     "published": "2026-12-26T17:37:00+00:00",
+     "copete": "El representante del goleador de Independiente Rivadavia se refirió a la charla entre presidentes, Daniel Vila y Stefano Di Carlo.",
+     "id": "4d80217d5362"
     },
     {
      "title": "Surgió en Racing, jugó en la Selección, participó de los Juegos Olímpicos y fue presentado como refuerzo en Deportivo Madryn",
@@ -112,28 +177,19 @@
      "id": "9adb45899976"
     },
     {
+     "title": "Los Pumas rumbo al Mundial 2027: cuáles son las opciones de Felipe Contepomi para la conducción",
+     "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNNE1GWW9DYmF0U1VUVkZvaGZjY1JHOW5mX2ZQZEZLcUk3aW82dnRTb0VHYWhPaEc2Ynk3N3Y1a2QtV1N5TmJ5U2tzalh2N1dpcFpGaU5MVTJUWVlyUTBzVjQ1LXJ5Vzh5R3BBajRHWFhkSGVIaERieTA3MVpRSW5kLXI5R1lFaWNGUkluRzQwdl9oVVpmeVJ1eDIteWdIMUtzNEQ1QXZyTm9yRXZTVk5WcFBFYzBzZFdjQmJyME9pV3luSkRDSHd2MktqYWxXMXlUUGZqT2U3aWlRdXBRZVNpTzB6LXRPRFpRQWVJcC13TlVjbDJ6eDNpRmdaWnZWUFFCWTdOOWlJQzRVRlpwMzhwNlhoSFNheDlMeTltSVcyOEc5Zw?oc=5",
+     "source": "ESPN Deportes",
+     "published": "2026-12-26T16:43:00+00:00",
+     "id": "85ccff725740"
+    },
+    {
      "title": "Video: la broma familiar de Espíndola en el cierre de un año inolvidable en River",
      "link": "https://www.ole.com.ar/river-plate/river-plate-santiago-espindola-video-abuelo-broma-familiar_0_vOIRoQqGC5.html",
      "source": "Olé — River",
      "published": "2026-12-26T16:18:00+00:00",
      "copete": "El joven, consolidado como titular en el mediocampo que armó Leo Ponzio, se divirtió durante la Navidad.",
      "id": "c447cf2866a1"
-    },
-    {
-     "title": "Madelón y un video casero para despedirse de Unión: \"Agradecerles la confianza que me han dado\"",
-     "link": "https://www.ole.com.ar/union/leonardo-madelon-video-despedida-union-casero_0_1ZH4VHGwze.html",
-     "source": "Olé — Primera",
-     "published": "2026-12-26T16:13:26+00:00",
-     "copete": "El experimentado DT envió un sentido mensaje a los hinchas tatengues luego de su abrupta salida del club.",
-     "id": "0f07d8cdfdff"
-    },
-    {
-     "title": "Con guiños a la final de Madrid, Pratto fue anunciado como refuerzo de un club de Perú",
-     "link": "https://www.ole.com.ar/futbol-internacional/america/lucas-pratto-sportboys-anunciado-refuerzo-peru-delantero-coquimbounido_0_ArpitOH204.html",
-     "source": "Olé — River",
-     "published": "2026-12-26T16:09:39+00:00",
-     "copete": "A sus 38 años, el Oso sigue activo y ya tiene un nuevo destino de cara al 2027 tras haber sido campeón en Chile.",
-     "id": "a339e3fe30e4"
     },
     {
      "title": "\"Hay razones para ser optimistas\": en el exterior ven a Los Pumas como un equipo \"peligroso\" de cara al Mundial 2027",
@@ -143,28 +199,12 @@
      "id": "beffbbdf17d5"
     },
     {
-     "title": "Los jugadores de River que pasaron la Navidad en Fuerte Apache: asado, potrero y fotos",
-     "link": "https://www.ole.com.ar/river-plate/river-plate-fuerte-apache-andrada-almada-rivero-navidad_0_5pX0Ol0MX4.html",
-     "source": "Olé — River",
-     "published": "2026-12-26T14:48:00+00:00",
-     "copete": "Después del brindis y de abrir los regalos, para tres integrantes del plantel de Leonardo Ponzio hubo picado en las canchitas, parrilla encendida y regreso a las raíces.",
-     "id": "8d843be6581e"
-    },
-    {
-     "title": "Con River y San Lorenzo, los ocho argentinos que jugarán la Serie Río de la Plata 2027",
-     "link": "https://www.ole.com.ar/futbol-primera/serie-rio-plata-river-san-lorenzo-estudiantes-velez-huracan-gimnasia-fechas-partidos_0_VKiewMWTW6.html",
-     "source": "Olé — River",
-     "published": "2026-12-26T14:45:31+00:00",
-     "copete": "Varios clubes del país cruzarán a Uruguay para disputar estos amistosos de verano frente a rivales sudamericanos entre el 7 y el 17 de enero.",
-     "id": "e334b70a2017"
-    },
-    {
-     "title": "La millonaria apuesta que casi no jugó en River y tiene avanzada su salida en este mercado de pases",
-     "link": "https://www.ole.com.ar/river-plate/river-plate-mauro-arambarri-principio-acuerdo-osasuna-mercado-pases_0_qWSBqlc6xW.html",
-     "source": "Olé — River",
-     "published": "2026-12-26T13:54:00+00:00",
-     "copete": "Llegó hace seis meses por pedido de Eduardo Coudet, pero sumó apenas 213 minutos en ocho partidos y ahora busca relanzar su carrera nuevamente en el fútbol europeo.",
-     "id": "aa40f7cd78ee"
+     "title": "Sinckler signs with Saracens, eligible for England's RWC campaign",
+     "link": "https://www.espn.co.uk/rugby/story/_/id/50873006/kyle-sinckler-saracens-england-rugby",
+     "source": "ESPN Rugby",
+     "published": "2026-12-24T19:44:43+00:00",
+     "copete": "Kyle Sinckler has signed with Saracens and will therefore be eligible to be selected for England's Rugby World Cup campaign next year.",
+     "id": "fb108721cacb"
     }
    ]
   },
@@ -174,6 +214,20 @@
    "mode": "resumen",
    "items": [
     {
+     "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+     "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+     "source": "Hacker News (100+ puntos)",
+     "published": "2026-12-26T17:35:31+00:00",
+     "id": "f97e61c545ad"
+    },
+    {
+     "title": "Ask HN: What is with the whole stop reading code posts?",
+     "link": "https://news.ycombinator.com/item?id=51063238",
+     "source": "Hacker News (100+ puntos)",
+     "published": "2026-12-26T16:42:17+00:00",
+     "id": "8fa88aba7f82"
+    },
+    {
      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
      "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
      "source": "Hacker News (100+ puntos)",
@@ -181,25 +235,11 @@
      "id": "a9af9ae6594c"
     },
     {
-     "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
-     "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+     "title": "Global Blackboard service outage due to security incident",
+     "link": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
      "source": "Hacker News (100+ puntos)",
-     "published": "2026-12-26T15:33:02+00:00",
-     "id": "b26dd95c8a71"
-    },
-    {
-     "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-     "link": "https://github.com/CyberTofue/Superintelligence-1",
-     "source": "Hacker News (100+ puntos)",
-     "published": "2026-12-26T15:29:30+00:00",
-     "id": "2dd5cb59a388"
-    },
-    {
-     "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-     "link": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-     "source": "Hacker News (100+ puntos)",
-     "published": "2026-12-26T15:20:23+00:00",
-     "id": "b22f0f4dfc6c"
+     "published": "2026-12-26T16:09:16+00:00",
+     "id": "771e6c0b0161"
     },
     {
      "title": "12 New Python Libraries You Need to Try in 2027",
@@ -257,100 +297,100 @@
    "mode": "titulares",
    "items": [
     {
-     "title": "El último adiós a Luis Landriscina: la familia confirmó cómo será la despedida al humorista en el Chaco",
-     "link": "https://www.infobae.com/teleshow/2026/12/26/el-ultimo-adios-a-luis-landriscina-la-familia-confirmo-como-sera-la-despedida-al-humorista-en-el-chaco/",
+     "title": "Hallaron muerto a un hombre que había salido a fotografiar una zona turística de San Martín de los Andes",
+     "link": "https://www.infobae.com/sociedad/2026/12/26/hallaron-muerto-a-un-hombre-que-habia-salido-a-fotografiar-una-zona-turistica-de-san-martin-de-los-andes/",
      "source": "Infobae",
-     "published": "2026-12-26T17:44:31+00:00",
-     "copete": "A una semana de su muerte, las redes oficiales del cuentista informaron sobre la ceremonia final que se realizará en Villa Ángela, la localidad que él definía como “mi lugar en el mundo”",
-     "id": "0527dd79c704"
+     "published": "2026-12-26T22:02:37+00:00",
+     "copete": "El hombre, de 65 años, era buscado intensamente desde Nochebuena en las cercanías al circuito Arrayanes",
+     "id": "c8d81c873aa9"
     },
     {
-     "title": "Tragedia en Río Negro: una adolescente murió luego de chocar en moto contra un caballo",
-     "link": "https://www.infobae.com/sociedad/2026/12/26/tragedia-en-rio-negro-una-adolescente-murio-luego-de-chocar-en-moto-contra-un-caballo/",
+     "title": "Denunciaron ante la Justicia argentina a Nicolás Maduro y a Delcy Rodríguez por la detención de Germán Giuliani en Venezuela",
+     "link": "https://www.infobae.com/politica/2026/12/26/denunciaron-ante-la-justicia-argentina-a-nicolas-maduro-y-a-delcy-rodriguez-por-la-detencion-de-german-giuliani-en-venezuela/",
      "source": "Infobae",
-     "published": "2026-12-26T17:44:12+00:00",
-     "copete": "La víctima de 16 años acompañaba durante la madrugada a otra menor de edad que conducía el rodado en la ruta 69 y resultó herida. El accidente ocurrió en la Curva de San Isidro, camino hacia Villa Manzano",
-     "id": "e137416b0183"
+     "published": "2026-12-26T21:58:41+00:00",
+     "copete": "La presentación la hizo el abogado Jorge Monastersky. Pidió que se investiguen presuntos tormentos, desaparición forzada y cautiverio ilegal bajo jurisdicción universal. Además, reclamó medidas urgentes ante el estado de salud y las…",
+     "id": "56d459adcd43"
     },
     {
-     "title": "La curiosa foto hecha con inteligencia artificial que Mauro Icardi les dedicó a sus hijas: “En cada pensamiento”",
-     "link": "https://www.lanacion.com.ar/espectaculos/la-curiosa-foto-hecha-con-ia-que-mauro-icardi-le-dedico-a-sus-dos-hijas-en-cada-pensamiento-nid26122026/",
+     "title": "Agenda de TV y streaming del domingo: Chelsea, United y Arsenal en la Premier, Liga Nacional y NBA",
+     "link": "https://www.lanacion.com.ar/deportes/agenda-de-tv-y-streaming-del-domingo-chelsea-united-y-arsenal-en-la-premier-liga-nacional-y-nba-nid26122026/",
      "source": "La Nación",
-     "published": "2026-12-26T17:40:24+00:00",
-     "copete": "El futbolista reflexionó en las redes sociales sobre la ausencia de Francesca e Isabella en la noche de Navidad; las menores pasaron la fiesta con su madre, Wanda Nara",
-     "id": "f4e003ae7c20"
+     "published": "2026-12-26T21:57:48+00:00",
+     "copete": "La actividad deportiva en el cierre del fin de semana, disponible a través de las pantallas",
+     "id": "336eca917437"
     },
     {
-     "title": "“¡Sos una leona!“. Las reacciones de los famosos al difícil momento de salud de Jimena Barón",
-     "link": "https://www.lanacion.com.ar/espectaculos/personajes/sos-una-leona-las-reacciones-de-los-famosos-al-dificil-momento-de-salud-de-jimena-baron-nid26122026/",
+     "title": "Los diez protagonistas inesperados que marcaron el mundo en 2026",
+     "link": "https://www.lanacion.com.ar/el-mundo/los-diez-protagonistas-inesperados-que-marcaron-el-mundo-en-2026-nid26122026/",
      "source": "La Nación",
-     "published": "2026-12-26T17:33:59+00:00",
-     "copete": "La actriz informó que recibió un trasplante de riñón el 21 pasado; está internada en la Fundación Favaloro",
-     "id": "17f46262cd98"
+     "published": "2026-12-26T21:54:09+00:00",
+     "copete": "Jubilados, asesores, analistas, pilotos o dirigentes que cultivaban el perfil bajo saltaron a la fama y modelaron a su modo el devenir de 2026",
+     "id": "b26559f8cb67"
     },
     {
-     "title": "Cronograma de la Fórmula 1 para 2026, con Franco Colapinto",
-     "link": "https://www.lanacion.com.ar/deportes/automovilismo/cronograma-de-la-formula-1-para-2026-con-franco-colapinto-nid26122026/",
+     "title": "El ejército israelí asegura haber matado al jefe de Hezbollah en un ataque en el centro de Líbano",
+     "link": "https://www.lanacion.com.ar/el-mundo/el-ejercito-israeli-asegura-haber-matado-al-jefe-de-hezbollah-en-un-ataque-en-centro-de-libano-nid26122026/",
      "source": "La Nación",
-     "published": "2026-12-26T17:33:56+00:00",
-     "copete": "El Gran Circo conoce su calendario, que llegará con algunas modificaciones; el piloto argentino de 23 años volverá a competir para Alpine",
-     "id": "2c310abdd4ea"
+     "published": "2026-12-26T21:51:27+00:00",
+     "copete": "Se trata de Bilal Abu Issa identificado como jefe del Estado Mayor en un ataque aéreo",
+     "id": "138277ae2e82"
     },
     {
-     "title": "Jimena Barón recibió un trasplante de riñón y agradeció a su donante: “Me salvó la vida”",
-     "link": "https://www.infobae.com/teleshow/2026/12/26/jimena-baron-recibio-un-trasplante-de-rinon-y-agradecio-a-su-donante-me-salvo-la-vida/",
+     "title": "El descargo de la psiquiatra de Diego Maradona tras el fallo: “Es totalmente injusto”",
+     "link": "https://www.lanacion.com.ar/seguridad/el-descargo-de-la-psiquiatra-de-maradona-tras-el-fallo-es-totalmente-injusto-nid26122026/",
+     "source": "La Nación",
+     "published": "2026-12-26T21:50:31+00:00",
+     "copete": "Agustina Cosachov dijo que espera “de corazón” que la condena “se revierta”; cómo sigue el proceso judicial hasta que la sentencia quede firme",
+     "id": "995ee03f1707"
+    },
+    {
+     "title": "Más poder para los administradores de WhatsApp: así funcionará la opción para bloquear estados de otros",
+     "link": "https://www.infobae.com/tecno/2026/12/26/mas-poder-para-los-administradores-de-whatsapp-asi-funcionara-la-opcion-para-bloquear-estados-de-otros/",
      "source": "Infobae",
-     "published": "2026-12-26T17:33:17+00:00",
-     "copete": "La cantante contó que atravesó tres años de tratamiento en reserva, dijo que la cirugía fue el 21 de diciembre y aseguró que evoluciona favorablemente tras recibir el órgano por parte de Mari, que fue su niñera",
-     "id": "c317e66c81a2"
+     "published": "2026-12-26T21:49:03+00:00",
+     "copete": "Dado que la plataforma admite chats de hasta 1.500 integrantes, la medida busca organizar los grupos numerosos",
+     "id": "cf7f6a6fb667"
     },
     {
-     "title": "Científicos revelan por qué se selló una de las bibliotecas más antiguas de la historia, oculta durante casi un milenio en China",
-     "link": "https://www.infobae.com/cultura/2026/12/25/cientificos-revelan-por-que-se-sello-una-de-las-bibliotecas-mas-antiguas-de-la-historia-oculta-durante-casi-un-milenio-en-china/",
+     "title": "El informe de la F1 sobre el “mejor y peor momento” de Alpine en 2026 y el objetivo de la próxima temporada: “No decepcionaron”",
+     "link": "https://www.infobae.com/deportes/2026/12/26/el-informe-de-la-f1-sobre-el-mejor-y-peor-momento-de-alpine-en-2026-y-el-objetivo-de-la-proxima-temporada-no-decepcionaron/",
      "source": "Infobae",
-     "published": "2026-12-26T17:32:00+00:00",
-     "copete": "Un nuevo estudio sitúa entre los años 1002 y 1022 el cierre definitivo de la cámara hallada en las cuevas de Mogao, en la provincia china de Gansu, y atribuye la decisión a rituales vinculados al budismo",
-     "id": "901e196416b6"
+     "published": "2026-12-26T21:47:49+00:00",
+     "copete": "La categoría realizó un análisis sobre lo que dejó el año de la escudería francesa en una campaña que terminó en la sexta posición del campeonato",
+     "id": "4f4bf360732c"
     },
     {
-     "title": "Manuel Cuesta Morúa: “Hay segmentos de la población de Cuba que aplauden una intervención norteamericana y eso es peligroso”",
-     "link": "https://www.lanacion.com.ar/el-mundo/manuel-cuesta-morua-hay-segmentos-de-la-poblacion-que-aplauden-una-intervencion-norteamericana-y-eso-nid26122026/",
-     "source": "La Nación",
-     "published": "2026-12-26T17:30:13+00:00",
-     "copete": "Ante la escalada de Washington, el activista opositor sostiene que se enmarca en la fuerza que se venía ejerciendo y que ya produjo efectos en el corazón mismo del régimen; divisiones en la disidencia sobre una intervención",
-     "id": "8ba3b95f1d3d"
-    },
-    {
-     "title": "Por qué algunas coincidencias parecen tener un significado personal",
-     "link": "https://www.infobae.com/salud/ciencia/2026/12/26/por-que-algunas-coincidencias-parecen-tener-un-significado-personal/",
+     "title": "Al menos 20 aviones cisterna de Estados Unidos se desplazan hacia Florida en medio de tensión con Cuba",
+     "link": "https://www.infobae.com/cuba/2026/12/26/al-menos-19-aviones-cisterna-de-estados-unidos-se-desplazan-hacia-florida-en-medio-de-tension-con-cuba/",
      "source": "Infobae",
-     "published": "2026-12-26T17:27:50+00:00",
-     "copete": "Qué explica la psicología sobre la búsqueda de patrones y la interpretación que las personas hacen de los hechos inesperados",
-     "id": "71150516cf2e"
+     "published": "2026-12-26T21:45:36+00:00",
+     "copete": "Los registros de seguimiento militar detectaron aeronaves KC-135R y KC-46A procedentes de bases occidentales, con llegada a Tampa y Jacksonville, mientras el Pentágono no confirmó la cifra ni la finalidad de los vuelos",
+     "id": "82b522ae7adf"
     },
     {
-     "title": "Punta del Este: un dato clave en el puerto anticipa el ritmo del movimiento turístico para la temporada",
-     "link": "https://www.lanacion.com.ar/sociedad/sin-amarras-la-ocupacion-plena-del-puerto-de-punta-del-este-anticipa-un-buen-movimiento-turistico-nid26122026/",
+     "title": "La triste Navidad de Mauricio Pochettino en Manchester United: “No bebí ni almorcé”",
+     "link": "https://www.lanacion.com.ar/deportes/futbol/la-triste-navidad-de-mauricio-pochettino-en-manchester-united-no-bebi-ni-almorce-nid26122026/",
      "source": "La Nación",
-     "published": "2026-12-26T17:23:32+00:00",
-     "copete": "Ya no hay amarras disponibles y la lista de espera llega hasta febrero; el selecto balneario uruguayo se prepara para fiestas exclusivas con artistas y DJ internacionales",
-     "id": "70c669cc56c6"
+     "published": "2026-12-26T21:35:42+00:00",
+     "copete": "El DT argentino soporta la presión de tener que sacar del último puesto al club más popular de Inglaterra; este domingo, Nottingham Forest",
+     "id": "a435b331ca70"
     },
     {
-     "title": "Sus vecinos se quejaban por el olor de las vacas y una familia encontró la manera de convertir el estiércol en un negocio de energía eléctrica",
-     "link": "https://www.clarin.com/estados-unidos/vecinos-quejaban-olor-vacas-familia-encontro-manera-convertir-estiercol-negocio-energia-electrica_0_C753vNwNsQ.html",
+     "title": "Newcastle United vs Manchester City, EN VIVO, por la Premier League: cómo va, resultado y minuto a minuto del partido",
+     "link": "https://www.clarin.com/deportes/newcastle-united-vs-manchester-city-vivo-premier-league-va-resultado-minuto-minuto-partido_0_uuUzlsMnbg.html",
      "source": "Clarín",
-     "published": "2026-12-26T05:30:32+00:00",
-     "copete": "Mediante la instalación de un digestor anaeróbico, logró generar electricidad para consumo propio y venta.",
-     "id": "3290e5d4a788"
+     "published": "2026-12-26T20:04:52+00:00",
+     "copete": "En el Boxing Day, el equipo de Enzo Fernández busca una victoria como visitante para no perderle pisada al Arsenal.",
+     "id": "1cb74dc646aa"
     },
     {
-     "title": "Jesús Carrasco recomienda una novela sobre la España vaciada: \"Tan dura como tierna, tan humana como rebosante de humor\"",
-     "link": "https://www.clarin.com/internacional/jesus-carrasco-recomienda-novela-espana-vaciada-dura-tierna-humana-rebosante-humor_0_tIZk0KTMNr.html",
+     "title": "Quiniela de Córdoba: resultado del sorteo de la Matutina de hoy, sábado 26 de diciembre",
+     "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-cordoba-resultado-sorteo-matutina-hoy-sabado-26-diciembre_0_vyVmpqP9HO.html",
      "source": "Clarín",
-     "published": "2026-12-26T05:28:32+00:00",
-     "copete": "El autor de Intemperie destacó la primera obra de Jorge Begega, una historia sobre la familia, las decisiones difíciles y la vida en los pueblos de España.",
-     "id": "6d06186b59d1"
+     "published": "2026-12-26T19:50:54+00:00",
+     "copete": "Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.",
+     "id": "aad2011f14e7"
     }
    ]
   },
@@ -360,12 +400,68 @@
    "mode": "titulares",
    "items": [
     {
-     "title": "Why are tensions high between the US and Cuba right now?",
-     "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+     "title": "El ejército israelí asegura haber matado al jefe militar de Hezbolá en un bombardeo aéreo cerca de Beirut",
+     "link": "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html",
+     "source": "El País Internacional",
+     "published": "2026-12-26T22:03:11+00:00",
+     "copete": "La milicia libanesa aún no se ha pronunciado sobre el estado de Bilal Abu Issa. De confirmarse, es el asesinato de mayor entidad contra la organización islamista en un año, tras el de su predecesor en el cargo",
+     "id": "81a4f828af89"
+    },
+    {
+     "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+     "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
-     "published": "2026-12-26T17:10:46+00:00",
-     "copete": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-     "id": "151b67d0e904"
+     "published": "2026-12-26T21:38:10+00:00",
+     "copete": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+     "id": "9f92ca6717ab"
+    },
+    {
+     "title": "Polonia afirma que un dron ruso ha violado su espacio aéreo horas después de que cazas polacos interceptaran un avión militar de Moscú en el Báltico",
+     "link": "https://elpais.com/internacional/2026-12-26/cazas-polacos-interceptan-un-avion-militar-ruso-en-aguas-internacionales-del-baltico.html",
+     "source": "El País Internacional",
+     "published": "2026-12-26T21:02:56+00:00",
+     "copete": "El aparato ha caído cerca de Hrubieszów horas después de que cazas polacos interceptaran un avión militar ruso en el Báltico",
+     "id": "f66c5749b14a"
+    },
+    {
+     "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+     "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-26T20:45:16+00:00",
+     "copete": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+     "id": "cc276c3a5525"
+    },
+    {
+     "title": "Netanyahu llama a luchar “hasta que caiga el Gobierno” en una protesta que acaba con disturbios y una autopista cortada en Tel Aviv",
+     "link": "https://elpais.com/internacional/2026-12-26/netanyahu-llama-a-luchar-hasta-que-caiga-el-gobierno-en-una-protesta-que-acaba-con-disturbios-y-una-autopista-cortada-en-tel-aviv.html",
+     "source": "El País Internacional",
+     "published": "2026-12-26T20:44:31+00:00",
+     "copete": "El líder de la oposición ha acusado al Ejecutivo de Eisenkot de vender el Estado a “partidarios del terrorismo”",
+     "id": "02869d176882"
+    },
+    {
+     "title": "Watch: Landslide captured on CCTV in Indonesia",
+     "link": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-26T20:33:37+00:00",
+     "copete": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
+     "id": "98abf65f285f"
+    },
+    {
+     "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+     "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-26T19:03:59+00:00",
+     "copete": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+     "id": "48bf71ab2064"
+    },
+    {
+     "title": "\"¡Qué bello es vivir!\": por qué esta clásica película navideña estuvo en la mira del FBI",
+     "link": "https://www.bbc.com/mundo/articles/cqy0e6z64ln6o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Mundo",
+     "published": "2026-12-26T18:41:51+00:00",
+     "copete": "Lo que hoy es un clásico navideño tuvo una recepción decepcionante en la taquilla y hasta estuvo en la mira de las autoridades por su supuesto mensaje \"antiamericano\" y \"comunista\".",
+     "id": "533cd3fcc127"
     },
     {
      "title": "La rareza evolutiva del hoacín, el \"pájaro apestoso\" amazónico que come como una vaca",
@@ -376,78 +472,17 @@
      "id": "4668dce5701a"
     },
     {
-     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-     "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-26T16:48:08+00:00",
-     "copete": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-     "id": "d8aad28a0ac3"
-    },
-    {
-     "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-     "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-26T16:14:23+00:00",
-     "copete": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-     "id": "c01ece5839ee"
-    },
-    {
      "title": "De la A de Abascal a la Z de Zuckerberg, diccionario de la ola populista que recorre el mundo",
      "link": "https://elpais.com/internacional/2026-12-26/de-la-a-de-abascal-a-la-z-de-zuckerberg-diccionario-de-la-ola-populista-que-recorre-el-mundo.html",
      "source": "El País Internacional",
      "published": "2026-12-26T15:36:35+00:00",
      "copete": "El lenguaje muta y la propaganda gana terreno en un momento en el que los cordones sanitarios contra la ultraderecha han saltado por los aires",
      "id": "e4b569128fdf"
-    },
-    {
-     "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-     "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-26T15:19:58+00:00",
-     "copete": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-     "id": "4d4bb7c82c98"
-    },
-    {
-     "title": "Rusia reanuda los bombardeos sobre Ucrania tras concluir la primera fase de tregua navideña",
-     "link": "https://elpais.com/internacional/2026-12-26/el-alcalde-de-kiev-dice-que-la-capital-de-ucrania-ha-sido-atacada-con-misiles-luego-de-la-tregua-por-navidad.html",
-     "source": "El País Internacional",
-     "published": "2026-12-26T15:07:36+00:00",
-     "copete": "Al menos cuatro personas ha muerto en ataques sobre Kiev, Zaporiyia y Donetsk",
-     "id": "cbd20c3752a1"
-    },
-    {
-     "title": "Peggy Guggenheim, la heredera que escandalizó a la alta sociedad y transformó el arte moderno",
-     "link": "https://www.bbc.com/mundo/articles/ck4gn2epe792o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Mundo",
-     "published": "2026-12-26T12:37:23+00:00",
-     "copete": "Rescató valientemente obras maestras del modernismo de la confiscación nazi y apoyó a los artistas más brillantes del siglo XX al comienzo de sus carreras. Entonces, ¿por qué fue objeto de burla?",
-     "id": "1688628db835"
-    },
-    {
-     "title": "Al menos 17 muertos en Esmeraldas, Ecuador, tras lluvias intensas vinculadas a El Niño",
-     "link": "https://www.bbc.com/mundo/articles/c9622zv2yyd0o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Mundo",
-     "published": "2026-12-26T12:06:51+00:00",
-     "copete": "Las lluvias torrenciales se han relacionado al fenómeno climático El Niño que, de acuerdo con los expertos, es el más fuerte desde que comenzaron los registros modernos.",
-     "id": "dfb296adb362"
-    },
-    {
-     "title": "\"El hijo del oligarca\": la misteriosa muerte de un joven de 19 años que relata uno de los mejores libros de 2026",
-     "link": "https://www.bbc.com/mundo/articles/cq0llgpy6g00o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Mundo",
-     "published": "2026-12-26T10:25:37+00:00",
-     "copete": "El fascinante libro del periodista y autor estadounidense Patrick Radden Keefe sobre la muerte verídica de Zac Brettler a los 19 años fue el éxito literario más aclamado del año.",
-     "id": "137591988894"
     }
    ]
   }
  ],
  "_errors": [
-  {
-   "section": "cardiologia",
-   "feed": "Cardiology Trials",
-   "error": "HTTP Error 403: Forbidden"
-  },
   {
    "section": "cardiologia",
    "feed": "Circulation (PubMed)",
@@ -457,6 +492,11 @@
    "section": "cardiologia",
    "feed": "NEJM Cardiología (PubMed)",
    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "section": "deportes",
+   "feed": "UAR",
+   "error": "<urlopen error timed out>"
   },
   {
    "section": "ciencia_datos",

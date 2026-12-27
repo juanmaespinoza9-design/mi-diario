@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T10:03:09Z",
+ "generated_at": "2026-12-27T22:03:28Z",
  "summaries": {
   "a820ab3607a2": {
    "resumen": "Nuevas guías de la Sociedad Europea de Cardiología (ESC) sobre el manejo conjunto de la enfermedad cardiovascular y la enfermedad renal crónica (ERC), con un apartado sobre nuevos blancos terapéuticos en hipertensión arterial. Vale la pena mirarlas porque integran en un solo documento el abordaje cardio-renal, cada vez más relevante por el solapamiento entre ambas enfermedades, y repasan fármacos en desarrollo para la hipertensión resistente.",
@@ -25,16 +25,8 @@
    "resumen": "Expresión de preocupación (expression of concern) publicada sobre la guía conjunta 2026 de la American Heart Association (AHA), el American College of Cardiology (ACC) y otras sociedades para el manejo de la miocardiopatía hipertrófica. Vale la pena mirarla porque es un aviso editorial sobre posibles problemas en un documento que hoy orienta decisiones de diagnóstico y tratamiento en la práctica diaria.",
    "destacado": false
   },
-  "d383c390fcb4": {
-   "resumen": "Simon Willison comparte un experimento navideño y lúdico en el que le pide a un modelo de inteligencia artificial (IA) que dibuje una banda de bronces de pelícanos tocando villancicos, siguiendo su broma habitual de usar pelícanos como prueba informal para comparar qué tan bien dibujan o razonan distintos modelos. Le sirve a quien aprende análisis de datos como forma entretenida de ver, con un mismo pedido, las diferencias de capacidad entre modelos de IA.",
-   "destacado": false
-  },
   "b1fe2924be66": {
    "resumen": "Artículo de Towards Data Science que repasa 4 decisiones de diseño detrás de un agente construido con Claude Code capaz de editar videos cortos de YouTube (YouTube Shorts) de forma automática. Le sirve a un médico que aprende análisis de datos porque muestra, con un caso concreto, cómo estructurar un agente de inteligencia artificial (IA) para resolver una tarea compleja de varios pasos.",
-   "destacado": false
-  },
-  "c8c84f9757f2": {
-   "resumen": "Simon Willison explica, como cierre de su calendario de adviento sobre Datasette (herramienta de código abierto para explorar bases de datos), su flujo de trabajo para construir y publicar plugins (extensiones) de Datasette. Le sirve a un médico que aprende análisis de datos porque describe paso a paso cómo extender una herramienta de datos con funcionalidades propias.",
    "destacado": false
   },
   "bc3f1823dcc5": {
@@ -60,35 +52,36 @@
    "resumen": "Artículo de Towards Data Science que explica cómo crear en Claude una \"skill\" (habilidad reutilizable) para que todos los tableros (dashboards) que genere sigan siempre el mismo estilo de diseño. Le sirve a un médico que aprende análisis de datos porque muestra un atajo concreto para mantener consistencia visual al construir reportes o tableros con ayuda de inteligencia artificial (IA), sin repetir las instrucciones de diseño cada vez.",
    "destacado": true
   },
-  "12f54352f771": {
-   "resumen": "Simon Willison cita a Sholto Douglas, de Anthropic, quien señala que el modelo Opus 5.6 es \"espinoso\" (spiky): es el modelo más inteligente disponible, pero también demasiado cauteloso con reglas, leyes y barandas de seguridad (guardrails), algo que, según Douglas, frena la productividad interna de la empresa. Le sirve a quien aprende análisis de datos porque muestra, desde adentro de una empresa de IA, la tensión real entre capacidad y exceso de prudencia en los modelos que usa a diario.",
-   "destacado": false
-  },
-  "beffbbdf17d5": {
-   "resumen": "Medios del exterior destacan a Los Pumas como un rival temido de cara al Mundial de Rugby 2027."
-  },
   "400ba327cdac": {
    "resumen": "Balance de fin de año de TCTMD sobre las nuevas guías de prevención cardiovascular y sobre cómo llevar esa evidencia a la práctica clínica diaria. Vale la pena mirarlo porque resume los cambios de enfoque en prevención (factores de riesgo, objetivos terapéuticos) que más impactan en el consultorio durante este año.",
    "destacado": false
   },
-  "319ab42324ca": {
-   "resumen": "OSAI Defense, un proyecto o iniciativa que, a juzgar por su nombre y dominio, estaría orientado a la defensa y seguridad dentro del ecosistema de inteligencia artificial (IA) de código abierto (open source AI), destacado en Hacker News. Le sirve a quien aprende análisis de datos como puerta de entrada a discusiones sobre seguridad y gobernanza de modelos de IA abiertos, un tema cada vez más relevante al adoptar estas herramientas.",
-   "destacado": false
+  "f3df2abbd988": {
+   "resumen": "Simon Willison explica cómo publicar un repositorio de Git (sistema de control de versiones) como un sitio estático navegable, generando páginas HTML a partir del historial y los archivos del repositorio sin necesidad de un servidor con lógica propia. Le sirve a un médico que aprende análisis de datos porque muestra una forma simple de compartir código, notebooks o scripts de análisis como páginas web, sin montar infraestructura compleja."
   },
-  "707265e7cd69": {
-   "resumen": "Informe anual \"State of Obsidian 2026\", publicado por el equipo de Obsidian (aplicación de notas vinculadas, muy usada para gestión de conocimiento personal), con destacado en Hacker News. Le sirve a quien aprende análisis de datos porque Obsidian suele usarse también para organizar notas de estudio, proyectos y aprendizajes en ciencia de datos, y el informe da panorama de hacia dónde va la herramienta.",
-   "destacado": false
+  "3ade5c8d6b9e": {
+   "resumen": "Artículo de Towards Data Science que pone a prueba tres modelos de inteligencia artificial (IA) como detectores de \"prompt injection\" (instrucciones maliciosas escondidas en un texto que intentan manipular el comportamiento de un modelo de IA), usando como caso una bandeja de entrada de soporte al cliente. Le sirve a un médico que aprende análisis de datos porque es un ejemplo práctico de cómo evaluar la seguridad de un sistema de IA antes de dejarlo procesar mensajes o datos reales, algo clave si se construyen herramientas que leen información sensible."
   },
-  "5147fdfd787c": {
-   "resumen": "Publicación en LessWrong, con repercusión en Hacker News, que analiza si el modelo de lenguaje Qwen3-32B (modelo abierto de la familia Qwen, de 32.000 millones de parámetros) ya detecta de forma confiable errores de desbordamiento de búfer (buffer overflow, una vulnerabilidad clásica de seguridad informática) en código. Le sirve a quien aprende análisis de datos porque es un ejemplo concreto de cómo evaluar la capacidad real de un modelo de IA en una tarea técnica puntual, más allá de lo que promete el marketing.",
-   "destacado": false
+  "c131aa7ec72d": {
+   "resumen": "Simon Willison cierra el año con una reflexión personal sobre 2026 y una mirada hacia 2027, repasando cómo evolucionó su trabajo y sus intereses en el último tiempo, en particular alrededor de la inteligencia artificial (IA). Le sirve a quien aprende análisis de datos como balance de uno de los divulgadores más seguidos del área, útil para calibrar qué tendencias del año realmente importaron."
   },
-  "a4eac8afee67": {
-   "resumen": "Archivo digital, destacado en Hacker News, que reúne documentación histórica de estaciones de radio pirata (no autorizadas) del Reino Unido. Le sirve a quien aprende análisis de datos como ejemplo de proyecto de archivo y curaduría de datos históricos dispersos, un tipo de trabajo (recopilar, ordenar y documentar fuentes antiguas) comparable al que se hace al construir cualquier base de datos histórica propia.",
-   "destacado": false
+  "1f42131e05e1": {
+   "resumen": "Entrevista a Colin Percival, conocido investigador de seguridad informática y creador de herramientas como Tarsnap, sobre por qué no se puede obligar a las personas ni a las organizaciones a corregir fallas de seguridad o de mantenimiento aunque se las señale. Le sirve a quien aprende análisis de datos porque aplica también a los propios proyectos de datos: documentar un problema no alcanza, hace falta pensar los incentivos reales para que alguien lo resuelva."
   },
-  "714b2e7a5eff": {
-   "resumen": "Felipe Contepomi evalúa distintas alternativas para la conducción técnica de Los Pumas de cara al Mundial de Rugby 2027."
+  "eec50c47bb4a": {
+   "resumen": "Artículo de KDnuggets con 5 proyectos entretenidos para armar durante las vacaciones combinando Claude Code (el asistente de programación de Anthropic) con modelos de inteligencia artificial (IA) que corren en la propia computadora (modelos locales), sin depender de servicios en la nube. Le sirve a un médico que aprende análisis de datos como punto de partida concreto para practicar programación asistida por IA en tiempos libres."
+  },
+  "ded2389b9b04": {
+   "resumen": "El equipo detrás de n8n (plataforma de automatización de flujos de trabajo) lanzó un agente de inteligencia artificial (IA) de código abierto que cuenta con su propia computadora virtual para ejecutar tareas de forma autónoma, en lugar de depender solo de llamadas a otras herramientas. Le sirve a quien aprende análisis de datos porque ilustra hacia dónde avanzan los agentes de IA: de dar respuestas a poder operar directamente un entorno informático completo."
+  },
+  "16ac93fe5197": {
+   "resumen": "Tras el parate navideño, Los Pumas retoman la actividad con una gira que incluye partidos en Francia, Inglaterra e Italia."
+  },
+  "ae680d08996f": {
+   "resumen": "Felipe Contepomi analiza siete alternativas para la segunda línea de Los Pumas pensando en el Mundial de rugby de Australia 2027."
+  },
+  "4197bc9d3483": {
+   "resumen": "En el exterior consideran a Los Pumas un rival \"peligroso\" de cara al Mundial de rugby 2027 y ven motivos para el optimismo argentino."
   }
  }
 }

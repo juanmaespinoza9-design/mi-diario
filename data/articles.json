@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T06:59:57.186615+00:00",
+ "generated_at": "2026-12-28T19:14:57.208361+00:00",
  "sections": [
   {
    "id": "cardiologia",
@@ -50,12 +50,36 @@
      "id": "400ba327cdac"
     },
     {
+     "title": "Review of the ARISTOTLE trial",
+     "link": "https://cardiologytrials.substack.com/p/review-of-the-aristotle-trial",
+     "source": "Cardiology Trials",
+     "published": "2026-12-22T11:00:31+00:00",
+     "copete": "Apixaban versus Warfarin in Patients with Atrial Fibrillation",
+     "id": "13bd367a74af"
+    },
+    {
      "title": "ESC Guidelines for the management of cardiovascular disease and chronic kidney disease and novel therapeutic targets in hypertension",
      "link": "https://academic.oup.com/eurheartj/article/47/48/7179/9264861?rss=1",
      "source": "European Heart Journal",
      "published": "2026-12-22T00:00:00+00:00",
      "copete": "For image description, please refer to the figure legend and surrounding text.",
      "id": "a820ab3607a2"
+    },
+    {
+     "title": "Review of the AVERROES trial",
+     "link": "https://cardiologytrials.substack.com/p/review-of-the-averroes-trial",
+     "source": "Cardiology Trials",
+     "published": "2026-12-17T11:02:40+00:00",
+     "copete": "Apixaban versus aspirin in Patients with Atrial Fibrillation",
+     "id": "2a661f566b2e"
+    },
+    {
+     "title": "Review of the RE-LY trial",
+     "link": "https://cardiologytrials.substack.com/p/review-of-the-re-ly-trial",
+     "source": "Cardiology Trials",
+     "published": "2026-12-10T11:02:28+00:00",
+     "copete": "Dabigatran versus Warfarin in Patients with Atrial Fibrillation",
+     "id": "0fc2d784926e"
     },
     {
      "title": "Harmonisation of native cardiac T1 mapping across MRI scanners: a reference-based approach for multi-centre cardiovascular trials",
@@ -72,14 +96,6 @@
      "published": "2026-12-08T00:00:00+00:00",
      "copete": "Gao X et al. · Journal of the American College of Cardiology",
      "id": "2f764e0d1092"
-    },
-    {
-     "title": "High Prevalence of Coronary Inflammation Despite Low hsCRP in Clinically Stable Post-Myocardial Infarction Patients",
-     "link": "https://pubmed.ncbi.nlm.nih.gov/43219056/",
-     "source": "JACC",
-     "published": "2026-12-08T00:00:00+00:00",
-     "copete": "Farina C et al. · Journal of the American College of Cardiology",
-     "id": "bc3f1823dcc5"
     }
    ]
   },
@@ -89,81 +105,113 @@
    "mode": "titulares",
    "items": [
     {
-     "title": "El argentino de Los Pumas que jugará hoy en el escenario más emblemático del rugby internacional",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYi1BSDY0TlVpTFJnTjllMU1VcDdOSzYyaWNlZnp0NmRxUnlldF96amF6djZycmxtNFM5TmkySWlCM2FxeGc4WUpmRU1zd2dfX2UwT1RjZFhwbWVpMUszOXJYWERZdjVyNVI1ZVJYQkVqTXV5VW16MWo4bW5nMEdxZ3N3UXNkek41RzBtMl9xU2ZRdkQweFpNZUF2eFM5MGpXWTdLbGY4WUJISGJPRjJaQVFYNzRtSzVQQlI0aEVEQmVULS1iM1pONzRrNUNtd0JZSkpfUnpBR0s4ZVcxSm1B?oc=5",
-     "source": "Rugby Champagne",
-     "published": "2026-12-28T02:51:13+00:00",
-     "id": "ff635815916b"
+     "title": "Arsenal empató ante Palace en la Premier",
+     "link": "https://www.espn.com.ar/futbol/inglaterra/nota/_/id/17680892/arsenal-empate-crystal-palace-fecha-17-premier-league",
+     "source": "ESPN Argentina",
+     "published": "2026-12-28T21:02:55+00:00",
+     "copete": "Los Gunners ganaban con un gol de Kai Havertz, pero Disasi selló la igualdad. El equipo de Manchester quedó a cuatro puntos del líder.",
+     "id": "36c9895eea58"
     },
     {
-     "title": "Los Pumas por el mundo: cómo les fue a los dirigidos por Felipe Contepomi antes del Año Nuevo",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdHAzOWJiYno3enVSd25lNDBmLWdZN0JqcTk5c0U3VUljOWRnUnVPYmJHQU9rUnVHeDBMVDgzV1pobDY1LWJGQ09iOG9QWUJJWXlxNy14c1o1ZFFjZmZ1RnRydzBHT3hFamVzUlZEaVM5a2pWejZxMGdiMHBab1k0N3ozbGpqYzhFWk5nU2JraW5UN2xtOU0yNlVSRWZCMjZLQVZzLTBRd0JkNFFmSmdablBKWjlmM2ZDR0lMcFQzMmN1d2twRWZRNFFvREtoNGxxbW5lYm1GZ3RNUQ?oc=5",
-     "source": "Rugby Champagne",
-     "published": "2026-12-28T02:42:05+00:00",
-     "id": "38e95916a7a2"
+     "title": "Man. United ganó y le escapó al fondo de la tabla",
+     "link": "https://www.espn.com.ar/futbol/inglaterra/nota/_/id/17680393/manchester-united-nottingham-forest-premier-league",
+     "source": "ESPN Argentina",
+     "published": "2026-12-28T21:02:55+00:00",
+     "copete": "El equipo de Pochettino consiguió un triunfo muy importante en Old Trafford.",
+     "id": "d64d8d210641"
     },
     {
-     "title": "El sorprendente registro de Almada en River que deja atrás su paso por Europa",
-     "link": "https://www.ole.com.ar/river-plate/thiagoalmada-river-europa-olympiquedelyon-atleticodemadrid-atlantaunited-botafogo-velez_0_6KjVlpLWpY.html",
-     "source": "Olé — River",
-     "published": "2026-12-27T23:50:57+00:00",
-     "copete": "El campeón del mundo convirtió seis goles en sus primeros cuatro meses con la Banda, tantos como en el año y medio que jugó en Francia y España. Y con 41 partidos menos...",
-     "id": "c21d99ad1762"
+     "title": "Con tres de Joao Pedro, Chelsea venció a Coventry",
+     "link": "https://www.espn.com.ar/futbol/inglaterra/nota/_/id/17680124/video-triplete-joao-pedro-coventry-city-vs-chelsea-premier-league",
+     "source": "ESPN Argentina",
+     "published": "2026-12-28T21:02:55+00:00",
+     "copete": "Los Blues se quedaron una victoria muy importante como visitante, donde Dibu Martínez fue clave.",
+     "id": "6d1c5c16a821"
     },
     {
-     "title": "La medida que tomará Lanús para el Torneo Apertura: \"Vamos a habilitar los visitantes en todos los partidos\"",
-     "link": "https://www.ole.com.ar/lanus/nicolasrusso-lanus-publicovisitante-partidos-torneoapertura-ligaprofesional_0_5MT8KA5nPl.html",
+     "title": "City venció a Newcastle y acecha al Arsenal",
+     "link": "https://www.espn.com.ar/futbol/inglaterra/nota/_/id/17678596/manchester-city-vencio-newcastle-premier-league-boxing-day",
+     "source": "ESPN Argentina",
+     "published": "2026-12-28T21:02:55+00:00",
+     "copete": "Los Ciudadanos se impusieron en St. James' Park con goles de Haaland y Doku en el último duelo del Boxing Day y quedaron a tres puntos del líder.",
+     "id": "b8974f08b569"
+    },
+    {
+     "title": "El fútbol argentino no tiene paciencia: casi la mitad de los clubes tendrá nuevo DT en 2027",
+     "link": "https://www.ole.com.ar/futbol-primera/futbol-argentino-liga-profesional-river-boca-platense-rosario-central_0_HkjDuJxIaW.html",
      "source": "Olé — Primera",
-     "published": "2026-12-27T23:39:30+00:00",
-     "copete": "Nicolás Russo, presidente del Granate, reveló que el club permitirá que haya parcialidad visitante en todos los encuentros que se jugarán en la Fortaleza. Además, hizo un pedido para que también puedan estar las dos hinchadas en CABA.",
-     "id": "dd04272a38a5"
+     "published": "2026-12-28T18:46:53+00:00",
+     "copete": "La temporada todavía no empezó, pero el mercado de entrenadores ya dejó un movimiento importante: 13 de los 30 equipos de Primera tendrán un nuevo conductor.",
+     "id": "5923c4bc68e3"
     },
     {
-     "title": "\"Súper amorosos\": vende chipá en Cariló y cumplió un sueño con dos campeones de River",
-     "link": "https://www.ole.com.ar/river-plate/beltran-maidana-carilo-chipa-playa-river-campeon_0_oqLcCVGXb4.html",
+     "title": "De fan de Cristiano Ronaldo a descender en Brasil: Álvaro Montoro, el revulsivo que gusta en River",
+     "link": "https://www.ole.com.ar/river-plate/river-alvaro-montoro-mercado-pases-gusta-interesa-oferta-botafogo-historia_0_QPIyacxKgX.html",
      "source": "Olé — River",
-     "published": "2026-12-27T23:30:08+00:00",
-     "copete": "Olé habló con la comerciante que se encontró con Santiago Beltrán y Joni Maidana en las playas de Cariló: qué compraron y cómo surgieron las fotos que se viralizaron.",
-     "id": "c64a3ccd67e9"
+     "published": "2026-12-28T18:45:56+00:00",
+     "copete": "El joven de 19 años, surgido en Vélez, es muy probable que no siga en Botafogo. Aunque su llegada no será fácil: hay competencia grande y, pese al descenso, no lo largarán tan fácil.",
+     "id": "4ef6b288e1ff"
     },
     {
-     "title": "Culotta dijo que \"no le quedó grande\" el cargo de presidente, se refirió al mercado de pases y anunció reducciones importantes",
-     "link": "https://www.ole.com.ar/san-lorenzo/san-lorenzo-culotta-presidente-hablo-crisis-economia-cuello-tripichio_0_zsIri6tbgX.html",
+     "title": "Independiente se metió en la pelea por Marchesin: qué dijeron en Estudiantes",
+     "link": "https://www.ole.com.ar/independiente/independiente-agustinmarchesin-estudiantes-boca_0_LwYtmgayeP.html",
      "source": "Olé — Primera",
-     "published": "2026-12-27T23:21:20+00:00",
-     "copete": "El presidente dijo que no hay ofertas formales ni por Cuello ni Tripichio y afirmó que la idea es reducir el presupuesto del plantel y de los empleados.",
-     "id": "7d1edd50ead6"
+     "published": "2026-12-28T18:25:53+00:00",
+     "copete": "El arquero, que quedará libre de Boca, está a un paso del Pincha, aunque la dirigencia del Rojo lo tentó para ir a Avellaneda. Mirá.",
+     "id": "a45f431fd7d9"
     },
     {
-     "title": "Serie Río de la Plata 2027: los 25 equipos confirmados, fechas, sedes y más",
-     "link": "https://www.ole.com.ar/futbol-primera/serie-rio-plata-2027-equipos-confirmados-fechas-sedes-tv-river-san-lorenzo-estudiantes-gimnasia-velez-talleres-banfield-huracan_0_B6zquKT8Y9.html",
+     "title": "Boxing Day en el rugby: un regreso importante y varios argentinos en acción en Europa",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOEF6eUU4T281V3VtSlh0N2dFamFscHRlVWx5QUc0cTBhYUVPNVZFQnRyanFzWEUzcnJldHRRdHliVFYzX2pleHJPaG96RFhPejVHWnc3YVdjVEFHZ1RxeUJrNk13cDNJbE9Ob2pLMDVOazE4TTRWcXpMZThrV2JfY1h1bXMxSmJZZlVyQ3ZUVmxweWFqWDJSenVaWUpaRkJqMjhDYzVZUlJFTnUwTF9mV2hBRERRS0s0cDVtQUpZdVB3WEU2U2FfMW5VOFkyRzNLNkFJYURVbw?oc=5",
+     "source": "La Nación",
+     "published": "2026-12-28T18:22:00+00:00",
+     "id": "61572d9b98a7"
+    },
+    {
+     "title": "Faravelli sobre su vuelta a Newell's: \"Es el desafío más importante de mi carrera\"",
+     "link": "https://www.ole.com.ar/newells-old-boys/lorenzo-faravelli-vuelta-newells-conferencia-prensa-berizzo_0_dyDqmy1sgV.html",
+     "source": "Olé — Primera",
+     "published": "2026-12-28T18:04:45+00:00",
+     "copete": "El primer refuerzo de la era Berizzo habló en Bella Vista. A los 33 años, el volante regresó al club donde se formó y dejó en claro lo que significa esta nueva etapa.",
+     "id": "90a15449d66d"
+    },
+    {
+     "title": "Pedro Rubiolo, entre los 10 mejores jugadores de rugby del Reino Unido según The Telegraph | 28 de diciembre",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRFNKVjMtRDAxTjA3bkNBeEJZZmZ1MVFUTzRmSXFlLUFHWHlIR2ZKSXZJejY2MDhJS1BWcXYzMUtWeFJnUVdqRXhNRnlQUU4zM2JBWGZjR18zemF6NTBwcWpBeFppd3BnMl9mbVl0VUY4MGtaS1dGS3FoVkJHdWtiVXFmbGVSY2luV18yWEctWkdSYmZVSGNoZGY1elVzRFRJMUpEUlQ4STUyOHJ2VzFJZVNhemdWRVJGMXdaZWxB0gHDAUFVX3lxTE96blhYMkl6NFgtX29zdmN4VkJLVXBmdHJ4VmZteTZra1JOemswN0RPUEI5dklZZzZGS2FoekRlX2JDTHRMd3N5S2FaLXE5czc4RS0tMUJzU2tNNDZXSUNIMDRMSEU0S0k4Rnh6M3FFaFR0Z3NkcGFVd1hZajgzQ3lDeEFQc0J5VERuVU9tQ0NBMk9GOHFYNmF4RFlpNnZjMW40UkNmcjA1NGZiZTVxaExTaTVPQ25lYlNFeVFMNzl2UkRDVQ?oc=5",
+     "source": "Hoy Día Córdoba",
+     "published": "2026-12-28T17:00:28+00:00",
+     "id": "f41716a5f6ff"
+    },
+    {
+     "title": "Los tres nombres que Ponzio reconoció del mercado de River: \"Suenan y están en órbita...\"",
+     "link": "https://www.ole.com.ar/river-plate/river-leonardo-ponzio-mercado-pases-tagliafico-medina-montoro-futuro-objetivo_0_nUg11dUT8m.html",
      "source": "Olé — River",
-     "published": "2026-12-27T22:00:22+00:00",
-     "copete": "Con River, San Lorenzo y otros seis equipos argentinos, el nuevo año comenzará con varios amistosos que se disputarán en los primeros días de enero. Acá, todos los detalles.",
-     "id": "241f2c69785d"
+     "published": "2026-12-28T16:02:59+00:00",
+     "copete": "El entrenador se refirió al futuro y habló sobre las incorporaciones que se realizarán en el verano. \"Vendrán pocos, pero de nivel mundial como se estuvo contratando\".",
+     "id": "307a7e6795b4"
     },
     {
-     "title": "La fuerte competencia que tiene River por el pase de Álvaro Montoro",
-     "link": "https://www.ole.com.ar/river-plate/river-alvaromontoro-botafogo-palmeiras-velez_0_HFg7pGDsj5.html",
+     "title": "Ponzio volvió a hablar: \"La gente se vio reflejada en lo que había hecho como jugador y lo que venía a dar\"",
+     "link": "https://www.ole.com.ar/river-plate/river-leonardo-ponzio-entrevista-grupo-mercado-jugadores-futuro-objetivos_0_Y7L8eg4PNG.html",
      "source": "Olé — River",
-     "published": "2026-12-27T21:23:34+00:00",
-     "copete": "La crisis financiera y el descenso de Botafogo obligan a negociar al ex volante de Vélez por debajo de la cláusula, aunque hay varios clubes poderosos interesados.",
-     "id": "06651969ecb9"
+     "published": "2026-12-28T13:52:09+00:00",
+     "copete": "El entrenador de River dio una extensa entrevista mientras delinea el mercado y aguarda por la pretemporada. Cómo le llegó al grupo, los objetivos, el folclore, Ramón Díaz y más.",
+     "id": "ab3d39162dcf"
     },
     {
-     "title": "Mostaza a Olé sobre su vuelta a River: “Mi casa”",
-     "link": "https://www.ole.com.ar/river-plate/river-plate-mostaza-merlo-entrevista-ole_0_CsDNMXDifU.html",
+     "title": "River, cerca de tener confirmado su segundo amistoso de pretemporada",
+     "link": "https://www.ole.com.ar/river-plate/river-amistoso-penarol-uruguay-pretemporada-punta-montevideo-ponzio_0_w0nE7cJ9zB.html",
      "source": "Olé — River",
-     "published": "2026-12-27T20:04:06+00:00",
-     "copete": "Merlo habló con Olé de su regreso al club en el que se formó, contó qué hace en Inferiores y reveló qué pensaba de la continuidad de Ponzio.",
-     "id": "2b8eed7536d1"
+     "published": "2026-12-28T12:59:23+00:00",
+     "copete": "En las próximas horas se espera que se anuncie otro partido de preparación para el campeón del Clausura.",
+     "id": "828d79613c29"
     },
     {
-     "title": "En el exterior ven a Los Pumas como un equipo peligroso para el Mundial 2027",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV3FPc1Z6Z2RucjNyTG55M19PMzVjUk5sTXpzanNfV0hQeUhzenAxeUY2dUl1V054em9wMkZDNVFLb21hRk02bmdTaE9xQUVROE1vYUN6WElEWnJDNEF5NFdBc1hOZUN2ekx4TGpTMDQ0SkNwR3NhYkN5ZDRGbmlZT2I4LWg1WWJkUTZ6RW91Z2NES0lnT0hFOUlxZTJiX3VkUE1OVA?oc=5",
-     "source": "Cordoba XV",
-     "published": "2026-12-27T17:38:41+00:00",
-     "id": "5311a2703e38"
+     "title": "Pedro Rubiolo, entre los mejores del rugby británico",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR3BtTVdHNU1YcFpVbnZaSXRTQ243TGdQcHpTZUdpNm83WTdvRGZUUFBaYlJRMk1sMHJQSlFkSDg5Q0lIX0dhOUxuQUVMbTVrVUU1UTVENDd6ZzBaYnRsSnFTczQ3U014a0NnbWRJWUQxcWV5YkNZc2ZKeXg0R0FSWV93T1dnc3RR?oc=5",
+     "source": "El Marplatense",
+     "published": "2026-12-28T12:58:55+00:00",
+     "id": "3111e064520d"
     }
    ]
   },
@@ -173,32 +221,56 @@
    "mode": "resumen",
    "items": [
     {
-     "title": "Writing Leads to Thinking",
-     "link": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+     "title": "Major breach of Ansible's official registry",
+     "link": "https://lava.security/blog/ansible-galaxy-compromise",
      "source": "Hacker News (100+ puntos)",
-     "published": "2026-12-28T02:59:06+00:00",
-     "id": "5a36439b6361"
+     "published": "2026-12-28T17:00:54+00:00",
+     "id": "919cf138cf12"
     },
     {
-     "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-     "link": "https://twitter.com/addyosmani/status/2137276318526148657",
+     "title": "Claymation with Three.js",
+     "link": "https://github.com/fournarin/claymation",
      "source": "Hacker News (100+ puntos)",
-     "published": "2026-12-28T02:32:15+00:00",
-     "id": "5837efec41d7"
+     "published": "2026-12-28T16:52:49+00:00",
+     "id": "3fc564507c07"
     },
     {
-     "title": "Why people don't use RSS readers",
-     "link": "https://dynomight.net/feed-readers/",
+     "title": "QBasically",
+     "link": "https://www.qbasically.com/",
      "source": "Hacker News (100+ puntos)",
-     "published": "2026-12-28T01:08:01+00:00",
-     "id": "c8dcb5dbcc86"
+     "published": "2026-12-28T15:40:59+00:00",
+     "id": "72cdde409a96"
     },
     {
-     "title": "M4 Max on Linux: up to 2.8× the battery life",
-     "link": "https://axxzywastaken.github.io/aurora-feed/",
+     "title": "Extraction Models vs. Cheap LLMs: What You Get for the Lower Price",
+     "link": "https://towardsdatascience.com/extraction-models-vs-cheap-llms-what-you-get-for-the-lower-price/",
+     "source": "Towards Data Science",
+     "published": "2026-12-28T14:36:00+00:00",
+     "copete": "I tested GPT-6 Luna, Claude Haiku 5.5, Mistral 5 Nano and ten other models on extracting structured data from documents. The post Extraction Models vs. Cheap LLMs: What You Get for the Lower Price appeared first on Towards Data Science .",
+     "id": "bf76d79cca43"
+    },
+    {
+     "title": "OpenSSH 10.7",
+     "link": "https://www.openssh.org/releasenotes.html",
      "source": "Hacker News (100+ puntos)",
-     "published": "2026-12-28T00:56:44+00:00",
-     "id": "612274d9094c"
+     "published": "2026-12-28T13:41:43+00:00",
+     "id": "b3a5f02cf741"
+    },
+    {
+     "title": "5 Open-Source Tools to Debug and Monitor AI Agents",
+     "link": "https://www.kdnuggets.com/5-open-source-tools-to-debug-and-monitor-ai-agents",
+     "source": "KDnuggets",
+     "published": "2026-12-28T13:00:00+00:00",
+     "copete": "Compare Langfuse, Opik, OpenLLMetry, MLflow Tracing and Laminar for tracing, evaluating and self-hosting AI agents, with the same example agent instrumented in each so you can pick the right one for your stack.",
+     "id": "b47b09c31839"
+    },
+    {
+     "title": "One \"Equals\" Sign Flips Claude's ChatGPT-Filename Gap From -26 to +117",
+     "link": "https://towardsdatascience.com/did-a-chatgpt-filename-hurt-the-pass-rate-it-depends-on-one-equals-sign/",
+     "source": "Towards Data Science",
+     "published": "2026-12-28T12:00:00+00:00",
+     "copete": "All 143 tied scores went to Document.md, so failing a 5.0 cuts its pass rate by 23.5 points while the ChatGPT-named file holds at 25%. The post One \"Equals\" Sign Flips Claude's ChatGPT-Filename Gap From -26 to +117 appeared first on…",
+     "id": "72638b30e0d0"
     },
     {
      "title": "Publishing Git repos with a static site generator",
@@ -223,30 +295,6 @@
      "published": "2026-12-27T11:54:04+00:00",
      "copete": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of…",
      "id": "c131aa7ec72d"
-    },
-    {
-     "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-     "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
-     "source": "Simon Willison (IA)",
-     "published": "2026-12-27T10:05:56+00:00",
-     "copete": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that…",
-     "id": "1f42131e05e1"
-    },
-    {
-     "title": "12 New Python Libraries You Need to Try in 2027",
-     "link": "https://www.kdnuggets.com/12-new-python-libraries-you-need-to-try-in-2027",
-     "source": "KDnuggets",
-     "published": "2026-12-26T13:00:00+00:00",
-     "copete": "Discover 12 new Python libraries to try in 2027 for data science, machine learning, AI development, web scraping, and automation.",
-     "id": "9f2b1150b2a5"
-    },
-    {
-     "title": "Teaching Claude My Dashboard Style With One Reusable Skill",
-     "link": "https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill/",
-     "source": "Towards Data Science",
-     "published": "2026-12-26T11:09:00+00:00",
-     "copete": "How you can build a skill in Claude to set up a consistent design for all your dashboards The post Teaching Claude My Dashboard Style With One Reusable Skill appeared first on Towards Data Science .",
-     "id": "dd8b07d5cc59"
     }
    ]
   },
@@ -256,100 +304,100 @@
    "mode": "titulares",
    "items": [
     {
-     "title": "Alquileres temporarios: un consorcio ganó el juicio y logró que un propietario deje de ofrecer su departamento",
-     "link": "https://www.infobae.com/judiciales/2026/12/28/alquileres-temporarios-un-consorcio-gano-el-juicio-y-logro-que-un-propietario-deje-de-ofrecer-su-departamento/",
-     "source": "Infobae",
-     "published": "2026-12-28T06:57:43+00:00",
-     "copete": "La Cámara Civil ratificó que el dueño de un loft en Palermo debe cesar con los alquileres temporarios, al considerar que son incompatibles con el destino de vivienda familiar fijado en el reglamento de copropiedad. También confirmó las…",
-     "id": "dc835e2d54d0"
-    },
-    {
-     "title": "“Maté a todos los que me hicieron daño, me puedo morir tranquilo”: el veterano de Vietnam que asesinó a catorce familiares y se entregó",
-     "link": "https://www.infobae.com/historias/2026/12/28/mate-a-todos-los-que-me-hicieron-dano-me-puedo-morir-tranquilo-el-veterano-de-vietnam-que-asesino-a-catorce-familiares-y-se-entrego/",
-     "source": "Infobae",
-     "published": "2026-12-28T06:54:04+00:00",
-     "copete": "Después de planificarlo cuidadosamente, entre el 22 y el 26 de diciembre de 1987, Ronald Gene Simmons mató, uno tras otro, a su esposa, sus hijos, sus yernos, sus nueras y sus nietos. Perpetrados esos crímenes, esperó el primer día hábil…",
-     "id": "81e20c959758"
-    },
-    {
-     "title": "Senado: el PJ cierra 2026 sin plan y con un Milei al que “le va pésimamente mal, pero políticamente muy bien”",
-     "link": "https://www.infobae.com/politica/2026/12/28/senado-el-pj-cierra-2026-sin-plan-y-con-un-milei-al-que-le-va-pesimamente-mal-pero-politicamente-muy-bien/",
-     "source": "Infobae",
-     "published": "2026-12-28T06:52:16+00:00",
-     "copete": "La bancada que aglutina las ramas kirchnerista y justicialista piensa más en la campaña que en la agenda legislativa, pero sin un plan de Gobierno e ideas sueltas. \"No se puede armar nada\", señalaron desde una oficina. \"Hace lo que puede\"…",
-     "id": "eed2502223fd"
-    },
-    {
-     "title": "¿Quién es Argentina?",
-     "link": "https://www.infobae.com/opinion/2026/12/28/quien-es-argentina/",
-     "source": "Infobae",
-     "published": "2026-12-28T06:51:01+00:00",
-     "copete": "El país atraviesa una paradoja que expone las contradicciones del proyecto de Javier Milei: mientras las exportaciones, Vaca Muerta, el superávit fiscal y los acuerdos con EE.UU. la acercan a una oportunidad histórica, la recesión, la…",
-     "id": "be3cdb193ad8"
-    },
-    {
-     "title": "Obra pública en PBA: qué municipios resultaron más favorecidos en la asignación de fondos para 2027",
-     "link": "https://www.infobae.com/politica/2026/12/28/obra-publica-en-pba-que-municipios-resultaron-mas-favorecidos-en-la-asignacion-de-fondos-para-2027/",
-     "source": "Infobae",
-     "published": "2026-12-28T06:50:09+00:00",
-     "copete": "Infobae analizó los proyectos por partido del Presupuesto aprobado el 18 de diciembre por la Legislatura bonaerense. Los que no figuran con partidas de la Provincia. Denuncian discrecionalidad política",
-     "id": "04459b96addb"
-    },
-    {
-     "title": "Las leyes para frenar al ICE y favorecer a los inmigrantes que impulsa California para aplicar en 2027",
-     "link": "https://www.lanacion.com.ar/estados-unidos/california/las-leyes-para-frenar-al-ice-y-favorecer-a-los-inmigrantes-que-impulsa-california-para-aplicar-en-nid27122026/",
+     "title": "la-republica-de-piratas-realidad-virtual-la-rural-enero-2027",
+     "link": "https://www.lanacion.com.ar/que-sale/la-republica-de-piratas-realidad-virtual-la-rural-enero-2027-nid28122026/",
      "source": "La Nación",
-     "published": "2026-12-28T06:37:00+00:00",
-     "copete": "Qué leyes de California contra el ICE entran en vigor en 2027: arrestos cerca de tribunales, vehículos de alquiler, guantes eléctricos y detención privada.",
-     "id": "034c5f7b0e7e"
+     "published": "2026-12-28T19:11:46+00:00",
+     "copete": "Desde el 4 de enero, una nueva aventura inmersiva se suma a otras tres propuestas que permiten viajar a la Edad Media, descubrir el Antiguo Egipto y recorrer 3500 millones de años de evolución de la vida en la Tierra; entradas desde $35.000",
+     "id": "d9503256048b"
     },
     {
-     "title": "Salta: una mujer desconectó el respirador de su padre internado en estado crítico y quedó detenida",
-     "link": "https://www.lanacion.com.ar/sociedad/salta-una-mujer-desconecto-el-respirador-de-su-padre-internado-en-estado-critico-y-quedo-detenida-nid28122026/",
+     "title": "“Va a faltar más agua”: ambientalista salvadoreño prevé un 2027 más cálido",
+     "link": "https://www.infobae.com/el-salvador/2026/12/28/va-a-faltar-mas-agua-ambientalista-salvadoreno-preve-un-2027-mas-calido/",
+     "source": "Infobae",
+     "published": "2026-12-28T19:10:19+00:00",
+     "copete": "Ricardo Navarro, presidente del CESTA, prevé que el fenómeno alcance su mayor intensidad hasta marzo o abril y mantenga efectos climáticos hasta mayo, con menos lluvias en el país salvadoreño",
+     "id": "16ffd78b7ff1"
+    },
+    {
+     "title": "Gabriel Rolón ahonda en el costado menos visible de la esperanza: cuándo confiar en que algo suceda puede dejar en suspenso lo que deseamos",
+     "link": "https://www.lanacion.com.ar/sociedad/gabriel-rolon-examina-el-costado-menos-visible-de-la-esperanza-cuando-confiar-en-que-algo-suceda-nid27122026/",
      "source": "La Nación",
-     "published": "2026-12-28T06:33:12+00:00",
-     "copete": "El hecho ocurrió en el Hospital Papa Francisco, ubicado al sudeste de la capital salteña",
-     "id": "808532a13b28"
+     "published": "2026-12-28T19:10:12+00:00",
+     "copete": "En una entrevista para LA NACION, el psicólogo analizó la complejidad de los vínculos, la resignificación del presente y el peligro de depositar el bienestar en promesas futuras",
+     "id": "2bc6559b6024"
+    },
+    {
+     "title": "El musical 'Hamilton' no podrá verse en China ni en Hong Kong tras la negativa del gobierno a aprobar las funciones",
+     "link": "https://www.infobae.com/entretenimiento/2026/12/28/el-musical-hamilton-no-podra-verse-en-china-ni-en-hong-kong-tras-la-negativa-del-gobierno-a-aprobar-las-funciones/",
+     "source": "Infobae",
+     "published": "2026-12-28T19:10:07+00:00",
+     "copete": "Shanghái, Pekín y la ciudad hongkonesa eran tres de las paradas de la nueva gira mundial de la obra teatral",
+     "id": "530e55ee1bc0"
+    },
+    {
+     "title": "NorthStar Games anuncia ‘Ever Fables’, terror con animales encadenados",
+     "link": "https://www.infobae.com/malditos-nerds/2026/12/28/northstar-games-anuncia-ever-fables-terror-con-animales-encadenados/",
+     "source": "Infobae",
+     "published": "2026-12-28T19:09:57+00:00",
+     "copete": "Su protagonista deberá liberar animales castigados por desarrollar características necesarias para sobrevivir",
+     "id": "2daf34da9ea8"
+    },
+    {
+     "title": "Las perlitas del debut de Argentina en el Mundial: el gesto de Messi con Agüero y la reacción de Scaloni en los goles",
+     "link": "https://www.infobae.com/deportes/2026/06/17/las-perlitas-del-debut-de-argentina-en-el-mundial-del-gesto-de-messi-con-aguero-a-la-reaccion-de-scaloni-en-los-goles/",
+     "source": "Infobae",
+     "published": "2026-12-28T19:09:38+00:00",
+     "copete": "Lágrimas en el festejo del primer tanto, los aspersores del estadio encendidos en pleno cooling break y siete récords batidos por el astro rosarino, en un partido que terminó con una goleada 3-0 ante Argelia",
+     "id": "fbd04c800057"
+    },
+    {
+     "title": "Los secretos del primer gol de Messi en el Mundial que reveló la tecnología de la pelota: la velocidad del disparo",
+     "link": "https://www.infobae.com/deportes/2026/06/17/los-secretos-del-primer-gol-de-messi-en-el-mundial-que-revelo-la-tecnologia-de-la-pelota-la-velocidad-del-disparo/",
+     "source": "Infobae",
+     "published": "2026-12-28T19:09:23+00:00",
+     "copete": "El capitán argentino anotó las tres conquistas de la Selección, que venció a Argelia por el Grupo J",
+     "id": "1e27c4d53eff"
     },
     {
      "title": "Javier Milei y sus medidas, en vivo: “Apoyar la liberación del pueblo cubano de la tiranía comunista constituye una obligación moral”, dijo el Presidente",
      "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-mandatario-se-refirio-al-gobierno-de-cuba-como-delincuentes-nid28122026/",
      "source": "La Nación",
-     "published": "2026-12-28T06:16:22+00:00",
+     "published": "2026-12-28T19:09:21+00:00",
      "copete": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
      "id": "c17781e2d1e4"
     },
     {
-     "title": "Una serie de explosiones provocaron incendios y destrozos en el sur de Beirut: Israel niega haber atacado la zona",
-     "link": "https://www.lanacion.com.ar/el-mundo/una-serie-de-explosiones-provocaron-incendios-y-destrozos-en-el-sur-de-beirut-israel-niega-haber-nid28122026/",
+     "title": "Condenaron a diez años de cárcel a Felicitas Alvite, “La Toretto” de La Plata, por la muerte de un motociclista",
+     "link": "https://www.lanacion.com.ar/seguridad/condenaron-a-diez-anos-de-carcel-a-felicitas-alvite-la-toretto-de-la-plata-por-la-muerte-de-un-nid28122026/",
      "source": "La Nación",
-     "published": "2026-12-28T06:14:29+00:00",
-     "copete": "Se tartó de tres detonaciones que habrían sido producidas por un desperfecto en una fábrica de zapatos",
-     "id": "2d2f010a20a3"
+     "published": "2026-12-28T19:08:53+00:00",
+     "copete": "La sentencia fue dada a conocer por el Tribunal Oral en lo Criminal platense N° 2; la víctima, Walter Rubén Armand, tenía 36 años",
+     "id": "4bd8df667838"
     },
     {
-     "title": "Prevén fuertes multas: empiezan este lunes los controles con drones en rutas bonaerenses a la costa",
-     "link": "https://www.lanacion.com.ar/sociedad/preven-fuertes-multas-empiezan-este-lunes-los-controles-con-drones-en-rutas-bonaerenses-a-la-costa-nid27122026/",
+     "title": "Oscar Grandío Moráguez, politólogo cubano: “Ya sea por invasión o no, ese régimen tiene sus días contados”",
+     "link": "https://www.lanacion.com.ar/el-mundo/oscar-grandio-moraguez-politologo-cubano-ya-sea-por-invasion-o-no-ese-regimen-tiene-sus-dias-nid28122026/",
      "source": "La Nación",
-     "published": "2026-12-28T06:12:23+00:00",
-     "copete": "Una falta muy grave puede costar $2,8 millones, equivalente a unos diez y hasta 15 días de alojamiento para una familia tipo en un departamento frente al mar",
-     "id": "4d0ebf868440"
+     "published": "2026-12-28T19:05:48+00:00",
+     "copete": "El politólogo cubano subrayó que la operación de EE.UU. en La Habana busca forzar negociar a un gobierno degradado que de todos modos va camino a implosionar",
+     "id": "759a76b82079"
     },
     {
-     "title": "José, 27 años, dejó Málaga para mudarse a la cordillera Cantábrica con nueve gatos y una cabra: \"Estamos a 15 km del núcleo urbano más cercano\"",
-     "link": "https://www.clarin.com/internacional/jose-27-anos-dejo-malaga-mudarse-cordillera-cantabrica-gatos-cabra-15-km-nucleo-urbano-cercano_0_wb7fDRB46Q.html",
+     "title": "Javier Milei es el primer presidente argentino que respalda una intervención militar de Estados Unidos en Cuba",
+     "link": "https://www.clarin.com/politica/javier-milei-primer-presidente-argentino-respalda-intervencion-militar-estados-unidos-cuba_0_hoBvmkyJEQ.html",
      "source": "Clarín",
-     "published": "2026-12-28T05:33:00+00:00",
-     "copete": "El joven se instaló junto con su pareja en una aldea de Asturias, donde comenzó una nueva vida rodeado de animales y lejos de la ciudad. Después de vivir en una cabaña sin luz ni agua corriente, encontraron una casa con dos fincas por…",
-     "id": "6888de802d62"
+     "published": "2026-12-28T18:50:16+00:00",
+     "copete": "El libertario viaja esta noche a Mar a Lago a la cumbre del Escudo de las Américas creado por Trump para implementar su doctrina de seguridad. Milei estará acompañado por los presidentes de Panamá, República Dominicana y Honduras. Sus…",
+     "id": "c6b90dc77ada"
     },
     {
-     "title": "Se divorció de Jeff Bezos, heredó una fortuna del matrimonio y ahora dona 1.000 millones de dólares para combatir el hambre",
-     "link": "https://www.clarin.com/estados-unidos/divorcio-jeff-bezos-heredo-fortuna-matrimonio-ahora-dona-1000-millones-dolares-combatir-hambre_0_lxhW7fNCSp.html",
+     "title": "Quiniela Nacional: resultado del sorteo de la Matutina de hoy, lunes 28 de diciembre",
+     "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-nacional-resultado-sorteo-matutina-hoy-lunes-28-diciembre_0_lyDSsk5ybZ.html",
      "source": "Clarín",
-     "published": "2026-12-28T05:33:00+00:00",
-     "copete": "MacKenzie Scott hace la mayor donación de su vida conocida públicamente: quiénes recibirán los 1.000 millones de dólares.",
-     "id": "3e054d876453"
+     "published": "2026-12-28T18:41:09+00:00",
+     "copete": "Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.",
+     "id": "b5757d75ce63"
     }
    ]
   },
@@ -359,94 +407,89 @@
    "mode": "titulares",
    "items": [
     {
-     "title": "\"Quieren traumatizar a una generación\": los iraníes denuncian la escalada de torturas y ejecuciones",
-     "link": "https://www.bbc.com/mundo/articles/c6vggd2gydndo?at_medium=RSS&at_campaign=rss",
+     "title": "Trump acusa a Cuba de tener un programa encubierto de armas y Díaz-Canel lo califica como un \"pretexto calumnioso y falso\"",
+     "link": "https://www.bbc.co.uk/mundo/live/cmy00g5rjdent?at_medium=RSS&at_campaign=rss",
      "source": "BBC Mundo",
-     "published": "2026-12-28T04:56:02+00:00",
-     "copete": "Organizaciones de derechos humanos afirman que Irán ha intensificado el uso de la tortura contra los detenidos desde la represión de enero.",
-     "id": "d33c8e4956b6"
+     "published": "2026-12-28T19:14:57.084365+00:00",
+     "copete": "Tras meses de tensión, Donald Trump atacó La Habana en la madrugada del lunes. Miguel Díaz-Canel lo catalogó como un \"golpe limitado\" e informó que dejó un herido. Gobiernos de la región y el mundo comienzan a reaccionar a la noticia, y…",
+     "id": "1091a38e58b1"
     },
     {
-     "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-     "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-28T04:52:41+00:00",
-     "copete": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-     "id": "5fb0a309ed8f"
-    },
-    {
-     "title": "Caza al árabe en las calles de Israel",
-     "link": "https://elpais.com/internacional/2026-12-28/caza-al-arabe-en-las-calles-de-israel.html",
+     "title": "Ataque de EE UU a Cuba, en vivo | Trump no descarta nuevos ataques en Cuba y Díaz-Canel avisa de que no renunciarán a su derecho a defenderse",
+     "link": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html",
      "source": "El País Internacional",
-     "published": "2026-12-28T04:30:01+00:00",
-     "copete": "Jóvenes ultranacionalistas agreden e insultan a conductores no judíos, espoleados por el discurso de Netanyahu y enfurecidos por el cambio de Gobierno",
-     "id": "4b73d0ebe210"
+     "published": "2026-12-28T19:11:37+00:00",
+     "copete": "El presidente estadounidense amenaza con usar “una fuerza como nunca han visto” si la isla responde a la operación y advierte: “Nuestra paciencia no es ilimitada” | Cuba rompe relaciones diplomáticas con Estados Unidos",
+     "id": "f526ab5d44c5"
     },
     {
-     "title": "La guerra golpea la industria petrolera rusa y desata los nervios en el Kremlin",
-     "link": "https://elpais.com/internacional/2026-12-28/la-guerra-golpea-la-industria-petrolera-rusa-y-desata-los-nervios-en-el-kremlin.html",
-     "source": "El País Internacional",
-     "published": "2026-12-28T04:30:01+00:00",
-     "copete": "Putin intenta contener la caída de su popularidad con una ley que castiga con cárcel a los responsables de medios que informen de los bombardeos de Ucrania",
-     "id": "bd4a574407af"
-    },
-    {
-     "title": "Baviera, el bastión conservador del sur de Alemania que se opone a ilegalizar AfD",
-     "link": "https://elpais.com/internacional/2026-12-28/baviera-el-bastion-conservador-del-sur-de-alemania-que-se-opone-a-ilegalizar-afd.html",
-     "source": "El País Internacional",
-     "published": "2026-12-28T04:30:01+00:00",
-     "copete": "La CSU, socio minoritario en el Gobierno de Merz, votó en contra de la iniciativa del Bundesrat por miedo a que la extrema derecha se victimice y siga creciendo a su costa. Su postura agita el debate entre los demócrata-cristianos",
-     "id": "ce4f03e09421"
-    },
-    {
-     "title": "Mariano Jabonero, secretario general de la OEI: “En América Latina hay cierta desconfianza hacia la democracia, por las políticas no cumplidas”",
-     "link": "https://elpais.com/internacional/2026-12-28/mariano-jabonero-secretario-general-de-la-oei-en-america-latina-hay-cierta-desconfianza-hacia-la-democracia-por-las-politicas-no-cumplidas.html",
-     "source": "El País Internacional",
-     "published": "2026-12-28T04:30:01+00:00",
-     "copete": "El pedagogo español deja el puesto tras ocho años en el cargo con la sensación de que el mundo está en “un momento crítico”",
-     "id": "aac070679198"
-    },
-    {
-     "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-     "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-28T03:37:58+00:00",
-     "copete": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-     "id": "176ea3f75694"
-    },
-    {
-     "title": "Serbia's student-led movement declares victory in presidential election",
-     "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-28T03:10:33+00:00",
-     "copete": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-     "id": "1829b34c4596"
-    },
-    {
-     "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-     "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-28T01:13:42+00:00",
-     "copete": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
-     "id": "0acab085b340"
-    },
-    {
-     "title": "\"No queremos la guerra, pero no la tememos\": Díaz-Canel responde a la posible operación militar de EE.UU. en Cuba",
-     "link": "https://www.bbc.com/mundo/articles/cwvggp9e5gq0o?at_medium=RSS&at_campaign=rss",
+     "title": "Por qué es tan significativo el ataque de EE.UU. a Cuba más allá de los objetivos militares",
+     "link": "https://www.bbc.com/mundo/articles/c8r446ynxgnxo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Mundo",
-     "published": "2026-12-27T22:47:14+00:00",
-     "copete": "Díaz-Canel dice que Cuba no teme a la guerra y defenderá su soberanía \"hasta las últimas consecuencias\".",
-     "id": "541fde94808b"
+     "published": "2026-12-28T18:14:21+00:00",
+     "copete": "La acción anunciada por Trump es trascendente desde el punto de vista político e histórico, aunque sus consecuencias son inciertas.",
+     "id": "9b184f7bb112"
+    },
+    {
+     "title": "Cuba y la ley del más fuerte",
+     "link": "https://elpais.com/internacional/2026-12-28/cuba-y-la-ley-del-mas-fuerte.html",
+     "source": "El País Internacional",
+     "published": "2026-12-28T17:23:48+00:00",
+     "copete": "El bombardeo de Washington solo puede caracterizarse como una violación de la soberanía cubana sin justificación jurídica",
+     "id": "a76c065971d9"
+    },
+    {
+     "title": "Europa exige el respeto al derecho internacional en un inusual consenso que incluye a la ultraderecha de Le Pen",
+     "link": "https://elpais.com/internacional/2026-12-28/europa-exige-el-respeto-al-derecho-internacional-en-un-inusual-consenso-que-incluye-a-la-ultraderecha-de-le-pen.html",
+     "source": "El País Internacional",
+     "published": "2026-12-28T17:23:44+00:00",
+     "copete": "La UE reclama contención “a todas las partes” y una desescalada militar",
+     "id": "51bc87bd0767"
+    },
+    {
+     "title": "Why has the US struck Cuba and what do we know so far?",
+     "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-28T16:36:02+00:00",
+     "copete": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+     "id": "4a29f4e016f5"
+    },
+    {
+     "title": "La Habana se despierta tras el ataque de Estados Unidos: “Se sintió fuerte y olor a quemado”",
+     "link": "https://elpais.com/us/2026-12-28/se-sintio-fuerte-y-olor-a-quemado-la-habana-se-despierta-tras-el-ataque-de-estados-unidos.html",
+     "source": "El País Internacional",
+     "published": "2026-12-28T16:05:51+00:00",
+     "copete": "Algunos cubanos confunden con truenos las explosiones en la zona de los astilleros de Casablanca",
+     "id": "904dfd6676cd"
+    },
+    {
+     "title": "Las imágenes de la destrucción causada por el bombardeo de EE.UU. en Cuba",
+     "link": "https://www.bbc.com/mundo/articles/cwx22k9xy1nro?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Mundo",
+     "published": "2026-12-28T15:40:58+00:00",
+     "copete": "Trump alega que su gobierno buscaba destruir un arsenal de drones y misiles cubanos que podía ser usado en su contra, algo que la isla niega.",
+     "id": "d2e5f5c2345c"
+    },
+    {
+     "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+     "link": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-28T14:47:15+00:00",
+     "copete": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared.",
+     "id": "99a5ef835d02"
+    },
+    {
+     "title": "Why has the US launched an attack on Cuba?",
+     "link": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-28T14:19:07+00:00",
+     "copete": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
+     "id": "87fe20564699"
     }
    ]
   }
  ],
  "_errors": [
-  {
-   "section": "cardiologia",
-   "feed": "Cardiology Trials",
-   "error": "HTTP Error 403: Forbidden"
-  },
   {
    "section": "cardiologia",
    "feed": "Circulation (PubMed)",

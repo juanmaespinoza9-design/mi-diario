@@ -1,20 +1,21 @@
 {
-  "generated_at": "2026-12-29T10:03:32Z",
+  "generated_at": "2026-12-29T22:03:49Z",
   "summaries": {
-    "a820ab3607a2": {
-      "resumen": "Nuevas guías de la Sociedad Europea de Cardiología (ESC) sobre el manejo conjunto de la enfermedad cardiovascular y la enfermedad renal crónica (ERC), con un apartado sobre nuevos blancos terapéuticos en hipertensión arterial. Vale la pena mirarlas porque integran en un solo documento el abordaje cardio-renal, cada vez más relevante por el solapamiento entre ambas enfermedades, y repasan fármacos en desarrollo para la hipertensión resistente.",
-      "destacado": true
+    "97ae6d084bcc": {
+      "resumen": "Un estudio evaluó si una medición de composición corporal obtenida por tomografía computada (TC) asistida por inteligencia artificial (IA) se correlaciona con la capacidad cardiorrespiratoria, habitualmente estimada con una prueba de esfuerzo o ergometría. Vale la pena mirarlo porque abre la puerta a estimar el estado físico de un paciente a partir de estudios de imagen pedidos por otro motivo, sin necesidad de una prueba de esfuerzo adicional.",
+      "destacado": true,
+      "analisis": "Diseño: Estudio observacional; el título no precisa aleatorización, cegamiento ni cantidad de centros o pacientes.\nPoblación: No precisada; aparentemente pacientes a quienes se les realizó una tomografía computada (TC) y además se evaluó su capacidad cardiorrespiratoria.\nIntervención: Medición automática de composición corporal (masa grasa y masa muscular) mediante un algoritmo de inteligencia artificial (IA) aplicado a imágenes de TC, comparada contra la capacidad cardiorrespiratoria medida de forma convencional.\nResultados: No disponibles; el título solo indica que la medida por TC \"refleja\" la capacidad cardiorrespiratoria, sin cifras de asociación.\nLimitaciones: Se desconocen el diseño exacto, el tamaño muestral y el ajuste por factores de confusión; esta nota es cobertura periodística, no el artículo original.\nMensaje: Si se confirma en estudios más robustos, permitiría aprovechar tomografías ya realizadas por otro motivo para estimar el estado cardiorrespiratorio sin sumar una prueba de esfuerzo.\nNota: análisis sin acceso al abstract."
     },
-    "3e37c1634356": {
-      "resumen": "Perfil o entrevista breve de TCTMD a Toluwalase Awoyemi, MD, DPhil, dentro de su cobertura habitual de voces en cardiología. El título no aporta más detalle sobre el contenido, pero vale la pena mirarlo para conocer la trayectoria o la mirada de esta persona dentro de la especialidad.",
+    "8ce1b642ff29": {
+      "resumen": "Repaso de fin de año de TCTMD sobre los avances en terapias para el tromboembolismo pulmonar (TEP), la denervación renal (un procedimiento percutáneo para la hipertensión resistente) y la enfermedad arterial periférica (EAP). Vale la pena mirarlo porque resume en un solo lugar los progresos del 2026 en tres áreas de intervencionismo vascular con aplicación directa en la práctica diaria.",
       "destacado": false
     },
-    "ec83319df25c": {
-      "resumen": "Repaso de fin de año de TCTMD con las noticias de cardiología más relevantes de 2026, según la selección de la redacción. Vale la pena mirarlo como resumen panorámico de los temas que marcaron el año en la especialidad, útil para no perderse desarrollos importantes cubiertos a lo largo de los meses.",
+    "dac27a2468bc": {
+      "resumen": "Balance de fin de año de TCTMD sobre la enfermedad coronaria, con los avances y también los traspiés de 2026 en diagnóstico, dispositivos y tratamiento percutáneo. Vale la pena mirarlo como repaso integrador de lo que cambió -y lo que no funcionó- este año en el área más grande del intervencionismo cardiovascular.",
       "destacado": false
     },
-    "fe29d51b7bdc": {
-      "resumen": "Balance de fin de año de TCTMD sobre cardiología estructural (intervenciones percutáneas sobre válvulas y otras estructuras del corazón), que según el título ya dejó atrás la etapa de \"novedad\" para consolidarse como tratamiento establecido. Vale la pena mirarlo porque sintetiza hacia dónde avanzó en el último año esta rama del intervencionismo y qué tan madura está hoy esa tecnología.",
+    "7f5462eec138": {
+      "resumen": "Repaso de fin de año de TCTMD sobre las noticias más destacadas en electrofisiología cardíaca durante 2026, con foco en tres tecnologías en expansión: la oclusión percutánea de la orejuela auricular izquierda (LAAO, para prevenir el accidente cerebrovascular en fibrilación auricular sin anticoagulación crónica), la ablación por campo pulsado (PFA, una nueva fuente de energía para tratar arritmias con menor riesgo de dañar estructuras vecinas) y la estimulación del sistema de conducción (marcapasos que estimulan el haz de His o la rama izquierda, más fisiológicos que el marcapasos convencional). Vale la pena mirarlo porque sintetiza hacia dónde avanzó este año el intervencionismo en arritmias, un área que crece rápido en la práctica clínica.",
       "destacado": false
     },
     "167a08901f68": {
@@ -25,14 +26,33 @@
       "resumen": "Expresión de preocupación (expression of concern) publicada sobre la guía conjunta 2026 de la American Heart Association (AHA), el American College of Cardiology (ACC) y otras sociedades para el manejo de la miocardiopatía hipertrófica. Vale la pena mirarla porque es un aviso editorial sobre posibles problemas en un documento que hoy orienta decisiones de diagnóstico y tratamiento en la práctica diaria.",
       "destacado": false
     },
-    "f3df2abbd988": {
-      "resumen": "Simon Willison explica cómo publicar un repositorio de Git (sistema de control de versiones) como un sitio estático navegable, generando páginas HTML a partir del historial y los archivos del repositorio sin necesidad de un servidor con lógica propia. Le sirve a un médico que aprende análisis de datos porque muestra una forma simple de compartir código, notebooks o scripts de análisis como páginas web, sin montar infraestructura compleja."
+    "a820ab3607a2": {
+      "resumen": "Nuevas guías de la Sociedad Europea de Cardiología (ESC) sobre el manejo conjunto de la enfermedad cardiovascular y la enfermedad renal crónica (ERC), con un apartado sobre nuevos blancos terapéuticos en hipertensión arterial. Vale la pena mirarlas porque integran en un solo documento el abordaje cardio-renal, cada vez más relevante por el solapamiento entre ambas enfermedades, y repasan fármacos en desarrollo para la hipertensión resistente.",
+      "destacado": false
     },
-    "3ade5c8d6b9e": {
-      "resumen": "Artículo de Towards Data Science que pone a prueba tres modelos de inteligencia artificial (IA) como detectores de \"prompt injection\" (instrucciones maliciosas escondidas en un texto que intentan manipular el comportamiento de un modelo de IA), usando como caso una bandeja de entrada de soporte al cliente. Le sirve a un médico que aprende análisis de datos porque es un ejemplo práctico de cómo evaluar la seguridad de un sistema de IA antes de dejarlo procesar mensajes o datos reales, algo clave si se construyen herramientas que leen información sensible."
+    "1f1acd691f07": {
+      "resumen": "Simon Willison repasa el calendario de adviento en video que publicó durante diciembre, con unos 25 clips breves que muestran funciones agregadas en 2026 al ecosistema de herramientas Datasette (para explorar y publicar bases de datos). Le sirve a quien aprende análisis de datos porque Datasette permite publicar y consultar datasets propios sin montar un sistema complejo, y este repaso ayuda a ubicar qué funciones nuevas conviene probar."
     },
-    "c131aa7ec72d": {
-      "resumen": "Simon Willison cierra el año con una reflexión personal sobre 2026 y una mirada hacia 2027, repasando cómo evolucionó su trabajo y sus intereses en el último tiempo, en particular alrededor de la inteligencia artificial (IA). Le sirve a quien aprende análisis de datos como balance de uno de los divulgadores más seguidos del área, útil para calibrar qué tendencias del año realmente importaron."
+    "8aff43deddca": {
+      "resumen": "Investigadores describen una falla de seguridad de 26 años de antigüedad en glibc (la biblioteca estándar del lenguaje C usada en la mayoría de los sistemas Linux) que permite obtener privilegios de administrador (root) sin contraseña. Le sirve a quien aprende análisis de datos porque buena parte del trabajo con datos corre sobre servidores Linux, y entender este tipo de vulnerabilidades ayuda a tomar en serio la actualización de sistemas y el control de accesos."
+    },
+    "88db2b71d9cc": {
+      "resumen": "Un ensayo sostiene que la automatización y el uso creciente de inteligencia artificial (IA) en programación está erosionando habilidades técnicas entre quienes trabajan en tecnología. Le sirve a quien aprende análisis de datos como contrapunto a tener en cuenta: apoyarse en herramientas de IA para programar o analizar datos sin perder la comprensión de lo que esas herramientas hacen por debajo."
+    },
+    "316265e313d8": {
+      "resumen": "Publicación de opinión muy crítica hacia Anthropic, la empresa detrás de los modelos de inteligencia artificial (IA) Claude, que circuló con fuerza en Hacker News. Le sirve a quien aprende análisis de datos como registro del debate público en torno a la reputación de las grandes empresas de IA, útil para mantener una mirada crítica sobre fuentes y discursos del sector."
+    },
+    "6be8a29c0906": {
+      "resumen": "Una prueba de un producto de storyboards con el modelo de IA Gemini encontró que organizar el pedido (prompt) como una grilla con varias tomas a la vez redujo a más de la mitad las imágenes repetidas o poco distintas, tras detectar que los reintentos automáticos escondían una tasa de fallo del 57% en el primer intento. Le sirve a quien aprende análisis de datos porque muestra cómo evaluar un sistema de inteligencia artificial (IA) en varias capas -modelo, tarea y agente- para encontrar problemas que las métricas superficiales no muestran."
+    },
+    "9d770bc14e48": {
+      "resumen": "Sitio que muestra en vivo datos de generación y consumo eléctrico de Europa, actualizados en tiempo real. Le sirve a quien aprende análisis de datos como ejemplo de visualización de datos abiertos a gran escala y de series temporales en tiempo real, un patrón habitual en tableros de monitoreo."
+    },
+    "7534157827d2": {
+      "resumen": "Artículo de Towards Data Science que propone cómo estimar la calidad real de una aplicación de inteligencia artificial (IA) cuando se la evalúa con un \"juez\" basado en un modelo de lenguaje de gran tamaño (LLM, por sus siglas en inglés) que también puede equivocarse, corrigiendo por esos errores e incertidumbre. Le sirve a quien aprende análisis de datos porque es una guía concreta para medir calidad con herramientas imperfectas, algo habitual al evaluar modelos o sistemas automatizados."
+    },
+    "50f163310755": {
+      "resumen": "Selección de KDnuggets con los diez repositorios de GitHub más relevantes de 2026, entre agentes de inteligencia artificial (IA) de código abierto, herramientas de programación asistida, optimización de contexto y automatización de flujos de trabajo. Le sirve a quien aprende análisis de datos como lista curada para explorar herramientas probadas por la comunidad antes de sumarlas al propio flujo de trabajo."
     },
     "bf76d79cca43": {
       "resumen": "Artículo de Towards Data Science que compara modelos de extracción especializados contra modelos de lenguaje de gran tamaño (LLM, por sus siglas en inglés) económicos —como GPT-6 Luna, Claude Haiku 5.5 y Mistral 5 Nano, entre otros— para extraer datos estructurados de documentos. Le sirve mucho a un médico que aprende análisis de datos porque es justamente la tarea de pasar historias clínicas, informes o planillas a datos tabulares, y muestra qué conviene usar según el presupuesto disponible.",
@@ -42,34 +62,14 @@
       "resumen": "Artículo de KDnuggets que compara cinco herramientas de código abierto —Langfuse, Opik, OpenLLMetry, MLflow Tracing y Laminar— para rastrear, evaluar y monitorear agentes de inteligencia artificial (IA), todas probadas sobre el mismo agente de ejemplo. Le sirve a quien aprende análisis de datos porque, si empieza a construir o usar agentes de IA, necesita poder ver qué hace cada paso y detectar errores, y esta nota ayuda a elegir la herramienta según el entorno de trabajo.",
       "destacado": false
     },
-    "72638b30e0d0": {
-      "resumen": "Artículo de Towards Data Science sobre un experimento donde un solo cambio de operador (de \"mayor que\" a \"mayor o igual que\" en el desempate de puntajes) invierte por completo el resultado de una comparación entre nombrar un archivo \"Document.md\" o con un nombre relacionado a ChatGPT, al evaluar un modelo de IA. Le sirve mucho a quien aprende análisis de datos como advertencia concreta sobre lo frágiles que pueden ser las conclusiones de una evaluación (benchmark) según detalles metodológicos menores, como el criterio para desempatar puntajes iguales.",
-      "destacado": false
+    "82e14670210f": {
+      "resumen": "Se conocieron los reglamentos que regirán en la máxima categoría de la Unión de Rugby de Buenos Aires (URBA) durante la temporada 2027."
     },
-    "7f5462eec138": {
-      "resumen": "Repaso de fin de año de TCTMD sobre las noticias más destacadas en electrofisiología cardíaca durante 2026, con foco en tres tecnologías en expansión: la oclusión percutánea de la orejuela auricular izquierda (LAAO, para prevenir el accidente cerebrovascular en fibrilación auricular sin anticoagulación crónica), la ablación por campo pulsado (PFA, una nueva fuente de energía para tratar arritmias con menor riesgo de dañar estructuras vecinas) y la estimulación del sistema de conducción (marcapasos que estimulan el haz de His o la rama izquierda, más fisiológicos que el marcapasos convencional). Vale la pena mirarlo porque sintetiza hacia dónde avanzó este año el intervencionismo en arritmias, un área que crece rápido en la práctica clínica.",
-      "destacado": false
+    "074c9cf51c02": {
+      "resumen": "El back de Los Pumas reapareció en cancha con su club francés luego de recuperarse de la lesión que sufrió en el seleccionado."
     },
-    "3222956589fe": {
-      "resumen": "Nota técnica que relata cómo se recuperó el código fuente original del gusano Morris, el primer gusano informático de la historia de internet, liberado en 1988, 38 años después de aquel incidente. Le aporta a quien aprende análisis de datos una mirada arqueológica sobre los orígenes de la seguridad informática y el análisis forense de software, disciplinas útiles al trabajar con sistemas y datos conectados a internet."
-    },
-    "92c771ae9b48": {
-      "resumen": "Sitio destacado en Hacker News que funciona como un 'muro de la vergüenza' (wall of shame) con casos de fraude vinculados al nombre de Anthropic, la empresa detrás de los modelos de inteligencia artificial (IA) Claude. Le sirve a quien aprende análisis de datos como recordatorio de que la reputación de las marcas de IA es blanco de intentos de fraude o suplantación, algo a tener en cuenta al evaluar fuentes y herramientas antes de confiar en ellas."
-    },
-    "6d30b833ec75": {
-      "resumen": "Herramienta de código abierto en GitHub que permite chequear si la aplicación de escritorio Claude Desktop ejecutó en la computadora del usuario una verificación de dispositivo oculta, es decir, no anunciada explícitamente por la aplicación. Le sirve a quien aprende análisis de datos como ejemplo de transparencia y auditoría de software: revisar qué hace realmente una aplicación instalada más allá de lo que declara oficialmente."
-    },
-    "4534ed39f70b": {
-      "resumen": "Sitio destacado en Hacker News cuyo nombre ('Time to DeClaude') sugiere una propuesta de desconexión o reducción del uso de Claude, el asistente de inteligencia artificial (IA) de Anthropic, aunque el título no precisa el contenido exacto. Le sirve a quien aprende análisis de datos como termómetro del debate actual sobre la dependencia de las herramientas de IA y las voces críticas hacia ellas."
-    },
-    "85b950735f8f": {
-      "resumen": "El último partido del año en el rugby internacional 2026 tuvo entre sus titulares a un jugador de Los Pumas, el seleccionado argentino."
-    },
-    "03b4768cd79e": {
-      "resumen": "Ya quedó confirmado el fixture del Torneo del Interior de rugby para la temporada 2027."
-    },
-    "e74bc5794562": {
-      "resumen": "Una voz autorizada de la Unión Argentina de Rugby (UAR) se mostró entusiasmada con las novedades del Torneo del Interior."
+    "e2e047d7fdb7": {
+      "resumen": "Se confirmó el calendario europeo de Los Pumas, con dos encuentros en Inglaterra y seis en Francia."
     }
   }
 }

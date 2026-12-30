@@ -1,6 +1,10 @@
 {
-  "generated_at": "2026-12-29T22:03:49Z",
+  "generated_at": "2026-12-30T10:05:00Z",
   "summaries": {
+    "33b435a7d32b": {
+      "resumen": "Boston Scientific identificó una \"potencial anomalía\" en la vaina de liberación (delivery sheath) del dispositivo Watchman FLX, usado para la oclusión percutánea de la orejuela auricular izquierda y así prevenir el accidente cerebrovascular en pacientes con fibrilación auricular que no pueden sostener anticoagulación crónica. Vale la pena mirarlo porque es una alerta de seguridad sobre un dispositivo de uso creciente en el intervencionismo estructural.",
+      "destacado": false
+    },
     "97ae6d084bcc": {
       "resumen": "Un estudio evaluó si una medición de composición corporal obtenida por tomografía computada (TC) asistida por inteligencia artificial (IA) se correlaciona con la capacidad cardiorrespiratoria, habitualmente estimada con una prueba de esfuerzo o ergometría. Vale la pena mirarlo porque abre la puerta a estimar el estado físico de un paciente a partir de estudios de imagen pedidos por otro motivo, sin necesidad de una prueba de esfuerzo adicional.",
       "destacado": true,
@@ -14,12 +18,8 @@
       "resumen": "Balance de fin de año de TCTMD sobre la enfermedad coronaria, con los avances y también los traspiés de 2026 en diagnóstico, dispositivos y tratamiento percutáneo. Vale la pena mirarlo como repaso integrador de lo que cambió -y lo que no funcionó- este año en el área más grande del intervencionismo cardiovascular.",
       "destacado": false
     },
-    "7f5462eec138": {
-      "resumen": "Repaso de fin de año de TCTMD sobre las noticias más destacadas en electrofisiología cardíaca durante 2026, con foco en tres tecnologías en expansión: la oclusión percutánea de la orejuela auricular izquierda (LAAO, para prevenir el accidente cerebrovascular en fibrilación auricular sin anticoagulación crónica), la ablación por campo pulsado (PFA, una nueva fuente de energía para tratar arritmias con menor riesgo de dañar estructuras vecinas) y la estimulación del sistema de conducción (marcapasos que estimulan el haz de His o la rama izquierda, más fisiológicos que el marcapasos convencional). Vale la pena mirarlo porque sintetiza hacia dónde avanzó este año el intervencionismo en arritmias, un área que crece rápido en la práctica clínica.",
-      "destacado": false
-    },
-    "167a08901f68": {
-      "resumen": "Balance de fin de año de Medscape sobre política sanitaria y práctica clínica en Estados Unidos, con foco en cómo la inteligencia artificial (IA) empieza a asistir a los médicos y en el acceso de los pacientes a la atención. Vale la pena mirarlo como repaso panorámico de las tendencias regulatorias y tecnológicas que atravesaron el año en la especialidad.",
+    "55b7ba3bd102": {
+      "resumen": "Repaso de fin de año de TCTMD sobre imágenes cardíacas, con foco en el mayor uso de la tomografía computada (TC) cardíaca y en el índice de atenuación grasa perivascular (FAI score), un marcador de inflamación de la pared arterial coronaria. Vale la pena mirarlo porque sintetiza hacia dónde avanzó este año el diagnóstico por imágenes en cardiología, con el FAI score como herramienta emergente para estratificar riesgo.",
       "destacado": false
     },
     "59e03b42bc19": {
@@ -30,46 +30,47 @@
       "resumen": "Nuevas guías de la Sociedad Europea de Cardiología (ESC) sobre el manejo conjunto de la enfermedad cardiovascular y la enfermedad renal crónica (ERC), con un apartado sobre nuevos blancos terapéuticos en hipertensión arterial. Vale la pena mirarlas porque integran en un solo documento el abordaje cardio-renal, cada vez más relevante por el solapamiento entre ambas enfermedades, y repasan fármacos en desarrollo para la hipertensión resistente.",
       "destacado": false
     },
+    "1651f3127d97": {
+      "resumen": "Simon Willison cuenta cómo usó Skydive, una herramienta de voz de OpenAI, para controlar por voz el programa Bambu Studio en su computadora Mac: describió en voz alta un objeto 3D simple y el sistema lo modeló y lo envió a imprimir. Le sirve a quien aprende análisis de datos como ejemplo concreto de cómo la inteligencia artificial (IA) generativa empieza a conectar lenguaje natural con herramientas técnicas de uso cotidiano."
+    },
+    "01bbc1661e75": {
+      "resumen": "Cita de Amos Wenger reflexionando sobre el placer de programar a mano frente al auge de la inteligencia artificial (IA) generativa para escribir código, comparándolo con viejos debates técnicos que dependen de la edad y las convicciones de cada uno. Le sirve a quien aprende análisis de datos como contrapunto para pensar cuánto delegar en herramientas de IA sin perder el entendimiento del código propio."
+    },
+    "46ddb5d571c3": {
+      "resumen": "Brian Krebs celebra el 17° aniversario de su sitio Krebsonsecurity.com, referente en periodismo de ciberseguridad. Le sirve a quien aprende análisis de datos como recordatorio de una fuente confiable para seguir noticias de seguridad informática, un tema cada vez más cercano a quien trabaja con datos y sistemas."
+    },
+    "a94292768676": {
+      "resumen": "Un ensayo analiza por qué tantos estudios independientes de videojuegos terminan pareciéndose entre sí, explorando las presiones de mercado y de herramientas detrás de esa tendencia. Le sirve a quien aprende análisis de datos como ejemplo de cómo las herramientas y plataformas disponibles moldean la producción de un sector, algo trasladable al análisis de tendencias en cualquier industria."
+    },
+    "81e160dd4034": {
+      "resumen": "Hilo de la comunidad de Hacker News (Ask HN) donde se piden recomendaciones de libros breves pero densos en información. Le sirve a quien aprende análisis de datos como fuente de sugerencias de lectura técnica eficiente, útil para quien dispone de poco tiempo para formarse."
+    },
     "1f1acd691f07": {
       "resumen": "Simon Willison repasa el calendario de adviento en video que publicó durante diciembre, con unos 25 clips breves que muestran funciones agregadas en 2026 al ecosistema de herramientas Datasette (para explorar y publicar bases de datos). Le sirve a quien aprende análisis de datos porque Datasette permite publicar y consultar datasets propios sin montar un sistema complejo, y este repaso ayuda a ubicar qué funciones nuevas conviene probar."
     },
-    "8aff43deddca": {
-      "resumen": "Investigadores describen una falla de seguridad de 26 años de antigüedad en glibc (la biblioteca estándar del lenguaje C usada en la mayoría de los sistemas Linux) que permite obtener privilegios de administrador (root) sin contraseña. Le sirve a quien aprende análisis de datos porque buena parte del trabajo con datos corre sobre servidores Linux, y entender este tipo de vulnerabilidades ayuda a tomar en serio la actualización de sistemas y el control de accesos."
-    },
-    "88db2b71d9cc": {
-      "resumen": "Un ensayo sostiene que la automatización y el uso creciente de inteligencia artificial (IA) en programación está erosionando habilidades técnicas entre quienes trabajan en tecnología. Le sirve a quien aprende análisis de datos como contrapunto a tener en cuenta: apoyarse en herramientas de IA para programar o analizar datos sin perder la comprensión de lo que esas herramientas hacen por debajo."
-    },
-    "316265e313d8": {
-      "resumen": "Publicación de opinión muy crítica hacia Anthropic, la empresa detrás de los modelos de inteligencia artificial (IA) Claude, que circuló con fuerza en Hacker News. Le sirve a quien aprende análisis de datos como registro del debate público en torno a la reputación de las grandes empresas de IA, útil para mantener una mirada crítica sobre fuentes y discursos del sector."
+    "e14ef341ecf1": {
+      "resumen": "Investigadores reportan ConfusedTCP, una falla que permite corromper memoria del núcleo (kernel) de Linux de forma remota en la configuración por defecto, afectando la pila de red del sistema operativo. Le sirve a quien aprende análisis de datos porque buena parte del trabajo con datos corre sobre servidores Linux, y conocer este tipo de vulnerabilidades ayuda a priorizar la actualización de sistemas."
     },
     "6be8a29c0906": {
-      "resumen": "Una prueba de un producto de storyboards con el modelo de IA Gemini encontró que organizar el pedido (prompt) como una grilla con varias tomas a la vez redujo a más de la mitad las imágenes repetidas o poco distintas, tras detectar que los reintentos automáticos escondían una tasa de fallo del 57% en el primer intento. Le sirve a quien aprende análisis de datos porque muestra cómo evaluar un sistema de inteligencia artificial (IA) en varias capas -modelo, tarea y agente- para encontrar problemas que las métricas superficiales no muestran."
-    },
-    "9d770bc14e48": {
-      "resumen": "Sitio que muestra en vivo datos de generación y consumo eléctrico de Europa, actualizados en tiempo real. Le sirve a quien aprende análisis de datos como ejemplo de visualización de datos abiertos a gran escala y de series temporales en tiempo real, un patrón habitual en tableros de monitoreo."
-    },
-    "7534157827d2": {
-      "resumen": "Artículo de Towards Data Science que propone cómo estimar la calidad real de una aplicación de inteligencia artificial (IA) cuando se la evalúa con un \"juez\" basado en un modelo de lenguaje de gran tamaño (LLM, por sus siglas en inglés) que también puede equivocarse, corrigiendo por esos errores e incertidumbre. Le sirve a quien aprende análisis de datos porque es una guía concreta para medir calidad con herramientas imperfectas, algo habitual al evaluar modelos o sistemas automatizados."
-    },
-    "50f163310755": {
-      "resumen": "Selección de KDnuggets con los diez repositorios de GitHub más relevantes de 2026, entre agentes de inteligencia artificial (IA) de código abierto, herramientas de programación asistida, optimización de contexto y automatización de flujos de trabajo. Le sirve a quien aprende análisis de datos como lista curada para explorar herramientas probadas por la comunidad antes de sumarlas al propio flujo de trabajo."
-    },
-    "bf76d79cca43": {
-      "resumen": "Artículo de Towards Data Science que compara modelos de extracción especializados contra modelos de lenguaje de gran tamaño (LLM, por sus siglas en inglés) económicos —como GPT-6 Luna, Claude Haiku 5.5 y Mistral 5 Nano, entre otros— para extraer datos estructurados de documentos. Le sirve mucho a un médico que aprende análisis de datos porque es justamente la tarea de pasar historias clínicas, informes o planillas a datos tabulares, y muestra qué conviene usar según el presupuesto disponible.",
-      "destacado": true
-    },
-    "b47b09c31839": {
-      "resumen": "Artículo de KDnuggets que compara cinco herramientas de código abierto —Langfuse, Opik, OpenLLMetry, MLflow Tracing y Laminar— para rastrear, evaluar y monitorear agentes de inteligencia artificial (IA), todas probadas sobre el mismo agente de ejemplo. Le sirve a quien aprende análisis de datos porque, si empieza a construir o usar agentes de IA, necesita poder ver qué hace cada paso y detectar errores, y esta nota ayuda a elegir la herramienta según el entorno de trabajo.",
+      "resumen": "Una prueba de un producto de storyboards con el modelo de IA Gemini encontró que organizar el pedido (prompt) como una grilla con varias tomas a la vez redujo a más de la mitad las imágenes repetidas o poco distintas, tras detectar que los reintentos automáticos escondían una tasa de fallo del 57% en el primer intento. Le sirve a quien aprende análisis de datos porque muestra cómo evaluar un sistema de inteligencia artificial (IA) en varias capas -modelo, tarea y agente- para encontrar problemas que las métricas superficiales no muestran.",
       "destacado": false
     },
-    "82e14670210f": {
-      "resumen": "Se conocieron los reglamentos que regirán en la máxima categoría de la Unión de Rugby de Buenos Aires (URBA) durante la temporada 2027."
+    "7534157827d2": {
+      "resumen": "Artículo de Towards Data Science que propone cómo estimar la calidad real de una aplicación de inteligencia artificial (IA) cuando se la evalúa con un \"juez\" basado en un modelo de lenguaje de gran tamaño (LLM, por sus siglas en inglés) que también puede equivocarse, corrigiendo por esos errores e incertidumbre. Le sirve a quien aprende análisis de datos porque es una guía concreta para medir calidad con herramientas imperfectas, algo habitual al evaluar modelos o sistemas automatizados.",
+      "destacado": true
     },
-    "074c9cf51c02": {
-      "resumen": "El back de Los Pumas reapareció en cancha con su club francés luego de recuperarse de la lesión que sufrió en el seleccionado."
+    "50f163310755": {
+      "resumen": "Selección de KDnuggets con los diez repositorios de GitHub más relevantes de 2026, entre agentes de inteligencia artificial (IA) de código abierto, herramientas de programación asistida, optimización de contexto y automatización de flujos de trabajo. Le sirve a quien aprende análisis de datos como lista curada para explorar herramientas probadas por la comunidad antes de sumarlas al propio flujo de trabajo.",
+      "destacado": false
     },
-    "e2e047d7fdb7": {
-      "resumen": "Se confirmó el calendario europeo de Los Pumas, con dos encuentros en Inglaterra y seis en Francia."
+    "d6a128e6c624": {
+      "resumen": "Se conocieron los reglamentos de todos los torneos de la Unión Porteña para la temporada 2027."
+    },
+    "1b97cef69bdf": {
+      "resumen": "El head coach habló tras la designación del plantel que participará en la gira por la Costa Atlántica."
+    },
+    "9160b2008083": {
+      "resumen": "Último programa del año con la segunda parte del resumen de la temporada 2026 del rugby argentino."
     }
   }
 }

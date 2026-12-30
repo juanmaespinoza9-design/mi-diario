@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T10:05:00Z",
+  "generated_at": "2026-12-30T22:07:00Z",
   "summaries": {
     "33b435a7d32b": {
       "resumen": "Boston Scientific identificó una \"potencial anomalía\" en la vaina de liberación (delivery sheath) del dispositivo Watchman FLX, usado para la oclusión percutánea de la orejuela auricular izquierda y así prevenir el accidente cerebrovascular en pacientes con fibrilación auricular que no pueden sostener anticoagulación crónica. Vale la pena mirarlo porque es una alerta de seguridad sobre un dispositivo de uso creciente en el intervencionismo estructural.",
@@ -10,18 +10,6 @@
       "destacado": true,
       "analisis": "Diseño: Estudio observacional; el título no precisa aleatorización, cegamiento ni cantidad de centros o pacientes.\nPoblación: No precisada; aparentemente pacientes a quienes se les realizó una tomografía computada (TC) y además se evaluó su capacidad cardiorrespiratoria.\nIntervención: Medición automática de composición corporal (masa grasa y masa muscular) mediante un algoritmo de inteligencia artificial (IA) aplicado a imágenes de TC, comparada contra la capacidad cardiorrespiratoria medida de forma convencional.\nResultados: No disponibles; el título solo indica que la medida por TC \"refleja\" la capacidad cardiorrespiratoria, sin cifras de asociación.\nLimitaciones: Se desconocen el diseño exacto, el tamaño muestral y el ajuste por factores de confusión; esta nota es cobertura periodística, no el artículo original.\nMensaje: Si se confirma en estudios más robustos, permitiría aprovechar tomografías ya realizadas por otro motivo para estimar el estado cardiorrespiratorio sin sumar una prueba de esfuerzo.\nNota: análisis sin acceso al abstract."
     },
-    "8ce1b642ff29": {
-      "resumen": "Repaso de fin de año de TCTMD sobre los avances en terapias para el tromboembolismo pulmonar (TEP), la denervación renal (un procedimiento percutáneo para la hipertensión resistente) y la enfermedad arterial periférica (EAP). Vale la pena mirarlo porque resume en un solo lugar los progresos del 2026 en tres áreas de intervencionismo vascular con aplicación directa en la práctica diaria.",
-      "destacado": false
-    },
-    "dac27a2468bc": {
-      "resumen": "Balance de fin de año de TCTMD sobre la enfermedad coronaria, con los avances y también los traspiés de 2026 en diagnóstico, dispositivos y tratamiento percutáneo. Vale la pena mirarlo como repaso integrador de lo que cambió -y lo que no funcionó- este año en el área más grande del intervencionismo cardiovascular.",
-      "destacado": false
-    },
-    "55b7ba3bd102": {
-      "resumen": "Repaso de fin de año de TCTMD sobre imágenes cardíacas, con foco en el mayor uso de la tomografía computada (TC) cardíaca y en el índice de atenuación grasa perivascular (FAI score), un marcador de inflamación de la pared arterial coronaria. Vale la pena mirarlo porque sintetiza hacia dónde avanzó este año el diagnóstico por imágenes en cardiología, con el FAI score como herramienta emergente para estratificar riesgo.",
-      "destacado": false
-    },
     "59e03b42bc19": {
       "resumen": "Expresión de preocupación (expression of concern) publicada sobre la guía conjunta 2026 de la American Heart Association (AHA), el American College of Cardiology (ACC) y otras sociedades para el manejo de la miocardiopatía hipertrófica. Vale la pena mirarla porque es un aviso editorial sobre posibles problemas en un documento que hoy orienta decisiones de diagnóstico y tratamiento en la práctica diaria.",
       "destacado": false
@@ -31,36 +19,7 @@
       "destacado": false
     },
     "1651f3127d97": {
-      "resumen": "Simon Willison cuenta cómo usó Skydive, una herramienta de voz de OpenAI, para controlar por voz el programa Bambu Studio en su computadora Mac: describió en voz alta un objeto 3D simple y el sistema lo modeló y lo envió a imprimir. Le sirve a quien aprende análisis de datos como ejemplo concreto de cómo la inteligencia artificial (IA) generativa empieza a conectar lenguaje natural con herramientas técnicas de uso cotidiano."
-    },
-    "01bbc1661e75": {
-      "resumen": "Cita de Amos Wenger reflexionando sobre el placer de programar a mano frente al auge de la inteligencia artificial (IA) generativa para escribir código, comparándolo con viejos debates técnicos que dependen de la edad y las convicciones de cada uno. Le sirve a quien aprende análisis de datos como contrapunto para pensar cuánto delegar en herramientas de IA sin perder el entendimiento del código propio."
-    },
-    "46ddb5d571c3": {
-      "resumen": "Brian Krebs celebra el 17° aniversario de su sitio Krebsonsecurity.com, referente en periodismo de ciberseguridad. Le sirve a quien aprende análisis de datos como recordatorio de una fuente confiable para seguir noticias de seguridad informática, un tema cada vez más cercano a quien trabaja con datos y sistemas."
-    },
-    "a94292768676": {
-      "resumen": "Un ensayo analiza por qué tantos estudios independientes de videojuegos terminan pareciéndose entre sí, explorando las presiones de mercado y de herramientas detrás de esa tendencia. Le sirve a quien aprende análisis de datos como ejemplo de cómo las herramientas y plataformas disponibles moldean la producción de un sector, algo trasladable al análisis de tendencias en cualquier industria."
-    },
-    "81e160dd4034": {
-      "resumen": "Hilo de la comunidad de Hacker News (Ask HN) donde se piden recomendaciones de libros breves pero densos en información. Le sirve a quien aprende análisis de datos como fuente de sugerencias de lectura técnica eficiente, útil para quien dispone de poco tiempo para formarse."
-    },
-    "1f1acd691f07": {
-      "resumen": "Simon Willison repasa el calendario de adviento en video que publicó durante diciembre, con unos 25 clips breves que muestran funciones agregadas en 2026 al ecosistema de herramientas Datasette (para explorar y publicar bases de datos). Le sirve a quien aprende análisis de datos porque Datasette permite publicar y consultar datasets propios sin montar un sistema complejo, y este repaso ayuda a ubicar qué funciones nuevas conviene probar."
-    },
-    "e14ef341ecf1": {
-      "resumen": "Investigadores reportan ConfusedTCP, una falla que permite corromper memoria del núcleo (kernel) de Linux de forma remota en la configuración por defecto, afectando la pila de red del sistema operativo. Le sirve a quien aprende análisis de datos porque buena parte del trabajo con datos corre sobre servidores Linux, y conocer este tipo de vulnerabilidades ayuda a priorizar la actualización de sistemas."
-    },
-    "6be8a29c0906": {
-      "resumen": "Una prueba de un producto de storyboards con el modelo de IA Gemini encontró que organizar el pedido (prompt) como una grilla con varias tomas a la vez redujo a más de la mitad las imágenes repetidas o poco distintas, tras detectar que los reintentos automáticos escondían una tasa de fallo del 57% en el primer intento. Le sirve a quien aprende análisis de datos porque muestra cómo evaluar un sistema de inteligencia artificial (IA) en varias capas -modelo, tarea y agente- para encontrar problemas que las métricas superficiales no muestran.",
-      "destacado": false
-    },
-    "7534157827d2": {
-      "resumen": "Artículo de Towards Data Science que propone cómo estimar la calidad real de una aplicación de inteligencia artificial (IA) cuando se la evalúa con un \"juez\" basado en un modelo de lenguaje de gran tamaño (LLM, por sus siglas en inglés) que también puede equivocarse, corrigiendo por esos errores e incertidumbre. Le sirve a quien aprende análisis de datos porque es una guía concreta para medir calidad con herramientas imperfectas, algo habitual al evaluar modelos o sistemas automatizados.",
-      "destacado": true
-    },
-    "50f163310755": {
-      "resumen": "Selección de KDnuggets con los diez repositorios de GitHub más relevantes de 2026, entre agentes de inteligencia artificial (IA) de código abierto, herramientas de programación asistida, optimización de contexto y automatización de flujos de trabajo. Le sirve a quien aprende análisis de datos como lista curada para explorar herramientas probadas por la comunidad antes de sumarlas al propio flujo de trabajo.",
+      "resumen": "Simon Willison cuenta cómo usó Skydive, una herramienta de voz de OpenAI, para controlar por voz el programa Bambu Studio en su computadora Mac: describió en voz alta un objeto 3D simple y el sistema lo modeló y lo envió a imprimir. Le sirve a quien aprende análisis de datos como ejemplo concreto de cómo la inteligencia artificial (IA) generativa empieza a conectar lenguaje natural con herramientas técnicas de uso cotidiano.",
       "destacado": false
     },
     "d6a128e6c624": {
@@ -71,6 +30,55 @@
     },
     "9160b2008083": {
       "resumen": "Último programa del año con la segunda parte del resumen de la temporada 2026 del rugby argentino."
+    },
+    "b01b04f49668": {
+      "resumen": "Boletín mensual de TCTMD con un repaso de las noticias y novedades más relevantes de diciembre de 2026 para el equipo de cardiología intervencionista y clínica. Vale la pena mirarlo como resumen rápido de lo que pasó en el mes en el área cardiovascular (CV), sin necesidad de rastrear cada nota por separado.",
+      "destacado": false
+    },
+    "351346c37e3b": {
+      "resumen": "Un estudio evaluó si un programa de atención a cargo de enfermería (nurse-led) mejora el control de la presión arterial en pacientes de Nigeria que viven con VIH (virus de la inmunodeficiencia humana), una población con alto riesgo cardiovascular y acceso limitado a especialistas. Vale la pena mirarlo porque la hipertensión arterial mal controlada en personas con VIH es un problema creciente, y delegar parte del seguimiento en enfermería es una estrategia escalable en sistemas de salud con pocos cardiólogos.",
+      "destacado": false,
+      "analisis": "Diseño: Según el título, se trata de una intervención de atención a cargo de personal de enfermería (nurse-led care) para el control de la presión arterial; no hay datos sobre aleatorización, cegamiento, número de centros ni tamaño muestral.\nPoblación: Pacientes de Nigeria que viven con virus de la inmunodeficiencia humana (VIH) e hipertensión arterial; no se especifican criterios de inclusión o exclusión.\nIntervención: Un modelo de cuidado liderado por enfermería para el seguimiento y control de la presión arterial, frente a lo que se entiende como la atención habitual (probablemente a cargo de médicos o sin seguimiento estructurado).\nResultados: El título indica una mejora en el control de la presión arterial, pero sin cifras de magnitud del efecto, intervalos de confianza ni valor de p.\nLimitaciones: Se desconoce si fue un ensayo aleatorizado o un estudio observacional, el tamaño de la muestra y el tiempo de seguimiento; esta nota es cobertura periodística, no el artículo original.\nMensaje: Si se confirma con más detalle, respalda a la enfermería como actor central para ampliar el control de la hipertensión arterial en poblaciones de alto riesgo cardiovascular con acceso limitado a especialistas, como las personas que viven con VIH.\nNota: análisis sin acceso al abstract."
+    },
+    "bd39f9bf4a0c": {
+      "resumen": "Último episodio de la serie de TCTMD que repasa lo más destacado de su primera temporada de contenidos en cardiología intervencionista. Vale la pena mirarlo como resumen editorial de los temas que más repercusión tuvieron durante el año, más que como una pieza con datos clínicos nuevos.",
+      "destacado": false
+    },
+    "e8489d1ec8db": {
+      "resumen": "Una investigación periodística reveló que SpaceX habría usado de forma encubierta modelos de inteligencia artificial (IA) de Anthropic para entrenar a Grok, el chatbot de xAI, la empresa de IA de Elon Musk. Le aporta a un médico que aprende análisis de datos una mirada sobre cómo se entrenan y compiten entre sí los grandes modelos de lenguaje (LLM, por sus siglas en inglés), y por qué la procedencia de los datos de entrenamiento es un tema sensible en la industria.",
+      "destacado": false
+    },
+    "0c281c74326e": {
+      "resumen": "IBM dejó de patrocinar visas de trabajo en Estados Unidos para la mayoría de los puestos de su división de consultoría, en medio de la reestructuración del empleo tecnológico impulsada por la automatización y la inteligencia artificial (IA). Le sirve a quien aprende análisis de datos como contexto del mercado laboral tecnológico en el que se está formando, más allá de lo puramente técnico.",
+      "destacado": false
+    },
+    "fbb3bad57950": {
+      "resumen": "Una nota técnica repasa por qué conviene adoptar de forma más decidida el estándar USB-C en el hardware cotidiano, por su versatilidad para transferir datos, video y carga eléctrica por un mismo conector. Le aporta a un médico que aprende análisis de datos una mejor comprensión del hardware que usa a diario para trabajar con equipos y periféricos, aunque no es un tema de análisis de datos en sí mismo.",
+      "destacado": false
+    },
+    "b0b7249c7416": {
+      "resumen": "Ladybird, un navegador web independiente desarrollado desde cero y sin depender del motor de Chrome ni de Firefox, lanzó una versión alfa para Windows. Le sirve a quien aprende análisis de datos como ejemplo de un proyecto de software abierto que desafía a los grandes jugadores de la industria, aunque su relevancia para el análisis de datos en sí es indirecta.",
+      "destacado": false
+    },
+    "9e5318b870c7": {
+      "resumen": "KDnuggets propone cuál sería el conjunto de herramientas (tech stack) recomendado para 2027 para programar asistido casi por completo por inteligencia artificial (IA), lo que se conoce informalmente como \"vibe coding\". Le sirve a un médico que aprende análisis de datos como mapa de las herramientas que están marcando tendencia para escribir código con ayuda de IA, útil al elegir por dónde empezar a practicar.",
+      "destacado": false
+    },
+    "831555ee06f8": {
+      "resumen": "Un experimento comparó dos formas de que un modelo de lenguaje de gran tamaño (LLM) responda preguntas sobre una base de conocimiento: generar y consultar una base en Prolog (un lenguaje de programación lógica) frente al método habitual de recuperación aumentada por generación (RAG, retrieval-augmented generation), y la opción con Prolog obtuvo mejor desempeño (medida F1 de 0,968 frente a 0,861). Le aporta a un médico que aprende análisis de datos una alternativa concreta y medible a RAG para construir sistemas de preguntas y respuestas más precisos sobre información estructurada, como guías clínicas o protocolos.",
+      "destacado": true
+    },
+    "49c1f0c3797c": {
+      "resumen": "KDnuggets reúne las herramientas de ingeniería de prompts (instrucciones para modelos de lenguaje) que considera imprescindibles para quien trabaja en ciencia de datos en 2026. Le sirve a un médico que aprende análisis de datos como punto de partida práctico para escribir mejores instrucciones y sacarle más provecho a los modelos de inteligencia artificial (IA) que ya usa.",
+      "destacado": false
+    },
+    "03a6920f747c": {
+      "resumen": "Simon Willison cita una reflexión de Helen Toner, especialista en gobernanza de la inteligencia artificial (IA) y ex directora de OpenAI, sobre el estado actual del desarrollo de la IA. Le sirve a un médico que aprende análisis de datos como una mirada crítica y autorizada sobre los riesgos y el rumbo de la industria, más allá del entusiasmo técnico habitual.",
+      "destacado": false
+    },
+    "4666bd97e945": {
+      "resumen": "Un artículo explica paso a paso las transformaciones afines y la homografía, operaciones matemáticas que permiten rotar, escalar o corregir la perspectiva de una imagen, base de muchas tareas de visión por computadora. Le sirve a un médico que aprende análisis de datos para entender mejor cómo funcionan por dentro las herramientas de procesamiento de imágenes y de inteligencia artificial (IA) aplicada a imágenes, incluidas las médicas.",
+      "destacado": false
     }
   }
 }

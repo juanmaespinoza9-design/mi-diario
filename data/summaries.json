@@ -1,14 +1,9 @@
 {
-  "generated_at": "2026-12-30T22:07:00Z",
+  "generated_at": "2026-12-31T10:03:41Z",
   "summaries": {
     "33b435a7d32b": {
       "resumen": "Boston Scientific identificó una \"potencial anomalía\" en la vaina de liberación (delivery sheath) del dispositivo Watchman FLX, usado para la oclusión percutánea de la orejuela auricular izquierda y así prevenir el accidente cerebrovascular en pacientes con fibrilación auricular que no pueden sostener anticoagulación crónica. Vale la pena mirarlo porque es una alerta de seguridad sobre un dispositivo de uso creciente en el intervencionismo estructural.",
       "destacado": false
-    },
-    "97ae6d084bcc": {
-      "resumen": "Un estudio evaluó si una medición de composición corporal obtenida por tomografía computada (TC) asistida por inteligencia artificial (IA) se correlaciona con la capacidad cardiorrespiratoria, habitualmente estimada con una prueba de esfuerzo o ergometría. Vale la pena mirarlo porque abre la puerta a estimar el estado físico de un paciente a partir de estudios de imagen pedidos por otro motivo, sin necesidad de una prueba de esfuerzo adicional.",
-      "destacado": true,
-      "analisis": "Diseño: Estudio observacional; el título no precisa aleatorización, cegamiento ni cantidad de centros o pacientes.\nPoblación: No precisada; aparentemente pacientes a quienes se les realizó una tomografía computada (TC) y además se evaluó su capacidad cardiorrespiratoria.\nIntervención: Medición automática de composición corporal (masa grasa y masa muscular) mediante un algoritmo de inteligencia artificial (IA) aplicado a imágenes de TC, comparada contra la capacidad cardiorrespiratoria medida de forma convencional.\nResultados: No disponibles; el título solo indica que la medida por TC \"refleja\" la capacidad cardiorrespiratoria, sin cifras de asociación.\nLimitaciones: Se desconocen el diseño exacto, el tamaño muestral y el ajuste por factores de confusión; esta nota es cobertura periodística, no el artículo original.\nMensaje: Si se confirma en estudios más robustos, permitiría aprovechar tomografías ya realizadas por otro motivo para estimar el estado cardiorrespiratorio sin sumar una prueba de esfuerzo.\nNota: análisis sin acceso al abstract."
     },
     "59e03b42bc19": {
       "resumen": "Expresión de preocupación (expression of concern) publicada sobre la guía conjunta 2026 de la American Heart Association (AHA), el American College of Cardiology (ACC) y otras sociedades para el manejo de la miocardiopatía hipertrófica. Vale la pena mirarla porque es un aviso editorial sobre posibles problemas en un documento que hoy orienta decisiones de diagnóstico y tratamiento en la práctica diaria.",
@@ -22,42 +17,17 @@
       "resumen": "Simon Willison cuenta cómo usó Skydive, una herramienta de voz de OpenAI, para controlar por voz el programa Bambu Studio en su computadora Mac: describió en voz alta un objeto 3D simple y el sistema lo modeló y lo envió a imprimir. Le sirve a quien aprende análisis de datos como ejemplo concreto de cómo la inteligencia artificial (IA) generativa empieza a conectar lenguaje natural con herramientas técnicas de uso cotidiano.",
       "destacado": false
     },
-    "d6a128e6c624": {
-      "resumen": "Se conocieron los reglamentos de todos los torneos de la Unión Porteña para la temporada 2027."
-    },
-    "1b97cef69bdf": {
-      "resumen": "El head coach habló tras la designación del plantel que participará en la gira por la Costa Atlántica."
-    },
-    "9160b2008083": {
-      "resumen": "Último programa del año con la segunda parte del resumen de la temporada 2026 del rugby argentino."
-    },
     "b01b04f49668": {
       "resumen": "Boletín mensual de TCTMD con un repaso de las noticias y novedades más relevantes de diciembre de 2026 para el equipo de cardiología intervencionista y clínica. Vale la pena mirarlo como resumen rápido de lo que pasó en el mes en el área cardiovascular (CV), sin necesidad de rastrear cada nota por separado.",
       "destacado": false
     },
     "351346c37e3b": {
       "resumen": "Un estudio evaluó si un programa de atención a cargo de enfermería (nurse-led) mejora el control de la presión arterial en pacientes de Nigeria que viven con VIH (virus de la inmunodeficiencia humana), una población con alto riesgo cardiovascular y acceso limitado a especialistas. Vale la pena mirarlo porque la hipertensión arterial mal controlada en personas con VIH es un problema creciente, y delegar parte del seguimiento en enfermería es una estrategia escalable en sistemas de salud con pocos cardiólogos.",
-      "destacado": false,
+      "destacado": true,
       "analisis": "Diseño: Según el título, se trata de una intervención de atención a cargo de personal de enfermería (nurse-led care) para el control de la presión arterial; no hay datos sobre aleatorización, cegamiento, número de centros ni tamaño muestral.\nPoblación: Pacientes de Nigeria que viven con virus de la inmunodeficiencia humana (VIH) e hipertensión arterial; no se especifican criterios de inclusión o exclusión.\nIntervención: Un modelo de cuidado liderado por enfermería para el seguimiento y control de la presión arterial, frente a lo que se entiende como la atención habitual (probablemente a cargo de médicos o sin seguimiento estructurado).\nResultados: El título indica una mejora en el control de la presión arterial, pero sin cifras de magnitud del efecto, intervalos de confianza ni valor de p.\nLimitaciones: Se desconoce si fue un ensayo aleatorizado o un estudio observacional, el tamaño de la muestra y el tiempo de seguimiento; esta nota es cobertura periodística, no el artículo original.\nMensaje: Si se confirma con más detalle, respalda a la enfermería como actor central para ampliar el control de la hipertensión arterial en poblaciones de alto riesgo cardiovascular con acceso limitado a especialistas, como las personas que viven con VIH.\nNota: análisis sin acceso al abstract."
     },
     "bd39f9bf4a0c": {
       "resumen": "Último episodio de la serie de TCTMD que repasa lo más destacado de su primera temporada de contenidos en cardiología intervencionista. Vale la pena mirarlo como resumen editorial de los temas que más repercusión tuvieron durante el año, más que como una pieza con datos clínicos nuevos.",
-      "destacado": false
-    },
-    "e8489d1ec8db": {
-      "resumen": "Una investigación periodística reveló que SpaceX habría usado de forma encubierta modelos de inteligencia artificial (IA) de Anthropic para entrenar a Grok, el chatbot de xAI, la empresa de IA de Elon Musk. Le aporta a un médico que aprende análisis de datos una mirada sobre cómo se entrenan y compiten entre sí los grandes modelos de lenguaje (LLM, por sus siglas en inglés), y por qué la procedencia de los datos de entrenamiento es un tema sensible en la industria.",
-      "destacado": false
-    },
-    "0c281c74326e": {
-      "resumen": "IBM dejó de patrocinar visas de trabajo en Estados Unidos para la mayoría de los puestos de su división de consultoría, en medio de la reestructuración del empleo tecnológico impulsada por la automatización y la inteligencia artificial (IA). Le sirve a quien aprende análisis de datos como contexto del mercado laboral tecnológico en el que se está formando, más allá de lo puramente técnico.",
-      "destacado": false
-    },
-    "fbb3bad57950": {
-      "resumen": "Una nota técnica repasa por qué conviene adoptar de forma más decidida el estándar USB-C en el hardware cotidiano, por su versatilidad para transferir datos, video y carga eléctrica por un mismo conector. Le aporta a un médico que aprende análisis de datos una mejor comprensión del hardware que usa a diario para trabajar con equipos y periféricos, aunque no es un tema de análisis de datos en sí mismo.",
-      "destacado": false
-    },
-    "b0b7249c7416": {
-      "resumen": "Ladybird, un navegador web independiente desarrollado desde cero y sin depender del motor de Chrome ni de Firefox, lanzó una versión alfa para Windows. Le sirve a quien aprende análisis de datos como ejemplo de un proyecto de software abierto que desafía a los grandes jugadores de la industria, aunque su relevancia para el análisis de datos en sí es indirecta.",
       "destacado": false
     },
     "9e5318b870c7": {
@@ -79,6 +49,35 @@
     "4666bd97e945": {
       "resumen": "Un artículo explica paso a paso las transformaciones afines y la homografía, operaciones matemáticas que permiten rotar, escalar o corregir la perspectiva de una imagen, base de muchas tareas de visión por computadora. Le sirve a un médico que aprende análisis de datos para entender mejor cómo funcionan por dentro las herramientas de procesamiento de imágenes y de inteligencia artificial (IA) aplicada a imágenes, incluidas las médicas.",
       "destacado": false
+    },
+    "edbb3751256f": {
+      "resumen": "Nota de balance anual de TCTMD sobre los avances en el manejo de la insuficiencia cardíaca, con foco en los progresos logrados en miocardiopatía hipertrófica (HCM, por sus siglas en inglés) y en amiloidosis cardíaca. Vale la pena mirarla como repaso editorial de fin de año de los temas que más marcaron la práctica clínica en estas dos entidades, más que como una pieza con datos de un estudio puntual.",
+      "destacado": false
+    },
+    "a6f96c9f371c": {
+      "resumen": "Un análisis técnico argumenta que, aunque los mensajes de WhatsApp viajan con cifrado de extremo a extremo (end-to-end encryption), la cantidad de metadatos que la aplicación recolecta (con quién, cuándo y con qué frecuencia te comunicás) permite inferir igual mucha información sensible. Le sirve a un médico que aprende análisis de datos para entender que la privacidad de los datos no depende solo del cifrado del contenido, sino también de qué metadatos se registran y cómo se los puede explotar.",
+      "destacado": false
+    },
+    "9fcadfbba58d": {
+      "resumen": "Proyecto o publicación llamada “Computer, Please”, difundida en Hacker News, cuyo título sugiere una reflexión o herramienta vinculada a pedirle tareas a la computadora mediante lenguaje natural o asistentes de inteligencia artificial (IA). Le aporta a un médico que aprende análisis de datos otro ejemplo de la tendencia a interactuar con las computadoras por lenguaje natural, aunque el título por sí solo no permite precisar su contenido exacto.",
+      "destacado": false
+    },
+    "b3d738b4e099": {
+      "resumen": "Página del NIST (National Institute of Standards and Technology, el instituto de estándares de Estados Unidos) que reúne sus lineamientos sobre la transición entre algoritmos criptográficos, en el marco del avance hacia la criptografía poscuántica. Le sirve a un médico que aprende análisis de datos como contexto sobre cómo cambian los estándares de seguridad que protegen las bases de datos clínicas y de investigación que maneja a diario.",
+      "destacado": false
+    },
+    "ca3d1452191e": {
+      "resumen": "Comunicado conjunto de agencias del gobierno de Estados Unidos (USG, por sus siglas en inglés), incluida la NSA (Agencia de Seguridad Nacional), con una actualización sobre la migración hacia la criptografía poscuántica, pensada para resistir a futuras computadoras cuánticas. Le aporta a quien aprende análisis de datos una señal de que la seguridad de los sistemas que almacenan datos sensibles, incluidos los de salud, va a requerir actualizaciones en los próximos años.",
+      "destacado": false
+    },
+    "3e4f377207d0": {
+      "resumen": "ESPN Colombia repasa los diez momentos más importantes del rugby internacional durante 2026."
+    },
+    "d120690d3f70": {
+      "resumen": "Un repaso del año de Los Pumas 7's, marcado por la renovación del plantel, la aparición de nuevos nombres y un cierre de temporada que genera expectativas para 2027."
+    },
+    "e3a8981fe677": {
+      "resumen": "Rugby Champagne saluda el fin de año y desea un buen comienzo de 2027 a sus lectores."
     }
   }
 }

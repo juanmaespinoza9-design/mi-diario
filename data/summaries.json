@@ -1,20 +1,12 @@
 {
-  "generated_at": "2026-12-31T10:03:41Z",
+  "generated_at": "2026-12-31T22:04:00Z",
   "summaries": {
-    "33b435a7d32b": {
-      "resumen": "Boston Scientific identificó una \"potencial anomalía\" en la vaina de liberación (delivery sheath) del dispositivo Watchman FLX, usado para la oclusión percutánea de la orejuela auricular izquierda y así prevenir el accidente cerebrovascular en pacientes con fibrilación auricular que no pueden sostener anticoagulación crónica. Vale la pena mirarlo porque es una alerta de seguridad sobre un dispositivo de uso creciente en el intervencionismo estructural.",
-      "destacado": false
-    },
     "59e03b42bc19": {
       "resumen": "Expresión de preocupación (expression of concern) publicada sobre la guía conjunta 2026 de la American Heart Association (AHA), el American College of Cardiology (ACC) y otras sociedades para el manejo de la miocardiopatía hipertrófica. Vale la pena mirarla porque es un aviso editorial sobre posibles problemas en un documento que hoy orienta decisiones de diagnóstico y tratamiento en la práctica diaria.",
       "destacado": false
     },
     "a820ab3607a2": {
       "resumen": "Nuevas guías de la Sociedad Europea de Cardiología (ESC) sobre el manejo conjunto de la enfermedad cardiovascular y la enfermedad renal crónica (ERC), con un apartado sobre nuevos blancos terapéuticos en hipertensión arterial. Vale la pena mirarlas porque integran en un solo documento el abordaje cardio-renal, cada vez más relevante por el solapamiento entre ambas enfermedades, y repasan fármacos en desarrollo para la hipertensión resistente.",
-      "destacado": false
-    },
-    "1651f3127d97": {
-      "resumen": "Simon Willison cuenta cómo usó Skydive, una herramienta de voz de OpenAI, para controlar por voz el programa Bambu Studio en su computadora Mac: describió en voz alta un objeto 3D simple y el sistema lo modeló y lo envió a imprimir. Le sirve a quien aprende análisis de datos como ejemplo concreto de cómo la inteligencia artificial (IA) generativa empieza a conectar lenguaje natural con herramientas técnicas de uso cotidiano.",
       "destacado": false
     },
     "b01b04f49668": {
@@ -29,6 +21,29 @@
     "bd39f9bf4a0c": {
       "resumen": "Último episodio de la serie de TCTMD que repasa lo más destacado de su primera temporada de contenidos en cardiología intervencionista. Vale la pena mirarlo como resumen editorial de los temas que más repercusión tuvieron durante el año, más que como una pieza con datos clínicos nuevos.",
       "destacado": false
+    },
+    "edbb3751256f": {
+      "resumen": "Nota de balance anual de TCTMD sobre los avances en el manejo de la insuficiencia cardíaca, con foco en los progresos logrados en miocardiopatía hipertrófica (HCM, por sus siglas en inglés) y en amiloidosis cardíaca. Vale la pena mirarla como repaso editorial de fin de año de los temas que más marcaron la práctica clínica en estas dos entidades, más que como una pieza con datos de un estudio puntual.",
+      "destacado": false
+    },
+    "e5aad1151ab6": {
+      "resumen": "Resumen anual de TCTMD con las diez notas más leídas de diciembre de 2026 en cardiología intervencionista. Vale la pena mirarlo como termómetro rápido de qué temas concentraron más atención del equipo de cardiología en el último mes, sin necesidad de rastrear cada nota por separado.",
+      "destacado": false
+    },
+    "431ab3ba1de8": {
+      "resumen": "Repaso del ensayo ROCKET AF, que comparó rivaroxabán (un anticoagulante oral directo) contra warfarina (un antagonista de la vitamina K) para la prevención de accidente cerebrovascular en pacientes con fibrilación auricular no valvular. Vale la pena mirarlo porque ROCKET AF es uno de los grandes ensayos que habilitó el uso de los anticoagulantes orales directos en la práctica diaria, en reemplazo gradual de la warfarina.",
+      "destacado": false,
+      "analisis": "Diseño: Ensayo clínico aleatorizado, doble ciego, con doble simulación (double-dummy), multicéntrico internacional, en pacientes con fibrilación auricular no valvular.\nPoblación: Pacientes con fibrilación auricular no valvular y riesgo aumentado de accidente cerebrovascular; según el título, se excluyó a pacientes con enfermedad valvular significativa.\nIntervención: Rivaroxabán (anticoagulante oral directo, inhibidor del factor Xa) frente a warfarina ajustada por dosis (antagonista de la vitamina K), para prevención de accidente cerebrovascular y embolia sistémica.\nResultados: No se cuenta con cifras de razón de riesgo, intervalos de confianza ni valor de p, porque este análisis se hizo solo a partir del título y la reseña del blog, sin acceso al abstract original.\nLimitaciones: No se pudo acceder al artículo original ni a sus datos numéricos; esta nota es una reseña secundaria de un blog especializado, no la publicación primaria; no hay información sobre tamaño muestral ni seguimiento en este resumen.\nMensaje: ROCKET AF es uno de los ensayos pivotales que posicionó a los anticoagulantes orales directos como alternativa a la warfarina en fibrilación auricular no valvular, cambio que hoy es estándar en la práctica clínica.\nNota: análisis sin acceso al abstract."
+    },
+    "13bd367a74af": {
+      "resumen": "Repaso del ensayo ARISTOTLE, que comparó apixabán (un anticoagulante oral directo) contra warfarina en pacientes con fibrilación auricular, buscando prevenir el accidente cerebrovascular y la embolia sistémica. Vale la pena mirarlo porque es otro de los grandes ensayos fundacionales que respaldó el reemplazo de la warfarina por los anticoagulantes orales directos en fibrilación auricular.",
+      "destacado": false,
+      "analisis": "Diseño: Ensayo clínico aleatorizado, doble ciego, multicéntrico internacional en pacientes con fibrilación auricular.\nPoblación: Pacientes con fibrilación auricular y al menos un factor de riesgo adicional de accidente cerebrovascular; sin datos de criterios de exclusión en este resumen.\nIntervención: Apixabán (anticoagulante oral directo, inhibidor del factor Xa) frente a warfarina ajustada por dosis.\nResultados: No se dispone de cifras de razón de riesgo, intervalos de confianza ni valor de p, porque este análisis parte solo del título y la reseña del blog, sin el abstract original.\nLimitaciones: No se accedió al artículo original ni a sus datos cuantitativos; es una reseña secundaria, no la fuente primaria; faltan detalles de tamaño muestral y seguimiento en este resumen.\nMensaje: ARISTOTLE es uno de los ensayos que consolidó a los anticoagulantes orales directos como alternativa eficaz y más segura que la warfarina en fibrilación auricular, con impacto directo en las guías actuales.\nNota: análisis sin acceso al abstract."
+    },
+    "2a661f566b2e": {
+      "resumen": "Repaso del ensayo AVERROES, que comparó apixabán (un anticoagulante oral directo) contra aspirina en pacientes con fibrilación auricular no aptos para recibir antagonistas de la vitamina K. Vale la pena mirarlo porque definió el rol de los anticoagulantes orales directos frente a la aspirina en un subgrupo de pacientes que antes quedaba subtratado.",
+      "destacado": false,
+      "analisis": "Diseño: Ensayo clínico aleatorizado, doble ciego, multicéntrico internacional.\nPoblación: Pacientes con fibrilación auricular considerados no aptos o reacios a recibir tratamiento con antagonistas de la vitamina K (como la warfarina).\nIntervención: Apixabán (anticoagulante oral directo) frente a aspirina (antiagregante plaquetario), para prevención de accidente cerebrovascular y embolia sistémica.\nResultados: No hay cifras de razón de riesgo, intervalos de confianza ni valor de p disponibles, ya que este análisis se basó solo en el título y la reseña del blog, sin el abstract original.\nLimitaciones: No se pudo acceder al artículo original ni a sus datos numéricos; es una reseña secundaria, no la publicación primaria; faltan datos de tamaño muestral y seguimiento.\nMensaje: AVERROES mostró que, en pacientes no candidatos a warfarina, un anticoagulante oral directo puede ser preferible a la aspirina sola para prevenir el accidente cerebrovascular, ampliando las opciones terapéuticas en ese subgrupo.\nNota: análisis sin acceso al abstract."
     },
     "9e5318b870c7": {
       "resumen": "KDnuggets propone cuál sería el conjunto de herramientas (tech stack) recomendado para 2027 para programar asistido casi por completo por inteligencia artificial (IA), lo que se conoce informalmente como \"vibe coding\". Le sirve a un médico que aprende análisis de datos como mapa de las herramientas que están marcando tendencia para escribir código con ayuda de IA, útil al elegir por dónde empezar a practicar.",
@@ -46,38 +61,32 @@
       "resumen": "Simon Willison cita una reflexión de Helen Toner, especialista en gobernanza de la inteligencia artificial (IA) y ex directora de OpenAI, sobre el estado actual del desarrollo de la IA. Le sirve a un médico que aprende análisis de datos como una mirada crítica y autorizada sobre los riesgos y el rumbo de la industria, más allá del entusiasmo técnico habitual.",
       "destacado": false
     },
-    "4666bd97e945": {
-      "resumen": "Un artículo explica paso a paso las transformaciones afines y la homografía, operaciones matemáticas que permiten rotar, escalar o corregir la perspectiva de una imagen, base de muchas tareas de visión por computadora. Le sirve a un médico que aprende análisis de datos para entender mejor cómo funcionan por dentro las herramientas de procesamiento de imágenes y de inteligencia artificial (IA) aplicada a imágenes, incluidas las médicas.",
+    "3fc130e1fa57": {
+      "resumen": "Según una nota de 247wallst difundida en Hacker News, OpenAI habría perdido en tres meses más dinero del que Anthropic acumuló en pérdidas en toda su historia, mientras igual evalúa salir a la bolsa. Le sirve a un médico que aprende análisis de datos para dimensionar la escala de gasto y riesgo financiero detrás de las empresas que desarrollan los modelos de inteligencia artificial (IA) que usa a diario.",
       "destacado": false
     },
-    "edbb3751256f": {
-      "resumen": "Nota de balance anual de TCTMD sobre los avances en el manejo de la insuficiencia cardíaca, con foco en los progresos logrados en miocardiopatía hipertrófica (HCM, por sus siglas en inglés) y en amiloidosis cardíaca. Vale la pena mirarla como repaso editorial de fin de año de los temas que más marcaron la práctica clínica en estas dos entidades, más que como una pieza con datos de un estudio puntual.",
+    "4ec137916908": {
+      "resumen": "Una investigación señala que la aplicación de escritorio de ChatGPT subiría código local a los servidores de OpenAI incluso con las opciones de entrenamiento y analítica desactivadas. Le sirve a un médico que aprende análisis de datos como alerta concreta sobre los límites reales de las configuraciones de privacidad al usar asistentes de inteligencia artificial (IA) con información sensible, como código o datos de pacientes.",
       "destacado": false
     },
-    "a6f96c9f371c": {
-      "resumen": "Un análisis técnico argumenta que, aunque los mensajes de WhatsApp viajan con cifrado de extremo a extremo (end-to-end encryption), la cantidad de metadatos que la aplicación recolecta (con quién, cuándo y con qué frecuencia te comunicás) permite inferir igual mucha información sensible. Le sirve a un médico que aprende análisis de datos para entender que la privacidad de los datos no depende solo del cifrado del contenido, sino también de qué metadatos se registran y cómo se los puede explotar.",
+    "7d747892f22d": {
+      "resumen": "Estados Unidos sancionó su primera ley que prohíbe los contratos de mercados de predicción (prediction markets) vinculados a guerras o actos de terrorismo. Le sirve a un médico que aprende análisis de datos como ejemplo de cómo se empieza a regular el uso de datos y apuestas basadas en eventos de alto impacto social, un área cada vez más cercana a la ciencia de datos aplicada a mercados.",
       "destacado": false
     },
-    "9fcadfbba58d": {
-      "resumen": "Proyecto o publicación llamada “Computer, Please”, difundida en Hacker News, cuyo título sugiere una reflexión o herramienta vinculada a pedirle tareas a la computadora mediante lenguaje natural o asistentes de inteligencia artificial (IA). Le aporta a un médico que aprende análisis de datos otro ejemplo de la tendencia a interactuar con las computadoras por lenguaje natural, aunque el título por sí solo no permite precisar su contenido exacto.",
+    "bd1241982bca": {
+      "resumen": "Un artículo técnico describe qué tan bien funciona correr modelos de inteligencia artificial (IA) de forma local en una computadora Mac, sin depender de servidores en la nube. Le sirve a un médico que aprende análisis de datos como guía práctica para experimentar con modelos de lenguaje en su propia computadora, cuidando la privacidad de los datos que procesa.",
       "destacado": false
     },
-    "b3d738b4e099": {
-      "resumen": "Página del NIST (National Institute of Standards and Technology, el instituto de estándares de Estados Unidos) que reúne sus lineamientos sobre la transición entre algoritmos criptográficos, en el marco del avance hacia la criptografía poscuántica. Le sirve a un médico que aprende análisis de datos como contexto sobre cómo cambian los estándares de seguridad que protegen las bases de datos clínicas y de investigación que maneja a diario.",
+    "87baf7d057d0": {
+      "resumen": "KDnuggets repasa los diez artículos más leídos de su sitio en 2026, con foco en Claude Code, ingeniería de inteligencia artificial (IA) y Python. Le sirve a un médico que aprende análisis de datos como mapa de los temas que más interés generaron durante el año entre quienes trabajan con IA y programación.",
       "destacado": false
     },
-    "ca3d1452191e": {
-      "resumen": "Comunicado conjunto de agencias del gobierno de Estados Unidos (USG, por sus siglas en inglés), incluida la NSA (Agencia de Seguridad Nacional), con una actualización sobre la migración hacia la criptografía poscuántica, pensada para resistir a futuras computadoras cuánticas. Le aporta a quien aprende análisis de datos una señal de que la seguridad de los sistemas que almacenan datos sensibles, incluidos los de salud, va a requerir actualizaciones en los próximos años.",
+    "75ef44a9f8ee": {
+      "resumen": "Un artículo de Towards Data Science muestra cómo entrenar desde cero un modelo de lenguaje de gran tamaño (LLM) de 291 millones de parámetros enfocado en ciencia, usando solo una laptop y 30 dólares de cómputo en la nube (GPU, unidad de procesamiento gráfico). Le sirve a un médico que aprende análisis de datos como ejemplo accesible de cómo se entrena un modelo de lenguaje desde la base, con un presupuesto mínimo.",
       "destacado": false
     },
-    "3e4f377207d0": {
-      "resumen": "ESPN Colombia repasa los diez momentos más importantes del rugby internacional durante 2026."
-    },
-    "d120690d3f70": {
-      "resumen": "Un repaso del año de Los Pumas 7's, marcado por la renovación del plantel, la aparición de nuevos nombres y un cierre de temporada que genera expectativas para 2027."
-    },
-    "e3a8981fe677": {
-      "resumen": "Rugby Champagne saluda el fin de año y desea un buen comienzo de 2027 a sus lectores."
+    "fae0d3eb32e9": {
+      "resumen": "Dos jugadores cordobeses, Leonel Oviedo y Mateo Soler, debutaron en Los Pumas durante 2026, cumpliendo un sueño personal y deportivo."
     }
   }
 }

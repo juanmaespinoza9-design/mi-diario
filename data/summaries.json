@@ -1,6 +1,10 @@
 {
-  "generated_at": "2027-01-01T10:10:00Z",
+  "generated_at": "2027-01-01T22:03:19Z",
   "summaries": {
+    "1e4912704eee": {
+      "resumen": "TCTMD hace su repaso editorial de las noticias más importantes en cardiología intervencionista durante 2026. Vale la pena mirarlo como mapa rápido de los temas que marcaron la agenda del año en el área, sin necesidad de rastrear cada nota por separado.",
+      "destacado": false
+    },
     "59e03b42bc19": {
       "resumen": "Expresión de preocupación (expression of concern) publicada sobre la guía conjunta 2026 de la American Heart Association (AHA), el American College of Cardiology (ACC) y otras sociedades para el manejo de la miocardiopatía hipertrófica. Vale la pena mirarla porque es un aviso editorial sobre posibles problemas en un documento que hoy orienta decisiones de diagnóstico y tratamiento en la práctica diaria.",
       "destacado": false
@@ -18,10 +22,6 @@
       "destacado": true,
       "analisis": "Diseño: Según el título, se trata de una intervención de atención a cargo de personal de enfermería (nurse-led care) para el control de la presión arterial; no hay datos sobre aleatorización, cegamiento, número de centros ni tamaño muestral.\nPoblación: Pacientes de Nigeria que viven con virus de la inmunodeficiencia humana (VIH) e hipertensión arterial; no se especifican criterios de inclusión o exclusión.\nIntervención: Un modelo de cuidado liderado por enfermería para el seguimiento y control de la presión arterial, frente a lo que se entiende como la atención habitual (probablemente a cargo de médicos o sin seguimiento estructurado).\nResultados: El título indica una mejora en el control de la presión arterial, pero sin cifras de magnitud del efecto, intervalos de confianza ni valor de p.\nLimitaciones: Se desconoce si fue un ensayo aleatorizado o un estudio observacional, el tamaño de la muestra y el tiempo de seguimiento; esta nota es cobertura periodística, no el artículo original.\nMensaje: Si se confirma con más detalle, respalda a la enfermería como actor central para ampliar el control de la hipertensión arterial en poblaciones de alto riesgo cardiovascular con acceso limitado a especialistas, como las personas que viven con VIH.\nNota: análisis sin acceso al abstract."
     },
-    "bd39f9bf4a0c": {
-      "resumen": "Último episodio de la serie de TCTMD que repasa lo más destacado de su primera temporada de contenidos en cardiología intervencionista. Vale la pena mirarlo como resumen editorial de los temas que más repercusión tuvieron durante el año, más que como una pieza con datos clínicos nuevos.",
-      "destacado": false
-    },
     "edbb3751256f": {
       "resumen": "Nota de balance anual de TCTMD sobre los avances en el manejo de la insuficiencia cardíaca, con foco en los progresos logrados en miocardiopatía hipertrófica (HCM, por sus siglas en inglés) y en amiloidosis cardíaca. Vale la pena mirarla como repaso editorial de fin de año de los temas que más marcaron la práctica clínica en estas dos entidades, más que como una pieza con datos de un estudio puntual.",
       "destacado": false
@@ -30,16 +30,24 @@
       "resumen": "Resumen anual de TCTMD con las diez notas más leídas de diciembre de 2026 en cardiología intervencionista. Vale la pena mirarlo como termómetro rápido de qué temas concentraron más atención del equipo de cardiología en el último mes, sin necesidad de rastrear cada nota por separado.",
       "destacado": false
     },
-    "9e5318b870c7": {
-      "resumen": "KDnuggets propone cuál sería el conjunto de herramientas (tech stack) recomendado para 2027 para programar asistido casi por completo por inteligencia artificial (IA), lo que se conoce informalmente como \"vibe coding\". Le sirve a un médico que aprende análisis de datos como mapa de las herramientas que están marcando tendencia para escribir código con ayuda de IA, útil al elegir por dónde empezar a practicar.",
+    "6f442c8be207": {
+      "resumen": "Un ensayo de 2024 compara el entusiasmo de Silicon Valley por la inteligencia artificial (IA) con una fe casi religiosa, con profetas, promesas de salvación tecnológica y escépticos tratados como herejes. Le aporta a un médico que aprende análisis de datos una mirada crítica para distinguir el entusiasmo genuino por la IA de la exageración (hype), algo útil a la hora de evaluar qué herramientas realmente valen la pena.",
       "destacado": false
     },
-    "87baf7d057d0": {
-      "resumen": "KDnuggets repasa los diez artículos más leídos de su sitio en 2026, con foco en Claude Code, ingeniería de inteligencia artificial (IA) y Python. Le sirve a un médico que aprende análisis de datos como mapa de los temas que más interés generaron durante el año entre quienes trabajan con IA y programación.",
+    "a6a0e07060c5": {
+      "resumen": "Un posteo técnico explica que localhost admite subdominios automáticos (por ejemplo, algo.localhost también apunta a la propia máquina), un truco poco conocido para separar servicios durante el desarrollo. Le sirve a un médico que aprende análisis de datos como tip práctico para organizar distintas herramientas o notebooks que corren en su propia computadora sin que se pisen entre sí.",
       "destacado": false
     },
-    "75ef44a9f8ee": {
-      "resumen": "Un artículo de Towards Data Science muestra cómo entrenar desde cero un modelo de lenguaje de gran tamaño (LLM) de 291 millones de parámetros enfocado en ciencia, usando solo una laptop y 30 dólares de cómputo en la nube (GPU, unidad de procesamiento gráfico). Le sirve a un médico que aprende análisis de datos como ejemplo accesible de cómo se entrena un modelo de lenguaje desde la base, con un presupuesto mínimo.",
+    "21f74f94fecf": {
+      "resumen": "Un usuario de Hacker News (comunidad de noticias de tecnología) se queja de que Anthropic, la empresa detrás de Claude, no permite cambiar la dirección de correo electrónico asociada a la cuenta una vez creada. Le sirve a un médico que aprende análisis de datos como aviso práctico antes de registrarse en plataformas de inteligencia artificial (IA): conviene elegir bien el mail desde el principio.",
+      "destacado": false
+    },
+    "69e6801a6e75": {
+      "resumen": "Towards Data Science propone tres 'skills' (habilidades programables) para Claude pensadas para quien trabaja con datos: un diccionario de datos en un archivo CLAUDE.md, un set de 100 comentarios etiquetados a mano para medir precisión y exhaustividad (recall), y una revisión automática que busca fugas de información (data leakage) y divisiones mal hechas entre datos de entrenamiento y testeo. Le sirve especialmente a un médico que aprende análisis de datos porque son herramientas concretas y listas para usar en flujos de trabajo reales con inteligencia artificial (IA).",
+      "destacado": true
+    },
+    "5149b68ba3af": {
+      "resumen": "Un investigador descubrió que un teléfono de juguete comprado en Amazon traía un programa oculto que se comunicaba en secreto con un servidor y enviaba mensajes de texto sin que el usuario lo supiera. Le sirve a un médico que aprende análisis de datos como recordatorio de que cualquier dispositivo conectado puede transmitir datos sin consentimiento, algo relevante también al pensar en la privacidad de datos de salud y dispositivos médicos conectados.",
       "destacado": false
     },
     "c530fce9a48a": {
@@ -54,30 +62,22 @@
       "resumen": "Cierre de 2026 con el lanzamiento casi simultáneo de dos modelos de lenguaje de gran tamaño (LLM, large language model): Grok 5, de la empresa de Elon Musk, y River-1-Base, de otro laboratorio. Le sirve a un médico que aprende análisis de datos para mantenerse al tanto de qué opciones de inteligencia artificial (IA) están disponibles y compitiendo entre sí, algo útil antes de elegir qué herramienta usar.",
       "destacado": false
     },
-    "4c6ab9431c9c": {
-      "resumen": "Un usuario de Hacker News (comunidad de noticias de tecnología) cuenta que Opus 5.5, un modelo de inteligencia artificial (IA) de Anthropic usado para programar, se volvió muy estricto a la hora de chequear licencias de software antes de reutilizar código ajeno. Le sirve a un médico que aprende análisis de datos como aviso de que los asistentes de IA para programar cada vez controlan más los aspectos legales del código que generan, algo a tener en cuenta al compartir o publicar scripts.",
+    "87baf7d057d0": {
+      "resumen": "KDnuggets repasa los diez artículos más leídos de su sitio en 2026, con foco en Claude Code, ingeniería de inteligencia artificial (IA) y Python. Le sirve a un médico que aprende análisis de datos como mapa de los temas que más interés generaron durante el año entre quienes trabajan con IA y programación.",
       "destacado": false
     },
-    "0919f6cffa22": {
-      "resumen": "Un sitio reúne una lista de preguntas abiertas y sin resolver dentro de la disciplina histórica, al estilo de los listados de problemas abiertos que existen en matemática o física. No es estrictamente ciencia de datos, pero le aporta a un médico que aprende análisis de datos una idea replicable: documentar de forma ordenada qué preguntas de investigación siguen sin respuesta en un campo, algo útil también para organizar preguntas abiertas en farmacovigilancia.",
+    "75ef44a9f8ee": {
+      "resumen": "Un artículo de Towards Data Science muestra cómo entrenar desde cero un modelo de lenguaje de gran tamaño (LLM) de 291 millones de parámetros enfocado en ciencia, usando solo una laptop y 30 dólares de cómputo en la nube (GPU, unidad de procesamiento gráfico). Le sirve a un médico que aprende análisis de datos como ejemplo accesible de cómo se entrena un modelo de lenguaje desde la base, con un presupuesto mínimo.",
       "destacado": false
     },
-    "d80a30cbf72e": {
-      "resumen": "La revista Science repasa cómo distintas herramientas de inteligencia artificial (IA) se están usando para auditar papers científicos y detectar errores o directamente fraude en los datos publicados, lo que generó debate sobre falsos positivos y el rol de estas auditorías automáticas. Le sirve especialmente a un médico que se orienta hacia farmacovigilancia y análisis de datos, porque es justo el tipo de herramienta que podría aplicarse para revisar la calidad y la integridad de los estudios clínicos que hoy se evalúan de forma manual.",
-      "destacado": true
+    "b504fb2dc0ea": {
+      "resumen": "A nueve meses del Mundial de Rugby 2027, Los Pumas ya conocen a sus rivales de la zona C: Canadá, España y Fiji."
     },
-    "a9aeabbf6af6": {
-      "resumen": "Hilo de Hacker News donde los usuarios comparten qué otros asistentes de inteligencia artificial (IA) usan como alternativa a Claude, de Anthropic. Le sirve a un médico que aprende análisis de datos como panorama rápido y con opiniones reales de qué otras herramientas de IA conversacional existen en el mercado para comparar antes de elegir una.",
-      "destacado": false
+    "407ccbddd6f9": {
+      "resumen": "Un repaso de los candidatos a ganar el Mundial de Rugby que se jugará en Australia en 2027 y de cómo llegan Los Pumas a la cita."
     },
-    "61c471848538": {
-      "resumen": "Arrancó el año del Mundial de Rugby y ya se conoce el fixture completo, con el cronograma de partidos de Los Pumas y las fechas clave para seguir el torneo."
-    },
-    "2d6d2e83b9cc": {
-      "resumen": "Los Pumas ya tienen marcado en el calendario cuándo volverán a jugar en el arranque de 2027."
-    },
-    "2e96c47544aa": {
-      "resumen": "2027 viene cargado de Mundiales y grandes citas deportivas, de fútbol femenino a rugby, handball, básquet, vóley, Fórmula 1, fútbol y tenis: un repaso del calendario deportivo completo del año."
+    "95ae04751efc": {
+      "resumen": "Arrancó el año del Mundial de Rugby en Australia: el fixture completo, cuándo juega Los Pumas y cuáles son los partidos clave a seguir."
     }
   }
 }

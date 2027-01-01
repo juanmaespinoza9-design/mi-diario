@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:04:00Z",
+  "generated_at": "2027-01-01T10:10:00Z",
   "summaries": {
     "59e03b42bc19": {
       "resumen": "Expresión de preocupación (expression of concern) publicada sobre la guía conjunta 2026 de la American Heart Association (AHA), el American College of Cardiology (ACC) y otras sociedades para el manejo de la miocardiopatía hipertrófica. Vale la pena mirarla porque es un aviso editorial sobre posibles problemas en un documento que hoy orienta decisiones de diagnóstico y tratamiento en la práctica diaria.",
@@ -30,51 +30,8 @@
       "resumen": "Resumen anual de TCTMD con las diez notas más leídas de diciembre de 2026 en cardiología intervencionista. Vale la pena mirarlo como termómetro rápido de qué temas concentraron más atención del equipo de cardiología en el último mes, sin necesidad de rastrear cada nota por separado.",
       "destacado": false
     },
-    "431ab3ba1de8": {
-      "resumen": "Repaso del ensayo ROCKET AF, que comparó rivaroxabán (un anticoagulante oral directo) contra warfarina (un antagonista de la vitamina K) para la prevención de accidente cerebrovascular en pacientes con fibrilación auricular no valvular. Vale la pena mirarlo porque ROCKET AF es uno de los grandes ensayos que habilitó el uso de los anticoagulantes orales directos en la práctica diaria, en reemplazo gradual de la warfarina.",
-      "destacado": false,
-      "analisis": "Diseño: Ensayo clínico aleatorizado, doble ciego, con doble simulación (double-dummy), multicéntrico internacional, en pacientes con fibrilación auricular no valvular.\nPoblación: Pacientes con fibrilación auricular no valvular y riesgo aumentado de accidente cerebrovascular; según el título, se excluyó a pacientes con enfermedad valvular significativa.\nIntervención: Rivaroxabán (anticoagulante oral directo, inhibidor del factor Xa) frente a warfarina ajustada por dosis (antagonista de la vitamina K), para prevención de accidente cerebrovascular y embolia sistémica.\nResultados: No se cuenta con cifras de razón de riesgo, intervalos de confianza ni valor de p, porque este análisis se hizo solo a partir del título y la reseña del blog, sin acceso al abstract original.\nLimitaciones: No se pudo acceder al artículo original ni a sus datos numéricos; esta nota es una reseña secundaria de un blog especializado, no la publicación primaria; no hay información sobre tamaño muestral ni seguimiento en este resumen.\nMensaje: ROCKET AF es uno de los ensayos pivotales que posicionó a los anticoagulantes orales directos como alternativa a la warfarina en fibrilación auricular no valvular, cambio que hoy es estándar en la práctica clínica.\nNota: análisis sin acceso al abstract."
-    },
-    "13bd367a74af": {
-      "resumen": "Repaso del ensayo ARISTOTLE, que comparó apixabán (un anticoagulante oral directo) contra warfarina en pacientes con fibrilación auricular, buscando prevenir el accidente cerebrovascular y la embolia sistémica. Vale la pena mirarlo porque es otro de los grandes ensayos fundacionales que respaldó el reemplazo de la warfarina por los anticoagulantes orales directos en fibrilación auricular.",
-      "destacado": false,
-      "analisis": "Diseño: Ensayo clínico aleatorizado, doble ciego, multicéntrico internacional en pacientes con fibrilación auricular.\nPoblación: Pacientes con fibrilación auricular y al menos un factor de riesgo adicional de accidente cerebrovascular; sin datos de criterios de exclusión en este resumen.\nIntervención: Apixabán (anticoagulante oral directo, inhibidor del factor Xa) frente a warfarina ajustada por dosis.\nResultados: No se dispone de cifras de razón de riesgo, intervalos de confianza ni valor de p, porque este análisis parte solo del título y la reseña del blog, sin el abstract original.\nLimitaciones: No se accedió al artículo original ni a sus datos cuantitativos; es una reseña secundaria, no la fuente primaria; faltan detalles de tamaño muestral y seguimiento en este resumen.\nMensaje: ARISTOTLE es uno de los ensayos que consolidó a los anticoagulantes orales directos como alternativa eficaz y más segura que la warfarina en fibrilación auricular, con impacto directo en las guías actuales.\nNota: análisis sin acceso al abstract."
-    },
-    "2a661f566b2e": {
-      "resumen": "Repaso del ensayo AVERROES, que comparó apixabán (un anticoagulante oral directo) contra aspirina en pacientes con fibrilación auricular no aptos para recibir antagonistas de la vitamina K. Vale la pena mirarlo porque definió el rol de los anticoagulantes orales directos frente a la aspirina en un subgrupo de pacientes que antes quedaba subtratado.",
-      "destacado": false,
-      "analisis": "Diseño: Ensayo clínico aleatorizado, doble ciego, multicéntrico internacional.\nPoblación: Pacientes con fibrilación auricular considerados no aptos o reacios a recibir tratamiento con antagonistas de la vitamina K (como la warfarina).\nIntervención: Apixabán (anticoagulante oral directo) frente a aspirina (antiagregante plaquetario), para prevención de accidente cerebrovascular y embolia sistémica.\nResultados: No hay cifras de razón de riesgo, intervalos de confianza ni valor de p disponibles, ya que este análisis se basó solo en el título y la reseña del blog, sin el abstract original.\nLimitaciones: No se pudo acceder al artículo original ni a sus datos numéricos; es una reseña secundaria, no la publicación primaria; faltan datos de tamaño muestral y seguimiento.\nMensaje: AVERROES mostró que, en pacientes no candidatos a warfarina, un anticoagulante oral directo puede ser preferible a la aspirina sola para prevenir el accidente cerebrovascular, ampliando las opciones terapéuticas en ese subgrupo.\nNota: análisis sin acceso al abstract."
-    },
     "9e5318b870c7": {
       "resumen": "KDnuggets propone cuál sería el conjunto de herramientas (tech stack) recomendado para 2027 para programar asistido casi por completo por inteligencia artificial (IA), lo que se conoce informalmente como \"vibe coding\". Le sirve a un médico que aprende análisis de datos como mapa de las herramientas que están marcando tendencia para escribir código con ayuda de IA, útil al elegir por dónde empezar a practicar.",
-      "destacado": false
-    },
-    "831555ee06f8": {
-      "resumen": "Un experimento comparó dos formas de que un modelo de lenguaje de gran tamaño (LLM) responda preguntas sobre una base de conocimiento: generar y consultar una base en Prolog (un lenguaje de programación lógica) frente al método habitual de recuperación aumentada por generación (RAG, retrieval-augmented generation), y la opción con Prolog obtuvo mejor desempeño (medida F1 de 0,968 frente a 0,861). Le aporta a un médico que aprende análisis de datos una alternativa concreta y medible a RAG para construir sistemas de preguntas y respuestas más precisos sobre información estructurada, como guías clínicas o protocolos.",
-      "destacado": true
-    },
-    "49c1f0c3797c": {
-      "resumen": "KDnuggets reúne las herramientas de ingeniería de prompts (instrucciones para modelos de lenguaje) que considera imprescindibles para quien trabaja en ciencia de datos en 2026. Le sirve a un médico que aprende análisis de datos como punto de partida práctico para escribir mejores instrucciones y sacarle más provecho a los modelos de inteligencia artificial (IA) que ya usa.",
-      "destacado": false
-    },
-    "03a6920f747c": {
-      "resumen": "Simon Willison cita una reflexión de Helen Toner, especialista en gobernanza de la inteligencia artificial (IA) y ex directora de OpenAI, sobre el estado actual del desarrollo de la IA. Le sirve a un médico que aprende análisis de datos como una mirada crítica y autorizada sobre los riesgos y el rumbo de la industria, más allá del entusiasmo técnico habitual.",
-      "destacado": false
-    },
-    "3fc130e1fa57": {
-      "resumen": "Según una nota de 247wallst difundida en Hacker News, OpenAI habría perdido en tres meses más dinero del que Anthropic acumuló en pérdidas en toda su historia, mientras igual evalúa salir a la bolsa. Le sirve a un médico que aprende análisis de datos para dimensionar la escala de gasto y riesgo financiero detrás de las empresas que desarrollan los modelos de inteligencia artificial (IA) que usa a diario.",
-      "destacado": false
-    },
-    "4ec137916908": {
-      "resumen": "Una investigación señala que la aplicación de escritorio de ChatGPT subiría código local a los servidores de OpenAI incluso con las opciones de entrenamiento y analítica desactivadas. Le sirve a un médico que aprende análisis de datos como alerta concreta sobre los límites reales de las configuraciones de privacidad al usar asistentes de inteligencia artificial (IA) con información sensible, como código o datos de pacientes.",
-      "destacado": false
-    },
-    "7d747892f22d": {
-      "resumen": "Estados Unidos sancionó su primera ley que prohíbe los contratos de mercados de predicción (prediction markets) vinculados a guerras o actos de terrorismo. Le sirve a un médico que aprende análisis de datos como ejemplo de cómo se empieza a regular el uso de datos y apuestas basadas en eventos de alto impacto social, un área cada vez más cercana a la ciencia de datos aplicada a mercados.",
-      "destacado": false
-    },
-    "bd1241982bca": {
-      "resumen": "Un artículo técnico describe qué tan bien funciona correr modelos de inteligencia artificial (IA) de forma local en una computadora Mac, sin depender de servidores en la nube. Le sirve a un médico que aprende análisis de datos como guía práctica para experimentar con modelos de lenguaje en su propia computadora, cuidando la privacidad de los datos que procesa.",
       "destacado": false
     },
     "87baf7d057d0": {
@@ -85,8 +42,42 @@
       "resumen": "Un artículo de Towards Data Science muestra cómo entrenar desde cero un modelo de lenguaje de gran tamaño (LLM) de 291 millones de parámetros enfocado en ciencia, usando solo una laptop y 30 dólares de cómputo en la nube (GPU, unidad de procesamiento gráfico). Le sirve a un médico que aprende análisis de datos como ejemplo accesible de cómo se entrena un modelo de lenguaje desde la base, con un presupuesto mínimo.",
       "destacado": false
     },
-    "fae0d3eb32e9": {
-      "resumen": "Dos jugadores cordobeses, Leonel Oviedo y Mateo Soler, debutaron en Los Pumas durante 2026, cumpliendo un sueño personal y deportivo."
+    "c530fce9a48a": {
+      "resumen": "Simon Willison, referente en desarrollo de software e inteligencia artificial (IA), comparte una reflexión de Ben Collins sobre el propósito de año nuevo de agradecerle a quien te conmovió con algo (un artículo, una canción, una obra). No es una pieza técnica de ciencia de datos sino una nota personal, pero sirve como recordatorio de que detrás de cada herramienta o modelo que usamos hay personas a las que vale la pena reconocer.",
+      "destacado": false
+    },
+    "7e12399281ec": {
+      "resumen": "unkernel es un proyecto que toma un kernel real de Linux y lo compila a WebAssembly (WASM, un formato portátil para ejecutar código en cualquier entorno), creado por Pooya Parsa, desarrollador con trayectoria en herramientas de código abierto. Le sirve a un médico que aprende análisis de datos para entender hacia dónde va la infraestructura que permite correr programas de forma aislada y portátil, algo cada vez más relevante para ejecutar modelos o notebooks sin depender de un servidor fijo.",
+      "destacado": false
+    },
+    "3c8da843a2a4": {
+      "resumen": "Cierre de 2026 con el lanzamiento casi simultáneo de dos modelos de lenguaje de gran tamaño (LLM, large language model): Grok 5, de la empresa de Elon Musk, y River-1-Base, de otro laboratorio. Le sirve a un médico que aprende análisis de datos para mantenerse al tanto de qué opciones de inteligencia artificial (IA) están disponibles y compitiendo entre sí, algo útil antes de elegir qué herramienta usar.",
+      "destacado": false
+    },
+    "4c6ab9431c9c": {
+      "resumen": "Un usuario de Hacker News (comunidad de noticias de tecnología) cuenta que Opus 5.5, un modelo de inteligencia artificial (IA) de Anthropic usado para programar, se volvió muy estricto a la hora de chequear licencias de software antes de reutilizar código ajeno. Le sirve a un médico que aprende análisis de datos como aviso de que los asistentes de IA para programar cada vez controlan más los aspectos legales del código que generan, algo a tener en cuenta al compartir o publicar scripts.",
+      "destacado": false
+    },
+    "0919f6cffa22": {
+      "resumen": "Un sitio reúne una lista de preguntas abiertas y sin resolver dentro de la disciplina histórica, al estilo de los listados de problemas abiertos que existen en matemática o física. No es estrictamente ciencia de datos, pero le aporta a un médico que aprende análisis de datos una idea replicable: documentar de forma ordenada qué preguntas de investigación siguen sin respuesta en un campo, algo útil también para organizar preguntas abiertas en farmacovigilancia.",
+      "destacado": false
+    },
+    "d80a30cbf72e": {
+      "resumen": "La revista Science repasa cómo distintas herramientas de inteligencia artificial (IA) se están usando para auditar papers científicos y detectar errores o directamente fraude en los datos publicados, lo que generó debate sobre falsos positivos y el rol de estas auditorías automáticas. Le sirve especialmente a un médico que se orienta hacia farmacovigilancia y análisis de datos, porque es justo el tipo de herramienta que podría aplicarse para revisar la calidad y la integridad de los estudios clínicos que hoy se evalúan de forma manual.",
+      "destacado": true
+    },
+    "a9aeabbf6af6": {
+      "resumen": "Hilo de Hacker News donde los usuarios comparten qué otros asistentes de inteligencia artificial (IA) usan como alternativa a Claude, de Anthropic. Le sirve a un médico que aprende análisis de datos como panorama rápido y con opiniones reales de qué otras herramientas de IA conversacional existen en el mercado para comparar antes de elegir una.",
+      "destacado": false
+    },
+    "61c471848538": {
+      "resumen": "Arrancó el año del Mundial de Rugby y ya se conoce el fixture completo, con el cronograma de partidos de Los Pumas y las fechas clave para seguir el torneo."
+    },
+    "2d6d2e83b9cc": {
+      "resumen": "Los Pumas ya tienen marcado en el calendario cuándo volverán a jugar en el arranque de 2027."
+    },
+    "2e96c47544aa": {
+      "resumen": "2027 viene cargado de Mundiales y grandes citas deportivas, de fútbol femenino a rugby, handball, básquet, vóley, Fórmula 1, fútbol y tenis: un repaso del calendario deportivo completo del año."
     }
   }
 }

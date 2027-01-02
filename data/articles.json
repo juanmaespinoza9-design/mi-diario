@@ -1,43 +1,11 @@
 {
- "generated_at": "2027-01-01T23:52:50.796064+00:00",
+ "generated_at": "2027-01-02T06:49:25.754375+00:00",
  "sections": [
   {
    "id": "cardiologia",
    "title": "Cardiología",
    "mode": "resumen",
    "items": [
-    {
-     "title": "Letter by Yang et al Regarding Article, \"Bradycardia in Athletes: Prevalence, Mechanisms, and Risks\"",
-     "link": "https://pubmed.ncbi.nlm.nih.gov/43250142/",
-     "source": "Circulation",
-     "published": "2027-01-05T00:00:00+00:00",
-     "copete": "Yang N et al. · Circulation",
-     "id": "07a81c89000c"
-    },
-    {
-     "title": "More Than Just YAP: ALDOA Lactylation Links Metabolic Adaptation to Cytoskeletal Remodeling in Pulmonary Artery Hypertension",
-     "link": "https://pubmed.ncbi.nlm.nih.gov/43250141/",
-     "source": "Circulation",
-     "published": "2027-01-05T00:00:00+00:00",
-     "copete": "Creager MD et al. · Circulation",
-     "id": "bb50ccca0a95"
-    },
-    {
-     "title": "Medicaid Coverage Discontinuation and Changes in Semaglutide and Tirzepatide Use for Obesity Management in US Adults",
-     "link": "https://pubmed.ncbi.nlm.nih.gov/43250140/",
-     "source": "Circulation",
-     "published": "2027-01-05T00:00:00+00:00",
-     "copete": "Liu-Hass M et al. · Circulation",
-     "id": "dfb7ef06496a"
-    },
-    {
-     "title": "Coverage Loss for Obesity Pharmacotherapy Among the Most Vulnerable",
-     "link": "https://pubmed.ncbi.nlm.nih.gov/43250139/",
-     "source": "Circulation",
-     "published": "2027-01-05T00:00:00+00:00",
-     "copete": "McCoy RG et al. · Circulation",
-     "id": "8c0e46fb57be"
-    },
     {
      "title": "TCTMD’s Biggest News for 2026",
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56WlhiWWdhR1I1RVFPZGlLTVdlaXltdUN2V1duczUxSzdSa0VINEo0VDMzQkJoQVVNclZDLXZZU2JULTlzVWoxbW5HeFN2YVI1WGo1LTBvVGhLTVNiZklleQ?oc=5",
@@ -74,6 +42,14 @@
      "id": "351346c37e3b"
     },
     {
+     "title": "Review of the ROCKET AF trial",
+     "link": "https://cardiologytrials.substack.com/p/review-of-the-rocket-af-trial",
+     "source": "Cardiology Trials",
+     "published": "2026-12-29T11:01:48+00:00",
+     "copete": "Rivaroxaban versus Warfarin in Nonvalvular Atrial Fibrillation",
+     "id": "431ab3ba1de8"
+    },
+    {
      "title": "Expression of Concern: 2026 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines",
      "link": "https://pubmed.ncbi.nlm.nih.gov/43238918/",
      "source": "JACC",
@@ -82,12 +58,28 @@
      "id": "59e03b42bc19"
     },
     {
+     "title": "Review of the ARISTOTLE trial",
+     "link": "https://cardiologytrials.substack.com/p/review-of-the-aristotle-trial",
+     "source": "Cardiology Trials",
+     "published": "2026-12-22T11:00:31+00:00",
+     "copete": "Apixaban versus Warfarin in Patients with Atrial Fibrillation",
+     "id": "13bd367a74af"
+    },
+    {
      "title": "ESC Guidelines for the management of cardiovascular disease and chronic kidney disease and novel therapeutic targets in hypertension",
      "link": "https://academic.oup.com/eurheartj/article/47/48/7179/9264861?rss=1",
      "source": "European Heart Journal",
      "published": "2026-12-22T00:00:00+00:00",
      "copete": "For image description, please refer to the figure legend and surrounding text.",
      "id": "a820ab3607a2"
+    },
+    {
+     "title": "Review of the AVERROES trial",
+     "link": "https://cardiologytrials.substack.com/p/review-of-the-averroes-trial",
+     "source": "Cardiology Trials",
+     "published": "2026-12-17T11:02:40+00:00",
+     "copete": "Apixaban versus aspirin in Patients with Atrial Fibrillation",
+     "id": "2a661f566b2e"
     }
    ]
   },
@@ -96,6 +88,46 @@
    "title": "Deportes",
    "mode": "titulares",
    "items": [
+    {
+     "title": "El presidente de Santos se emocionó al recordar a Diógenes y prometió homenajes para el arquero",
+     "link": "https://www.espn.com.ar/futbol/brasil/nota/_/id/17691824/diogenes-santos-presidente-marcelo-teixeira",
+     "source": "ESPN Argentina",
+     "published": "2027-01-02T02:23:25+00:00",
+     "copete": "Marcelo Teixeira también confirmó que se respetará el contrato del futbolista fallecido el pasado 29 de diciembre.",
+     "id": "19c28bae5881"
+    },
+    {
+     "title": "River en 2027: el sueño de la Libertadores y dos finales ante Boca",
+     "link": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17667871/river-2027-ponzio-el-sueno-de-la-libertadores-finales-vs-boca",
+     "source": "ESPN Argentina",
+     "published": "2027-01-02T02:23:16+00:00",
+     "copete": "Después de 10 meses para el olvido, el Millonario encontró la fórmula con Ponzio como DT, encadenó dos vueltas olímpicas y ahora se ilusiona con la Libertadores y dos finales de Superclásicos que asoman en el próximo año.",
+     "id": "6cb4aa4e645a"
+    },
+    {
+     "title": "Cómo River pasó de la crisis a ganar dos títulos con Ponzio en 2026",
+     "link": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17667779/river-2026-ponzio-gallardo-coudet-de-la-crisis-a-ganar-dos-titulos",
+     "source": "ESPN Argentina",
+     "published": "2027-01-02T02:23:16+00:00",
+     "copete": "De un año que parecía condenado al fracaso a una doble consagración, con una actuación brillante: River logró dos títulos en dos semanas y se lució bajo la conducción de Leonardo Ponzio, que supo barajar y dar de nuevo.",
+     "id": "afc7a9643109"
+    },
+    {
+     "title": "¿Qué pasará con los jugadores que vuelven de préstamos a Boca?",
+     "link": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17692369/que-pasara-con-los-jugadores-que-vuelven-de-prestamos-a-boca",
+     "source": "ESPN Argentina",
+     "published": "2027-01-02T02:23:04+00:00",
+     "copete": "El Xeneize inicia este sábado los trabajos de pretemporada para un intenso 2027.",
+     "id": "f2d03d7e0e73"
+    },
+    {
+     "title": "Vélez cumplió 117 años: los cinco hitos de su historia, sus ídolos y desafíos para el 2027",
+     "link": "https://www.ole.com.ar/velez/velez-gustavo-quinteros-carlos-bianchi-aniversario-126-idolos_0_NQTt9jXjRf.html",
+     "source": "Olé — Primera",
+     "published": "2027-01-02T00:15:58+00:00",
+     "copete": "En un nuevo aniversario del Fortín, Olé repasa sus jornadas de gloria. Las figuras que lo ubicaron como una institución modelo para el fútbol argentino y el objetivo del club con Quinteros a la cabeza.",
+     "id": "028c41ac6f95"
+    },
     {
      "title": "Arambarri, a un paso de dejar River: se reactivó lo del Osasuna",
      "link": "https://www.ole.com.ar/river-plate/river-mauroarambarri-osasuna-mercadodepases-leonardoponzio_0_RQnh7d4g62.html",
@@ -120,18 +152,18 @@
      "id": "fa4510132b49"
     },
     {
+     "title": "Comenzó el 2027, el año del Mundial de Rugby: fixture completo, cuándo juegan Los Pumas y los partidos claves",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNakxxcmhHS1VHRGl1clkzaDBZektXd2VDYkgxSExrbEMzM2FjaWpsVWtvMnRkQ25BbHRqTGFCeE9ONXIwVVV4Q2NVemQ5RU16RmlFV2tuNnFGdURJdGxtSWRPVkhsN1J2cm1OVzU1Z2RvVVkySFU0OTZlcWY4Ni04NTQzV1Bwa0dvRnVDdWJadmtVSU5tNmsxeFZWeWZ2anhNdkRoOUJ3R1VNSDU2SnNPeFVjZ3IxaHJfVGlsMGVneXNZVW5CSXY3RGZvQi1fYV9jWmFtWnNCSU9Ja2c4aUthSDBKNHF3R1hXQkpadWZINA?oc=5",
+     "source": "ESPN Argentina",
+     "published": "2027-01-01T22:16:00+00:00",
+     "id": "c957ad7c4b8b"
+    },
+    {
      "title": "De Los Pumas a la Selección argentina: los Mundiales de 2027 que ningún hincha se puede perder",
      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUl91WjFQNmVZT1ZhX0dOYng2aENkQ18tVmRGdE9UN2ZLbjF3WVZ6QWoyWU9EZ0F0bFY1RUt1ZExYTEwya3hkVXp4Z0p4S0wyaDFDLWx0SXhfUzlmdXJFUGU3QndYT0FnbWxKR1AyT1NNS2tqX3doa2lYcm1WNF9GeEFUNHdiRDNWWUFtNUVSMXBNOUZrclVaemRaTHRvdENlYjM0R0c4ZkxOdkxmQWp3azB4TkMtVjlJc2R6RmRsSWc0UWI1UXpIenFkUEtMWHBvMWJNOHFWTEVTd9IB3wFBVV95cUxOOWdXRks2aXhyam1OSDA4aXpEZWFvYTFEb2kwejNWSFlVUU9YcHp5MmN5TVY0c2pIS21PcTJXQVMxNU9na1NYYWZEb3dUdjM4TGY3NVhwNUpEQ2V0Uno1V19mYUxaNU9rUDFZOHFLZC0wekk4WEF4aEUzSko3ckRGeG9oVzdYYm51X1RHTVlQTG0zRFhkZDduTGJ0TEJVXzNEMmhsVWhVdENaOFdxdUJWTVhrdmxCTlZybWt3RmI1dzF0SUVZUzVqc2hrQ3pZOW9GOTRqQUNPSEFtX0MwSFpB?oc=5",
      "source": "Sitio Andino",
      "published": "2027-01-01T21:46:00+00:00",
      "id": "9232c2e11c37"
-    },
-    {
-     "title": "Los Pumas llegan al Mundial de Australia 2027 como un equipo expectante",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV195Mkt1SjRVUjNBN3c1eTFJMVNabmdVcU9TTXRvVWNFR3VVV2pXcnNtQzc3aGhlX0hiUTVxVkp3TEdNeXpSeW10QWs2S0pLRl9rYnN4aHFNZzJVMUkxN0x1MHYwOV9WVUlLTkRBZGd5SmVNT2VMbzVfczJ6ZlVMTmx2SGMzdjNiVmRrMGRwUDBpRXdXck9yRXRWbXBwaDFtaFcwQmxSVUc?oc=5",
-     "source": "LA17",
-     "published": "2027-01-01T21:45:00+00:00",
-     "id": "65a3158eee4a"
     },
     {
      "title": "Los partidos que puede jugar River en 2027: 39 si pierde siempre, 63 como máximo",
@@ -150,20 +182,20 @@
      "id": "56506c0f01c9"
     },
     {
-     "title": "La dura situación de San Lorenzo en su vuelta: sin refuerzos, inhibido y con muchas bajas",
-     "link": "https://www.ole.com.ar/san-lorenzo/sanlorenzo-rubendarioinsua-pretemporada-marceloculotta-copasudamericana_0_SgBCOr2gNu.html",
-     "source": "Olé — Primera",
-     "published": "2027-01-01T21:19:04+00:00",
-     "copete": "El Ciclón regresa este sábado a los entrenamientos para iniciar la pretemporada con vistas al Apertura 2027. El complejo panorama que atraviesa.",
-     "id": "f5ceb6f17683"
-    },
-    {
      "title": "La camiseta de River por los 125 años, la mejor del mundo en 2026",
      "link": "https://www.ole.com.ar/river-plate/river-125aniversario-classicfootballshirts_0_Cuh0SZ8c32.html",
      "source": "Olé — River",
      "published": "2027-01-01T20:26:15+00:00",
      "copete": "El sitio Classic Football Shirts ubicó en el primer puesto de su ranking anual a la edición retro que el CARP lanzó por el 125° aniversario. Qué detalles la convirtieron en la ganadora.",
      "id": "bcb04b1cf17d"
+    },
+    {
+     "title": "England to play Ireland, France, Italy before 2027 Rugby World Cup",
+     "link": "https://www.espn.co.uk/rugby/story/_/id/50936767/england-ireland-france-italy-2027-rugby-world-cup",
+     "source": "ESPN Rugby",
+     "published": "2027-01-01T15:28:17+00:00",
+     "copete": "England have confirmed a trio of fixtures against Ireland, France and Italy ahead of this year's Rugby World Cup.",
+     "id": "e86fb9e2a429"
     }
    ]
   },
@@ -173,32 +205,32 @@
    "mode": "resumen",
    "items": [
     {
-     "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
-     "link": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+     "title": "Stewart Brand has died",
+     "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
      "source": "Hacker News (100+ puntos)",
-     "published": "2027-01-01T20:14:16+00:00",
-     "id": "fc8b7ec607a9"
+     "published": "2027-01-02T02:42:33+00:00",
+     "id": "abbfb570ef66"
     },
     {
-     "title": "Tell HN: Travis CI shutting down by July 2027",
-     "link": "https://news.ycombinator.com/item?id=51150413",
+     "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+     "link": "https://www.petervijeh.com/projects/iran-strike",
      "source": "Hacker News (100+ puntos)",
-     "published": "2027-01-01T18:48:35+00:00",
-     "id": "cf0de158900a"
+     "published": "2027-01-02T01:59:26+00:00",
+     "id": "064c146d85dc"
     },
     {
-     "title": "TRELLIS.3",
-     "link": "https://microsoft.github.io/TRELLIS.3/",
+     "title": "2026 in LLMs: The year of tools in a loop",
+     "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
      "source": "Hacker News (100+ puntos)",
-     "published": "2027-01-01T17:06:58+00:00",
-     "id": "2d6c79949b34"
+     "published": "2027-01-02T01:14:47+00:00",
+     "id": "e95e6495008e"
     },
     {
-     "title": "Newer Claude seems more willing to implement user tracking",
-     "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+     "title": "Detecting speech without AI in just 18 KiB of C",
+     "link": "https://arxiv.org/abs/2612.49265",
      "source": "Hacker News (100+ puntos)",
-     "published": "2027-01-01T16:38:30+00:00",
-     "id": "511a81fa11bc"
+     "published": "2027-01-01T20:54:03+00:00",
+     "id": "16424d3f7c68"
     },
     {
      "title": "3 Claude Skills Every Data Scientist Needs in 2027",
@@ -225,14 +257,6 @@
      "id": "7e12399281ec"
     },
     {
-     "title": "Grok 5 and River-1-Base",
-     "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-     "source": "Simon Willison (IA)",
-     "published": "2026-12-31T23:33:36+00:00",
-     "copete": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on…",
-     "id": "3c8da843a2a4"
-    },
-    {
      "title": "Claude Code, AI Engineering, and Python: The 10 Most-Read KDnuggets Articles of 2026",
      "link": "https://www.kdnuggets.com/claude-code-ai-engineering-and-python-the-10-most-read-kdnuggets-articles-of-2026",
      "source": "KDnuggets",
@@ -247,6 +271,14 @@
      "published": "2026-12-31T12:00:00+00:00",
      "copete": "Every run started with a written prediction: pretraining landed on target at 0.864 bits per byte, while SFT and RL taught format but no new knowledge. The post Train a 291M Science LLM From Scratch on a Laptop and $30 of GPUs appeared…",
      "id": "75ef44a9f8ee"
+    },
+    {
+     "title": "The 2027 Tech Stack for Vibe Coding",
+     "link": "https://www.kdnuggets.com/the-2027-tech-stack-for-vibe-coding",
+     "source": "KDnuggets",
+     "published": "2026-12-30T15:00:00+00:00",
+     "copete": "Learn what vibe coding really means, what changed in 2026, and how the nine layers of a modern stack fit together, with tools to pick for each layer and two starter stacks for developers and non-developers.",
+     "id": "9e5318b870c7"
     }
    ]
   },
@@ -256,100 +288,100 @@
    "mode": "titulares",
    "items": [
     {
-     "title": "Israel cerró su espacio aéreo y suspendió todos los vuelos ante la posible contraofensiva de Irán",
-     "link": "https://www.lanacion.com.ar/el-mundo/israel-cerro-su-espacio-aereo-y-suspendio-todos-los-vuelos-ante-la-posible-contraofensiva-de-iran-nid01012027/",
-     "source": "La Nación",
-     "published": "2027-01-01T23:47:59+00:00",
-     "copete": "Las Fuerzas de Defensa de Israel informaron que se activaron las sirenas de alerta en todo el país tras la ofensiva conjunta con Estados Unidos contra territorio iraní",
-     "id": "4d70fb03c16b"
-    },
-    {
-     "title": "Cien años de Maurice Béjart: la mirada profunda de un humanista que hizo de la danza una forma de vida sin límites",
-     "link": "https://www.lanacion.com.ar/cultura/cien-anos-de-maurice-bejart-la-mirada-profunda-de-un-humanista-que-hizo-de-la-danza-una-forma-de-nid01012027/",
-     "source": "La Nación",
-     "published": "2027-01-01T23:46:37+00:00",
-     "copete": "El mundo lo recordará por haber subido el “Bolero” de Ravel a una mesa roja, hipnótica experiencia que en la Argentina no puede separar de su musa, Jorge Donn, pero su obra vastísima encuentra debajo del escenario su mejor versión: al…",
-     "id": "89e1efe152f8"
-    },
-    {
-     "title": "Estados Unidos e Israel lanzaron un fuerte bombardeo sobre Irán",
+     "title": "EE.UU. e Israel lanzaron una feroz ofensiva conjunta contra Irán",
      "link": "https://www.lanacion.com.ar/el-mundo/se-registraron-explosiones-en-mashhad-iran-tras-la-amenaza-de-trump-nid01012027/",
      "source": "La Nación",
-     "published": "2027-01-01T23:46:03+00:00",
-     "copete": "Se registraron explosiones en tres ciudades, incluida la capital, Teherán; Trump dijo que la Guardia Revolucionaria Islámica “desperdició numerosos intentos de negociar un acuerdo justo”",
+     "published": "2027-01-02T06:42:28+00:00",
+     "copete": "Se registraron explosiones en varias ciudades, incluida la capital; Trump confirmó que para el ataque se usaron aviones, misiles y drones; Teherán respondió lanzando misiles",
      "id": "b435be06f19e"
     },
     {
-     "title": "El rival de Boca Juniors en Copa Argentina fichó a un futbolista de apellido Messi: su historia",
-     "link": "https://www.infobae.com/deportes/2027/01/01/el-rival-de-boca-juniors-en-copa-argentina-ficho-a-un-futbolista-de-apellido-messi-su-historia/",
-     "source": "Infobae",
-     "published": "2027-01-01T23:43:23+00:00",
-     "copete": "Fue capitán del equipo campeón de la Liga Regional de Río Cuarto y acaba de firmar en Atenas, que enfrentará al Xeneize en 32avos de final de la copa nacional",
-     "id": "85d877bea44f"
-    },
-    {
-     "title": "Javier Milei y sus medidas, EN VIVO: “Estamos recuperando la certeza de que tenemos futuro”, dijo el Presidente",
-     "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-estamos-recuperando-la-certeza-de-que-tenemos-futuro-dijo-el-nid01012027/",
+     "title": "Ataque de Estados Unidos e Israel a Irán, EN VIVO: reporte de explosiones en plena tensión y las últimas noticias de la guerra",
+     "link": "https://www.lanacion.com.ar/el-mundo/ataque-de-estados-unidos-e-israel-a-iran-en-vivo-reporte-de-explosiones-en-plena-tension-y-las-nid01012027/",
      "source": "La Nación",
-     "published": "2027-01-01T23:38:23+00:00",
-     "copete": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
-     "id": "d2568677f4b7"
+     "published": "2027-01-02T06:36:06+00:00",
+     "copete": "El minuto a minuto de la escalada del conflicto en Medio Oriente, declaraciones de funcionarios e imágenes",
+     "id": "cde331c72f36"
     },
     {
-     "title": "El vóleibol y el handball tendrán un objetivo en común en sus mundiales: consolidar la presencia internacional",
-     "link": "https://www.lanacion.com.ar/deportes/el-voleibol-y-el-handball-tendran-un-objetivo-en-comun-en-sus-mundiales-consolidar-la-presencia-nid01012027/",
+     "title": "Aumentaron las multas de tránsito en Buenos Aires y las más graves superaron los 2 millones de pesos",
+     "link": "https://www.infobae.com/sociedad/2027/01/02/aumentaron-las-multas-de-transito-en-buenos-aires-y-las-mas-graves-superaron-los-2-millones-de-pesos/",
+     "source": "Infobae",
+     "published": "2027-01-02T06:15:34+00:00",
+     "copete": "La Unidad Fija aumentó 1,2% para enero y febrero de 2027. La negativa al test de alcoholemia encabeza el cuadro de sanciones, mientras habrá 48 radares activos en las rutas hacia la costa",
+     "id": "59936c0e21fd"
+    },
+    {
+     "title": "Un bosque como regalo de Reyes: una idea diferente que deja huella y sigue creciendo",
+     "link": "https://www.lanacion.com.ar/revista-jardin/un-bosque-como-regalo-de-reyes-una-idea-diferente-que-deja-huella-y-sigue-creciendo-nid02012027/",
      "source": "La Nación",
-     "published": "2027-01-01T23:37:53+00:00",
-     "copete": "Las selecciones argentinas se preparan para un agitado 2027",
-     "id": "b24f8028620f"
+     "published": "2027-01-02T06:02:00+00:00",
+     "copete": "¿Y si este año los Reyes Magos regalaran un bosque? Banco de Bosques permite convertir una donación en una forma de proteger los bosques nativos argentinos",
+     "id": "1f6282cc1988"
     },
     {
-     "title": "Chaco: hallaron muerta a una mujer de 28 años en su casa y demoraron a su pareja y otros dos hombres",
-     "link": "https://www.infobae.com/sociedad/policiales/2027/01/01/chaco-hallaron-muerta-a-una-mujer-de-28-anos-en-su-casa-y-demoraron-a-su-pareja-y-otros-dos-hombres/",
+     "title": "Casas abiertas al jardín: cinco proyectos con quincho y galerías para disfrutar de la naturaleza sin intermediarios",
+     "link": "https://www.lanacion.com.ar/revista-jardin/casas-abiertas-al-jardin-cinco-proyectos-con-quincho-y-galerias-para-disfrutar-de-la-naturaleza-sin-nid02012027/",
+     "source": "La Nación",
+     "published": "2027-01-02T06:00:00+00:00",
+     "copete": "Desde una vivienda en Luján que se organiza alrededor de tres pérgolas hasta una casa familiar que recuperó su galería para disfrutar de un parque añoso, cada propuesta acerca el verde a la vida cotidiana",
+     "id": "16a9f8abbc52"
+    },
+    {
+     "title": "Daniel López Rosetti explicó por qué moverse es fundamental para la salud del cuerpo y la mente",
+     "link": "https://www.lanacion.com.ar/sociedad/daniel-lopez-rosetti-explico-por-que-el-movimiento-es-clave-para-el-bienestar-nid02012027/",
+     "source": "La Nación",
+     "published": "2027-01-02T06:00:00+00:00",
+     "copete": "El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza",
+     "id": "dcd9532dfe87"
+    },
+    {
+     "title": "El régimen cubano ratificó el apoyo a las \"atentas orientaciones\" del ex dictador Raúl Castro: \"Resistir cualquier amenaza\"",
+     "link": "https://www.infobae.com/cuba/2027/01/02/el-regimen-cubano-ratifico-el-apoyo-a-las-atentas-orientaciones-del-ex-dictador-raul-castro-resistir-cualquier-amenaza/",
      "source": "Infobae",
-     "published": "2027-01-01T23:25:03+00:00",
-     "copete": "El médico policial constató una asfixia mecánica por ahorcadura. La causa fue caratulada como muerte dudosa y quedó bajo investigación de la Fiscalía de Género",
-     "id": "0b0ab1c110f1"
+     "published": "2027-01-02T05:58:12+00:00",
+     "copete": "El ministro de Exteriores cubano señaló que la isla celebra la fecha \"con júbilo\" y con \"la permanente convicción de que sí se puede y siempre se podrá\"",
+     "id": "9321f37bc2e7"
     },
     {
-     "title": "Jimena Barón enfrentó los rumores sobre el consumo de suplementos que podrían haber dañado su riñón y mostró su recuperación",
-     "link": "https://www.infobae.com/teleshow/2027/01/01/jimena-baron-enfrento-los-rumores-sobre-el-consumo-de-suplementos-que-podrian-haber-danado-su-rinon-y-mostro-su-recuperacion/",
+     "title": "El jefe del Ejército, Oscar Zarich, sobre la compra de material militar: “Que lo vean como una inversión y no como un gasto”",
+     "link": "https://www.infobae.com/def/2027/01/02/el-jefe-del-ejercito-oscar-zarich-sobre-la-compra-de-material-militar-que-lo-vean-como-una-inversion-y-no-como-un-gasto/",
      "source": "Infobae",
-     "published": "2027-01-01T23:24:00+00:00",
-     "copete": "A través de ocho historias de Instagram, la actriz respondió a las versiones que circularon en redes, exhibió la exigencia de su tratamiento y anunció un proyecto con la donante de su riñón y otro con la Fundación Favaloro",
-     "id": "39bade228463"
+     "published": "2027-01-02T05:58:07+00:00",
+     "copete": "Con DEF, el jefe del Ejército, teniente general Zarich, habló sobre el cambio de rumbo en el equipamiento militar, la incorporación de capacidades y el concepto de “núcleo de modernidad”. También explicó cuáles son los valores que…",
+     "id": "ec1f4f330db2"
     },
     {
-     "title": "Enero en El Salvador: prevén poca lluvia, calor por encima de lo normal y hasta tres Vientos Nortes",
-     "link": "https://www.infobae.com/el-salvador/2027/01/01/enero-en-el-salvador-preven-poca-lluvia-calor-por-encima-de-lo-normal-y-hasta-tres-vientos-nortes/",
+     "title": "Irma Argüello: “Estamos en el momento más crítico desde la Guerra Fría y la IA agrega una nueva carrera geopolítica”",
+     "link": "https://www.infobae.com/def/2027/01/02/irma-arguello-estamos-en-el-momento-mas-critico-desde-la-guerra-fria-y-la-ia-agrega-una-nueva-carrera-geopolitica/",
      "source": "Infobae",
-     "published": "2027-01-01T23:16:09+00:00",
-     "copete": "La estación seca continuará marcando las condiciones meteorológicas del país, con precipitaciones ocasionales y concentradas principalmente en sectores del norte y áreas montañosas.",
-     "id": "4c522dfd14f1"
+     "published": "2027-01-02T05:57:45+00:00",
+     "copete": "La presidenta de la Fundación NPSGlobal analizó en Enfoque DEF el vacío legal tras el fin del Nuevo START, el deterioro del orden basado en reglas, la guerra asimétrica en Irán y los desafíos para gobernar los riesgos de la inteligencia…",
+     "id": "5fa91ff385d1"
     },
     {
-     "title": "Ajustes en los salarios mínimos en Costa Rica comienzan a regir este 1 de enero: así quedaron los nuevos montos",
-     "link": "https://www.infobae.com/costa-rica/2027/01/01/ajustes-en-los-salarios-minimos-en-costa-rica-comienzan-a-regir-este-1-de-enero-asi-quedaron-los-nuevos-montos/",
+     "title": "Quién es quién en la carrera por la IA y qué sigue: líderes, inversiones récord y el avance de China",
+     "link": "https://www.infobae.com/def/2027/01/02/quien-es-quien-en-la-carrera-por-la-ia-y-que-sigue-lideres-inversiones-record-y-el-avance-de-china/",
      "source": "Infobae",
-     "published": "2027-01-01T23:13:56+00:00",
-     "copete": "El incremento general será del 1.70% para los trabajadores del sector privado, mientras que dos categorías ocupacionales recibirán aumentos diferenciados.",
-     "id": "bdb2818f2d52"
+     "published": "2027-01-02T05:57:25+00:00",
+     "copete": "Desde los frenos de OpenAI y Anthropic hasta la llegada de John Ternus a Apple y el dominio chino en código abierto. Un repaso por los protagonistas, las cifras y los hitos que marcaron el año en el que la inteligencia artificial superó el…",
+     "id": "b87d47f0aea1"
     },
     {
-     "title": "Boca y River, recargados: así se preparan para un 2027 con la Copa Libertadores como principal obsesión",
-     "link": "https://www.clarin.com/deportes/boca-river-recargados-preparan-2027-copa-libertadores-principal-obsesion_0_OcjOhr03ZM.html",
+     "title": "Así es MOAB, la poderosa arma que lanzó Estados Unidos este sábado contra Irán: \"la madre de todas las bombas\"",
+     "link": "https://www.clarin.com/mundo/moab-poderosa-arma-lanzo-estados-unidos-sabado-iran-madre-todas-bombas_0_hipnhTDZsd.html",
      "source": "Clarín",
-     "published": "2027-01-01T22:42:51+00:00",
-     "copete": "Tras repartirse cinco de los nueve títulos de la última temporada, los dos gigantes del fútbol argentino quieren iniciar un nuevo ciclo de dominio. Con Arruabarrena y Ponzio respaldados y refuerzos puntuales en carpeta, apuntan a cortar la…",
-     "id": "0143b169c990"
+     "published": "2027-01-02T05:40:15+00:00",
+     "copete": "Trump confirmó que lanzaron el proyectil durante la ofensiva. Desde la guerra contra Afganistán que Estados Unidos no la utilizaba. Es considerada el arma no nuclear más poderosa de Estados Unidos. Pesa casi 10.000 kilos.",
+     "id": "5e77723d8cfc"
     },
     {
-     "title": "Gregory Walton, psicólogo de la Universidad de Stanford, sobre cómo superar las inseguridades: \"Las dudas como estas, si no se abordan, pueden hacerse realidad\"",
-     "link": "https://www.clarin.com/estados-unidos/gregory-walton-psicologo-universidad-stanford-superar-inseguridades-dudas-abordan-pueden-hacerse-realidad_0_9cfcBRKhdh.html",
+     "title": "Frederike Petzschner, neurocientífica de la Universidad de Brown, sobre el vínculo entre el cerebro y el cuerpo: \"No puedes explicar realmente la ansiedad sin comprender de dónde vienen las emociones y los sentimientos\"",
+     "link": "https://www.clarin.com/estados-unidos/frederike-petzschner-neurocientifica-universidad-brown-vinculo-cerebro-cuerpo-puedes-explicar-realmente-ansiedad-comprender-vienen-emociones-sentimientos_0_TRxKka1uMq.html",
      "source": "Clarín",
-     "published": "2027-01-01T22:42:10+00:00",
-     "copete": "La psicología estudia cómo las inseguridades pueden condicionar nuestras decisiones y qué pequeños cambios ayudan a recuperar la confianza y afrontar nuevos desafíos.",
-     "id": "071933e54b06"
+     "published": "2027-01-02T05:24:15+00:00",
+     "copete": "Las señales que el corazón y los pulmones envían al cerebro pueden ayudar a comprender cómo se generan las emociones y por qué las personas experimentan la ansiedad de distintas maneras.",
+     "id": "aed16e901651"
     }
    ]
   },
@@ -359,28 +391,44 @@
    "mode": "titulares",
    "items": [
     {
-     "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-     "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+     "title": "What we know about US and Israel's latest strikes on Iran",
+     "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
-     "published": "2027-01-01T23:42:46+00:00",
-     "copete": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
-     "id": "c61786dbb891"
+     "published": "2027-01-02T06:21:36+00:00",
+     "copete": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+     "id": "2ddba383f444"
     },
     {
-     "title": "EE.UU. e Israel lanzan nuevos ataques contra Irán con explosiones en Teherán y otras ciudades",
+     "title": "David Miliband says 2027 'shaping up to be year of living dangerously'",
+     "link": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2027-01-02T06:01:22+00:00",
+     "copete": "The former UK foreign secretary says \"no one is really in charge\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+     "id": "9d33709549fe"
+    },
+    {
+     "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+     "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2027-01-02T03:28:53+00:00",
+     "copete": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+     "id": "f3dafb2ebbda"
+    },
+    {
+     "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+     "link": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2027-01-02T02:33:52+00:00",
+     "copete": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+     "id": "584dd51faa47"
+    },
+    {
+     "title": "EE.UU. e Israel lanzan nuevos ataques contra Irán y Trump dice que la operación está \"lejos\" de haber terminado",
      "link": "https://www.bbc.com/mundo/articles/cwrkk2zzvnyzo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Mundo",
      "published": "2027-01-01T23:31:14+00:00",
      "copete": "Una de las explosiones se registró en Isfahan, donde Irán mantiene instalaciones nucleares.",
      "id": "1cd28b5bd8f8"
-    },
-    {
-     "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-     "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2027-01-01T22:20:53+00:00",
-     "copete": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-     "id": "b03f61a69359"
     },
     {
      "title": "De la Espriella redobla su ofensiva contra los grupos armados en Colombia con un operativo que deja al menos 31 muertos",
@@ -389,22 +437,6 @@
      "published": "2027-01-01T22:19:27+00:00",
      "copete": "El primer operativo militar contra los grupos criminales en Colombia en 2027 se dio en el departamento de La Guajira.",
      "id": "65c7e416fae1"
-    },
-    {
-     "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
-     "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2027-01-01T21:48:47+00:00",
-     "copete": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
-     "id": "f33bc3025718"
-    },
-    {
-     "title": "Truck explosion in New York City injures eight people",
-     "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2027-01-01T20:38:39+00:00",
-     "copete": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
-     "id": "56bedb179caf"
     },
     {
      "title": "Un nuevo naufragio en el Mediterráneo deja al menos 25 migrantes desaparecidos",
@@ -444,8 +476,8 @@
  "_errors": [
   {
    "section": "cardiologia",
-   "feed": "Cardiology Trials",
-   "error": "HTTP Error 403: Forbidden"
+   "feed": "Circulation (PubMed)",
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "section": "cardiologia",
